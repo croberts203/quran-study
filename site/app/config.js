@@ -6,5 +6,5 @@ export const CONFIG = {
   syncTable: "quran_user_data",
   appName: "Quran Sources",
   // The QuranFacts AI proxy (supabase/functions/ask-quran). Blank = library search only.
-  aiProxyUrl: "",
+  aiProxyUrl: "https://rkxzfzzjzrnkiyopbdke.supabase.co/functions/v1/ask-quran",
 };
