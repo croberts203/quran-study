@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quransources.com/sitemap.xml

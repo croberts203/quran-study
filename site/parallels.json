@@ -1,0 +1,201 @@
+{
+  "title": "The Quran and earlier Jewish and Christian writings",
+  "intro": "The Quran retells many stories also found in the Bible, and often in forms closer to later Jewish (rabbinic) and Christian (apocryphal, Syriac) retellings than to the Bible itself. Muslim tradition explains the agreement as God restoring the true account of earlier revelations; historians see the Quran engaging with the stories that Jews and Christians in late antique Arabia and the Near East were telling. Each entry links to the Bible passage on biblestruth.com.",
+  "categories": {
+    "bible": { "label": "Retold from the Bible", "color": "#2b6a8a", "desc": "Stories with a clear biblical source, retold with differences." },
+    "jewish": { "label": "Jewish tradition (Midrash, Talmud)", "color": "#8a5a2b", "desc": "Details found in rabbinic writings rather than in the Hebrew Bible." },
+    "christian": { "label": "Christian apocrypha and Syriac tradition", "color": "#7a3d8a", "desc": "Details found in infancy gospels, Syriac homilies and legends." },
+    "legend": { "label": "Late antique legends", "color": "#5b6b2b", "desc": "Widely told legends of the period, such as the Alexander Romance." },
+    "name": { "label": "Names and identities", "color": "#a33b3b", "desc": "Puzzles about names and identities that historians and commentators discuss." }
+  },
+  "items": [
+    {
+      "id": "cain-raven", "title": "Cain, Abel and the raven", "cat": "jewish", "refs": ["5:27-5:31"],
+      "summary": "In the Quran God sends a raven to show Cain how to bury his brother. Genesis has no raven; the raven appears in the Jewish midrash Pirqe de-Rabbi Eliezer (ch. 21), where a raven shows Adam and Eve how to bury Abel, and in the Tanhuma.",
+      "details": ["Dating matters: Pirqe de-Rabbi Eliezer was compiled in the 8th–9th century, after the Quran, though it draws on older traditions. Some scholars think it may itself be responding to Islamic material; the raven motif is older (Tanhuma; Genesis Rabbah 22:8 has birds and animals burying Abel)."],
+      "views": [{ "who": "Traditional", "text": "God revealed the true account, details of which also survived among the Jews." }, { "who": "Academic", "text": "The Quran draws on a shared pool of Jewish storytelling about Genesis (Geiger; Speyer; Reynolds)." }],
+      "bible": ["Gen.4.1-16"],
+      "sources": [{ "a": "Gabriel Said Reynolds", "t": "The Qur'an and the Bible: Text and Commentary", "y": 2018 }, { "a": "Heinrich Speyer", "t": "Die biblischen Erzählungen im Qoran", "y": 1931 }]
+    },
+    {
+      "id": "one-soul", "title": "Whoever kills one soul, it is as if he killed all mankind (5:32)", "cat": "jewish", "refs": ["5:32"],
+      "summary": "Right after the Cain and Abel story the Quran says 'We decreed for the Children of Israel that whoever kills a soul… it is as if he had killed all mankind; and whoever saves one, it is as if he had saved all mankind.' This is a near quotation of the Mishnah, Sanhedrin 4:5, which draws the same lesson from Abel's 'bloods' (Gen 4:10).",
+      "details": ["The Quran itself presents the rule as something decreed to the Children of Israel, so it acknowledges the Jewish source. The following verse (5:33) sets the punishment for those who wage war against God and His messenger."],
+      "views": [{ "who": "Traditional", "text": "The Quran confirms a teaching given to the Israelites." }, { "who": "Academic", "text": "One of the clearest literary links between the Quran and rabbinic Judaism (Zellentin; Reynolds)." }],
+      "bible": ["Gen.4.10"],
+      "sources": [{ "a": "Holger Zellentin", "t": "The Qur'ān's Legal Culture: The Didascalia Apostolorum as a Point of Departure", "y": 2013 }, { "a": "Abraham Geiger", "t": "Was hat Mohammed aus dem Judenthume aufgenommen?", "y": 1833 }]
+    },
+    {
+      "id": "abraham-idols", "title": "Abraham smashes the idols and survives the fire", "cat": "jewish", "refs": ["21:51-21:70", "37:83-37:98", "6:74-6:83"],
+      "summary": "The Quran tells how Abraham broke his people's idols except the biggest, told them to ask it who did it, and was thrown into a fire that God made cool. These events are not in Genesis; they are in the midrash Genesis Rabbah 38:13, where Abraham breaks the idols in his father's shop and is thrown into Nimrod's furnace.",
+      "details": ["The fire story probably grew from the name 'Ur of the Chaldees' (Gen 11:31): Hebrew 'ur can mean 'fire', so Jewish interpreters read 'God brought Abraham out of the fire of the Chaldeans'. 6:74 also gives Abraham's father the name Azar, where Genesis has Terah."],
+      "views": [{ "who": "Traditional", "text": "The Quran gives the history of Abraham that the Torah left out." }, { "who": "Academic", "text": "A Jewish midrash, itself built on a wordplay in the Hebrew, retold in the Quran (Geiger; Reynolds; Witztum)." }],
+      "bible": ["Gen.11.27-32", "Gen.15.7"],
+      "sources": [{ "a": "Gabriel Said Reynolds", "t": "The Qur'an and the Bible: Text and Commentary", "y": 2018 }, { "a": "Joseph Witztum", "t": "The Syriac Milieu of the Quran: The Recasting of Biblical Narratives", "y": 2011, "b": "PhD thesis, Princeton" }]
+    },
+    {
+      "id": "mountain-raised", "title": "The mountain lifted over the Israelites", "cat": "jewish", "refs": ["2:63", "2:93", "7:171", "4:154"],
+      "summary": "The Quran says God raised the mountain over the Israelites like a canopy when he took their covenant. The Talmud (Shabbat 88a) explains Exodus 19:17 ('they stood at the foot of the mountain', literally 'under the mountain') with the same image: God held Sinai over them like a tub and said 'accept the Torah or this will be your grave'.",
+      "details": [],
+      "views": [{ "who": "Academic", "text": "A Talmudic interpretation of a Hebrew phrase appears in the Quran as a narrative fact (Geiger; Speyer)." }],
+      "bible": ["Exod.19.17"],
+      "sources": [{ "a": "Abraham Geiger", "t": "Judaism and Islam (English trans. of 1833 work)", "y": 1898 }]
+    },
+    {
+      "id": "sheba", "title": "Solomon, the hoopoe and the Queen of Sheba", "cat": "jewish", "refs": ["27:15-27:44"],
+      "summary": "Solomon understands birds, a hoopoe brings news of the Queen of Sheba, he sends her a letter, and she mistakes a glass floor for water and lifts her skirts. The Bible has only the visit (1 Kings 10). The bird messenger and the glass floor are in the Targum Sheni to Esther, an Aramaic Jewish retelling.",
+      "details": ["The Targum Sheni is usually dated to roughly the 7th–8th century, so the direction of influence is debated, though its traditions are older."],
+      "views": [{ "who": "Academic", "text": "The Quran and the Targum Sheni share a Jewish folk tradition about Solomon (Lassner; Reynolds)." }],
+      "bible": ["1Kgs.10.1-13"],
+      "sources": [{ "a": "Jacob Lassner", "t": "Demonizing the Queen of Sheba", "y": 1993 }]
+    },
+    {
+      "id": "joseph-knives", "title": "Joseph and the women who cut their hands", "cat": "jewish", "refs": ["12:30-12:32"],
+      "summary": "When the women of the city gossip about the wife of Joseph's master, she invites them to a banquet, gives them knives, and calls Joseph in; amazed by his beauty they cut their hands. The scene is not in Genesis 39 but appears in the Jewish Midrash Tanhuma (Vayeshev 5) and later Sefer ha-Yashar.",
+      "details": ["Surah 12 is the Quran's only long continuous narrative and follows the Genesis story closely, adding such midrashic scenes."],
+      "views": [{ "who": "Academic", "text": "Shows familiarity with the Joseph story as Jews told it, not only as Genesis wrote it (Reynolds; Witztum)." }],
+      "bible": ["Gen.39.1-20"],
+      "sources": [{ "a": "Joseph Witztum", "t": "Joseph among the Ishmaelites: Q 12 in Light of Syriac Sources", "y": 2011, "b": "in Reynolds (ed.), New Perspectives on the Qur'an" }]
+    },
+    {
+      "id": "iblis-bow", "title": "Satan refuses to bow to Adam", "cat": "christian", "refs": ["2:34", "7:11-7:18", "15:28-15:44", "17:61", "18:50", "38:71-38:85"],
+      "summary": "God orders the angels to bow to Adam; Iblis refuses, saying he is made of fire and Adam of clay, and is cast out. Genesis has nothing like this. The story is in the Life of Adam and Eve (Latin Vita 12–16) and the Syriac Cave of Treasures, where Satan refuses to worship Adam, the image of God.",
+      "details": ["Hebrews 1:6 has angels told to worship the Son, which Christian writers connected with Adam as the image of God."],
+      "views": [{ "who": "Traditional", "text": "The true account of Iblis' pride." }, { "who": "Academic", "text": "A Jewish-Christian apocryphal story very widely known in late antiquity (Reynolds; Anderson & Stone)." }],
+      "bible": ["Gen.1.26-27", "Heb.1.6"],
+      "sources": [{ "a": "Gabriel Said Reynolds", "t": "The Qur'ān and Its Biblical Subtext", "y": 2010 }, { "a": "Gary A. Anderson and Michael E. Stone (eds.)", "t": "A Synopsis of the Books of Adam and Eve", "y": 1999 }]
+    },
+    {
+      "id": "harut-marut", "title": "Harut and Marut, the two angels in Babylon", "cat": "jewish", "refs": ["2:102"],
+      "summary": "Two angels in Babylon, Harut and Marut, teach people magic while warning them. Commentators (al-Tabari) tell how they were sent to earth, fell into sin with a woman, and were punished. The story resembles the Jewish legend of the fallen angels Shemhazai and Azael (1 Enoch 6–8; Midrash of Shemhazai and Azael).",
+      "details": ["The names Harut and Marut are generally linked to the Zoroastrian spirits Haurvatat and Ameretat (Middle Persian Hordad and Amurdad)."],
+      "views": [{ "who": "Academic", "text": "A blend of Jewish fallen-angel lore and Iranian names, natural in a Babylonian setting (Reeves; Reynolds)." }],
+      "bible": ["Gen.6.1-4"],
+      "sources": [{ "a": "John C. Reeves", "t": "Some Parascriptural Dimensions of the 'Tale of Hārūt wa-Mārūt'", "y": 2015, "j": "Journal of the American Oriental Society 135" }]
+    },
+    {
+      "id": "mary-temple", "title": "Mary raised in the Temple, fed by God, chosen by lots", "cat": "christian", "refs": ["3:35-3:37", "3:44"],
+      "summary": "Mary's mother dedicates her before birth, she grows up in the sanctuary in Zechariah's care, receives food from God, and the priests cast lots (pens) to decide who will look after her. None of this is in the New Testament; all of it is in the Protevangelium of James (2nd century), a widely read infancy gospel.",
+      "details": [],
+      "views": [{ "who": "Traditional", "text": "The Quran reveals Mary's history, honouring her above all women (3:42)." }, { "who": "Academic", "text": "Shows the Quran's audience knew Christian apocryphal stories about Mary (Reynolds; Griffith; Shoemaker)." }],
+      "bible": ["Luke.1.5-25"],
+      "sources": [{ "a": "Sidney H. Griffith", "t": "The Bible in Arabic", "y": 2013 }, { "a": "Stephen J. Shoemaker", "t": "Mary in Early Christian Faith and Devotion", "y": 2016 }]
+    },
+    {
+      "id": "palm-tree", "title": "Mary, the palm tree and the stream", "cat": "christian", "refs": ["19:22-19:26"],
+      "summary": "In labour, Mary goes to a palm tree; a voice tells her to shake it for ripe dates and drink from a stream. The Gospel of Pseudo-Matthew (ch. 20) has the palm bending to give dates and a spring appearing — but on the flight to Egypt, not at the birth.",
+      "details": ["Stephen Shoemaker connects the scene to the Kathisma church near Bethlehem, where a rock and spring marked Mary's rest, and where the two stories had merged in local tradition."],
+      "views": [{ "who": "Academic", "text": "Reflects Palestinian Christian tradition about Mary (Shoemaker; Reynolds)." }],
+      "bible": ["Luke.2.1-7", "Matt.2.13-15"],
+      "sources": [{ "a": "Stephen J. Shoemaker", "t": "Christmas in the Qur'ān: The Qur'ānic Account of Jesus' Nativity and Palestinian Local Tradition", "y": 2003, "j": "Jerusalem Studies in Arabic and Islam 28" }]
+    },
+    {
+      "id": "cradle", "title": "Jesus speaks from the cradle", "cat": "christian", "refs": ["19:27-19:33", "3:46", "5:110"],
+      "summary": "The infant Jesus speaks to defend his mother. The Arabic (Syriac) Infancy Gospel opens with Jesus speaking in the cradle, telling Mary he is the Son of God.",
+      "details": ["The Arabic Infancy Gospel in its present form is probably later than the Quran, but it preserves older Syriac traditions."],
+      "views": [{ "who": "Academic", "text": "A miracle story at home in eastern Christian infancy traditions (Reynolds)." }],
+      "bible": ["Luke.2.40-52"],
+      "sources": [{ "a": "Gabriel Said Reynolds", "t": "The Qur'an and the Bible: Text and Commentary", "y": 2018 }]
+    },
+    {
+      "id": "clay-birds", "title": "Jesus makes birds out of clay", "cat": "christian", "refs": ["3:49", "5:110"],
+      "summary": "Jesus shapes birds from clay and breathes into them and they fly, by God's permission. The same miracle is in the Infancy Gospel of Thomas (2:2–4, 2nd century), where the boy Jesus makes twelve clay sparrows on the Sabbath and they fly off.",
+      "details": [],
+      "views": [{ "who": "Traditional", "text": "One of the signs God gave Jesus." }, { "who": "Academic", "text": "A direct parallel with a 2nd-century apocryphal gospel that circulated in Syriac (Reynolds; Griffith)." }],
+      "sources": [{ "a": "Tony Burke", "t": "De infantia Iesu evangelium Thomae graece", "y": 2010 }]
+    },
+    {
+      "id": "crucifixion", "title": "\"They did not kill him or crucify him\" (4:157)", "cat": "christian", "refs": ["4:157-4:158", "3:55", "19:33", "5:117"],
+      "summary": "The Quran says the Jews' boast that they killed Jesus is false: 'they did not kill him and did not crucify him, but it was made to appear so to them (shubbiha lahum)'. Most Muslims understand that someone else was made to look like Jesus and crucified in his place. Some early Christian groups (e.g. Basilides as reported by Irenaeus, the Second Treatise of the Great Seth) taught that Simon of Cyrene or another was crucified instead of Jesus.",
+      "details": ["Other verses speak of Jesus' death (19:33 'the day I die'; 3:55 and 5:117 use mutawaffīka/tawaffaytanī, which elsewhere means 'cause to die'). Some Muslim and academic interpreters (e.g. Mahmoud Ayoub, Todd Lawson) read 4:157 as denying that the Jews had power over Jesus, not denying that he died."],
+      "views": [{ "who": "Traditional (majority)", "text": "Jesus was raised alive to heaven and someone else was crucified; he will return before the end." }, { "who": "Minority Muslim and academic", "text": "The verse rebuts a Jewish claim of victory; it need not deny a crucifixion as an event (Lawson; Reynolds)." }, { "who": "Historians", "text": "Jesus' crucifixion under Pontius Pilate is one of the best-attested facts about him (Tacitus, Josephus, Paul, the Gospels)." }],
+      "bible": ["Mark.15.21-37"],
+      "sources": [{ "a": "Todd Lawson", "t": "The Crucifixion and the Qur'an: A Study in the History of Muslim Thought", "y": 2009 }, { "a": "Gabriel Said Reynolds", "t": "The Muslim Jesus: Dead or Alive?", "y": 2009, "j": "Bulletin of SOAS 72" }]
+    },
+    {
+      "id": "sleepers", "title": "The People of the Cave (Seven Sleepers of Ephesus)", "cat": "legend", "refs": ["18:9-18:26"],
+      "summary": "Young believers flee persecution, sleep in a cave for 309 years, and wake in a changed world. This is the Christian legend of the Seven Sleepers of Ephesus, who hid from the emperor Decius (c. 250) and woke under Theodosius II (c. 440). It was told by Jacob of Serugh (d. 521) in a Syriac homily and by Gregory of Tours.",
+      "details": ["18:22 notes that people disagree about how many there were (three, five or seven, with their dog) — matching the varying numbers in the Christian versions. 309 years corresponds to 300 solar years expressed in lunar years (18:25)."],
+      "views": [{ "who": "Traditional", "text": "A true story revealed in answer to a question put by the Jews of Medina (asbab al-nuzul)." }, { "who": "Academic", "text": "A well-known Syriac Christian legend retold with a message about resurrection (Griffith; Reynolds)." }],
+      "sources": [{ "a": "Sidney H. Griffith", "t": "Christian Lore and the Arabic Qur'ān: The 'Companions of the Cave' in Sūrat al-Kahf and in Syriac Christian Tradition", "y": 2008, "b": "in Reynolds (ed.), The Qur'ān in Its Historical Context" }]
+    },
+    {
+      "id": "dhul-qarnayn", "title": "Dhu l-Qarnayn and the wall against Gog and Magog", "cat": "legend", "refs": ["18:83-18:98"],
+      "summary": "'The two-horned one' travels to where the sun sets in a muddy spring and where it rises, then builds an iron and copper wall to shut out Gog and Magog until the end of time. The story closely follows the Syriac Alexander Legend (Neshana), a Christian text about Alexander the Great, who was shown with ram's horns on coins.",
+      "details": ["Kevin van Bladel dates the Syriac Legend to about 629–630, praising Heraclius' victory over Persia, which would make it very close in time to the Quranic passage. Most Muslim commentators identified Dhu l-Qarnayn with Alexander; some modern ones prefer Cyrus the Great."],
+      "views": [{ "who": "Traditional", "text": "A righteous king (often identified with Alexander or Cyrus) whose story God revealed." }, { "who": "Academic", "text": "Shares the plot and many details of the Syriac Alexander Legend (van Bladel; Tesei; Reinink), though which way the influence ran is debated." }],
+      "sources": [{ "a": "Kevin van Bladel", "t": "The Alexander Legend in the Qur'ān 18:83-102", "y": 2008, "b": "in Reynolds (ed.), The Qur'ān in Its Historical Context" }, { "a": "Tommaso Tesei", "t": "The Prophecy of Ḏū-l-Qarnayn (Q 18:83-102) and the Origins of the Qur'ānic Corpus", "y": 2014, "j": "Miscellanea Arabica" }]
+    },
+    {
+      "id": "moses-khidr", "title": "Moses and the servant of God (al-Khidr) at the meeting of the two seas", "cat": "legend", "refs": ["18:60-18:82"],
+      "summary": "Moses seeks the junction of two seas; a cooked fish comes back to life and escapes into the water; he meets a servant of God whose strange acts (sinking a boat, killing a boy, rebuilding a wall) have hidden reasons. The fish and the water of life recall the Alexander Romance (Alexander's cook and the fountain of life); the lesson about hidden justice resembles a Jewish tale of Elijah and Rabbi Joshua ben Levi.",
+      "details": ["The Epic of Gilgamesh, with its journey to 'the mouth of the rivers' for immortality, is often cited as a much older background."],
+      "views": [{ "who": "Academic", "text": "Combines motifs from the Alexander Romance and Jewish wisdom tales (Wheeler; Reynolds)." }],
+      "sources": [{ "a": "Brannon M. Wheeler", "t": "Moses or Alexander? Early Islamic Exegesis of Qur'ān 18:60-65", "y": 1998, "j": "Journal of Near Eastern Studies 57" }]
+    },
+    {
+      "id": "talut-river", "title": "Saul's army tested at the river (2:249)", "cat": "bible", "refs": ["2:246-2:251"],
+      "summary": "Talut (Saul) tests his army: those who drink deeply from the river are sent home, and only a few remain to fight Goliath. In the Bible this test belongs to Gideon (Judges 7:4–7), not Saul.",
+      "details": ["The Quran's account then moves to David killing Goliath, as in 1 Samuel 17."],
+      "views": [{ "who": "Traditional", "text": "God tested Saul's army in this way; the Bible's account is incomplete." }, { "who": "Academic", "text": "A merging of two biblical episodes (Gideon and Saul), as often happens in oral retelling (Reynolds; Speyer)." }],
+      "bible": ["Judg.7.4-7", "1Sam.17.1-51"],
+      "sources": [{ "a": "Gabriel Said Reynolds", "t": "The Qur'an and the Bible: Text and Commentary", "y": 2018 }]
+    },
+    {
+      "id": "haman", "title": "Haman as Pharaoh's minister", "cat": "name", "refs": ["28:6", "28:8", "28:38", "40:24", "40:36-40:37", "29:39"],
+      "summary": "Haman serves Pharaoh in Egypt and is told to build a tower to reach the God of Moses. In the Bible Haman is the Persian minister of King Ahasuerus in the book of Esther, many centuries later. The tower recalls the Tower of Babel.",
+      "details": ["Some Muslim writers point to a hieroglyphic name 'Haman' or 'Ha-Amen'; Egyptologists have not accepted this. Traditional commentators took Haman as simply another person of that name."],
+      "views": [{ "who": "Traditional", "text": "A different Haman, Pharaoh's real minister." }, { "who": "Academic", "text": "A blend of figures from Esther and Genesis 11 placed in the Exodus story; similar mixing appears in Jewish and Christian retellings (Silverstein; Reynolds)." }],
+      "bible": ["Esth.3.1-6", "Gen.11.1-9"],
+      "sources": [{ "a": "Adam Silverstein", "t": "Veiling Esther, Unveiling Her Story: The Reception of a Biblical Book in Islamic Lands", "y": 2018 }]
+    },
+    {
+      "id": "sister-aaron", "title": "Mary called \"sister of Aaron\" (19:28)", "cat": "name", "refs": ["19:28", "66:12", "3:35"],
+      "summary": "Mary's people address her as 'sister of Aaron', and 66:12 calls her 'daughter of Imran' — the father of Moses, Aaron and Miriam (Amram, Exod 6:20). In Hebrew and Arabic, Miriam and Mary are the same name.",
+      "details": ["A hadith (Muslim 2135) records Christians of Najran raising this objection and Muhammad answering that people used to be named after earlier prophets and righteous people. Some Christian and modern scholars see a deliberate typology linking Mary to Miriam, as Syriac Christian poets (e.g. Ephrem) also did; others see a confusion of the two."],
+      "views": [{ "who": "Traditional", "text": "'Sister of Aaron' means descendant of Aaron's line, or Mary had a brother named after Aaron." }, { "who": "Academic", "text": "Either typology (Mary as a new Miriam, as in Syriac hymns) or a conflation of two Miriams; the question is debated (Reynolds; Neuwirth)." }],
+      "hadith": ["muslim:2135"],
+      "bible": ["Exod.15.20", "Exod.6.20", "Num.26.59"],
+      "sources": [{ "a": "Suleiman A. Mourad", "t": "Mary in the Qur'ān: A Reexamination of Her Presentation", "y": 2008, "b": "in Reynolds (ed.), The Qur'ān in Its Historical Context" }]
+    },
+    {
+      "id": "samiri", "title": "The golden calf and al-Samiri", "cat": "name", "refs": ["20:85-20:97", "7:148-7:153"],
+      "summary": "In the Quran the calf is made by 'al-Samiri' (the Samaritan) and lows; Aaron is cleared of blame. In Exodus 32 Aaron makes the calf. Samaritans as a group date from centuries after Moses.",
+      "details": ["The lowing calf appears in Jewish midrash (Pirqe de-Rabbi Eliezer 45). Some scholars link 'Samiri' to the calves of Samaria set up by Jeroboam (1 Kings 12; Hosea 8:5–6, 'your calf, O Samaria')."],
+      "views": [{ "who": "Traditional", "text": "al-Samiri was a man of that name or tribe among the Israelites." }, { "who": "Academic", "text": "Combines the Exodus story with the later 'calf of Samaria' and with Jewish anti-Samaritan polemic (Rubin; Reynolds)." }],
+      "bible": ["Exod.32.1-24", "1Kgs.12.28-30", "Hos.8.5-6"],
+      "sources": [{ "a": "Uri Rubin", "t": "Between Bible and Qur'ān: The Children of Israel and the Islamic Self-Image", "y": 1999 }]
+    },
+    {
+      "id": "uzayr", "title": "\"The Jews say Uzayr is the son of God\" (9:30)", "cat": "name", "refs": ["9:30"],
+      "summary": "The Quran says Jews call 'Uzayr (usually identified with Ezra) the son of God, as Christians call the Messiah the son of God. No Jewish group is known to have held this belief.",
+      "details": ["Explanations include: a local Arabian Jewish group; Ezra's veneration as restorer of the Torah (4 Ezra 14); confusion with the angel 'Azael' or with Enoch/Metatron, called 'the lesser YHWH' in Jewish mystical texts."],
+      "views": [{ "who": "Traditional", "text": "Some Jews in Arabia said this, or the verse exaggerates their veneration of Ezra." }, { "who": "Academic", "text": "Unresolved; proposals range from a small sect to a polemical exaggeration (Newby; Firestone; Reynolds)." }],
+      "sources": [{ "a": "Gordon D. Newby", "t": "A History of the Jews of Arabia", "y": 1988 }]
+    },
+    {
+      "id": "ahmad-paraclete", "title": "Jesus foretells \"a messenger named Ahmad\" (61:6)", "cat": "christian", "refs": ["61:6", "7:157"],
+      "summary": "Jesus announces 'a messenger after me whose name is Ahmad', and 7:157 says the unlettered prophet is described in the Torah and the Gospel. Muslim writers link this to Jesus' promise of the Paraclete (John 14–16), reading Greek paraklētos ('helper') as periklytos ('praised one' = Ahmad).",
+      "details": ["No Greek manuscript of John reads periklytos. Ibn Ishaq's biography quotes John 15:23–16:1 from the Palestinian Syriac version, where the Paraclete is rendered 'Munahhemana', which he equates with Muhammad. Some scholars read 'ahmad' in 61:6 as an adjective ('more praiseworthy') rather than a name; Muhammad is called Ahmad in Bukhari 3532."],
+      "views": [{ "who": "Traditional", "text": "The Gospel originally foretold Muhammad; Christians altered or misread it." }, { "who": "Academic", "text": "An early Muslim reading of John's Paraclete; the Greek manuscript tradition does not support periklytos (Guillaume; Griffith)." }],
+      "hadith": ["bukhari:3532"],
+      "bible": ["John.14.16", "John.15.26", "John.16.7", "Deut.18.15-18"],
+      "sources": [{ "a": "Alfred Guillaume", "t": "The Version of the Gospels Used in Medina c. 700 A.D.", "y": 1950, "j": "Al-Andalus 15" }, { "a": "Sidney H. Griffith", "t": "The Bible in Arabic", "y": 2013 }]
+    },
+    {
+      "id": "noah-son", "title": "Noah's son who drowned", "cat": "bible", "refs": ["11:42-11:46", "66:10"],
+      "summary": "In the Quran one of Noah's sons refuses to board the ark and drowns, and Noah's wife is an unbeliever (66:10). In Genesis all three sons and Noah's wife are saved.",
+      "details": ["The Quran's Noah is mainly a preacher warning his people (surah 71), a model for Muhammad's own situation. Jewish and Christian retellings (e.g. 2 Peter 2:5) also show Noah as a 'preacher of righteousness'."],
+      "views": [{ "who": "Traditional", "text": "God corrects the record about Noah's family." }, { "who": "Academic", "text": "The Quran reshapes biblical prophets into a recurring pattern of warning, rejection and punishment that mirrors Muhammad's mission (Marshall; Sinai)." }],
+      "bible": ["Gen.7.7", "Gen.7.13", "2Pet.2.5"],
+      "sources": [{ "a": "David Marshall", "t": "God, Muhammad and the Unbelievers: A Qur'anic Study", "y": 1999 }]
+    },
+    {
+      "id": "sabbath-apes", "title": "Sabbath-breakers turned into apes", "cat": "jewish", "refs": ["2:65", "7:163-7:166", "5:60"],
+      "summary": "Israelites of a seaside town who fished on the Sabbath were turned into apes. The Bible has no such story. A related idea, that the builders of Babel were turned into apes, is in the Talmud (Sanhedrin 109a).",
+      "details": ["5:60 also mentions people turned into apes and pigs; this verse has been used in anti-Jewish polemic — see Difficult Passages."],
+      "views": [{ "who": "Traditional", "text": "A literal punishment (most commentators) or a metaphor for their character (Mujahid, cited by al-Tabari)." }, { "who": "Academic", "text": "A story of Jewish origin about Sabbath observance and divine punishment (Rubin; Reynolds)." }],
+      "sources": [{ "a": "Uri Rubin", "t": "Between Bible and Qur'ān", "y": 1999 }]
+    }
+  ]
+}

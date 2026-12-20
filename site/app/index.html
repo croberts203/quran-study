@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Quran Sources</title>
+  <meta name="description" content="Read the Quran in Arabic with word-by-word study, 36 translations, classical commentary, the main hadith collections, and what historians say about each passage.">
+  <meta name="theme-color" content="#1f4d45">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css?v=1">
+  <link rel="canonical" href="https://quransources.com/app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="quransources.com">
+  <meta property="og:title" content="Quran Sources app — quransources.com">
+  <meta property="og:description" content="Free Quran and hadith study: the Arabic word by word, translations, commentary, and what scholars and historians say about each passage.">
+  <meta property="og:url" content="https://quransources.com/app/">
+  <meta property="og:image" content="https://quransources.com/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <header class="top">
+    <a id="brand" class="brand" href="#/read">Quran Sources</a>
+    <form id="quick" class="quick" role="search">
+      <input name="q" type="search" placeholder="Search, ask, or go to 2:255" aria-label="Go to a verse or search">
+    </form>
+  </header>
+  <nav class="tabs" aria-label="Main">
+    <a href="#/read" data-r="read"><span class="ti">📖</span>Read</a>
+    <a href="#/hadith" data-r="hadith"><span class="ti">📜</span>Hadith</a>
+    <a href="#/study" data-r="study"><span class="ti">🔍</span>Study</a>
+    <a href="#/t/hard" data-r="hard" title="Morally difficult passages, including violence they describe or command."><span class="ti">⚠</span><span class="lg">Difficult Passages</span><span class="sm">Difficult</span></a>
+    <a href="#/t/firsts" data-r="firsts" title="Reforms that were progressive for their time, and where other passages disagree"><span class="ti">🌱</span><span class="lg">Good Ideas the Quran Put Forward</span><span class="sm">Good Ideas</span></a>
+    <a href="#/compare/4/34" data-r="compare"><span class="ti">⚖</span>Compare</a>
+    <a href="#/ask" data-r="ask"><span class="ti">💬</span><span class="lg">Ask a question</span><span class="sm">Ask</span></a>
+    <a href="#/settings" data-r="settings"><span class="ti">⚙</span>More</a>
+  </nav>
+  <main id="main"></main>
+  <aside id="panel" class="panel" aria-live="polite"></aside>
+  <script type="module" src="app.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "title": "Timeline",
+  "intro": "Traditional dates come from Muslim sources (Ibn Ishaq, al-Tabari). Where historians question them, the note says so.",
+  "periods": [
+    { "id": "jahiliyya", "dates": "c. 300–610", "title": "Late antique Arabia", "body": "Kingdoms of Himyar (Yemen, Jewish rulers from c. 380), Aksum (Ethiopia, Christian), the Christian Arab Ghassanids (Byzantine allies) and Lakhmids (Persian allies). Jewish tribes in Yathrib (Medina) and Khaybar; Christians in Najran. Muslim tradition calls the period before Islam the jāhiliyya (age of ignorance).", "note": "Inscriptions show monotheism (Rahmanan, 'the Merciful') was widespread in South Arabia from the 4th century (Robin)." },
+    { "id": "birth", "dates": "c. 570", "title": "Birth of Muhammad in Mecca", "body": "Traditionally in the Year of the Elephant; orphaned young and raised by his grandfather 'Abd al-Muttalib and uncle Abu Talib.", "note": "Some early reports give other birth years; the 570 date ties him to Abraha's campaign (see History & science claims)." },
+    { "id": "first-rev", "dates": "c. 610", "title": "First revelation", "body": "Aged about 40, in the cave of Hira, Muhammad receives the first words: 'Read in the name of your Lord' (96:1–5) (Bukhari 3).", "refs": ["96:1-96:5"] },
+    { "id": "mecca", "dates": "610–622", "title": "Preaching in Mecca", "body": "Early converts include Khadija, 'Ali, Abu Bakr and Zayd. Opposition from Quraysh; some Muslims migrate to Christian Ethiopia (c. 615). Deaths of Khadija and Abu Talib (619). The Night Journey (17:1).", "refs": ["17:1"] },
+    { "id": "hijra", "dates": "622", "title": "The Hijra to Medina", "body": "Muhammad and his followers emigrate to Yathrib, renamed Medina. Year 1 of the Islamic calendar, introduced under 'Umar." },
+    { "id": "badr", "dates": "624", "title": "Battle of Badr", "body": "Victory over the Meccans; change of the qibla to Mecca (c. 624).", "refs": ["8:5-8:19", "3:123", "2:144"] },
+    { "id": "uhud", "dates": "625", "title": "Battle of Uhud", "body": "Defeat of the Muslims; expulsion of the Jewish tribe Banu Nadir.", "refs": ["3:121-3:175", "59:2"] },
+    { "id": "trench", "dates": "627", "title": "Battle of the Trench and Banu Qurayza", "body": "Meccan siege of Medina fails; the men of Qurayza are executed.", "refs": ["33:9-33:27"] },
+    { "id": "hudaybiyya", "dates": "628", "title": "Treaty of al-Hudaybiyya; Khaybar", "body": "Truce with Mecca; conquest of the Jewish oasis of Khaybar.", "refs": ["48:1-48:27"] },
+    { "id": "mecca-conquest", "dates": "630", "title": "Conquest of Mecca", "body": "Mecca surrenders; idols removed from the Ka'ba; campaign to Tabuk.", "refs": ["110:1-110:3", "9:38-9:41"] },
+    { "id": "death", "dates": "632", "title": "Death of Muhammad", "body": "In Medina, after the Farewell Pilgrimage. Abu Bakr becomes the first caliph.", "note": "The Doctrina Jacobi (634) implies he was alive at the conquest of Palestine (see Outside sources)." },
+    { "id": "ridda", "dates": "632–634", "title": "Abu Bakr; the ridda wars", "body": "Tribes that broke away are brought back by force; battle of Yamama against Musaylima; first collection of the Quran (Bukhari 4986)." },
+    { "id": "umar", "dates": "634–644", "title": "'Umar: the great conquests", "body": "Syria, Iraq, Egypt and Persia conquered; Jerusalem taken (637/638)." },
+    { "id": "uthman", "dates": "644–656", "title": "Uthman; the standard codex", "body": "Standard Quran sent to the provinces (c. 650); Uthman is killed in 656." },
+    { "id": "fitna1", "dates": "656–661", "title": "'Ali and the first civil war", "body": "Battles of the Camel and Siffin; origin of the Shi'a ('party of 'Ali') and the Kharijites." },
+    { "id": "umayyads", "dates": "661–750", "title": "The Umayyad caliphate (Damascus)", "body": "Karbala (680): death of Husayn. 'Abd al-Malik builds the Dome of the Rock (691–692), Arabises the administration and coinage; al-Hajjaj revises the Quran's script (c. 700)." },
+    { "id": "abbasids", "dates": "750–1258", "title": "The Abbasid caliphate (Baghdad)", "body": "Ibn Ishaq's biography (c. 750); the schools of law; hadith collections of al-Bukhari (d. 870) and Muslim (d. 875); al-Tabari's commentary and history (d. 923); Ibn Mujahid fixes seven readings (936)." },
+    { "id": "cairo1924", "dates": "1924", "title": "The Cairo edition", "body": "The Egyptian government prints a standard Quran in the Hafs reading, now used by most of the world." }
+  ]
+}

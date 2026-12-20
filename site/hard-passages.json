@@ -1,0 +1,160 @@
+{
+  "title": "Difficult Passages",
+  "subtitle": "Morally difficult passages, including violence they describe or command.",
+  "intro": "Passages in the Quran and the main hadith collections that many readers today — Muslim and non-Muslim — find morally difficult. Each entry says what the text says without graphic detail, whether it commands, permits, reports or condemns, and how it has been read: in classical law, by modern Muslim scholars, and by historians. Including a passage here is not a judgement on Muslims or their faith; Muslims themselves debate almost all of these texts.",
+  "stances": {
+    "commanded": { "label": "Commanded", "cls": "st-commanded" },
+    "law": { "label": "Law / punishment", "cls": "st-law" },
+    "permitted": { "label": "Permitted", "cls": "st-approved" },
+    "reported": { "label": "Reported", "cls": "st-reported" },
+    "condemned": { "label": "Condemned or limited", "cls": "st-condemned" },
+    "imagery": { "label": "Imagery / afterlife", "cls": "st-imagery" }
+  },
+  "categories": {
+    "war": { "label": "War and violence against unbelievers", "color": "#b33a3a" },
+    "punish": { "label": "Bodily punishments", "color": "#8a5a2b" },
+    "women": { "label": "Women and marriage", "color": "#7a3d8a" },
+    "slavery": { "label": "Slavery and captives", "color": "#5b6b2b" },
+    "minors": { "label": "Marriage of minors", "color": "#a33b3b" },
+    "apostasy": { "label": "Apostasy, blasphemy and sexuality", "color": "#2b6a8a" },
+    "others": { "label": "Jews, Christians and other faiths", "color": "#6a5acd" },
+    "hell": { "label": "Punishment in hell", "color": "#555" }
+  },
+  "items": [
+    {
+      "id": "sword-9-5", "title": "Kill the idolaters wherever you find them (9:5)", "cat": "war", "stance": "commanded", "refs": ["9:1-9:7", "9:5"],
+      "summary": "After the four sacred months, Muslims are told to kill, capture and besiege the idolaters unless they repent, pray and give alms. The surrounding verses concern pagans who broke treaties; those who kept their treaties are to be respected (9:4, 9:7), and an idolater asking for protection is to be escorted to safety (9:6).",
+      "readings": ["Classical: some jurists took it as a general command against all polytheists; others restricted it to the Arabian pagans of 630–631.", "Modern mainstream: tied to a specific war with treaty-breakers; not a licence for violence today.", "Historians: reflects the final conflict between the Medinan state and Arabian polytheists (Firestone; Watt)."],
+      "sources": [{ "a": "Reuven Firestone", "t": "Jihād: The Origin of Holy War in Islam", "y": 1999 }]
+    },
+    {
+      "id": "jizya-9-29", "title": "Fight the People of the Book until they pay the jizya (9:29)", "cat": "war", "stance": "commanded", "refs": ["9:29"],
+      "summary": "Fight those of the People of the Book who do not believe in God and the Last Day and do not forbid what God forbade, 'until they pay the jizya from hand, being subdued (ṣāghirūn)'.",
+      "readings": ["Classical law: basis of the dhimmi system — Jews and Christians (later others) under Muslim rule keep their religion and pay a tax; 'subdued' was often given humiliating forms.", "Modern: many scholars read it as a wartime verse about Byzantine-allied tribes (Tabuk campaign) and see the jizya as a historical institution replaced by citizenship.", "Historians: the dhimmi system was relatively tolerant by medieval standards yet built on legal inequality (Friedmann; Cohen)."],
+      "sources": [{ "a": "Mark R. Cohen", "t": "Under Crescent and Cross: The Jews in the Middle Ages", "y": 1994 }, { "a": "Yohanan Friedmann", "t": "Tolerance and Coercion in Islam", "y": 2003 }]
+    },
+    {
+      "id": "strike-necks", "title": "Strike their necks (8:12; 47:4)", "cat": "war", "stance": "commanded", "refs": ["8:12", "47:4", "8:67"],
+      "summary": "In battle, believers are told to strike the enemy's necks; afterwards captives may be freed or ransomed (47:4). 8:67 criticises taking captives for ransom before the enemy was defeated (after Badr).",
+      "readings": ["Classical: battlefield instructions for wars against unbelievers.", "Modern: limited to combat; 47:4 is read as giving only release or ransom for prisoners, not execution or slavery (some modern scholars).", "Historians: language typical of battlefield exhortation in the Badr period (Firestone)."],
+      "sources": [{ "a": "Reuven Firestone", "t": "Jihād", "y": 1999 }]
+    },
+    {
+      "id": "qurayza", "title": "The execution of the men of Banu Qurayza (627)", "cat": "war", "stance": "reported", "refs": ["33:26-33:27"],
+      "summary": "After the Battle of the Trench, the Jewish tribe of Qurayza, accused of siding with the enemy, surrendered. On the judgement of Sa'd ibn Mu'adh the men were executed and the women and children enslaved (Bukhari 4121; Ibn Ishaq). The Quran alludes to it in 33:26.",
+      "readings": ["Traditional: punishment for treason in wartime, by an arbiter they accepted.", "Some Muslim scholars (W. N. Arafat, 1976) questioned the numbers (600–900) given by Ibn Ishaq.", "Historians: most accept that a mass execution took place; numbers and details are uncertain (Watt; Kister)."],
+      "hadith": ["bukhari:4121"],
+      "sources": [{ "a": "M. J. Kister", "t": "The Massacre of the Banū Qurayẓa: A Re-examination of a Tradition", "y": 1986, "j": "Jerusalem Studies in Arabic and Islam 8" }, { "a": "W. N. Arafat", "t": "New Light on the Story of Banū Qurayẓa and the Jews of Medina", "y": 1976, "j": "Journal of the Royal Asiatic Society" }]
+    },
+    {
+      "id": "assassinations", "title": "The killing of Ka'b ibn al-Ashraf and other critics", "cat": "war", "stance": "reported", "refs": ["33:57-33:61"],
+      "summary": "Bukhari 4037 reports Muhammad asking 'Who will deal with Ka'b ibn al-Ashraf?', a poet who had incited against him; he was killed by a ruse. The biography of Ibn Ishaq reports other killings of critics, some (e.g. the poet 'Asma' bint Marwan) with weak chains.",
+      "readings": ["Traditional: Ka'b was a wartime enemy who incited war, not merely a critic.", "Modern: debated; often cited in arguments about blasphemy laws.", "Historians: the reports reflect political violence in early Medina; individual stories vary in reliability (Rubin; Kister)."],
+      "hadith": ["bukhari:4037"],
+      "sources": [{ "a": "Uri Rubin", "t": "The Assassination of Ka'b b. al-Ashraf", "y": 1990, "j": "Oriens 32" }]
+    },
+    {
+      "id": "hirabah", "title": "Punishment for waging war on God and His messenger (5:33)", "cat": "punish", "stance": "law", "refs": ["5:33-5:34"],
+      "summary": "Those who wage war against God and His messenger and spread corruption may be killed, crucified, have hand and foot cut off on opposite sides, or be exiled — unless they repent before capture.",
+      "readings": ["Classical: the law of brigandage (ḥirāba); jurists graded the penalties by crime.", "Hadith: linked to the men of 'Ukl who killed a herdsman (Bukhari 6802).", "Modern: applied in a few states; many Muslim scholars argue the conditions for these penalties cannot be met today."],
+      "hadith": ["bukhari:6802"],
+      "sources": [{ "a": "Khaled Abou El Fadl", "t": "Rebellion and Violence in Islamic Law", "y": 2001 }]
+    },
+    {
+      "id": "amputation", "title": "Cutting off the hand for theft (5:38)", "cat": "punish", "stance": "law", "refs": ["5:38-5:39"],
+      "summary": "The thief, male or female, is to have the hand cut off as a punishment from God.",
+      "readings": ["Classical: strict conditions (minimum value, secure storage, no hunger or doubt); 'Umar is reported to have suspended it during famine.", "Modern: enforced in a few countries; many Muslim reformers argue for its suspension or reinterpretation.", "Historians: a pre-Islamic Arabian penalty also attested elsewhere in the ancient Near East (Code of Hammurabi has mutilations)."],
+      "sources": [{ "a": "Rudolph Peters", "t": "Crime and Punishment in Islamic Law", "y": 2005 }]
+    },
+    {
+      "id": "flogging-stoning", "title": "Flogging and stoning for unlawful sex (24:2; hadith)", "cat": "punish", "stance": "law", "refs": ["24:2-24:4", "4:15"],
+      "summary": "The Quran sets 100 lashes for unlawful sex and 80 lashes for false accusation (24:4), requiring four witnesses. Stoning to death for married offenders comes from hadith and the reported 'stoning verse'.",
+      "readings": ["Classical: near-impossible standard of proof (four eyewitnesses or repeated confession), so rarely applied in pre-modern times.", "Modern: enforced in a few states; many Muslim scholars reject stoning as un-Quranic.", "Historians: stoning reflects Jewish law (Deut 22) absorbed into early Islamic law."],
+      "hadith": ["bukhari:6830", "muslim:1690"],
+      "bible": ["Deut.22.22-24"],
+      "sources": [{ "a": "Rudolph Peters", "t": "Crime and Punishment in Islamic Law", "y": 2005 }]
+    },
+    {
+      "id": "4-34", "title": "Disciplining wives (4:34)", "cat": "women", "stance": "permitted", "refs": ["4:34-4:35"],
+      "summary": "Men are qawwāmūn (in charge of / maintainers of) women; for wives whose nushūz (disobedience or ill-conduct) is feared: admonish them, leave them alone in bed, and 'strike them' (wa-ḍribūhunna); if they obey, seek no way against them.",
+      "readings": ["Classical: permitted light, non-injurious striking as a last resort; many jurists discouraged it (al-Shafi'i: better not to); hadith limit it (Bukhari 5204; Abu Dawud 2146, the Prophet's words 'do not beat God's female servants').", "Modern reformist: ḍaraba also means 'separate from' or 'go away'; Laleh Bakhtiar translates 'go away from them'. See Translation choices.", "Historians: consistent with patriarchal norms of the time, while restricting existing practice (Ali; Chaudhry)."],
+      "hadith": ["bukhari:5204", "abudawud:2146"],
+      "sources": [{ "a": "Ayesha S. Chaudhry", "t": "Domestic Violence and the Islamic Tradition", "y": 2013 }, { "a": "Kecia Ali", "t": "Sexual Ethics and Islam", "y": 2006 }]
+    },
+    {
+      "id": "polygyny", "title": "Up to four wives, and women in inheritance and testimony", "cat": "women", "stance": "permitted", "refs": ["4:3", "4:129", "4:11", "2:282"],
+      "summary": "A man may marry up to four wives if he can treat them justly (4:3) — though 4:129 says 'you will never be able to be just between wives'. Sons inherit twice a daughter's share (4:11). In financial contracts, two women witnesses replace one man 'so that if one errs the other can remind her' (2:282).",
+      "readings": ["Classical: men bear financial duties that women do not, which justified larger shares.", "Modern: some countries restrict polygyny using 4:129 (e.g. Tunisia bans it); many scholars see 2:282 as tied to women's lack of business experience then.", "Historians: an improvement on some pre-Islamic customs (women gained shares) within a patriarchal system (Ahmed; Powers)."],
+      "sources": [{ "a": "Leila Ahmed", "t": "Women and Gender in Islam", "y": 1992 }]
+    },
+    {
+      "id": "women-hadith", "title": "\"Deficient in intelligence and religion\" and other hadith about women", "cat": "women", "stance": "reported", "refs": [],
+      "summary": "Bukhari 304 has the Prophet telling women they are 'deficient in intelligence and religion' (because of 2:282 and not praying while menstruating) and that he saw that most of the people of hell were women (also Bukhari 29). Bukhari 4425: 'a people who give their affairs to a woman will never prosper'.",
+      "readings": ["Traditional: authentic sayings, explained as gentle teasing or as about specific circumstances.", "Modern Muslim feminists (Fatima Mernissi) question the narrators (e.g. Abu Bakra in 4425) and the contexts.", "Historians: such sayings reflect the gender norms of the 8th–9th century when the collections were made."],
+      "hadith": ["bukhari:304", "bukhari:29", "bukhari:4425"],
+      "sources": [{ "a": "Fatima Mernissi", "t": "The Veil and the Male Elite", "y": 1991 }]
+    },
+    {
+      "id": "captives", "title": "Sex with female captives and slaves (\"what your right hands possess\")", "cat": "slavery", "stance": "permitted", "refs": ["4:24", "23:5-23:6", "70:29-70:30", "33:50"],
+      "summary": "Men may have sexual relations with their wives and 'those their right hands possess' (slave women). 4:24 permits married women who are captives. Muslim 1456 reports this was revealed after the battle of Awtas; Bukhari 2229 discusses coitus interruptus with female captives.",
+      "readings": ["Classical: concubinage was lawful until slavery ended; jurists set conditions (waiting period, the captive's child freeing her).", "Modern: almost all Muslim scholars hold that slavery is abolished and these verses no longer apply; some argue the Quran aimed at gradual abolition. ISIS's revival of sexual slavery (2014) was condemned by Muslim scholars worldwide.", "Historians: slavery and concubinage were universal in the late antique world; Islamic law regulated rather than abolished them (Ali; Brown)."],
+      "hadith": ["muslim:1456", "bukhari:2229"],
+      "sources": [{ "a": "Kecia Ali", "t": "Marriage and Slavery in Early Islam", "y": 2010 }, { "a": "Jonathan A. C. Brown", "t": "Slavery and Islam", "y": 2019 }]
+    },
+    {
+      "id": "slavery-general", "title": "Slavery accepted, freeing slaves encouraged", "cat": "slavery", "stance": "permitted", "refs": ["90:13", "4:92", "24:33", "2:177", "9:60"],
+      "summary": "The Quran assumes slavery exists, while encouraging freeing slaves as expiation and charity (90:13; 4:92), letting slaves buy their freedom (24:33), and using alms to free them (9:60). Hadith urge kindness: 'your slaves are your brothers' (Bukhari 30).",
+      "readings": ["See Good Ideas: freeing slaves.", "Historians: Islamic societies kept slavery into the 20th century (Saudi Arabia abolished it in 1962, Mauritania in 1981)."],
+      "hadith": ["bukhari:30"],
+      "sources": [{ "a": "Jonathan A. C. Brown", "t": "Slavery and Islam", "y": 2019 }]
+    },
+    {
+      "id": "aisha-age", "title": "'A'isha's age at marriage", "cat": "minors", "stance": "reported", "refs": ["65:4"],
+      "summary": "Bukhari 5133, 5134 and 3894 report 'A'isha saying she was married at six and the marriage was consummated when she was nine. 65:4 sets a waiting period for women 'who have not menstruated', which classical jurists applied to girls who had not reached puberty.",
+      "readings": ["Classical: accepted, and used to permit marriage of girls by their guardians; consummation was tied to physical maturity.", "Modern: some Muslim scholars argue from other historical data that 'A'isha was older (e.g. in her teens); others accept the hadith but say marriage age must follow modern law and welfare. Most Muslim-majority countries set a minimum marriage age.", "Historians: the reports are early and widespread; marriage of young girls was common in the period. Some argue the age was emphasised to stress her virginity (Ali; Spellberg)."],
+      "hadith": ["bukhari:5133", "bukhari:3894"],
+      "sources": [{ "a": "Kecia Ali", "t": "The Lives of Muhammad", "y": 2014 }, { "a": "Denise Spellberg", "t": "Politics, Gender, and the Islamic Past: The Legacy of 'A'isha bint Abi Bakr", "y": 1994 }]
+    },
+    {
+      "id": "apostasy", "title": "Death for apostasy (hadith)", "cat": "apostasy", "stance": "law", "refs": ["2:217", "4:89", "5:54", "16:106", "4:137"],
+      "summary": "The Quran threatens apostates with punishment in the hereafter (2:217; 16:106) but sets no earthly penalty. Hadith do: 'whoever changes his religion, kill him' (Bukhari 6922, 3017), and the blood of a Muslim is lawful in three cases including leaving Islam (Bukhari 6878).",
+      "readings": ["Classical: all four Sunni schools and Shi'i law prescribed death for male apostates (Hanafis not for women), usually after a chance to repent.", "Modern: many scholars argue the penalty was for treason in wartime, citing 2:256; some states still punish apostasy.", "Historians: the ridda wars after Muhammad's death (632–633) were political as well as religious (Friedmann)."],
+      "hadith": ["bukhari:6922", "bukhari:6878"],
+      "sources": [{ "a": "Yohanan Friedmann", "t": "Tolerance and Coercion in Islam", "y": 2003 }, { "a": "Abdullah Saeed and Hassan Saeed", "t": "Freedom of Religion, Apostasy and Islam", "y": 2004 }]
+    },
+    {
+      "id": "blasphemy", "title": "Insulting the Prophet", "cat": "apostasy", "stance": "reported", "refs": ["33:57", "9:61", "9:65-9:66"],
+      "summary": "The Quran says those who annoy God and His messenger are cursed (33:57). Abu Dawud 4361 reports a blind man killing his slave mother of his children for insulting the Prophet, and the Prophet declaring that no retaliation was due.",
+      "readings": ["Classical: most jurists prescribed death for insulting the Prophet.", "Modern: blasphemy laws remain in some countries; many Muslim scholars argue the Quran prescribes patience (3:186; 6:68).", "Historians: the law developed in the 8th–9th centuries alongside apostasy law (Wiederhold)."],
+      "hadith": ["abudawud:4361"],
+      "sources": [{ "a": "Intisar A. Rabb", "t": "Negotiating Speech in Islamic Law and Politics", "y": 2015 }]
+    },
+    {
+      "id": "lot", "title": "The people of Lot and same-sex relations", "cat": "apostasy", "stance": "condemned", "refs": ["7:80-7:84", "26:165-26:173", "27:54-27:58"],
+      "summary": "The Quran condemns the men of Lot's people for approaching men instead of women and tells of their destruction; it sets no earthly penalty. Abu Dawud 4462 prescribes death for both partners.",
+      "readings": ["Classical: jurists disagreed on the penalty (death, the punishment for zina, or discretionary).", "Modern: most Muslim scholars hold same-sex acts forbidden; some progressive scholars (Scott Kugle) read the Lot story as about rape and inhospitality.", "Historians: the hadith penalties are later than the Quran and vary (El-Rouayheb)."],
+      "hadith": ["abudawud:4462"],
+      "bible": ["Gen.19.1-11"],
+      "sources": [{ "a": "Khaled El-Rouayheb", "t": "Before Homosexuality in the Arab-Islamic World, 1500–1800", "y": 2005 }, { "a": "Scott Siraj al-Haqq Kugle", "t": "Homosexuality in Islam", "y": 2010 }]
+    },
+    {
+      "id": "apes-pigs", "title": "Apes and pigs, and 'do not take Jews and Christians as allies'", "cat": "others", "stance": "reported", "refs": ["5:51", "5:60", "2:65", "7:166", "98:6"],
+      "summary": "5:60 speaks of those whom God cursed and made into apes and pigs; 5:51 tells believers not to take Jews and Christians as awliyā' (allies or protectors); 98:6 calls the unbelievers among the People of the Book and the polytheists 'the worst of creatures'.",
+      "readings": ["Classical: 5:60 refers to past Sabbath-breakers, not all Jews; 5:51 concerns alliances in wartime Medina.", "Modern: these verses are used in antisemitic preaching, which many Muslim scholars condemn; others stress verses of respect (5:82; 3:113–115; 2:62).", "Historians: reflect the conflict with the Jewish tribes of Medina (Rubin; Firestone)."],
+      "sources": [{ "a": "Reuven Firestone", "t": "Who Are the Real Chosen People?", "y": 2008 }]
+    },
+    {
+      "id": "expulsion", "title": "Expelling Jews and Christians from Arabia (hadith)", "cat": "others", "stance": "reported", "refs": [],
+      "summary": "Muslim 1767: 'I will expel the Jews and Christians from the Arabian Peninsula and leave none but Muslims.' 'Umar is said to have expelled the Jews of Khaybar and the Christians of Najran.",
+      "readings": ["Classical: applied to the Hijaz (Mecca and Medina), not all of Arabia.", "Historians: Jews remained in Yemen into the 20th century."],
+      "hadith": ["muslim:1767"],
+      "sources": [{ "a": "Gordon D. Newby", "t": "A History of the Jews of Arabia", "y": 1988 }]
+    },
+    {
+      "id": "hell", "title": "The punishment of hell", "cat": "hell", "stance": "imagery", "refs": ["4:56", "22:19-22:22", "44:43-44:50", "14:16-14:17", "78:21-78:30"],
+      "summary": "Vivid descriptions of fire, boiling water and skins replaced so that the damned taste the punishment again (4:56), mostly for unbelievers.",
+      "readings": ["Classical: literal and eternal for unbelievers; temporary for sinful Muslims.", "Some Muslim thinkers (Ibn Taymiyya, Ibn al-Qayyim) discussed whether hell will eventually end.", "Historians: similar imagery is found in Jewish and Christian apocalypses (Apocalypse of Peter) and Syriac homilies (Andrae)."],
+      "sources": [{ "a": "Mohammad Hassan Khalil", "t": "Islam and the Fate of Others: The Salvation Question", "y": 2012 }, { "a": "Tor Andrae", "t": "Les origines de l'Islam et le christianisme", "y": 1955 }]
+    }
+  ]
+}

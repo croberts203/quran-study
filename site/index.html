@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quran Sources — the Quran and hadith with what historians say</title>
+  <meta name="description" content="A free Quran and hadith study app: the Arabic word by word, 36 translations, classical commentary, nine hadith collections with grades, and what Muslim scholars and academic historians say about each passage.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600&display=swap">
+  <style>@font-face { font-family:"Amiri Quran"; src:url("app/fonts/amiri-quran-arabic-400-normal.woff2") format("woff2"); font-display:swap; }
+
+    :root { --bg:#fbfaf7; --fg:#1f2430; --muted:#5f6673; --line:#e5e2da; --accent:#1f4d45; --accent2:#a8772d; --card:#fff;
+      --serif:"Gentium Book Plus",Georgia,serif; --sans:Inter,system-ui,sans-serif; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#14171d; --fg:#e8e6e1; --muted:#a3a9b3; --line:#2b303a; --card:#1b1f27; --accent:#c9d4ea; --accent2:#e0b07c; } }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 var(--sans); }
+    a { color:inherit; }
+    .wrap { max-width:1080px; margin:0 auto; padding:0 1.25rem; }
+    header.site { display:flex; align-items:center; justify-content:space-between; padding:1rem 0; }
+    .logo { display:flex; align-items:center; gap:.6rem; font:700 1.25rem var(--serif); text-decoration:none; }
+    .logo img { width:36px; height:36px; }
+    .cta { display:inline-block; background:var(--accent); color:var(--bg); padding:.75rem 1.3rem; border-radius:10px; text-decoration:none; font-weight:600; }
+    .cta.ghost { background:none; color:var(--fg); border:1px solid var(--line); }
+    .hero { display:grid; grid-template-columns:1.1fr 1fr; gap:3rem; align-items:center; padding:3rem 0 4rem; }
+    h1 { font:700 clamp(2.2rem,5vw,3.4rem)/1.08 var(--serif); margin:0 0 1rem; letter-spacing:-.01em; }
+    .lede { font-size:1.15rem; color:var(--muted); max-width:34em; }
+    .actions { display:flex; gap:.75rem; flex-wrap:wrap; margin-top:1.5rem; }
+    .sample { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:1.25rem 1.4rem; box-shadow:0 20px 50px -30px rgba(0,0,0,.35); }
+    .sample .ref { font:600 .75rem var(--sans); text-transform:uppercase; letter-spacing:.08em; color:var(--accent2); }
+    .row { display:grid; grid-template-columns:7rem 1fr; gap:.75rem; padding:.6rem 0; border-top:1px solid var(--line); }
+    .row:first-of-type { border-top:0; }
+    .row b { font:600 .78rem var(--sans); color:var(--muted); padding-top:.25rem; }
+    .row span { font-family:var(--serif); }
+    .arb { font-family:"Amiri Quran","Amiri",serif; font-size:1.5rem; line-height:2; direction:rtl; text-align:right; }
+    .flag { display:inline-block; margin-top:.75rem; font:600 .8rem var(--sans); color:var(--accent2); border:1px solid currentColor; border-radius:999px; padding:.15rem .6rem; }
+    section { padding:3.5rem 0; border-top:1px solid var(--line); }
+    h2 { font:700 2rem/1.15 var(--serif); margin:0 0 .5rem; }
+    .sub { color:var(--muted); max-width:42em; margin:0 0 2rem; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.25rem; }
+    .feat { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:1.25rem; }
+    .feat h3 { font:700 1.15rem var(--serif); margin:.2rem 0 .4rem; }
+    .feat p { margin:0; color:var(--muted); font-size:.96rem; }
+    .feat .k { font:700 1.6rem var(--serif); color:var(--accent2); }
+    .steps { counter-reset:s; list-style:none; padding:0; display:grid; grid-template-columns:repeat(3,1fr); gap:1.25rem; }
+    .steps li { counter-increment:s; }
+    .steps li::before { content:counter(s); display:inline-grid; place-items:center; width:2rem; height:2rem; border-radius:50%; background:var(--accent); color:var(--bg); font-weight:700; margin-bottom:.5rem; }
+    footer { padding:2.5rem 0 3rem; border-top:1px solid var(--line); color:var(--muted); font-size:.88rem; }
+    footer p { margin:.35rem 0; }
+    @media (max-width:820px) { .hero { grid-template-columns:1fr; padding-top:1.5rem; gap:2rem; } .grid, .steps { grid-template-columns:1fr; } }
+  </style>
+  <link rel="canonical" href="https://quransources.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="quransources.com">
+  <meta property="og:title" content="Quran Sources — the Quran and hadith with what historians say">
+  <meta property="og:description" content="Free Quran and hadith study: the Arabic word by word, translations, commentary, and what Muslim scholars and historians say about each passage.">
+  <meta property="og:url" content="https://quransources.com/">
+  <meta name="twitter:card" content="summary">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="logo" href="./"><img src="icon.svg" alt=""> Quran Sources</a>
+      <a class="cta ghost" href="app/">Open the app</a>
+    </header>
+
+    <div class="hero">
+      <div>
+        <h1>Read the Quran in Arabic, word by word — with the history behind it.</h1>
+        <p class="lede">The Arabic text beside up to four of 36 translations. Tap any word for its root, grammar and every other verse that uses it. Read classical commentary, the nine main hadith collections with their grades, and what Muslim scholars and academic historians say about the text, its manuscripts, its sources and its difficult passages.</p>
+        <div class="actions">
+          <a class="cta" href="app/">Start reading — it's free</a>
+          <a class="cta ghost" href="app/#/study">Explore the research</a>
+          <a class="cta ghost" href="app/#/hadith">Browse the hadith</a>
+        </div>
+      </div>
+      <div class="sample" aria-label="Example: Quran 30:2-3">
+        <div class="ref">Surah 30:2–3 · The Romans</div>
+        <div class="row"><b>Arabic</b><span class="arb" dir="rtl" lang="ar">غُلِبَتِ ٱلرُّومُ ۝ فِىٓ أَدْنَى ٱلْأَرْضِ وَهُم مِّنۢ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ</span></div>
+        <div class="row"><b>Reads</b><span>“The Romans have been defeated in the nearest land, and after their defeat they will overcome.”</span></div>
+        <div class="row"><b>Variant</b><span>An early reading vowels the same letters as <i>ghalabat</i>: “the Romans have won… and will be defeated.”</span></div>
+        <div class="row"><b>History</b><span>Byzantium lost Jerusalem to Persia in 614 and won it back by 630.</span></div>
+        <span class="flag">Prophecy · disputed</span>
+      </div>
+    </div>
+
+    <section>
+      <h2>Everything in one place</h2>
+      <p class="sub">The same kind of study tool as our sister site <a href="https://biblestruth.com">biblestruth.com</a>, built for the Quran and hadith. Every research entry gives the traditional Muslim view and the academic view side by side, with the scholars who hold them.</p>
+      <div class="grid">
+        <div class="feat"><div class="k">١</div><h3>Arabic word by word</h3><p>Uthmani script, simple spelling, or the bare consonantal skeleton without dots as in the earliest manuscripts. Roots, grammar and every use of a word.</p></div>
+        <div class="feat"><div class="k">٣٦</div><h3>Translations</h3><p>Sahih International, Pickthall, Yusuf Ali, Arberry, Hilali-Khan and more in 20 languages, plus hundreds more from an online library. See where translators add words.</p></div>
+        <div class="feat"><div class="k">٩</div><h3>Hadith collections</h3><p>Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasa'i, Ibn Majah, Malik, Nawawi and Qudsi in Arabic and English, with scholars' grades.</p></div>
+        <div class="feat"><div class="k">📖</div><h3>Commentary and recitation</h3><p>Ibn Kathir, al-Jalalayn, al-Wahidi's occasions of revelation, al-Tabari and more, verse by verse. Listen to five reciters.</p></div>
+        <div class="feat"><div class="k">📜</div><h3>The text's history</h3><p>Variant readings, Companions' codices, the Sana'a palimpsest, the oldest manuscripts for each verse, and how the Quran came together.</p></div>
+        <div class="feat"><div class="k">⚖</div><h3>Hard questions, fairly</h3><p>Stories shared with Jewish and Christian writings, abrogation, apparent contradictions, prophecies, difficult passages, good ideas the Quran put forward, and an Ask assistant.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How to use it</h2>
+      <ol class="steps">
+        <li><b>Open any surah.</b> Arabic on one side, the translations you choose on the other. Swipe to change surah on a phone.</li>
+        <li><b>Tap a word or a verse number.</b> Get the root and grammar, the commentary, hadith that quote the verse and its oldest manuscript.</li>
+        <li><b>Follow the coloured symbols.</b> They open research on that verse, each with sources from university historians.</li>
+      </ol>
+      <p class="sub" style="margin-top:1.5rem">Install it like an app: on Android tap the browser's menu → Install app; on iPhone tap Share → Add to Home Screen.</p>
+    </section>
+
+    <footer>
+      <p>Quran Sources is free and has no ads. A sister site of <a href="https://biblestruth.com">biblestruth.com</a> · CDR Studios.</p>
+      <p>Quran text and translations: Tanzil.net and the King Fahd Complex · Morphology: Quranic Arabic Corpus (GPL) · Hadith: fawazahmed0/hadith-api · Commentaries: quran.com via spa5k/tafsir_api · Recitations: everyayah.com.</p>
+      <p><a href="privacy.html">Privacy and terms</a> · <a href="mailto:chris@biblestruth.com">chris@biblestruth.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>

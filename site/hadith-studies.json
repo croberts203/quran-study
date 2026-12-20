@@ -1,0 +1,74 @@
+{
+  "title": "How reliable are the hadith?",
+  "intro": "Hadith are reports of what Muhammad said and did, each with a chain of narrators (isnad). The main Sunni collections were compiled 200–250 years after his death. Muslim scholars developed a detailed science to grade hadith as sahih (sound), hasan (good), da'if (weak) or mawdu' (fabricated). Western scholars have debated since the 1890s how much of the hadith goes back to Muhammad. The grades shown beside each hadith in this app come from Muslim scholars (al-Albani, Zubair Ali Zai, Ahmad Shakir and others); hadith in Bukhari and Muslim are traditionally accepted as sound without separate grading.",
+  "categories": {
+    "muslim": { "label": "Muslim hadith science", "color": "#2b6a8a" },
+    "western": { "label": "Academic debate", "color": "#8a5a2b" },
+    "collections": { "label": "The collections", "color": "#5b6b2b" }
+  },
+  "items": [
+    {
+      "id": "isnad-science", "title": "Isnad criticism: how Muslim scholars graded hadith", "cat": "muslim",
+      "summary": "A sound hadith needs an unbroken chain of trustworthy, accurate narrators, with no hidden defect ('illa) and no conflict with stronger reports. Scholars compiled biographical dictionaries of thousands of narrators to judge them.",
+      "details": ["Muslim scholars themselves acknowledged massive fabrication: al-Bukhari is said to have chosen about 7,000 reports (with repeats; about 2,600 unique) from 600,000, and Ibn al-Jawzi (d. 1201) compiled a book of fabricated hadith (al-Mawdu'at)."],
+      "views": [{ "who": "Traditional", "text": "A rigorous system that preserved the Prophet's sunna." }, { "who": "Academic", "text": "Sophisticated, but focused on chains rather than content; chains could themselves be improved or invented (Brown; Juynboll)." }],
+      "sources": [{ "a": "Jonathan A. C. Brown", "t": "Hadith: Muhammad's Legacy in the Medieval and Modern World", "y": 2009 }]
+    },
+    {
+      "id": "goldziher", "title": "Ignaz Goldziher (1890)", "cat": "western",
+      "summary": "In Muhammedanische Studien, Goldziher argued that most hadith reflect the political, legal and theological disputes of the first two Islamic centuries rather than Muhammad's own time — rival factions put their views into the Prophet's mouth.",
+      "details": [],
+      "views": [{ "who": "Academic", "text": "Founded critical hadith study; still influential." }],
+      "sources": [{ "a": "Ignaz Goldziher", "t": "Muslim Studies (Muhammedanische Studien), vol. 2", "y": 1890 }]
+    },
+    {
+      "id": "schacht", "title": "Joseph Schacht: chains grow backwards (1950)", "cat": "western",
+      "summary": "Schacht argued that legal hadith were mostly created in the 8th century; chains were 'projected back' to Companions and then the Prophet to give doctrines authority. A 'common link' — the narrator where many chains meet — marks roughly when a hadith was put into circulation.",
+      "details": ["His argument from silence: if a hadith would have settled a legal debate but is not cited in it, it did not yet exist."],
+      "views": [{ "who": "Academic", "text": "Hugely influential; criticised for overgeneralising from legal hadith (Motzki; Azami)." }, { "who": "Muslim scholars", "text": "Muhammad Mustafa al-A'zami (1985) rebutted Schacht in detail, arguing for early written records." }],
+      "sources": [{ "a": "Joseph Schacht", "t": "The Origins of Muhammadan Jurisprudence", "y": 1950 }, { "a": "Muhammad Mustafa al-A'zami", "t": "On Schacht's Origins of Muhammadan Jurisprudence", "y": 1985 }]
+    },
+    {
+      "id": "juynboll", "title": "G. H. A. Juynboll: common links and single strands", "cat": "western",
+      "summary": "Juynboll developed Schacht's common-link method, mapping the chains of thousands of hadith (Encyclopedia of Canonical Hadith, 2007), and concluded that very few can be traced back further than about 100 years after Muhammad.",
+      "details": [],
+      "views": [{ "who": "Academic", "text": "A sceptical position; its method is debated (Motzki; Görke)." }],
+      "sources": [{ "a": "G. H. A. Juynboll", "t": "Encyclopedia of Canonical Ḥadīth", "y": 2007 }, { "a": "G. H. A. Juynboll", "t": "Muslim Tradition", "y": 1983 }]
+    },
+    {
+      "id": "motzki", "title": "Harald Motzki: isnad-cum-matn analysis", "cat": "western",
+      "summary": "Motzki compared chains with variations in wording (matn) and showed, using the early collection of 'Abd al-Razzaq (d. 827), that some material can be dated to the late 7th century, earlier than Schacht allowed. Andreas Görke and Gregor Schoeler applied this to the biography of Muhammad.",
+      "details": [],
+      "views": [{ "who": "Academic", "text": "The current mainstream method: some hadith are early, many are late, each must be studied individually (Motzki; Görke; Schoeler)." }],
+      "sources": [{ "a": "Harald Motzki", "t": "The Origins of Islamic Jurisprudence: Meccan Fiqh before the Classical Schools", "y": 2002 }, { "a": "Gregor Schoeler", "t": "The Biography of Muḥammad: Nature and Authenticity", "y": 2011 }]
+    },
+    {
+      "id": "quranists", "title": "Muslims who reject hadith (Quranists)", "cat": "muslim",
+      "summary": "Some Muslims — from 19th–20th-century reformers such as Ghulam Ahmad Parwez to today's Quranist movements — reject the hadith as a source of law and follow the Quran alone, rejecting e.g. stoning and death for apostasy.",
+      "details": [],
+      "views": [{ "who": "Mainstream Sunni and Shi'i", "text": "The Quran itself commands obeying the Messenger (4:59), which requires the sunna." }],
+      "sources": [{ "a": "Aisha Y. Musa", "t": "Ḥadīth as Scripture: Discussions on the Authority of Prophetic Traditions in Islam", "y": 2008 }]
+    },
+    {
+      "id": "bukhari", "title": "Sahih al-Bukhari", "cat": "collections",
+      "summary": "Compiled by Muhammad ibn Isma'il al-Bukhari (810–870) in Bukhara and elsewhere; about 7,500 reports with repetitions. Regarded by Sunnis as the most authentic book after the Quran.",
+      "details": ["Its canonical status developed over the following century (Brown 2007). The numbering used here follows the widely used sunnah.com / Fath al-Bari scheme."],
+      "views": [],
+      "sources": [{ "a": "Jonathan A. C. Brown", "t": "The Canonization of al-Bukhārī and Muslim", "y": 2007 }]
+    },
+    {
+      "id": "muslim-coll", "title": "Sahih Muslim", "cat": "collections",
+      "summary": "Compiled by Muslim ibn al-Hajjaj (c. 815–875) of Nishapur; the second most respected Sunni collection. Numbers in this app follow the standard numbering of Muhammad Fu'ad 'Abd al-Baqi.",
+      "details": [],
+      "views": [],
+      "sources": [{ "a": "Jonathan A. C. Brown", "t": "The Canonization of al-Bukhārī and Muslim", "y": 2007 }]
+    },
+    {
+      "id": "sunan", "title": "The four Sunan and the Muwatta", "cat": "collections",
+      "summary": "Abu Dawud, al-Tirmidhi, al-Nasa'i and Ibn Majah (9th century) complete the Sunni 'Six Books'; they include hadith of all grades, so each hadith here shows scholars' grades. Malik's Muwatta (8th century) is the oldest surviving legal collection.",
+      "details": ["Shi'i Muslims use different collections (al-Kafi of al-Kulayni and others), which are not yet included in this app."],
+      "views": [],
+      "sources": [{ "a": "Jonathan A. C. Brown", "t": "Hadith", "y": 2009 }]
+    }
+  ]
+}

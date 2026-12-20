@@ -1,0 +1,285 @@
+{
+ "title": "Translation choices",
+ "intro": "Places where English translations differ in meaning — through a choice of word, words added in brackets, or theology read into the text. Each entry explains the Arabic and the options, and the app shows what every translation actually says for the verse. Words in brackets or parentheses in a translation are not in the Arabic. Hilali-Khan (the Saudi-distributed 'Noble Quran') and Sahih International add the most; Arberry, Pickthall and the Literal edition add the least.",
+ "categories": {
+  "added": {
+   "label": "Words added to the text",
+   "color": "#ef6c00"
+  },
+  "softened": {
+   "label": "Softened",
+   "color": "#2b6a8a"
+  },
+  "hardened": {
+   "label": "Hardened",
+   "color": "#c62828"
+  },
+  "science": {
+   "label": "Modern science read in",
+   "color": "#6a5acd"
+  },
+  "theology": {
+   "label": "Theology read in",
+   "color": "#8a5a2b"
+  }
+ },
+ "items": [
+  {
+   "id": "fatiha-jews",
+   "title": "Those who earned anger and those astray (1:7)",
+   "cat": "added",
+   "refs": [
+    "1:7"
+   ],
+   "word": "al-maghḍūbi 'alayhim … aḍ-ḍāllīn",
+   "summary": "The Arabic says 'not of those who have earned anger, nor of those astray'. The printed King Fahd Complex edition of Hilali-Khan adds '(such as the Jews)' and '(such as the Christians)', following a hadith (Tirmidhi 2954) and many commentators; the digital Tanzil text shown here leaves those additions out. Neither group is named in the verse, which every Muslim recites in every prayer.",
+   "hadith": [
+    "tirmidhi:2954"
+   ],
+   "sources": [
+    {
+     "a": "Khaleel Mohammed",
+     "t": "Assessing English Translations of the Qur'an",
+     "y": 2005,
+     "j": "Middle East Quarterly 12"
+    }
+   ]
+  },
+  {
+   "id": "daraba",
+   "title": "\"Strike them\", \"strike them lightly\" or \"go away from them\" (4:34)",
+   "cat": "softened",
+   "refs": [
+    "4:34"
+   ],
+   "word": "wa-ḍribūhunna",
+   "summary": "ḍaraba usually means 'strike'. Pickthall says 'scourge', Arberry 'beat', Sahih 'strike'; Yusuf Ali and Hilali-Khan add '(lightly)', which is not in the Arabic but follows a hadith limiting the act. Laleh Bakhtiar's Sublime Quran (2007) translates 'go away from them', a rarer sense of the verb; most specialists judge this a stretch, though it reflects real debate among Muslim scholars.",
+   "sources": [
+    {
+     "a": "Ayesha S. Chaudhry",
+     "t": "Domestic Violence and the Islamic Tradition",
+     "y": 2013
+    }
+   ]
+  },
+  {
+   "id": "awliya",
+   "title": "\"Friends\" or \"allies\" (5:51)",
+   "cat": "hardened",
+   "refs": [
+    "5:51",
+    "3:28",
+    "4:144"
+   ],
+   "word": "awliyā'",
+   "summary": "Yusuf Ali says 'friends and protectors' and Hilali-Khan 'Auliya' (friends, protectors, helpers, etc.)'. Most scholars agree awliyā' here means protectors or political allies, as Sahih International renders it ('allies') — a narrower meaning than personal friendship.",
+   "sources": [
+    {
+     "a": "Jane Dammen McAuliffe",
+     "t": "Qur'ānic Christians: An Analysis of Classical and Modern Exegesis",
+     "y": 1991
+    }
+   ]
+  },
+  {
+   "id": "fitna",
+   "title": "\"Persecution\", \"oppression\" or \"disbelief\" (2:191, 2:193, 8:39)",
+   "cat": "theology",
+   "refs": [
+    "2:191",
+    "2:193",
+    "8:39"
+   ],
+   "word": "fitna",
+   "summary": "'Fitna is worse than killing' (2:191) and 'fight them until there is no fitna' (2:193; 8:39). Fitna means trial, persecution or strife: Pickthall and Arberry say 'persecution', Yusuf Ali 'tumult and oppression'. Hilali-Khan adds '(disbelief and worshipping of others along with Allah)' in 2:193 and 8:39, and '[in the whole of the world]' in 8:39, turning a call to end persecution into a call to fight until there is no disbelief — following some classical commentators.",
+   "sources": [
+    {
+     "a": "Asma Afsaruddin",
+     "t": "Striving in the Path of God: Jihād and Martyrdom in Islamic Thought",
+     "y": 2013
+    }
+   ]
+  },
+  {
+   "id": "saghirun",
+   "title": "\"Utterly subdued\" or \"willingly submitting\" (9:29)",
+   "cat": "softened",
+   "refs": [
+    "9:29"
+   ],
+   "word": "'an yadin wa-hum ṣāghirūn",
+   "summary": "The jizya is paid 'from hand while they are ṣāghirūn' (small, humbled). Pickthall: 'readily, being brought low'; Arberry: 'have been humbled'; Yusuf Ali and Hilali-Khan: 'with willing submission, and feel themselves subdued'; Sahih: 'willingly while they are humbled'. 'Willingly' is one interpretation of 'from hand' ('an yadin), which others read as 'in person' or 'in cash'.",
+   "sources": [
+    {
+     "a": "Mun'im Sirry",
+     "t": "Scriptural Polemics: The Qur'an and Other Religions",
+     "y": 2014
+    }
+   ]
+  },
+  {
+   "id": "ratq",
+   "title": "\"Joined together then split\" as the Big Bang (21:30)",
+   "cat": "science",
+   "refs": [
+    "21:30",
+    "51:47",
+    "41:11"
+   ],
+   "word": "ratqan fa-fataqnāhumā",
+   "summary": "Heaven and earth 'were a joined mass and We separated them' (21:30) is often presented today as the Big Bang, and 51:47 as an expanding universe: Sahih says 'indeed, We are [its] expander' and Hilali-Khan 'We are able to extend the vastness of space'. Pickthall and Arberry render mūsi'ūn as having power or being wide in bounty, as classical commentators did. Classical commentators read 21:30 as heaven separated from earth and rain from cloud — as in ancient Near Eastern cosmology (Gen 1:6–8).",
+   "bible": [
+    "Gen.1.6-8"
+   ],
+   "sources": [
+    {
+     "a": "Nidhal Guessoum",
+     "t": "Islam's Quantum Question: Reconciling Muslim Tradition and Modern Science",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "sister-aaron-tr",
+   "title": "\"Sister of Aaron\" explained in brackets (19:28)",
+   "cat": "added",
+   "refs": [
+    "19:28"
+   ],
+   "word": "yā ukhta hārūn",
+   "summary": "Hilali-Khan adds '(i.e. the like) of Harun [not the brother of Musa (Moses), but he was another pious man at the time of Maryam]'. The Arabic just says 'O sister of Aaron'. See Earlier writings.",
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "3-7-pause",
+   "title": "Who knows the meaning of the ambiguous verses? (3:7)",
+   "cat": "theology",
+   "refs": [
+    "3:7"
+   ],
+   "word": "wa-mā ya'lamu ta'wīlahu illā llāh wa-r-rāsikhūna fi l-'ilm",
+   "summary": "Depending on where one pauses, either only God knows the interpretation, 'and those firm in knowledge say: we believe in it', or God and those firm in knowledge know it. Sunni printed Qurans mark the pause after 'God'; Arberry and Asad follow the other reading.",
+   "sources": [
+    {
+     "a": "Leah Kinberg",
+     "t": "Muḥkamāt and Mutashābihāt (Koran 3/7)",
+     "y": 1988,
+     "j": "Arabica 35"
+    }
+   ]
+  },
+  {
+   "id": "khimar",
+   "title": "Head covering: \"veils\" or \"coverings\" (24:31; 33:59)",
+   "cat": "theology",
+   "refs": [
+    "24:31",
+    "33:59"
+   ],
+   "word": "khumur, jalābīb",
+   "summary": "24:31 tells believing women to draw their khumur (head-coverings) over their chests; 33:59 to draw their jalābīb (outer garments) over themselves. Hilali-Khan adds in 33:59 'i.e. screen themselves completely except the eyes or one eye to see the way', and in 24:31 '(like palms of hands or one eye or both eyes…)'. Whether the verses require covering the hair or the face is debated; the Arabic does not mention the face.",
+   "sources": [
+    {
+     "a": "Asma Barlas",
+     "t": "Believing Women in Islam",
+     "y": 2002
+    }
+   ]
+  },
+  {
+   "id": "right-hands",
+   "title": "\"Slave girls\" or \"those your right hands possess\" (4:24, 23:6)",
+   "cat": "softened",
+   "refs": [
+    "4:24",
+    "23:6",
+    "4:3"
+   ],
+   "word": "mā malakat aymānukum",
+   "summary": "Literal translations keep the idiom 'what your right hands possess'; Hilali-Khan says 'slaves'; some modern translations add 'by marriage' or 'those under your care', which removes the plain classical meaning (slave women, often captives).",
+   "sources": [
+    {
+     "a": "Kecia Ali",
+     "t": "Sexual Ethics and Islam",
+     "y": 2006
+    }
+   ]
+  },
+  {
+   "id": "65-4",
+   "title": "\"Those who have not menstruated\" (65:4)",
+   "cat": "softened",
+   "refs": [
+    "65:4"
+   ],
+   "word": "wa-llā'ī lam yaḥiḍna",
+   "summary": "The waiting period of three months applies to women past menopause 'and those who have not menstruated'. Hilali-Khan adds '(i.e. they are still immature)', following classical commentators who understood girls not yet of age; some modern Muslim writers argue instead for adult women with no periods.",
+   "sources": [
+    {
+     "a": "Kecia Ali",
+     "t": "Marriage and Slavery in Early Islam",
+     "y": 2010
+    }
+   ]
+  },
+  {
+   "id": "86-7",
+   "title": "\"From between the backbone and the ribs\" (86:6-7)",
+   "cat": "science",
+   "refs": [
+    "86:6-86:7"
+   ],
+   "word": "min bayni ṣ-ṣulbi wa-t-tarā'ib",
+   "summary": "Man is created from fluid 'that issues from between the backbone (ṣulb) and the ribs (tarā'ib)' — Sahih, Yusuf Ali and Hilali-Khan; Pickthall and Arberry say 'loins and ribs/breast-bones'. Classical commentators took it as the man's loins and the woman's chest; some modern writers reinterpret it to fit embryology.",
+   "sources": [
+    {
+     "a": "Basim Musallam",
+     "t": "Sex and Society in Islam",
+     "y": 1983
+    }
+   ]
+  },
+  {
+   "id": "allah-god",
+   "title": "\"Allah\" or \"God\"",
+   "cat": "theology",
+   "refs": [
+    "1:1",
+    "29:46"
+   ],
+   "word": "Allāh",
+   "summary": "Allāh is the ordinary Arabic word for God, used by Arab Christians and Jews too, and the Quran tells Jews and Christians 'our God and your God is one' (29:46). Translations that keep 'Allah' (Sahih, Hilali-Khan) can suggest a separate deity; Pickthall, Arberry and Khattab's 'God edition' write 'God'.",
+   "sources": [
+    {
+     "a": "Sidney H. Griffith",
+     "t": "The Bible in Arabic",
+     "y": 2013
+    }
+   ]
+  },
+  {
+   "id": "18-86",
+   "title": "The sun setting in a muddy spring (18:86)",
+   "cat": "softened",
+   "refs": [
+    "18:86",
+    "18:90"
+   ],
+   "word": "wajadahā taghrubu fī 'aynin ḥami'a",
+   "summary": "Dhu l-Qarnayn 'found it [the sun] setting in a muddy spring'. Yusuf Ali and Hilali-Khan keep this; Sahih International adds '[as if]', making it his perception, as many classical commentators also explained it.",
+   "sources": [
+    {
+     "a": "Kevin van Bladel",
+     "t": "The Alexander Legend in the Qur'ān 18:83-102",
+     "y": 2008
+    }
+   ]
+  }
+ ]
+}

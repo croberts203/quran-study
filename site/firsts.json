@@ -1,0 +1,110 @@
+{
+  "title": "Good Ideas the Quran Put Forward",
+  "subtitle": "Reforms and teachings that were progressive for 7th-century Arabia — with what came before, and where other passages disagree.",
+  "intro": "Many teachings of the Quran and hadith improved on the customs of their time and place. For each, this tab gives the passage, what it changed, whether earlier traditions (Jewish, Christian, Roman, Persian) already had the idea, and other passages in the Quran or hadith that pull the other way.",
+  "items": [
+    {
+      "id": "infanticide", "title": "Ending the burial of infant girls", "refs": ["81:8-81:9", "16:58-16:59", "17:31", "6:151"],
+      "summary": "The Quran condemns killing children for fear of poverty and pictures the buried girl asked 'for what sin she was killed'.",
+      "before": "Exposure of infants was common in the Roman world until outlawed by Christian emperors (374 CE); Jewish law already forbade it (Josephus, Against Apion 2.202).",
+      "tension": [{ "refs": ["4:11"], "text": "Daughters still inherit half a son's share." }],
+      "sources": [{ "a": "Avner Giladi", "t": "Some Observations on Infanticide in Medieval Muslim Society", "y": 1990, "j": "International Journal of Middle East Studies 22" }]
+    },
+    {
+      "id": "inheritance", "title": "Women receive a fixed share of inheritance", "refs": ["4:7", "4:11-4:12", "4:176"],
+      "summary": "Women — daughters, mothers, wives, sisters — are guaranteed shares, where in pre-Islamic Arabia (by later Muslim accounts) they often inherited nothing and could themselves be inherited (4:19 forbids this).",
+      "before": "Roman law already allowed daughters equal shares on intestacy; Jewish law gave daughters inheritance only when there were no sons (Num 27:8).",
+      "tension": [{ "refs": ["4:11"], "text": "A son receives twice a daughter's share." }],
+      "bible": ["Num.27.8"],
+      "sources": [{ "a": "David S. Powers", "t": "Studies in Qur'an and Hadith: The Formation of the Islamic Law of Inheritance", "y": 1986 }]
+    },
+    {
+      "id": "mahr", "title": "The bride receives the marriage gift herself", "refs": ["4:4", "4:19-4:21"],
+      "summary": "The dowry (mahr) belongs to the wife, not her father; husbands may not take it back, nor inherit women against their will (4:19). A woman's consent to marriage is required in hadith (Bukhari 5136).",
+      "before": "Similar to the Jewish ketubah, which guaranteed the wife a sum on divorce or widowhood.",
+      "tension": [{ "refs": ["4:34"], "text": "Men are 'in charge of' women and may discipline wives." }, { "refs": [], "text": "Classical law let a father marry off a virgin daughter without her consent (ijbār) in some schools.", "hadith": ["bukhari:5133"] }],
+      "hadith": ["bukhari:5136"],
+      "sources": [{ "a": "Kecia Ali", "t": "Marriage and Slavery in Early Islam", "y": 2010 }]
+    },
+    {
+      "id": "zakat", "title": "Compulsory alms for the poor", "refs": ["9:60", "2:177", "2:261-2:274", "107:1-107:7"],
+      "summary": "A fixed share of wealth goes to the poor, the needy, debtors, travellers and to free slaves — one of the five pillars of Islam.",
+      "before": "Tithes and gleanings for the poor in the Torah (Deut 14:28–29; Lev 19:9–10); charity central to Judaism and Christianity.",
+      "tension": [{ "refs": ["9:60"], "text": "Part of zakat also funds 'those whose hearts are to be reconciled' and fighting in God's cause." }],
+      "bible": ["Deut.14.28-29", "Lev.19.9-10"],
+      "sources": [{ "a": "Amy Singer", "t": "Charity in Islamic Societies", "y": 2008 }]
+    },
+    {
+      "id": "freeing-slaves", "title": "Freeing slaves as an act of piety", "refs": ["90:12-90:13", "4:92", "5:89", "58:3", "24:33", "2:177"],
+      "summary": "Freeing a slave atones for manslaughter, broken oaths and other wrongs; slaves may buy their freedom by contract (24:33); 'your slaves are your brothers' (Bukhari 30).",
+      "before": "The Torah required Hebrew slaves to be released after six years (Exod 21:2); Roman law allowed manumission and Stoics urged kindness.",
+      "tension": [{ "refs": ["4:24", "23:6"], "text": "Slavery and concubinage remain lawful (see Difficult Passages)." }],
+      "hadith": ["bukhari:30"],
+      "bible": ["Exod.21.2"],
+      "sources": [{ "a": "Jonathan A. C. Brown", "t": "Slavery and Islam", "y": 2019 }]
+    },
+    {
+      "id": "no-compulsion", "title": "No compulsion in religion", "refs": ["2:256", "10:99", "18:29", "109:6"],
+      "summary": "'There is no compulsion in religion' and 'to you your religion, to me mine' affirm that faith cannot be forced.",
+      "before": "The Edict of Milan (313) granted Roman religious toleration, though later Christian emperors enforced orthodoxy.",
+      "tension": [{ "refs": ["9:5", "9:29"], "text": "Fight polytheists until they repent and People of the Book until they pay jizya." }, { "refs": [], "text": "Death for apostasy in hadith.", "hadith": ["bukhari:6922"] }],
+      "sources": [{ "a": "Patricia Crone", "t": "No Compulsion in Religion: Q. 2:256 in Mediaeval and Modern Interpretation", "y": 2009, "b": "in Amir-Moezzi et al. (eds.), Le Shī'isme imāmite quarante ans après" }]
+    },
+    {
+      "id": "equality", "title": "All humans from one pair; the noblest is the most righteous", "refs": ["49:13", "4:1", "30:22"],
+      "summary": "'We created you from a male and a female and made you peoples and tribes so that you may know one another; the noblest of you with God is the most righteous.' The Farewell Sermon tradition adds that no Arab is superior to a non-Arab except in piety (Musnad Ahmad).",
+      "before": "Paul: 'there is neither Jew nor Greek, slave nor free, male nor female' (Gal 3:28); Stoic universalism.",
+      "tension": [{ "refs": ["4:34", "4:11"], "text": "Legal differences between men and women." }, { "refs": ["9:29"], "text": "Legal inferiority of non-Muslims under Islamic rule." }],
+      "bible": ["Gal.3.28", "Acts.17.26"],
+      "sources": [{ "a": "Louise Marlow", "t": "Hierarchy and Egalitarianism in Islamic Thought", "y": 1997 }]
+    },
+    {
+      "id": "orphans", "title": "Protecting orphans' property", "refs": ["4:2", "4:6", "4:10", "17:34", "93:9"],
+      "summary": "Guardians must not consume orphans' wealth; doing so is 'eating fire'. Muhammad, himself an orphan, is told 'do not oppress the orphan' (93:9).",
+      "before": "The Hebrew Bible repeatedly protects 'the orphan and the widow' (Exod 22:22; Deut 24:17).",
+      "tension": [],
+      "bible": ["Exod.22.22-24", "Deut.24.17"],
+      "sources": [{ "a": "Harald Motzki", "t": "Orphans", "y": 2003, "b": "Encyclopaedia of the Qur'ān" }]
+    },
+    {
+      "id": "contracts", "title": "Write down debts and contracts", "refs": ["2:282-2:283", "17:34", "5:1"],
+      "summary": "The longest verse in the Quran sets rules for recording loans with witnesses, to protect both sides.",
+      "before": "Written contracts were standard in Roman, Jewish and Near Eastern law for millennia.",
+      "tension": [{ "refs": ["2:282"], "text": "Two women witnesses count as one man." }],
+      "sources": [{ "a": "Wael B. Hallaq", "t": "An Introduction to Islamic Law", "y": 2009 }]
+    },
+    {
+      "id": "animals", "title": "Kindness to animals", "refs": ["6:38", "6:141", "16:5-16:8"],
+      "summary": "Animals are 'communities like you' (6:38). Hadith: a man was forgiven for giving water to a thirsty dog (Bukhari 2363); a woman punished for starving a cat (Bukhari 3318).",
+      "before": "The Torah gives rest to animals on the Sabbath and forbids muzzling an ox while it threshes (Deut 25:4).",
+      "tension": [{ "refs": [], "text": "Hadith order the killing of certain dogs and of house geckos (Muslim 1572; Bukhari 3359)." }],
+      "hadith": ["bukhari:2363", "bukhari:3318"],
+      "bible": ["Deut.25.4", "Exod.23.12"],
+      "sources": [{ "a": "Sarra Tlili", "t": "Animals in the Qur'an", "y": 2012 }]
+    },
+    {
+      "id": "quarantine", "title": "Quarantine during plague", "refs": [],
+      "summary": "'If you hear of plague in a land, do not enter it; if it breaks out where you are, do not leave it' (Bukhari 5728).",
+      "before": "The Torah isolates people with skin disease outside the camp (Lev 13:46).",
+      "tension": [{ "refs": [], "text": "Other hadith say 'there is no contagion' (Bukhari 5717).", "hadith": ["bukhari:5717"] }],
+      "hadith": ["bukhari:5728"],
+      "bible": ["Lev.13.46"],
+      "sources": [{ "a": "Justin K. Stearns", "t": "Infectious Ideas: Contagion in Premodern Islamic and Christian Thought in the Western Mediterranean", "y": 2011 }]
+    },
+    {
+      "id": "knowledge", "title": "Seeking knowledge and reflecting on nature", "refs": ["96:1-96:5", "20:114", "3:190-3:191", "39:9"],
+      "summary": "The first revelation (by tradition) begins 'Read!' and speaks of the pen; the Quran repeatedly calls on people to reflect on nature as signs of God.",
+      "before": "Wisdom literature of the Bible (Proverbs) and Greek philosophy prized learning.",
+      "tension": [{ "refs": ["3:7"], "text": "Ambiguous verses are not to be pursued; only God knows their meaning." }],
+      "sources": [{ "a": "Franz Rosenthal", "t": "Knowledge Triumphant: The Concept of Knowledge in Medieval Islam", "y": 1970 }]
+    },
+    {
+      "id": "treaty-protection", "title": "Protection for non-Muslims under treaty", "refs": ["9:4", "9:6", "60:8"],
+      "summary": "Treaty partners must be respected; a pagan seeking protection must be escorted to safety; God does not forbid kindness to non-Muslims who do not fight you (60:8). 'Whoever kills a person under treaty will not smell Paradise' (Bukhari 3166).",
+      "before": "Roman and Persian law protected treaty peoples; ancient Near Eastern treaties were sacred oaths.",
+      "tension": [{ "refs": ["9:29", "5:51"], "text": "Jizya and the command not to take Jews and Christians as allies." }],
+      "hadith": ["bukhari:3166"],
+      "sources": [{ "a": "Anver M. Emon", "t": "Religious Pluralism and Islamic Law: Dhimmīs and Others in the Empire of Law", "y": 2012 }]
+    }
+  ]
+}
