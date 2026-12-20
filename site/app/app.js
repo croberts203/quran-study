@@ -10,6 +10,8 @@ import { TABS, loadTab, verseIndex, entriesFor, entryPanel, viewTab, viewHistory
 import { viewAsk } from "./ask.js";
 
 let INTROS = {};
+let KW = {};
+let PEOPLE = {};
 let ROOTS = null;
 const TAFSIRS = [
   ["en-tafisr-ibn-kathir", "Ibn Kathir (d. 1373), abridged English"],
@@ -30,7 +32,7 @@ const PD_LIBRARY = new Set(["eng-georgesale", "eng-johnmedowsrodwe", "eng-edward
 // ============================================================ routing
 const routes = {
   read: viewRead, surahs: viewSurahs, search: viewSearch, hadith: viewHadith, hadithsearch: viewHadithSearch, study: viewStudy, t: viewTab,
-  history: viewHistory, compare: viewCompare, ask: viewAsk, plans: viewPlans, saved: viewSaved, settings: viewSettings, about: viewAbout,
+  history: viewHistory, compare: viewCompare, full: viewFull, topic: viewTopic, ask: viewAsk, plans: viewPlans, saved: viewSaved, settings: viewSettings, about: viewAbout,
   hard: () => viewTab(["hard"]), firsts: () => viewTab(["firsts"]), translations: viewTranslations,
 };
 function route() {
@@ -40,7 +42,7 @@ function route() {
   const fn = routes[name] || viewRead;
   document.querySelectorAll(".tabs a").forEach((a) => {
     const r = a.dataset.r;
-    a.classList.toggle("active", r === name || (r === "study" && name === "t" && !["hard", "firsts"].includes(parts[0])) || (r === "hard" && name === "t" && parts[0] === "hard") || (r === "firsts" && name === "t" && parts[0] === "firsts") || (r === "settings" && ["plans", "saved", "about", "search", "surahs", "translations"].includes(name)) || (r === "hadith" && name === "hadithsearch"));
+    a.classList.toggle("active", r === name || (r === "study" && name === "t" && !["hard", "firsts"].includes(parts[0])) || (r === "hard" && name === "t" && parts[0] === "hard") || (r === "firsts" && name === "t" && parts[0] === "firsts") || (r === "settings" && ["plans", "saved", "about", "search", "surahs", "translations"].includes(name)) || (r === "read" && name === "full") || (r === "study" && name === "topic") || (r === "hadith" && name === "hadithsearch"));
   });
   closePanel();
   stopAudio();
@@ -77,7 +79,7 @@ async function viewRead([sArg, vArg]) {
     const marks = ents.length ? h("span", { class: "fn-marks" }, dedupe(ents).map((e) => h("button", { class: "fn-mark", style: { color: TABS[e.k].color }, title: `${TABS[e.k].label}: ${e.it.title}`, onclick: () => entryPanel(e.k, e.it.id) }, TABS[e.k].icon))) : null;
     const arCell = settings.arabic === "off" ? null : h("div", { class: "cell ar-cell", lang: "ar", dir: "rtl" },
       words?.[v - 1]?.length && settings.arabic !== "rasm"
-        ? h("div", { class: "wbw" }, words[v - 1].map((w, i) => h("button", { class: "w", onclick: () => wordPanel(s, v, i, w) },
+        ? h("div", { class: "wbw" }, words[v - 1].map((w, i) => h("button", { class: `w${KW[w.r] || KW["LEM:" + w.l] ? " kw" : ""}`, title: KW[w.r]?.word || KW["LEM:" + w.l]?.word || null, onclick: () => wordPanel(s, v, i, w) },
             h("span", { class: "wt ar" }, settings.arabic === "simple" ? arNorm(w.a) : w.a), w.t && settings.translit ? h("span", { class: "wg tl" }, w.t) : null, w.g ? h("span", { class: "wg" }, w.g) : null)),
           h("span", { class: "ayah-end ar" }, `﴿${AR_DIGITS(v)}﴾`))
         : h("div", { class: "ar ar-line" }, arabicText(ar?.[s - 1]?.[v - 1] || ""), " ", h("span", { class: "ayah-end" }, `﴿${AR_DIGITS(v)}﴾`)),
@@ -85,8 +87,9 @@ async function viewRead([sArg, vArg]) {
     const row = h("div", { class: `verse${hard && settings.hardMarks ? " hard" : ""}${hl ? " hl-" + hl : ""}`, id: `v${v}` },
       h("button", { class: "vnum", onclick: () => versePanel(s, v), title: "Verse tools" }, v, hidx?.[key] ? h("span", { class: "dot", title: "Hadith mention this verse" }, "📜") : null, store.get("notes", key) ? h("span", { class: "dot" }, "✎") : null),
       arCell,
-      tids.map((t, i) => { const inf = transInfo(t); return h("div", { class: `cell${inf.dir === "rtl" ? " rtl" : ""}`, dir: inf.dir }, trs[i]?.[s - 1]?.[v - 1] || h("span", { class: "muted small" }, "—"), i === tids.length - 1 ? marks : null); }),
-      !tids.length ? marks : null);
+      tids.map((t, i) => { const inf = transInfo(t); const tx = trs[i]?.[s - 1]?.[v - 1]; return h("div", { class: `cell${inf.dir === "rtl" ? " rtl" : ""}`, dir: inf.dir }, tx ? (settings.showAdded ? markAdded(tx) : tx) : h("span", { class: "muted small" }, "—"), i === tids.length - 1 ? marks : null); }),
+      !tids.length ? marks : null,
+      settings.people !== false && words?.[v - 1] ? peopleChips(words[v - 1]) : null);
     chap.append(row);
   }
   const intro = INTROS[s];
@@ -122,7 +125,8 @@ function readerToolbar(s) {
         h("div", { class: "picker-body right" },
           h("label", { class: "picker-item" }, "Arabic: ", h("select", { onchange: (e) => { settings.arabic = e.target.value; saveSettings(); route(); } },
             [["uthmani", "Uthmani script (Madina Mushaf)"], ["simple", "Simple modern spelling"], ["rasm", "Skeleton: no dots or vowels, as in the earliest manuscripts"], ["off", "Hide Arabic"]].map(([k, l]) => h("option", { value: k, selected: settings.arabic === k }, l)))),
-          h("div", { class: "chips" }, tick("Word by word", "wbw"), tick("Transliteration", "translit"), tick("Research markers", "markers"), tick("Mark difficult passages", "hardMarks")),
+          h("div", { class: "chips" }, tick("Word by word", "wbw"), tick("Transliteration", "translit"), tick("Research markers", "markers"), tick("Mark difficult passages", "hardMarks"), tick("People and places", "people"), tick("Highlight words translators add", "showAdded")),
+          h("p", { class: "small" }, h("a", { href: `#/full/${s}` }, "Read as continuous text (full-page mode)")),
           h("label", { class: "picker-item" }, "Commentary: ", h("select", { onchange: (e) => { settings.tafsir = e.target.value; saveSettings(); } }, TAFSIRS.map(([k, l]) => h("option", { value: k, selected: settings.tafsir === k }, l)))),
           h("label", { class: "picker-item" }, "Reciter: ", h("select", { onchange: (e) => { settings.reciter = e.target.value; saveSettings(); } }, RECITERS.map(([k, l]) => h("option", { value: k, selected: settings.reciter === k }, l)))),
           h("label", { class: "picker-item" }, "Arabic size ", h("input", { type: "range", min: 20, max: 48, value: settings.arFs, oninput: (e) => { settings.arFs = +e.target.value; saveSettings(); } })),
@@ -258,6 +262,8 @@ async function wordPanel(s, v, i, w) {
       w.r ? [h("dt", {}, "Root"), h("dd", {}, h("span", { class: "ar", lang: "ar" }, w.r.split("").join(" ")), ` · ${occ.length} uses in ${verses.length} verses`)] : null,
       w.l ? [h("dt", {}, "Dictionary form"), h("dd", {}, h("span", { class: "ar", lang: "ar" }, w.l), ` · ${lemOcc.length} uses`)] : null,
       h("dt", {}, "Grammar"), h("dd", {}, (w.m || []).map(([f, t, fe], k) => h("div", { class: "small" }, h("span", { class: "ar", lang: "ar" }, f), " — ", decodeFeat(t, fe))))),
+    (KW[w.r] || KW["LEM:" + w.l]) ? kwBox(KW[w.r] || KW["LEM:" + w.l]) : null,
+    PEOPLE[w.l] ? h("p", {}, h("button", { class: "btn small", onclick: () => personPanel(w.l) }, `About ${PEOPLE[w.l][0]} →`)) : null,
     w.r ? h("div", { class: "row" }, h("button", { class: "btn small", onclick: () => showOcc(verses) }, "Every verse with this root"), w.l ? h("button", { class: "btn small", onclick: () => showOcc([...new Set(lemOcc.map((o) => o.split(":").slice(0, 2).join(":")))]) }, "Only this word") : null) : null,
     list,
     h("p", { class: "small" }, extLink(`https://corpus.quran.com/wordmorphology.jsp?location=(${s}:${v}:${i + 1})`, "Full analysis (Quranic Arabic Corpus)"), " · ", w.r ? extLink(`https://ejtaal.net/aa/#q=${encodeURIComponent(w.r)}`, "Arabic dictionaries (Lane's Lexicon…)") : null),
@@ -369,7 +375,7 @@ async function viewCompare([sArg, vArg]) {
     h("input", { name: "r", type: "search", placeholder: "Another verse, e.g. 4:34", value: `${s}:${v}` }), h("button", { class: "btn" }, "Compare"));
   fill(el, h("h1", {}, "Compare translations: ", fmtRef(`${s}:${v}`)), box,
     h("p", { class: "ar verse-quote", lang: "ar", dir: "rtl" }, ar[s - 1][v - 1]),
-    words?.[v - 1] ? h("div", { class: "wbw", dir: "rtl" }, words[v - 1].map((w, i) => h("button", { class: "w", onclick: () => wordPanel(s, v, i, w) }, h("span", { class: "wt ar" }, w.a), w.g ? h("span", { class: "wg" }, w.g) : null))) : null,
+    words?.[v - 1] ? h("div", { class: "wbw", dir: "rtl" }, words[v - 1].map((w, i) => h("button", { class: `w${KW[w.r] || KW["LEM:" + w.l] ? " kw" : ""}`, title: KW[w.r]?.word || KW["LEM:" + w.l]?.word || null, onclick: () => wordPanel(s, v, i, w) }, h("span", { class: "wt ar" }, w.a), w.g ? h("span", { class: "wg" }, w.g) : null))) : null,
     notes.length ? h("div", { class: "notice" }, h("b", {}, "Translation choices in this verse: "), notes.map((n) => h("div", {}, h("button", { class: "linkish", onclick: () => entryPanel("bias", n.id) }, n.title), h("p", { class: "small" }, n.summary)))) : null,
     h("p", { class: "small muted" }, "Words in [brackets] or (parentheses) are added by the translator and are not in the Arabic."),
     h("table", { class: "xsection narrow" }, h("tbody", {}, all.map((t, i) => h("tr", {}, h("td", {}, h("b", {}, t.short), h("div", { class: "tiny muted" }, t.name, t.approach ? ` · ${t.approach}` : "")),
@@ -387,8 +393,9 @@ function viewTranslations() {
       h("li", {}, h("b", {}, "Easy to read with explanations in brackets: "), "Sahih International. Its brackets are marked in Compare."),
       h("li", {}, h("b", {}, "Adds the most interpretation: "), "Hilali & Khan (Saudi Salafi), which inserts commentary into the text — see ", h("a", { href: "#/t/bias" }, "Translation choices"), "."),
       h("li", {}, h("b", {}, "Historic non-Muslim translations: "), "Sale (1734), Rodwell (1861, rearranged in chronological order), Palmer (1880).")),
-    h("table", { class: "xsection narrow" }, h("thead", {}, h("tr", {}, h("th", {}, "Translation"), h("th", {}, "Approach"), h("th", {}, "Translator"))),
-      h("tbody", {}, en.map((t) => h("tr", {}, h("td", {}, h("b", {}, t.short), h("div", { class: "small" }, t.name)), h("td", {}, groups[t.approach] || t.approach), h("td", { class: "small" }, t.who))))),
+    h("table", { class: "xsection narrow" }, h("thead", {}, h("tr", {}, h("th", {}, "Translation"), h("th", {}, "Approach"), h("th", {}, "Words added in brackets"), h("th", {}, "Translator"))),
+      h("tbody", {}, en.map((t) => h("tr", {}, h("td", {}, h("b", {}, t.short), h("div", { class: "small" }, t.name)), h("td", {}, groups[t.approach] || t.approach), h("td", {}, t.addedPct != null ? `${t.addedPct}%` : "—"), h("td", { class: "small" }, t.who))))),
+    h("p", { class: "small muted" }, "Words added in brackets: the share of the translation's words that appear inside [ ] or ( ), i.e. that the translator marks as added to the Arabic. Some translators add words without marking them, so a low figure does not by itself mean a literal translation."),
     h("p", { class: "small muted" }, "Commercial translations (Abdel Haleem, The Study Quran, Dawood, Khattab's The Clear Quran) are not included because they are under copyright."));
 }
 
@@ -412,6 +419,7 @@ async function viewStudy(_p, q) {
     Object.entries(groups).map(([gq, ts]) => h("section", { class: "study-section" }, h("h2", {}, gq),
       h("div", { class: "study-grid" }, ts.map(([k, t]) => h("a", { class: "card study-card", href: `#/t/${k}` }, h("span", { class: "study-icon", style: { color: t.color } }, t.icon), h("span", {}, h("b", {}, t.label), h("div", { class: "small muted" }, `${counts[k]} entries`))))))),
     h("section", { class: "study-section" }, h("h2", {}, "Background"), h("div", { class: "study-grid" },
+      h("a", { class: "card study-card", href: "#/topic" }, h("span", { class: "study-icon" }, "🧩"), h("span", {}, h("b", {}, "Topic study"), h("div", { class: "small muted" }, "Every verse on a subject, sorted into affirms and negates"))),
       h("a", { class: "card study-card", href: "#/history" }, h("span", { class: "study-icon" }, "⏳"), h("span", {}, h("b", {}, "Timeline"), h("div", { class: "small muted" }, "From late antique Arabia to the Cairo edition"))),
       h("a", { class: "card study-card", href: "#/surahs" }, h("span", { class: "study-icon" }, "🧭"), h("span", {}, h("b", {}, "The surahs in order of revelation"), h("div", { class: "small muted" }, "Traditional and Nöldeke chronologies"))),
       h("a", { class: "card study-card", href: "#/hadith" }, h("span", { class: "study-icon" }, "📜"), h("span", {}, h("b", {}, "Hadith collections"), h("div", { class: "small muted" }, "Nine collections with grades"))),
@@ -523,6 +531,19 @@ function viewAbout() {
 // ============================================================ boot
 function setupQuick() {
   const form = $("#quick");
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (SR) {
+    const mic = h("button", { type: "button", class: "mic", title: "Search by voice", "aria-label": "Search by voice" }, "🎤");
+    mic.addEventListener("click", () => {
+      const rec = new SR(); rec.lang = navigator.language || "en-US"; rec.interimResults = false;
+      mic.classList.add("on");
+      rec.onresult = (e) => { form.q.value = e.results[0][0].transcript; form.requestSubmit(); };
+      rec.onend = () => mic.classList.remove("on");
+      rec.onerror = () => { mic.classList.remove("on"); mic.title = "Microphone blocked — allow it in your browser's site settings."; };
+      rec.start();
+    });
+    form.append(mic);
+  }
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     const q = form.q.value.trim(); if (!q) return;
@@ -535,7 +556,8 @@ function setupQuick() {
 }
 async function boot() {
   applySettings();
-  const [m, sd, intros, bible] = await Promise.all([getJSON(`${D}manifest.json`), getJSON(`${D}surahs.json`), getJSON("../surah-intros.json"), getJSON("../books.json")]);
+  const [m, sd, intros, bible, kw, ppl] = await Promise.all([getJSON(`${D}manifest.json`), getJSON(`${D}surahs.json`), getJSON("../surah-intros.json"), getJSON("../books.json"), getJSON("../keywords.json"), getJSON("../people.json")]);
+  KW = kw || {}; PEOPLE = ppl || {};
   setManifest(m);
   if (!sd) { fill(main(), h("div", { class: "notice" }, h("h2", {}, "The Quran data hasn't been built yet."), h("p", {}, "Run the 'Build data and deploy' workflow on GitHub (see README)."))); return; }
   setSurahs(sd.surahs); JUZ = sd.juz; INTROS = intros || {}; setBibleBooks(bible || []);
@@ -551,3 +573,81 @@ async function boot() {
 }
 boot();
 export { route, CONFIG };
+
+// ============================================================ key words, people, full text, topic
+function kwBox(k) {
+  return h("div", { class: "kw-box" }, h("b", {}, k.word), h("p", { class: "small" }, k.note), k.context ? h("p", { class: "small muted" }, k.context) : null,
+    k.scholars?.length ? h("ul", { class: "small" }, k.scholars.map((x) => h("li", {}, x))) : null);
+}
+const KIND_COLOR = { prophet: "#2b6a8a", place: "#5b6b2b", people: "#8a5a2b", angel: "#6a5acd", person: "#7a3d8a" };
+function peopleChips(ws) {
+  const seen = new Set(); const out = [];
+  for (const w of ws) if (PEOPLE[w.l] && !seen.has(w.l)) { seen.add(w.l); out.push(h("button", { class: "hchip", style: { "--hc": KIND_COLOR[PEOPLE[w.l][1]] || "#555" }, onclick: () => personPanel(w.l) }, PEOPLE[w.l][0])); }
+  return out.length ? h("div", { class: "hist-chips" }, out) : null;
+}
+async function personPanel(lem) {
+  const [en, kind, bible, note] = PEOPLE[lem];
+  ROOTS ||= await getJSON(`${D}roots.json`);
+  const vs = [...new Set((ROOTS?.lemmas?.[lem] || []).map((o) => o.split(":").slice(0, 2).join(":")))];
+  const tr = await edition(settings.trans[0] || "eng_ummmuhammad");
+  const idx = await verseIndex();
+  const key = en.split(/[ (]/)[0].toLowerCase();
+  const research = dedupe(idx.filter((e) => vs.some((r) => { const [a, b] = r.split(":").map(Number); return covers(e.x, a, b); }) && JSON.stringify(e.it).toLowerCase().includes(key)));
+  openPanel(en, h("p", { class: "ar word-big", lang: "ar", dir: "rtl" }, lem), h("p", { class: "muted small" }, kind, ` · named in ${vs.length} verses`), note ? h("p", {}, note) : null,
+    bible ? h("p", {}, "In the Bible: ", bibleLink(bible)) : null,
+    research.length ? h("div", {}, h("h4", {}, "Research"), h("ul", { class: "xrefs" }, research.slice(0, 12).map((e) => h("li", {}, TABS[e.k].icon, " ", h("button", { class: "linkish", onclick: () => entryPanel(e.k, e.it.id) }, e.it.title))))) : null,
+    h("h4", {}, "Verses"), h("ol", { class: "occ" }, vs.slice(0, 200).map((r) => { const [a, b] = r.split(":"); return h("li", {}, refLink(r, r), " ", h("span", { class: "small" }, (tr?.[a - 1]?.[b - 1] || "").slice(0, 150))); })));
+}
+async function viewFull([sArg]) {
+  const s = Math.min(114, Math.max(1, +sArg || 1)); const S = surah(s);
+  const [ar, tr] = await Promise.all([edition(settings.arabic === "simple" ? "simple" : "uthmani"), edition(settings.trans[0] || "eng_ummmuhammad")]);
+  const showEng = settings.fullEnglish !== false;
+  fill(main(), h("div", { class: "toolbar" }, h("div", { class: "nav-row" },
+      h("a", { class: "btn", href: `#/full/${Math.max(1, s - 1)}` }, "‹"),
+      h("select", { onchange: (e) => { location.hash = `#/full/${e.target.value}`; } }, SURAHS.map((x) => h("option", { value: x.n, selected: x.n === s }, `${x.n}. ${x.name}`))),
+      h("a", { class: "btn", href: `#/full/${Math.min(114, s + 1)}` }, "›"),
+      h("label", { class: "chip" }, h("input", { type: "checkbox", checked: showEng, onchange: (e) => { settings.fullEnglish = e.target.checked; saveSettings(); route(); } }), transInfo(settings.trans[0] || "eng_ummmuhammad").short),
+      h("button", { class: "btn", onclick: () => playSurah(s, 1) }, "▶ Listen"),
+      h("a", { class: "btn", href: `#/read/${s}` }, "Verse by verse"))),
+    h("h1", { class: "full-title" }, h("span", { class: "ar", lang: "ar" }, S.ar), h("br"), `${s}. ${S.name} — ${S.en}`),
+    s !== 1 && s !== 9 ? h("div", { class: "basmala ar", dir: "rtl" }, arabicText("بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ")) : null,
+    h("div", { class: "full-text ar", lang: "ar", dir: "rtl" }, ar[s - 1].map((t, i) => h("span", { class: "fv", id: `v${i + 1}` }, arabicText(t), " ", h("button", { class: "fvn ayah-end", onclick: () => versePanel(s, i + 1) }, `﴿${AR_DIGITS(i + 1)}﴾`), " "))),
+    showEng ? h("div", { class: "full-eng" }, tr[s - 1].map((t, i) => h("span", {}, h("sup", { class: "fvn" }, i + 1), " ", t, " "))) : null);
+}
+async function viewTopic(_p, q) {
+  const term = (q?.get("q") || "").trim();
+  const tid = settings.trans[0] || "eng_ummmuhammad";
+  const form = h("form", { class: "search-form", onsubmit: (e) => { e.preventDefault(); location.hash = `#/topic?q=${encodeURIComponent(new FormData(e.target).get("q"))}`; } },
+    h("input", { type: "search", name: "q", value: term, placeholder: "A subject: mercy, wine, Jesus, women, fighting, forgiveness…", required: true }), h("button", { class: "btn primary" }, "Study this topic"));
+  fill(main(), h("p", { class: "small" }, h("a", { href: "#/study" }, "← Study")), h("h1", {}, "Topic study"),
+    h("p", { class: "lead" }, "Type a subject. The app gathers every verse that mentions it in your first translation, finds the Arabic roots behind it, sorts the verses into those that affirm it and those that negate or forbid it, and pulls in the research entries on the subject."), form);
+  if (!term) return;
+  const out = h("div"); main().append(out); fill(out, h("p", { class: "muted" }, "Gathering…"));
+  const tr = await edition(tid);
+  const t = term.toLowerCase(); const stem = t.replace(/(ies|es|s|ing|ed)$/, "") || t;
+  const re = new RegExp(`\\b(${esc(stem)}\\w*)`, "gi");
+  const test = (txt) => { re.lastIndex = 0; const ok = re.test(txt); re.lastIndex = 0; return ok; };
+  const hits = [];
+  tr.forEach((ch, si) => ch.forEach((txt, vi) => { if (txt && test(txt)) hits.push([si + 1, vi + 1, txt]); }));
+  const NEG = /\b(not|no|never|nor|none|neither|without|forbid\w*|prohibit\w*|unlawful)\b/i;
+  const neg = (txt) => { re.lastIndex = 0; const m = re.exec(txt); re.lastIndex = 0; const i = m ? m.index : 0; return NEG.test(txt.slice(Math.max(0, i - 60), i + 40)); };
+  const rootCount = {};
+  if (manifest.words) {
+    const bySurah = [...new Set(hits.map((x) => x[0]))].slice(0, 60);
+    await Promise.all(bySurah.map(async (s) => { const ws = await getJSON(`${D}words/${s}.json`); for (const [hs, hv] of hits) if (hs === s) for (const w of ws?.[hv - 1] || []) if (w.r && w.g && w.g.toLowerCase().includes(stem)) rootCount[w.r] = (rootCount[w.r] || 0) + 1; }));
+  }
+  const roots = Object.entries(rootCount).sort((a, b) => b[1] - a[1]).slice(0, 6);
+  const idx = await verseIndex();
+  const wre = new RegExp(`\\b${esc(t)}`, "i");
+  const research = dedupe(idx.filter((e) => wre.test(JSON.stringify(e.it)))).slice(0, 15);
+  const aff = hits.filter((x) => !neg(x[2])), ng = hits.filter((x) => neg(x[2]));
+  const row = ([s, v, txt]) => h("li", {}, refLink(`${s}:${v}`), " ", h("span", {}, txt.split(re).map((p, i) => i % 2 ? h("mark", { class: "topic-term" }, p) : p)));
+  fill(out,
+    h("p", {}, `${hits.length} verses mention “${term}” in ${transInfo(tid).short}.`),
+    roots.length ? h("div", { class: "kw-box" }, h("b", {}, "Arabic roots behind the word: "), roots.map(([r, n]) => [h("a", { class: "ar", lang: "ar", href: `#/search?q=root:${encodeURIComponent(r)}` }, r.split("").join(" ")), ` (${n}) `, KW[r] ? h("span", { class: "small" }, `— ${KW[r].word} `) : null, " "])) : null,
+    research.length ? h("div", {}, h("h2", {}, "Research on this topic"), h("ul", { class: "xrefs" }, research.map((e) => h("li", {}, TABS[e.k].icon, " ", h("button", { class: "linkish", onclick: () => entryPanel(e.k, e.it.id) }, e.it.title), h("span", { class: "small muted" }, ` · ${TABS[e.k].label}`))))) : null,
+    h("div", { class: "pair" },
+      h("div", {}, h("h2", {}, h("span", { class: "pol aff" }, "Affirms"), ` ${aff.length}`), h("ul", { class: "pairs" }, aff.slice(0, 150).map(row))),
+      h("div", {}, h("h2", {}, h("span", { class: "pol neg" }, "Negates or forbids"), ` ${ng.length}`), h("ul", { class: "pairs" }, ng.slice(0, 150).map(row)))),
+    h("p", { class: "small muted" }, "Sorting is automatic (it looks for words like 'not', 'never' or 'forbidden' near the topic word), so check each verse in context."));
+}

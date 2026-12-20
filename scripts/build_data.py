@@ -354,8 +354,11 @@ def main():
             q = quran_edition(ed)
             key = ed.replace("-", "_")
             dump(out / "quran" / f"{key}.json", q)
+            txt = " ".join(v for ch in q for v in ch)
+            words = len(txt.split()) or 1
+            added = sum(len(m.split()) for m in re.findall(r"[\[(]([^\])]*)[\])]", txt))
             trans.append({"id": key, "edition": ed, "short": short, "name": name, "lang": lang, "approach": approach, "who": who,
-                          "dir": "rtl" if lang in ("ar", "ur", "fa") else "ltr"})
+                          "dir": "rtl" if lang in ("ar", "ur", "fa") else "ltr", "words": words, "addedPct": round(100 * added / words, 1)})
             print(f"  {short}")
         except Exception as e:  # noqa: BLE001
             errors.append(f"Translation {name}: {e}")

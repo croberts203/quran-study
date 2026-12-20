@@ -1,0 +1,386 @@
+{
+"مُوسَى": [
+"Moses",
+"prophet",
+"Exod.2.1-10",
+"The most-mentioned person in the Quran."
+],
+"فِرْعَوْن": [
+"Pharaoh",
+"person",
+"Exod.5.1-2",
+"Unnamed in both the Bible and the Quran."
+],
+"إِبْراهِيم": [
+"Abraham",
+"prophet",
+"Gen.12.1-9",
+"Called ḥanīf and friend of God (4:125); with Ishmael builds the Ka'ba (2:127)."
+],
+"إِسْرائِيل": [
+"Israel (Jacob)",
+"people",
+"Gen.32.28",
+"Mostly in \"Children of Israel\"."
+],
+"نُوح": [
+"Noah",
+"prophet",
+"Gen.6.9-22",
+""
+],
+"مَرْيَم": [
+"Mary",
+"person",
+"Luke.1.26-38",
+"The only woman named in the Quran; surah 19 bears her name."
+],
+"يُوسُف": [
+"Joseph",
+"prophet",
+"Gen.37.1-36",
+"His story fills surah 12."
+],
+"لُوط": [
+"Lot",
+"prophet",
+"Gen.19.1-29",
+""
+],
+"ثَمُود": [
+"Thamud",
+"people",
+null,
+"An ancient Arabian people, attested in Assyrian inscriptions."
+],
+"آدَم": [
+"Adam",
+"prophet",
+"Gen.2.7-25",
+""
+],
+"عِيسَى": [
+"Jesus",
+"prophet",
+"Luke.2.1-7",
+"Called the Messiah, a word from God and a spirit from Him (4:171)."
+],
+"عاد": [
+"'Ad",
+"people",
+null,
+"An ancient Arabian people."
+],
+"هارُون": [
+"Aaron",
+"prophet",
+"Exod.4.14-16",
+""
+],
+"سُلَيْمان": [
+"Solomon",
+"prophet",
+"1Kgs.3.1-15",
+""
+],
+"إِسْحاق": [
+"Isaac",
+"prophet",
+"Gen.21.1-7",
+""
+],
+"يَعْقُوب": [
+"Jacob",
+"prophet",
+"Gen.25.19-34",
+""
+],
+"داوُد": [
+"David",
+"prophet",
+"1Sam.16.1-13",
+""
+],
+"إِسْماعِيل": [
+"Ishmael",
+"prophet",
+"Gen.16.1-16",
+""
+],
+"إِبْلِيس": [
+"Iblis (Satan)",
+"spirit",
+null,
+"See Earlier writings → Satan refuses to bow."
+],
+"مَسِيح": [
+"the Messiah",
+"title",
+"Matt.16.16",
+"Title of Jesus."
+],
+"شُعَيْب": [
+"Shu'ayb",
+"prophet",
+"Exod.2.15-22",
+"Prophet sent to Midian; often linked with Jethro, Moses' father-in-law."
+],
+"هُود": [
+"Hud",
+"prophet",
+null,
+"Arabian prophet sent to 'Ad."
+],
+"مَدْيَن": [
+"Midian",
+"place",
+"Exod.2.15",
+""
+],
+"صالِح": [
+"Salih",
+"prophet",
+null,
+"Arabian prophet sent to Thamud."
+],
+"زَكَرِيّا": [
+"Zechariah",
+"prophet",
+"Luke.1.5-25",
+""
+],
+"هامان": [
+"Haman",
+"person",
+"Esth.3.1-6",
+"See Earlier writings → Haman."
+],
+"يَحْيَى": [
+"John (the Baptist)",
+"prophet",
+"Luke.1.57-80",
+""
+],
+"مُحَمَّد": [
+"Muhammad",
+"prophet",
+null,
+"Named four times (3:144, 33:40, 47:2, 48:29); also Ahmad (61:6)."
+],
+"أَيُّوب": [
+"Job",
+"prophet",
+"Job.1.1-22",
+""
+],
+"يُونُس": [
+"Jonah",
+"prophet",
+"Jonah.1.1-17",
+"Also \"the man of the fish\"."
+],
+"مِصْر": [
+"Egypt",
+"place",
+"Gen.12.10",
+""
+],
+"قارُون": [
+"Qarun (Korah)",
+"person",
+"Num.16.1-35",
+""
+],
+"جِبْرِيل": [
+"Gabriel",
+"angel",
+"Luke.1.19",
+""
+],
+"جالُوت": [
+"Goliath",
+"person",
+"1Sam.17.1-51",
+""
+],
+"عِمْران": [
+"Imran (Amram)",
+"person",
+"Exod.6.20",
+"Father of Moses and Aaron; in the Quran also of Mary (3:35; 66:12)."
+],
+"إِلْياس": [
+"Elijah",
+"prophet",
+"1Kgs.17.1-24",
+""
+],
+"سامِرِيّ": [
+"al-Samiri",
+"person",
+null,
+"See Earlier writings → the golden calf."
+],
+"طالُوت": [
+"Saul",
+"person",
+"1Sam.9.1-27",
+""
+],
+"كَعْبَة": [
+"the Ka'ba",
+"place",
+null,
+""
+],
+"الْيَسَع": [
+"Elisha",
+"prophet",
+"2Kgs.2.1-18",
+""
+],
+"يَأْجُوج": [
+"Gog",
+"people",
+"Ezek.38.1-23",
+""
+],
+"مَأْجُوج": [
+"Magog",
+"people",
+"Ezek.38.1-23",
+""
+],
+"إِدْرِيس": [
+"Idris (often identified with Enoch)",
+"prophet",
+"Gen.5.21-24",
+""
+],
+"سَبَإ": [
+"Saba (Sheba)",
+"place",
+"1Kgs.10.1-13",
+""
+],
+"لُقْمان": [
+"Luqman",
+"person",
+null,
+"A sage; surah 31."
+],
+"تُبَّع": [
+"Tubba'",
+"people",
+null,
+"Title of the kings of Himyar (Yemen)."
+],
+"مِيكال": [
+"Michael",
+"angel",
+"Dan.10.13",
+""
+],
+"بابِل": [
+"Babylon",
+"place",
+"Gen.11.9",
+""
+],
+"هارُوت": [
+"Harut",
+"angel",
+null,
+""
+],
+"مارُوت": [
+"Marut",
+"angel",
+null,
+""
+],
+"بَكَّة": [
+"Bakka (Mecca)",
+"place",
+"Ps.84.6",
+"3:96; some link it to the \"valley of Baca\" in Psalm 84."
+],
+"بَدْر": [
+"Badr",
+"place",
+null,
+"Battle of 624."
+],
+"آزَر": [
+"Azar",
+"person",
+"Gen.11.26",
+"Abraham's father (Terah in Genesis)."
+],
+"حُنَيْن": [
+"Hunayn",
+"place",
+null,
+"Battle of 630."
+],
+"عُزَيْر": [
+"'Uzayr (Ezra?)",
+"person",
+"Ezra.7.1-10",
+""
+],
+"جُودِيّ": [
+"al-Judi",
+"place",
+"Gen.8.4",
+"Where the ark came to rest (Ararat in Genesis)."
+],
+"سَيْناء": [
+"Sinai",
+"place",
+"Exod.19.1-2",
+""
+],
+"رُوم": [
+"the Romans (Byzantines)",
+"people",
+null,
+""
+],
+"يَثْرِب": [
+"Yathrib (Medina)",
+"place",
+null,
+""
+],
+"زَيْد": [
+"Zayd",
+"person",
+null,
+"Zayd ibn Haritha, Muhammad's adopted son (33:37) — the only Companion named."
+],
+"بَعْل": [
+"Baal",
+"god",
+"1Kgs.18.20-40",
+""
+],
+"مَكَّة": [
+"Mecca",
+"place",
+null,
+"Named once (48:24)."
+],
+"مَدِينَة": [
+"Medina",
+"place",
+null,
+""
+],
+"ذُو الْقَرْنَيْن": [
+"Dhu l-Qarnayn",
+"person",
+null,
+""
+]
+}

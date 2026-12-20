@@ -1,0 +1,195 @@
+{
+ "أله": {
+  "word": "Allāh / ilāh",
+  "note": "Allāh is the ordinary Arabic word for God, probably from al-ilāh, 'the god'; ilāh means 'a god'. Arab Christians and Jews also say Allāh. Pre-Islamic Meccans already recognised Allāh as a high god alongside others (29:61; 53:19–23).",
+  "context": "The name appears in pre-Islamic Arabic inscriptions, including Christian ones (e.g. the Zabad inscription, 512 CE).",
+  "scholars": [
+   "Gerald Hawting, The Idea of Idolatry and the Emergence of Islam (1999) — the Meccans as 'associators' rather than simple polytheists",
+   "Patricia Crone, 'The Religion of the Qur'ānic Pagans' (Arabica 57, 2010)"
+  ]
+ },
+ "ربب": {
+  "word": "rabb",
+  "note": "Lord, master, the one who nurtures. 'Lord of the worlds' (rabb al-'ālamīn) echoes the Jewish blessing formula 'King of the universe' (melekh ha-'olam).",
+  "scholars": [
+   "Angelika Neuwirth, The Qur'an and Late Antiquity (2019)"
+  ]
+ },
+ "رحم": {
+  "word": "raḥmān / raḥīm",
+  "note": "From the root for mercy (raḥim also means 'womb'). Al-Raḥmān, 'the Merciful', is used almost as a proper name of God. Raḥmanan was the name of the one God in Jewish-influenced South Arabian inscriptions from the 4th–6th centuries.",
+  "context": "Himyarite inscriptions (Yemen) invoke 'Raḥmanan, Lord of heaven' from about 380 CE.",
+  "scholars": [
+   "Christian Julien Robin, 'Arabia and Ethiopia' in Johnson (ed.), The Oxford Handbook of Late Antiquity (2012)",
+   "Nicolai Sinai, Key Terms of the Qur'an (2023)"
+  ]
+ },
+ "دين": {
+  "word": "dīn",
+  "note": "Usually 'religion', but also 'judgement' and 'requital' (yawm al-dīn, 'the Day of Judgement', 1:4) and 'obedience / way of life'. The word may combine an Arabic root with Aramaic/Persian dīn ('law, judgement').",
+  "scholars": [
+   "Arthur Jeffery, The Foreign Vocabulary of the Qur'ān (1938)",
+   "Nicolai Sinai, Key Terms of the Qur'an (2023)"
+  ]
+ },
+ "سلم": {
+  "word": "islām / muslim",
+  "note": "'Submission (to God)' and 'one who submits'. In the Quran the words often describe a quality of earlier prophets and their followers (Abraham is muslim, 3:67), not only the name of a community. Fred Donner argues 'believers' (mu'minūn) was the community's main self-name at first.",
+  "scholars": [
+   "Fred M. Donner, Muhammad and the Believers (2010)",
+   "Jane I. Smith, An Historical and Semantic Study of the Term 'Islām' as Seen in a Sequence of Qur'ān Commentaries (1975)"
+  ]
+ },
+ "أمن": {
+  "word": "īmān / mu'min",
+  "note": "Faith; believer. The Quran's most common name for Muhammad's followers ('O you who believe').",
+  "scholars": [
+   "Fred M. Donner, Muhammad and the Believers (2010)"
+  ]
+ },
+ "كفر": {
+  "word": "kufr / kāfir",
+  "note": "Literally 'covering up' (a farmer covering seed is a kāfir, 57:20) — ingratitude to God, rejection of His signs. Translated 'unbeliever' or 'disbeliever'. It is applied mostly to Muhammad's Meccan opponents, sometimes to some People of the Book (98:1, 5:72).",
+  "scholars": [
+   "Toshihiko Izutsu, Ethico-Religious Concepts in the Qur'ān (1966)"
+  ]
+ },
+ "شرك": {
+  "word": "shirk / mushrik",
+  "note": "'Associating' partners with God. Mushrikūn ('associators') are usually rendered 'polytheists', though Hawting and Crone argue the Quranic mushrikūn believed in God and also venerated angels or lesser beings — and the charge was also levelled at Christians (Trinity).",
+  "scholars": [
+   "Gerald Hawting, The Idea of Idolatry and the Emergence of Islam (1999)",
+   "Patricia Crone, 'The Religion of the Qur'ānic Pagans' (2010)"
+  ]
+ },
+ "وقي": {
+  "word": "taqwā",
+  "note": "Usually 'piety' or 'God-consciousness'; literally 'guarding oneself' (against God's punishment).",
+  "scholars": [
+   "Toshihiko Izutsu, God and Man in the Koran (1964)"
+  ]
+ },
+ "جهد": {
+  "word": "jihād",
+  "note": "'Striving, exertion' — often 'striving in the path of God' (jāhada fī sabīli llāh). In Medinan verses it includes fighting; in Meccan verses (25:52) it means striving with the Quran. Fighting proper is usually qitāl (root q-t-l).",
+  "scholars": [
+   "Asma Afsaruddin, Striving in the Path of God (2013)",
+   "Michael Bonner, Jihad in Islamic History (2006)"
+  ]
+ },
+ "قتل": {
+  "word": "qatala / qitāl",
+  "note": "To kill; to fight (qātala). The usual word for combat in the Medinan verses (2:190–193; 9:29).",
+  "scholars": [
+   "Reuven Firestone, Jihād: The Origin of Holy War in Islam (1999)"
+  ]
+ },
+ "زكو": {
+  "word": "zakāt",
+  "note": "Alms, literally 'purity / growth'. Cognate with Aramaic/Syriac zakūtā ('merit, righteousness'), used by Jews for charity.",
+  "scholars": [
+   "Arthur Jeffery, The Foreign Vocabulary of the Qur'ān (1938)"
+  ]
+ },
+ "صلو": {
+  "word": "ṣalāt",
+  "note": "Ritual prayer. A loanword from Aramaic/Syriac ṣlōtā ('prayer'); its Quranic spelling with w (صلوة) reflects the Aramaic.",
+  "scholars": [
+   "Arthur Jeffery, The Foreign Vocabulary of the Qur'ān (1938)",
+   "Marijn van Putten, Quranic Arabic (2022)"
+  ]
+ },
+ "قرأ": {
+  "word": "qur'ān",
+  "note": "'Recitation'. Probably from Syriac qeryānā, the term for scripture readings in church services.",
+  "scholars": [
+   "Arthur Jeffery, The Foreign Vocabulary of the Qur'ān (1938)",
+   "William A. Graham, 'The Earliest Meaning of Qur'ān' (Die Welt des Islams 23, 1984)"
+  ]
+ },
+ "جنن": {
+  "word": "jinn / janna",
+  "note": "Root of both 'jinn' (hidden beings made of fire) and 'janna', a garden — paradise. Jinn were part of pre-Islamic Arabian belief; the Quran makes them accountable creatures, some Muslim (surah 72).",
+  "scholars": [
+   "Amira El-Zein, Islam, Arabs, and the Intelligent World of the Jinn (2009)"
+  ]
+ },
+ "شطن": {
+  "word": "shayṭān",
+  "note": "Satan, a devil. From Hebrew/Aramaic sāṭān ('adversary'), possibly via Ethiopic. Iblīs, Satan's proper name in the Quran, probably derives from Greek diabolos.",
+  "scholars": [
+   "Arthur Jeffery, The Foreign Vocabulary of the Qur'ān (1938)"
+  ]
+ },
+ "نسخ": {
+  "word": "naskh",
+  "note": "Abrogation, replacement (2:106). See Study → Abrogation.",
+  "scholars": [
+   "John Burton, The Sources of Islamic Law (1990)"
+  ]
+ },
+ "فتن": {
+  "word": "fitna",
+  "note": "Trial, test, temptation, persecution, strife. How it is translated in 2:191–193 changes the meaning of the verses; see Translation choices.",
+  "scholars": [
+   "Asma Afsaruddin, Striving in the Path of God (2013)"
+  ]
+ },
+ "ضرب": {
+  "word": "ḍaraba",
+  "note": "To strike, but also to set forth (a parable), travel, and impose. Its meaning in 4:34 is debated; see Difficult Passages.",
+  "scholars": [
+   "Ayesha S. Chaudhry, Domestic Violence and the Islamic Tradition (2013)"
+  ]
+ },
+ "حور": {
+  "word": "ḥūr",
+  "note": "The 'maidens with large dark eyes' of paradise (44:54; 52:20; 56:22). Luxenberg's reading as 'white grapes' is rejected by most specialists.",
+  "scholars": [
+   "Maher Jarrar, 'Houris', Encyclopaedia of the Qur'ān (2002)"
+  ]
+ },
+ "حنف": {
+  "word": "ḥanīf",
+  "note": "A pure monotheist who is neither Jew nor Christian, applied above all to Abraham (3:67). Related to Syriac ḥanpā, 'pagan' — a puzzling reversal of meaning that scholars still discuss.",
+  "scholars": [
+   "François de Blois, 'Naṣrānī and ḥanīf' (BSOAS 65, 2002)"
+  ]
+ },
+ "نصر": {
+  "word": "naṣārā",
+  "note": "Christians — literally 'Nazarenes'. Some scholars connect the Quranic word with Jewish-Christian groups.",
+  "scholars": [
+   "François de Blois, 'Naṣrānī and ḥanīf' (BSOAS 65, 2002)",
+   "Sidney H. Griffith, 'Al-Naṣārā in the Qur'ān' (2013)"
+  ]
+ },
+ "هود": {
+  "word": "yahūd / hūd",
+  "note": "Jews. The Quran also uses 'the Children of Israel' (banū isrā'īl) and 'those who are Jews' (alladhīna hādū).",
+  "scholars": [
+   "Gordon D. Newby, A History of the Jews of Arabia (1988)"
+  ]
+ },
+ "قوم": {
+  "word": "qawwām",
+  "note": "In 4:34 men are qawwāmūn over women: 'in charge of', 'maintainers of', 'protectors of'. The translation shapes the meaning.",
+  "scholars": [
+   "Karen Bauer, Gender Hierarchy in the Qur'ān (2015)"
+  ]
+ },
+ "LEM:إِنجِيل": {
+  "word": "injīl",
+  "note": "The Gospel, from Greek euangelion (probably via Ethiopic wangel). The Quran speaks of one Gospel given to Jesus, not four written accounts.",
+  "scholars": [
+   "Sidney H. Griffith, The Bible in Arabic (2013)"
+  ]
+ },
+ "LEM:تَوْراة": {
+  "word": "tawrāt",
+  "note": "The Torah, from Hebrew tōrāh.",
+  "scholars": [
+   "Arthur Jeffery, The Foreign Vocabulary of the Qur'ān (1938)"
+  ]
+ }
+}
