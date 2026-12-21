@@ -1,139 +1,907 @@
 {
-  "title": "Passages that appear to conflict",
-  "intro": "The Quran says 'if it had been from other than God, they would have found in it much contradiction' (4:82). Critics and Muslim scholars alike have long discussed verses that seem to disagree. Each entry sets the passages side by side, gives the explanations offered in Muslim tradition (often in the genre called 'mushkil al-Qur'an', difficult passages), and what historians say. You can record your own verdict.",
-  "categories": {
-    "cosmos": { "label": "Creation and the cosmos", "color": "#2b6a8a" },
-    "theology": { "label": "God, angels and the afterlife", "color": "#6a5acd" },
-    "people": { "label": "People and events", "color": "#8a5a2b" },
-    "law": { "label": "Law and conduct", "color": "#a33b3b" }
+ "title": "Passages that appear to conflict",
+ "intro": "The Quran says 'if it had been from other than God, they would have found in it much contradiction' (4:82). Critics and Muslim scholars alike have long discussed verses that seem to disagree. Each entry sets the passages side by side, gives the explanations offered in Muslim tradition (often in the genre called 'mushkil al-Qur'an', difficult passages), and what historians say. You can record your own verdict.",
+ "categories": {
+  "cosmos": {
+   "label": "Creation and the cosmos",
+   "color": "#2b6a8a"
   },
-  "items": [
+  "theology": {
+   "label": "God, angels and the afterlife",
+   "color": "#6a5acd"
+  },
+  "people": {
+   "label": "People and events",
+   "color": "#8a5a2b"
+  },
+  "law": {
+   "label": "Law and conduct",
+   "color": "#a33b3b"
+  }
+ },
+ "items": [
+  {
+   "id": "creation-days",
+   "title": "Six days or eight days of creation?",
+   "cat": "cosmos",
+   "a": {
+    "label": "Six days",
+    "refs": [
+     "7:54",
+     "10:3",
+     "25:59",
+     "50:38"
+    ]
+   },
+   "b": {
+    "label": "2 + 4 + 2 days",
+    "refs": [
+     "41:9-41:12"
+    ]
+   },
+   "refs": [
+    "7:54",
+    "41:9-41:12"
+   ],
+   "summary": "Several verses say the heavens and earth were created in six days. 41:9–12 says the earth was made in two days, its mountains and provisions in four days, and the seven heavens in two days — eight if added up.",
+   "explanations": [
+    "Most commentators (al-Tabari, Ibn Kathir) read 'four days' in 41:10 as including the first two, so the total is six.",
+    "Some modern writers take 'days' as long ages, which does not affect the count."
+   ],
+   "views": [
     {
-      "id": "creation-days", "title": "Six days or eight days of creation?", "cat": "cosmos",
-      "a": { "label": "Six days", "refs": ["7:54", "10:3", "25:59", "50:38"] },
-      "b": { "label": "2 + 4 + 2 days", "refs": ["41:9-41:12"] },
-      "refs": ["7:54", "41:9-41:12"],
-      "summary": "Several verses say the heavens and earth were created in six days. 41:9–12 says the earth was made in two days, its mountains and provisions in four days, and the seven heavens in two days — eight if added up.",
-      "explanations": ["Most commentators (al-Tabari, Ibn Kathir) read 'four days' in 41:10 as including the first two, so the total is six.", "Some modern writers take 'days' as long ages, which does not affect the count."],
-      "views": [{ "who": "Academic", "text": "The inclusive reading is grammatically possible; the six-day framework itself comes from Genesis 1 (Reynolds)." }],
-      "bible": ["Gen.1.1-31", "Gen.2.2"],
-      "sources": [{ "a": "Gabriel Said Reynolds", "t": "The Qur'an and the Bible: Text and Commentary", "y": 2018 }]
-    },
-    {
-      "id": "heaven-earth-order", "title": "Which came first, heaven or earth?", "cat": "cosmos",
-      "a": { "label": "Earth, then heaven", "refs": ["2:29", "41:9-41:12"] },
-      "b": { "label": "Heaven, then earth spread out", "refs": ["79:27-79:30"] },
-      "refs": ["2:29", "79:27-79:30"],
-      "summary": "2:29 and 41:11 say God created what is on the earth, then turned to the heaven and made it seven heavens. 79:27–30 describes building the heaven and then, 'after that', spreading out the earth.",
-      "explanations": ["Ibn 'Abbas is reported (Bukhari, commentary on surah 41) to have answered this exact question: the earth was created first, then the heavens, then the earth was spread out (daḥāhā) with water and pasture.", "Some read 'then' (thumma) as ordering the statements, not events."],
-      "views": [{ "who": "Academic", "text": "The question is attested from the first century of Islam, showing early readers noticed it (Bukhari's chapter on surah 41)." }],
-      "sources": [{ "a": "al-Bukhari", "t": "Ṣaḥīḥ, Kitāb al-Tafsīr, chapter on Sūrat Fuṣṣilat", "y": 846 }]
-    },
-    {
-      "id": "day-length", "title": "A day with God: 1,000 years or 50,000 years?", "cat": "cosmos",
-      "a": { "label": "1,000 years", "refs": ["22:47", "32:5"] },
-      "b": { "label": "50,000 years", "refs": ["70:4"] },
-      "refs": ["22:47", "32:5", "70:4"],
-      "summary": "Two verses compare a day with God to 1,000 years of human reckoning; 70:4 says the angels ascend to Him in a day whose length is 50,000 years.",
-      "explanations": ["Commentators separate the days: 70:4 is the Day of Judgement, the others a day of God's governing; or they are different distances travelled by the angels (Ibn Kathir)."],
-      "views": [{ "who": "Academic", "text": "Echoes Psalm 90:4 and 2 Peter 3:8 ('one day is as a thousand years'); the larger figure heightens the image of the Last Day." }],
-      "bible": ["Ps.90.4", "2Pet.3.8"],
-      "sources": [{ "a": "Ibn Kathīr", "t": "Tafsīr al-Qur'ān al-'Aẓīm (on 70:4)", "y": 1370 }]
-    },
-    {
-      "id": "iblis-angel-jinn", "title": "Was Iblis an angel or a jinn?", "cat": "theology",
-      "a": { "label": "Among the angels told to bow", "refs": ["2:34", "7:11", "15:30-15:31", "38:73-38:74"] },
-      "b": { "label": "He was of the jinn", "refs": ["18:50"] },
-      "refs": ["2:34", "18:50"],
-      "summary": "God tells the angels to bow and 'they bowed, except Iblis' — which reads as if Iblis is an angel. 18:50 says 'except Iblis; he was of the jinn'. Elsewhere Iblis says he is made of fire (7:12), while a hadith says angels are made of light (Muslim 2996).",
-      "explanations": ["One view: Iblis was a jinn who lived among the angels, so the command included him (al-Hasan al-Basri).", "Another: 'jinn' here is the name of a class of angels (Ibn 'Abbas, reported by al-Tabari)."],
-      "views": [{ "who": "Academic", "text": "Reflects the Christian/Jewish story in which Satan was a fallen angel, combined with Arabian ideas of the jinn (Reynolds)." }],
-      "hadith": ["muslim:2996"],
-      "sources": [{ "a": "Whitney S. Bodman", "t": "The Poetics of Iblīs: Narrative Theology in the Qur'ān", "y": 2011 }]
-    },
-    {
-      "id": "who-takes-souls", "title": "Who takes souls at death?", "cat": "theology",
-      "a": { "label": "God", "refs": ["39:42"] },
-      "b": { "label": "The angel of death / the angels", "refs": ["32:11", "6:61", "16:28", "47:27"] },
-      "refs": ["39:42", "32:11", "6:61"],
-      "summary": "39:42 says God takes souls at death; 32:11 says the angel of death takes them; 6:61 says 'our messengers' (angels) take them.",
-      "explanations": ["God commands, the angel of death carries it out, helped by other angels — all three describe one act at different levels."],
-      "views": [{ "who": "Academic", "text": "Not a real contradiction for most readers; it shows the Quran's flexible way of attributing acts to God and His agents." }],
-      "sources": [{ "a": "Ibn Qutayba", "t": "Ta'wīl mushkil al-Qur'ān", "y": 880 }]
-    },
-    {
-      "id": "intercession", "title": "Will there be intercession on Judgement Day?", "cat": "theology",
-      "a": { "label": "No intercession accepted", "refs": ["2:48", "2:123", "2:254", "74:48"] },
-      "b": { "label": "Intercession by God's permission", "refs": ["20:109", "34:23", "53:26", "2:255"] },
-      "refs": ["2:48", "2:254", "20:109", "2:255"],
-      "summary": "Some verses say no intercession will be accepted that Day; others say intercession helps only those God permits.",
-      "explanations": ["The first group refers to unbelievers or to the idols' claimed intercession; the second allows intercession by God's leave. The doctrine of Muhammad's intercession rests mainly on hadith (Bukhari 4476)."],
-      "views": [{ "who": "Academic", "text": "Earlier verses reject pagan intercessors; later doctrine, especially in hadith, developed the Prophet's role as intercessor (Sinai; Rippin)." }],
-      "hadith": ["bukhari:4476"],
-      "sources": [{ "a": "Andrew Rippin", "t": "Muslims: Their Religious Beliefs and Practices", "y": 2005 }]
-    },
-    {
-      "id": "first-muslim", "title": "Who was the first Muslim?", "cat": "people",
-      "a": { "label": "Muhammad", "refs": ["6:14", "6:163", "39:12"] },
-      "b": { "label": "Moses / Abraham / the Egyptian magicians", "refs": ["7:143", "2:131", "26:51"] },
-      "refs": ["6:163", "7:143", "26:51"],
-      "summary": "Muhammad is told to say 'I am the first of those who submit (awwal al-muslimīn)', while Moses says 'I am the first of the believers' and the converted magicians of Egypt say they are 'the first of the believers'.",
-      "explanations": ["'First' means first of his own community or time."],
-      "views": [{ "who": "Academic", "text": "A standard formula of personal commitment rather than a historical claim." }],
-      "sources": [{ "a": "al-Ṭabarī", "t": "Jāmi' al-bayān (on 6:163)", "y": 923 }]
-    },
-    {
-      "id": "pharaoh-fate", "title": "Did Pharaoh repent and was his body saved?", "cat": "people",
-      "a": { "label": "Pharaoh believes as he drowns; his body is preserved as a sign", "refs": ["10:90-10:92"] },
-      "b": { "label": "Pharaoh and his army drowned and are punished", "refs": ["17:103", "28:40", "40:45-40:46", "79:25"] },
-      "refs": ["10:90-10:92", "28:40"],
-      "summary": "In 10:90 Pharaoh, drowning, says he believes; God answers 'now?' and promises to save his body as a sign. Other verses simply say he drowned with his army and will be punished.",
-      "explanations": ["His late faith was not accepted; only his corpse was saved. Some modern writers link this to mummies (e.g. Ramesses II), which Egyptologists do not accept since the mummies show no evidence of drowning."],
-      "views": [{ "who": "Academic", "text": "There is no historical or archaeological evidence for the Exodus as described in the Bible or the Quran (see History & science claims)." }],
-      "bible": ["Exod.14.26-28", "Ps.136.15"],
-      "sources": [{ "a": "Gabriel Said Reynolds", "t": "The Qur'an and the Bible: Text and Commentary", "y": 2018 }]
-    },
-    {
-      "id": "compulsion", "title": "\"No compulsion in religion\" and fighting unbelievers", "cat": "law",
-      "a": { "label": "No compulsion", "refs": ["2:256", "10:99", "18:29", "109:6"] },
-      "b": { "label": "Fight until they pay tribute or convert", "refs": ["9:5", "9:29", "8:39", "48:16"] },
-      "refs": ["2:256", "9:29"],
-      "summary": "2:256 says there is no compulsion in religion; 9:29 orders fighting People of the Book until they pay the jizya 'while humbled', and 9:5 the idolaters unless they repent.",
-      "explanations": ["Classical answers: 2:256 was abrogated (al-Suyuti mentions this view); or it applies to People of the Book, who may keep their religion by paying jizya; or it was revealed about Medinan parents whose children had been raised Jewish (Abu Dawud 2682).", "Modern Muslim scholars mostly read 2:256 as a general principle and 9:5/9:29 as tied to war with specific enemies."],
-      "views": [{ "who": "Academic", "text": "Reflects different stages and situations; classical law did not force conversion on Jews and Christians but did on Arab polytheists and apostates (Friedmann)." }],
-      "hadith": ["abudawud:2682"],
-      "sources": [{ "a": "Yohanan Friedmann", "t": "Tolerance and Coercion in Islam: Interfaith Relations in the Muslim Tradition", "y": 2003 }]
-    },
-    {
-      "id": "forgiveness-shirk", "title": "Does God forgive all sins, or not idolatry?", "cat": "theology",
-      "a": { "label": "God forgives all sins", "refs": ["39:53"] },
-      "b": { "label": "God does not forgive associating others with Him", "refs": ["4:48", "4:116"] },
-      "refs": ["39:53", "4:48"],
-      "summary": "39:53 says God forgives all sins; 4:48 says He does not forgive shirk (associating partners with Him) but forgives anything else to whom He wills.",
-      "explanations": ["39:53 is about those who repent (39:54 continues 'turn to your Lord'); 4:48 is about dying without repenting."],
-      "views": [{ "who": "Academic", "text": "Read in context the verses address different situations; most readers see no contradiction." }],
-      "sources": [{ "a": "Fakhr al-Dīn al-Rāzī", "t": "Mafātīḥ al-ghayb (on 39:53)", "y": 1209 }]
-    },
-    {
-      "id": "human-creation", "title": "What were humans created from?", "cat": "people",
-      "a": { "label": "Dust / clay", "refs": ["3:59", "30:20", "15:26", "55:14", "23:12"] },
-      "b": { "label": "Water / a drop / a clot / nothing", "refs": ["21:30", "25:54", "16:4", "96:2", "19:67"] },
-      "refs": ["3:59", "96:2", "19:67", "21:30"],
-      "summary": "The Quran says humans were created from dust, clay (several kinds), water, a drop of fluid, a clinging clot, and that man 'was nothing' before.",
-      "explanations": ["Adam was made from clay and dust; his descendants from fluid and the stages of the embryo. 19:67 means man did not exist before being created."],
-      "views": [{ "who": "Academic", "text": "Different images for different points (Adam's creation, human birth, God's power), drawing on Genesis 2:7 and ancient embryology (see History & science claims)." }],
-      "bible": ["Gen.2.7"],
-      "sources": [{ "a": "Basim Musallam", "t": "Sex and Society in Islam", "y": 1983 }]
-    },
-    {
-      "id": "clear-ambiguous", "title": "A clear book with unclear verses", "cat": "theology",
-      "a": { "label": "Clear and detailed", "refs": ["12:1", "16:89", "11:1", "6:114"] },
-      "b": { "label": "Some verses are ambiguous; only God knows their meaning", "refs": ["3:7"] },
-      "refs": ["11:1", "3:7"],
-      "summary": "The Quran calls itself clear (mubīn) and explaining everything, yet 3:7 says some verses are clear and others ambiguous (mutashābihāt), and 'none knows their interpretation except God' — or, with a different pause, 'except God and those firm in knowledge'.",
-      "explanations": ["Where to pause in 3:7 has been debated since the earliest commentaries; most Sunni scholars pause after 'God', many Shi'i and Mu'tazili scholars do not."],
-      "views": [{ "who": "Academic", "text": "One of the most discussed verses in the history of interpretation; see Translation choices (Wild; McAuliffe)." }],
-      "sources": [{ "a": "Leah Kinberg", "t": "Muḥkamāt and Mutashābihāt (Koran 3/7): Implication of a Koranic Pair of Terms in Medieval Exegesis", "y": 1988, "j": "Arabica 35" }]
+     "who": "Academic",
+     "text": "The inclusive reading is grammatically possible; the six-day framework itself comes from Genesis 1 (Reynolds)."
     }
-  ]
+   ],
+   "bible": [
+    "Gen.1.1-31",
+    "Gen.2.2"
+   ],
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "heaven-earth-order",
+   "title": "Which came first, heaven or earth?",
+   "cat": "cosmos",
+   "a": {
+    "label": "Earth, then heaven",
+    "refs": [
+     "2:29",
+     "41:9-41:12"
+    ]
+   },
+   "b": {
+    "label": "Heaven, then earth spread out",
+    "refs": [
+     "79:27-79:30"
+    ]
+   },
+   "refs": [
+    "2:29",
+    "79:27-79:30"
+   ],
+   "summary": "2:29 and 41:11 say God created what is on the earth, then turned to the heaven and made it seven heavens. 79:27–30 describes building the heaven and then, 'after that', spreading out the earth.",
+   "explanations": [
+    "Ibn 'Abbas is reported (Bukhari, commentary on surah 41) to have answered this exact question: the earth was created first, then the heavens, then the earth was spread out (daḥāhā) with water and pasture.",
+    "Some read 'then' (thumma) as ordering the statements, not events."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "The question is attested from the first century of Islam, showing early readers noticed it (Bukhari's chapter on surah 41)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "al-Bukhari",
+     "t": "Ṣaḥīḥ, Kitāb al-Tafsīr, chapter on Sūrat Fuṣṣilat",
+     "y": 846
+    }
+   ]
+  },
+  {
+   "id": "day-length",
+   "title": "A day with God: 1,000 years or 50,000 years?",
+   "cat": "cosmos",
+   "a": {
+    "label": "1,000 years",
+    "refs": [
+     "22:47",
+     "32:5"
+    ]
+   },
+   "b": {
+    "label": "50,000 years",
+    "refs": [
+     "70:4"
+    ]
+   },
+   "refs": [
+    "22:47",
+    "32:5",
+    "70:4"
+   ],
+   "summary": "Two verses compare a day with God to 1,000 years of human reckoning; 70:4 says the angels ascend to Him in a day whose length is 50,000 years.",
+   "explanations": [
+    "Commentators separate the days: 70:4 is the Day of Judgement, the others a day of God's governing; or they are different distances travelled by the angels (Ibn Kathir)."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Echoes Psalm 90:4 and 2 Peter 3:8 ('one day is as a thousand years'); the larger figure heightens the image of the Last Day."
+    }
+   ],
+   "bible": [
+    "Ps.90.4",
+    "2Pet.3.8"
+   ],
+   "sources": [
+    {
+     "a": "Ibn Kathīr",
+     "t": "Tafsīr al-Qur'ān al-'Aẓīm (on 70:4)",
+     "y": 1370
+    }
+   ]
+  },
+  {
+   "id": "iblis-angel-jinn",
+   "title": "Was Iblis an angel or a jinn?",
+   "cat": "theology",
+   "a": {
+    "label": "Among the angels told to bow",
+    "refs": [
+     "2:34",
+     "7:11",
+     "15:30-15:31",
+     "38:73-38:74"
+    ]
+   },
+   "b": {
+    "label": "He was of the jinn",
+    "refs": [
+     "18:50"
+    ]
+   },
+   "refs": [
+    "2:34",
+    "18:50"
+   ],
+   "summary": "God tells the angels to bow and 'they bowed, except Iblis' — which reads as if Iblis is an angel. 18:50 says 'except Iblis; he was of the jinn'. Elsewhere Iblis says he is made of fire (7:12), while a hadith says angels are made of light (Muslim 2996).",
+   "explanations": [
+    "One view: Iblis was a jinn who lived among the angels, so the command included him (al-Hasan al-Basri).",
+    "Another: 'jinn' here is the name of a class of angels (Ibn 'Abbas, reported by al-Tabari)."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Reflects the Christian/Jewish story in which Satan was a fallen angel, combined with Arabian ideas of the jinn (Reynolds)."
+    }
+   ],
+   "hadith": [
+    "muslim:2996"
+   ],
+   "sources": [
+    {
+     "a": "Whitney S. Bodman",
+     "t": "The Poetics of Iblīs: Narrative Theology in the Qur'ān",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "who-takes-souls",
+   "title": "Who takes souls at death?",
+   "cat": "theology",
+   "a": {
+    "label": "God",
+    "refs": [
+     "39:42"
+    ]
+   },
+   "b": {
+    "label": "The angel of death / the angels",
+    "refs": [
+     "32:11",
+     "6:61",
+     "16:28",
+     "47:27"
+    ]
+   },
+   "refs": [
+    "39:42",
+    "32:11",
+    "6:61"
+   ],
+   "summary": "39:42 says God takes souls at death; 32:11 says the angel of death takes them; 6:61 says 'our messengers' (angels) take them.",
+   "explanations": [
+    "God commands, the angel of death carries it out, helped by other angels — all three describe one act at different levels."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Not a real contradiction for most readers; it shows the Quran's flexible way of attributing acts to God and His agents."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Ibn Qutayba",
+     "t": "Ta'wīl mushkil al-Qur'ān",
+     "y": 880
+    }
+   ]
+  },
+  {
+   "id": "intercession",
+   "title": "Will there be intercession on Judgement Day?",
+   "cat": "theology",
+   "a": {
+    "label": "No intercession accepted",
+    "refs": [
+     "2:48",
+     "2:123",
+     "2:254",
+     "74:48"
+    ]
+   },
+   "b": {
+    "label": "Intercession by God's permission",
+    "refs": [
+     "20:109",
+     "34:23",
+     "53:26",
+     "2:255"
+    ]
+   },
+   "refs": [
+    "2:48",
+    "2:254",
+    "20:109",
+    "2:255"
+   ],
+   "summary": "Some verses say no intercession will be accepted that Day; others say intercession helps only those God permits.",
+   "explanations": [
+    "The first group refers to unbelievers or to the idols' claimed intercession; the second allows intercession by God's leave. The doctrine of Muhammad's intercession rests mainly on hadith (Bukhari 4476)."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Earlier verses reject pagan intercessors; later doctrine, especially in hadith, developed the Prophet's role as intercessor (Sinai; Rippin)."
+    }
+   ],
+   "hadith": [
+    "bukhari:4476"
+   ],
+   "sources": [
+    {
+     "a": "Andrew Rippin",
+     "t": "Muslims: Their Religious Beliefs and Practices",
+     "y": 2005
+    }
+   ]
+  },
+  {
+   "id": "first-muslim",
+   "title": "Who was the first Muslim?",
+   "cat": "people",
+   "a": {
+    "label": "Muhammad",
+    "refs": [
+     "6:14",
+     "6:163",
+     "39:12"
+    ]
+   },
+   "b": {
+    "label": "Moses / Abraham / the Egyptian magicians",
+    "refs": [
+     "7:143",
+     "2:131",
+     "26:51"
+    ]
+   },
+   "refs": [
+    "6:163",
+    "7:143",
+    "26:51"
+   ],
+   "summary": "Muhammad is told to say 'I am the first of those who submit (awwal al-muslimīn)', while Moses says 'I am the first of the believers' and the converted magicians of Egypt say they are 'the first of the believers'.",
+   "explanations": [
+    "'First' means first of his own community or time."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "A standard formula of personal commitment rather than a historical claim."
+    }
+   ],
+   "sources": [
+    {
+     "a": "al-Ṭabarī",
+     "t": "Jāmi' al-bayān (on 6:163)",
+     "y": 923
+    }
+   ]
+  },
+  {
+   "id": "pharaoh-fate",
+   "title": "Did Pharaoh repent and was his body saved?",
+   "cat": "people",
+   "a": {
+    "label": "Pharaoh believes as he drowns; his body is preserved as a sign",
+    "refs": [
+     "10:90-10:92"
+    ]
+   },
+   "b": {
+    "label": "Pharaoh and his army drowned and are punished",
+    "refs": [
+     "17:103",
+     "28:40",
+     "40:45-40:46",
+     "79:25"
+    ]
+   },
+   "refs": [
+    "10:90-10:92",
+    "28:40"
+   ],
+   "summary": "In 10:90 Pharaoh, drowning, says he believes; God answers 'now?' and promises to save his body as a sign. Other verses simply say he drowned with his army and will be punished.",
+   "explanations": [
+    "His late faith was not accepted; only his corpse was saved. Some modern writers link this to mummies (e.g. Ramesses II), which Egyptologists do not accept since the mummies show no evidence of drowning."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "There is no historical or archaeological evidence for the Exodus as described in the Bible or the Quran (see History & science claims)."
+    }
+   ],
+   "bible": [
+    "Exod.14.26-28",
+    "Ps.136.15"
+   ],
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "compulsion",
+   "title": "\"No compulsion in religion\" and fighting unbelievers",
+   "cat": "law",
+   "a": {
+    "label": "No compulsion",
+    "refs": [
+     "2:256",
+     "10:99",
+     "18:29",
+     "109:6"
+    ]
+   },
+   "b": {
+    "label": "Fight until they pay tribute or convert",
+    "refs": [
+     "9:5",
+     "9:29",
+     "8:39",
+     "48:16"
+    ]
+   },
+   "refs": [
+    "2:256",
+    "9:29"
+   ],
+   "summary": "2:256 says there is no compulsion in religion; 9:29 orders fighting People of the Book until they pay the jizya 'while humbled', and 9:5 the idolaters unless they repent.",
+   "explanations": [
+    "Classical answers: 2:256 was abrogated (al-Suyuti mentions this view); or it applies to People of the Book, who may keep their religion by paying jizya; or it was revealed about Medinan parents whose children had been raised Jewish (Abu Dawud 2682).",
+    "Modern Muslim scholars mostly read 2:256 as a general principle and 9:5/9:29 as tied to war with specific enemies."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Reflects different stages and situations; classical law did not force conversion on Jews and Christians but did on Arab polytheists and apostates (Friedmann)."
+    }
+   ],
+   "hadith": [
+    "abudawud:2682"
+   ],
+   "sources": [
+    {
+     "a": "Yohanan Friedmann",
+     "t": "Tolerance and Coercion in Islam: Interfaith Relations in the Muslim Tradition",
+     "y": 2003
+    }
+   ]
+  },
+  {
+   "id": "forgiveness-shirk",
+   "title": "Does God forgive all sins, or not idolatry?",
+   "cat": "theology",
+   "a": {
+    "label": "God forgives all sins",
+    "refs": [
+     "39:53"
+    ]
+   },
+   "b": {
+    "label": "God does not forgive associating others with Him",
+    "refs": [
+     "4:48",
+     "4:116"
+    ]
+   },
+   "refs": [
+    "39:53",
+    "4:48"
+   ],
+   "summary": "39:53 says God forgives all sins; 4:48 says He does not forgive shirk (associating partners with Him) but forgives anything else to whom He wills.",
+   "explanations": [
+    "39:53 is about those who repent (39:54 continues 'turn to your Lord'); 4:48 is about dying without repenting."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Read in context the verses address different situations; most readers see no contradiction."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Fakhr al-Dīn al-Rāzī",
+     "t": "Mafātīḥ al-ghayb (on 39:53)",
+     "y": 1209
+    }
+   ]
+  },
+  {
+   "id": "human-creation",
+   "title": "What were humans created from?",
+   "cat": "people",
+   "a": {
+    "label": "Dust / clay",
+    "refs": [
+     "3:59",
+     "30:20",
+     "15:26",
+     "55:14",
+     "23:12"
+    ]
+   },
+   "b": {
+    "label": "Water / a drop / a clot / nothing",
+    "refs": [
+     "21:30",
+     "25:54",
+     "16:4",
+     "96:2",
+     "19:67"
+    ]
+   },
+   "refs": [
+    "3:59",
+    "96:2",
+    "19:67",
+    "21:30"
+   ],
+   "summary": "The Quran says humans were created from dust, clay (several kinds), water, a drop of fluid, a clinging clot, and that man 'was nothing' before.",
+   "explanations": [
+    "Adam was made from clay and dust; his descendants from fluid and the stages of the embryo. 19:67 means man did not exist before being created."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Different images for different points (Adam's creation, human birth, God's power), drawing on Genesis 2:7 and ancient embryology (see History & science claims)."
+    }
+   ],
+   "bible": [
+    "Gen.2.7"
+   ],
+   "sources": [
+    {
+     "a": "Basim Musallam",
+     "t": "Sex and Society in Islam",
+     "y": 1983
+    }
+   ]
+  },
+  {
+   "id": "clear-ambiguous",
+   "title": "A clear book with unclear verses",
+   "cat": "theology",
+   "a": {
+    "label": "Clear and detailed",
+    "refs": [
+     "12:1",
+     "16:89",
+     "11:1",
+     "6:114"
+    ]
+   },
+   "b": {
+    "label": "Some verses are ambiguous; only God knows their meaning",
+    "refs": [
+     "3:7"
+    ]
+   },
+   "refs": [
+    "11:1",
+    "3:7"
+   ],
+   "summary": "The Quran calls itself clear (mubīn) and explaining everything, yet 3:7 says some verses are clear and others ambiguous (mutashābihāt), and 'none knows their interpretation except God' — or, with a different pause, 'except God and those firm in knowledge'.",
+   "explanations": [
+    "Where to pause in 3:7 has been debated since the earliest commentaries; most Sunni scholars pause after 'God', many Shi'i and Mu'tazili scholars do not."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "One of the most discussed verses in the history of interpretation; see Translation choices (Wild; McAuliffe)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Leah Kinberg",
+     "t": "Muḥkamāt and Mutashābihāt (Koran 3/7): Implication of a Koranic Pair of Terms in Medieval Exegesis",
+     "y": 1988,
+     "j": "Arabica 35"
+    }
+   ]
+  },
+  {
+   "id": "wine",
+   "title": "Wine: good provision, abomination, or reward in paradise?",
+   "cat": "law",
+   "a": {
+    "label": "Wine praised or promised",
+    "refs": [
+     "16:67",
+     "47:15",
+     "83:25"
+    ]
+   },
+   "b": {
+    "label": "Wine forbidden",
+    "refs": [
+     "5:90-5:91",
+     "2:219"
+    ]
+   },
+   "refs": [
+    "16:67",
+    "5:90-5:91",
+    "47:15"
+   ],
+   "summary": "16:67 names intoxicant (sakar) from dates and grapes beside 'good provision'; 2:219 says wine has some benefit but more sin; 5:90 calls it an abomination of Satan's work; 47:15 promises rivers of wine in paradise.",
+   "explanations": [
+    "Most commentators see a gradual prohibition (16:67, then 2:219, 4:43, 5:90), with the earlier verses abrogated in law — see Abrogation.",
+    "The wine of paradise is said to be different: it causes no headache or intoxication (37:47; 56:19)."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "The sequence matches a community whose rules developed over two decades; the paradise imagery shares the banquet motifs of late antique descriptions of heaven."
+    }
+   ],
+   "sources": [
+    {
+     "a": "al-Tabari",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "y": 923
+    },
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017
+    }
+   ]
+  },
+  {
+   "id": "questioned",
+   "title": "Will people be questioned about their sins on Judgment Day?",
+   "cat": "theology",
+   "a": {
+    "label": "All will be questioned",
+    "refs": [
+     "15:92-15:93",
+     "7:6"
+    ]
+   },
+   "b": {
+    "label": "No one will be asked",
+    "refs": [
+     "55:39",
+     "28:78"
+    ]
+   },
+   "refs": [
+    "15:92-15:93",
+    "55:39"
+   ],
+   "summary": "'By your Lord, We will surely question them all about what they used to do' (15:92-93), but 'on that day no man or jinn will be asked about his sin' (55:39).",
+   "explanations": [
+    "Ibn 'Abbas is reported to have said they will not be asked to learn the facts, since God knows them, but asked in reproach ('why did you do this?').",
+    "Others say the Day has stages: questioning at one point, silence at another."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Classed in the classical genre of difficult passages (mushkil al-Qurʾān) since the 9th century; Ibn Qutayba discusses this pair."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān",
+     "y": 880
+    },
+    {
+     "a": "al-Tabari",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "y": 923
+    }
+   ]
+  },
+  {
+   "id": "badr-angels",
+   "title": "How many angels helped at Badr: 1,000, 3,000 or 5,000?",
+   "cat": "people",
+   "a": {
+    "label": "A thousand",
+    "refs": [
+     "8:9"
+    ]
+   },
+   "b": {
+    "label": "Three or five thousand",
+    "refs": [
+     "3:123-3:125"
+    ]
+   },
+   "refs": [
+    "8:9",
+    "3:123-3:125"
+   ],
+   "summary": "8:9 says God answered with 'a thousand angels, following one another'. 3:124-125 says 'Is it not enough that your Lord reinforces you with three thousand angels?… five thousand, if you are patient'.",
+   "explanations": [
+    "Commentators say the thousand came first and more were promised as reinforcements; the five thousand were conditional on patience.",
+    "Some (al-Tabari reports both) hold that 3:124 refers to Uhud, not Badr, where the condition was not met and the angels did not come."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Different numbers in two surahs about the same battle are typical of oral and homiletic retelling."
+    }
+   ],
+   "sources": [
+    {
+     "a": "al-Tabari",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "y": 923
+    }
+   ]
+  },
+  {
+   "id": "mary-angels",
+   "title": "Did one angel or several speak to Mary?",
+   "cat": "people",
+   "a": {
+    "label": "The angels",
+    "refs": [
+     "3:42",
+     "3:45"
+    ]
+   },
+   "b": {
+    "label": "Our spirit, as a man",
+    "refs": [
+     "19:17-19:19"
+    ]
+   },
+   "refs": [
+    "3:42-3:45",
+    "19:16-19:21"
+   ],
+   "summary": "In surah 3, 'the angels' (plural) give Mary the news; in surah 19 God sends 'Our spirit', who appears to her as a well-formed man and says 'I am only the messenger of your Lord'.",
+   "explanations": [
+    "Commentators identify the spirit with Gabriel and read the plural in surah 3 as Gabriel alone, named by his class, or Gabriel with attendants.",
+    "The two accounts are taken as different scenes or different ways of telling the same one."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Surah 19 is Meccan and surah 3 Medinan; the later account is closer to Luke 1, where Gabriel alone speaks (Reynolds)."
+    }
+   ],
+   "bible": [
+    "Luke.1.26"
+   ],
+   "sources": [
+    {
+     "a": "al-Tabari",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "y": 923
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "moses-staff",
+   "title": "Moses' staff: a huge serpent or a small snake?",
+   "cat": "people",
+   "a": {
+    "label": "A serpent (thuʿbān)",
+    "refs": [
+     "7:107",
+     "26:32"
+    ]
+   },
+   "b": {
+    "label": "A small, darting snake (jānn)",
+    "refs": [
+     "27:10",
+     "28:31"
+    ]
+   },
+   "refs": [
+    "7:107",
+    "27:10"
+   ],
+   "summary": "Before Pharaoh, the staff becomes 'a manifest serpent' (thuʿbān, 7:107); when God first speaks to Moses it moves 'as if it were a jānn', a small snake (27:10; 28:31). 20:20 calls it simply a snake (ḥayya).",
+   "explanations": [
+    "Commentators say the scenes differ (the burning bush, then Pharaoh's court), or that it was huge like a serpent yet quick like a small snake (al-Zamakhshari; al-Razi)."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "The variation reflects retellings of the Exodus 4 and 7 episodes in different surahs."
+    }
+   ],
+   "bible": [
+    "Exod.4.3",
+    "Exod.7.10"
+   ],
+   "sources": [
+    {
+     "a": "Fakhr al-Din al-Razi",
+     "t": "Mafātīḥ al-ghayb (commentary)",
+     "y": 1209
+    }
+   ]
+  },
+  {
+   "id": "judgment-speech",
+   "title": "Will people speak or argue on Judgment Day?",
+   "cat": "theology",
+   "a": {
+    "label": "They will not speak",
+    "refs": [
+     "77:35-77:36",
+     "36:65"
+    ]
+   },
+   "b": {
+    "label": "They will dispute",
+    "refs": [
+     "39:31",
+     "16:111"
+    ]
+   },
+   "refs": [
+    "77:35-77:36",
+    "39:31"
+   ],
+   "summary": "'This is a day they will not speak, nor be permitted to offer excuses' (77:35-36); 36:65 says their mouths will be sealed and their limbs will testify. But 39:31 says 'you will dispute before your Lord', and 16:111 that every soul will come pleading for itself.",
+   "explanations": [
+    "The classical answer is the stages of the Day: arguing at some points, sealed mouths at others (al-Tabari, citing Ibn 'Abbas)."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Another pair discussed in the early mushkil literature."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān",
+     "y": 880
+    },
+    {
+     "a": "al-Tabari",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "y": 923
+    }
+   ]
+  },
+  {
+   "id": "noah-son",
+   "title": "Was Noah's family saved?",
+   "cat": "people",
+   "a": {
+    "label": "His family was saved",
+    "refs": [
+     "21:76",
+     "37:76-37:77"
+    ]
+   },
+   "b": {
+    "label": "His son drowned",
+    "refs": [
+     "11:42-11:46"
+    ]
+   },
+   "refs": [
+    "21:76",
+    "11:42-11:46"
+   ],
+   "summary": "'We saved him and his family from the great distress' (21:76), but in 11:42-46 one of Noah's sons refuses the ark and drowns; God tells Noah 'he is not of your family'. His wife is also among the damned (66:10).",
+   "explanations": [
+    "'Family' in the promise means the believers of his household; 11:46 says the son was excluded because of his deeds."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "The drowned son has no counterpart in Genesis, where all three sons are saved; it may draw on Jewish traditions of a rebellious relative, or serve the surah's theme that faith counts more than kinship."
+    }
+   ],
+   "bible": [
+    "Gen.7.7"
+   ],
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "good-evil-source",
+   "title": "Is evil from God or from ourselves? (4:78-79)",
+   "cat": "theology",
+   "a": {
+    "label": "All is from God",
+    "refs": [
+     "4:78"
+    ]
+   },
+   "b": {
+    "label": "Evil is from yourself",
+    "refs": [
+     "4:79"
+    ]
+   },
+   "refs": [
+    "4:78-4:79"
+   ],
+   "summary": "Two consecutive verses: 'Say: all is from God' (4:78), then 'Whatever good befalls you is from God, and whatever evil befalls you is from yourself' (4:79).",
+   "explanations": [
+    "Sunni theologians answer that God creates everything (4:78), while evil comes about through human deeds that deserve it (4:79); others read 4:79 as what the hypocrites claimed, answered by 4:78."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "The pair was central to early debates between the Muʿtazila, who stressed human free will, and their opponents, who stressed predestination."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Fakhr al-Din al-Razi",
+     "t": "Mafātīḥ al-ghayb (commentary)",
+     "y": 1209
+    }
+   ]
+  }
+ ]
 }
