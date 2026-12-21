@@ -511,6 +511,7 @@ function viewSettings() {
     h("div", { class: "color-key" }, Object.entries(TABS).map(([k, t]) => h("div", { class: "ck-row" }, h("span", { class: "ck-sw", style: { background: t.color } }), h("span", {}, t.icon, " ", h("a", { href: `#/t/${k}` }, t.label)))),
       h("div", { class: "ck-row" }, h("span", { class: "ck-sw", style: { background: "#b33a3a" } }), h("span", {}, "Red bar beside a verse: a difficult passage (turn off under Display)")),
       h("div", { class: "ck-row" }, h("span", { class: "ck-sw" }, "📜"), h("span", {}, "Under a verse number: hadith quote this verse"))),
+    h("h2", {}, "Video tour"), h("p", {}, h("a", { href: "../tour.html" }, "▶ Watch the narrated tour of every feature"), " (7 minutes)."),
     h("h2", {}, "Sister site"), h("p", {}, extLink("https://biblestruth.com", "Bible Sources — biblestruth.com"), ": the Hebrew Bible, the Septuagint and the New Testament with the same kind of scholarship."));
 }
 function viewAbout() {

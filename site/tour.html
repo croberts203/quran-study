@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Watch the tour — Quran Sources</title>
+  <meta name="description" content="A narrated 7-minute tour of every feature of quransources.com: the Arabic beside 36 translations, word-by-word study, classical commentary, nine hadith collections, the oldest manuscripts, variant readings, difficult passages and the QuranFacts AI assistant.">
+  <style>
+    body { margin: 0; font-family: Inter, system-ui, sans-serif; background: #16302b; color: #eef4f1; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 14px 24px; }
+    header a { color: #fff; text-decoration: none; font-weight: 700; }
+    .open { background: #e8a317; color: #16302b; padding: 9px 16px; border-radius: 10px; }
+    main { max-width: 1100px; margin: 0 auto; padding: 0 20px 40px; }
+    h1 { font-size: clamp(1.5rem, 3vw, 2.2rem); margin: 8px 0 6px; }
+    p.lead { color: #c4d6cf; margin: 0 0 16px; }
+    video { width: 100%; border-radius: 14px; background: #000; box-shadow: 0 10px 40px #0007; }
+    h2 { font-size: 1.1rem; margin: 22px 0 8px; }
+    ol { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 6px; }
+    ol button { width: 100%; text-align: left; background: #214740; color: #eef4f1; border: 0; border-radius: 8px; padding: 9px 12px; cursor: pointer; font: inherit; }
+    ol button:hover { background: #2b5b52; }
+    .t { color: #f3cf7c; font-variant-numeric: tabular-nums; margin-right: 6px; }
+  </style>
+  <link rel="canonical" href="https://quransources.com/tour.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Quran Sources">
+  <meta property="og:title" content="Video tour of Quran Sources (7 minutes)">
+  <meta property="og:description" content="A narrated 7-minute tour of every feature of quransources.com: the Arabic beside 36 translations, word-by-word study, classical commentary, nine hadith collections, the oldest manuscripts, variant readings, difficult passages and the QuranFacts AI assistant.">
+  <meta property="og:url" content="https://quransources.com/tour.html">
+  <meta property="og:image" content="https://quransources.com/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <header><a href="/">Quran Sources</a><a class="open" href="/app/">Open the app</a></header>
+  <main>
+    <h1>A tour of every feature</h1>
+    <p class="lead">Seven and a half minutes, narrated: how to read the Arabic beside your translation, study any word, open the hadith, and use every research tool. Captions are available in the player.</p>
+    <video id="v" controls preload="metadata" playsinline poster="share.jpg">
+      <source src="quran-sources-tour.mp4?v=1" type="video/mp4">
+      <track kind="captions" src="quran-sources-tour.vtt?v=1" srclang="en" label="English">
+    </video>
+    <h2>Jump to a section</h2>
+    <ol>
+      <li><button data-t="0"><span class="t">0:00</span> Welcome</button></li>
+      <li><button data-t="24"><span class="t">0:24</span> Reading a surah</button></li>
+      <li><button data-t="45"><span class="t">0:45</span> The Arabic in three scripts</button></li>
+      <li><button data-t="69"><span class="t">1:09</span> Studying a word</button></li>
+      <li><button data-t="92"><span class="t">1:32</span> The verse panel</button></li>
+      <li><button data-t="123"><span class="t">2:03</span> The setting of each surah</button></li>
+      <li><button data-t="147"><span class="t">2:27</span> Translations and Compare</button></li>
+      <li><button data-t="172"><span class="t">2:52</span> The hadith collections</button></li>
+      <li><button data-t="196"><span class="t">3:16</span> The Study tab</button></li>
+      <li><button data-t="218"><span class="t">3:38</span> Variant readings and the oldest copies</button></li>
+      <li><button data-t="245"><span class="t">4:05</span> Earlier Jewish and Christian writings</button></li>
+      <li><button data-t="265"><span class="t">4:25</span> Abrogation and apparent conflicts</button></li>
+      <li><button data-t="288"><span class="t">4:48</span> Prophecies, history and science</button></li>
+      <li><button data-t="311"><span class="t">5:11</span> Hadith reliability and translation choices</button></li>
+      <li><button data-t="333"><span class="t">5:33</span> Difficult Passages</button></li>
+      <li><button data-t="360"><span class="t">6:00</span> Good Ideas the Quran Put Forward</button></li>
+      <li><button data-t="383"><span class="t">6:23</span> Topic study and search</button></li>
+      <li><button data-t="407"><span class="t">6:47</span> Ask a question</button></li>
+      <li><button data-t="433"><span class="t">7:13</span> Plans, Saved, Spanish and getting started</button></li>
+    </ol>
+    <p style="color:#9fb8af;font-size:.9rem;margin-top:28px"><a style="color:#f3cf7c" href="/privacy.html">Privacy and terms</a> · <a style="color:#f3cf7c" href="https://biblestruth.com">Sister site: biblestruth.com</a></p>
+  </main>
+  <script>
+    const v = document.getElementById("v");
+    document.querySelectorAll("ol button").forEach((b) => b.addEventListener("click", () => { v.currentTime = +b.dataset.t; v.play(); window.scrollTo({ top: 0, behavior: "smooth" }); }));
+    const t = +(new URLSearchParams(location.search).get("t") || 0); if (t) v.currentTime = t;
+  </script>
+</body>
+</html>

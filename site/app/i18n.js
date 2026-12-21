@@ -2,6 +2,9 @@
 // interface language, visible UI text is swapped from a dictionary as it is drawn.
 // Quran text, translations and research content are not translated.
 const DICTS = { es: {
+  "Video tour": "Recorrido en video",
+  "▶ Watch the narrated tour of every feature": "▶ Vea el recorrido narrado de todas las funciones",
+  " (7 minutes).": " (7 minutos).",
 "Quran Sources": "Quran Sources",
 "Read": "Leer",
 "Hadith": "Hadiz",
