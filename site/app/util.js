@@ -25,8 +25,11 @@ export const main = () => $("#main");
 
 // ------------------------------------------------------------ data
 const cache = new Map();
+// Replaced with the commit id by the build, so every deploy fetches fresh data files.
+const BUILD = "dev";
+const bust = (path) => (/^https?:/.test(path) || BUILD === "dev" ? path : path + (path.includes("?") ? "&" : "?") + "b=" + BUILD);
 export function getJSON(path) {
-  if (!cache.has(path)) cache.set(path, fetch(path).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+  if (!cache.has(path)) cache.set(path, fetch(bust(path)).then((r) => (r.ok ? r.json() : null)).catch(() => null));
   return cache.get(path);
 }
 export const D = "../data/";
@@ -128,11 +131,45 @@ export function openPanel(title, ...content) {
   const p = $("#panel");
   fill(p,
     h("div", { class: "panel-head" }, h("h2", {}, title), h("button", { class: "icon", title: "Close", onclick: closePanel }, "✕")),
-    h("div", { class: "panel-body" }, ...content));
+    h("div", { class: "panel-body" }, ...content, /^(Welcome|Settings)/.test(title) ? null : correctionBox(title)));
   p.classList.add("open");
   document.body.classList.add("panel-open");
   p.querySelector(".panel-body").scrollTop = 0;
   return p.querySelector(".panel-body");
+}
+// "Suggest a correction": a small form at the foot of every detail panel. Suggestions go to the
+// shared corrections table (Supabase function "suggest"), tagged with the page and entry.
+const SUGGEST_URL = "https://rkxzfzzjzrnkiyopbdke.supabase.co/functions/v1/suggest";
+export function correctionBox(title, item) {
+  const wrap = h("div", { class: "corr" });
+  const page = location.host + location.pathname + location.hash;
+  const open = () => {
+    const msg = h("textarea", { rows: 4, maxlength: 4000, placeholder: "What should be corrected or added? A source helps." });
+    const contact = h("input", { type: "text", maxlength: 200, placeholder: "Your name or email (optional, if you'd like a reply)" });
+    const trap = h("input", { type: "text", name: "website", tabindex: "-1", autocomplete: "off", class: "corr-trap", "aria-hidden": "true" });
+    const status = h("p", { class: "small muted", role: "status" });
+    const send = h("button", { class: "btn", onclick: async () => {
+      if (msg.value.trim().length < 3) { status.textContent = "Please write a few words about what should change."; msg.focus(); return; }
+      send.disabled = true; status.textContent = "Sending…";
+      try {
+        const r = await fetch(SUGGEST_URL, { method: "POST", headers: { "content-type": "application/json" },
+          body: JSON.stringify({ page, item: item || "", title, message: msg.value, contact: contact.value, website: trap.value, lang: document.documentElement.lang || "en" }) });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(j.error || "Could not send");
+        fill(wrap, h("p", { class: "small corr-done" }, "✓ Thank you — your suggestion was sent and will be reviewed."));
+      } catch (e) {
+        send.disabled = false;
+        status.textContent = (e.message && e.message !== "Failed to fetch" ? e.message + " " : "") + "You can also email it instead:";
+        status.append(" ", h("a", { href: `mailto:contact@quransources.com?subject=${encodeURIComponent("Correction: " + title)}&body=${encodeURIComponent(msg.value + "\n\nPage: " + location.href)}` }, "contact@quransources.com"));
+      }
+    } }, "Send suggestion");
+    fill(wrap, h("p", { class: "small" }, h("b", {}, "Suggest a correction"), " — about: ", title),
+      msg, contact, trap, h("div", { class: "corr-row" }, send, h("button", { class: "linkish small", onclick: () => fill(wrap, opener) }, "Cancel")), status);
+    msg.focus();
+  };
+  const opener = h("button", { class: "linkish small corr-open", onclick: open }, "✎ Suggest a correction");
+  wrap.append(opener);
+  return wrap;
 }
 export function closePanel() { $("#panel").classList.remove("open"); document.body.classList.remove("panel-open"); }
 

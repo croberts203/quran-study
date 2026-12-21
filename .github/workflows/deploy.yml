@@ -34,6 +34,14 @@ jobs:
         run: |
           python -c "import json;m=json.load(open('site/data/manifest.json'));print(json.dumps({k:m[k] for k in ('wbwEnglish','errors')},indent=1,ensure_ascii=False));print(len(m['translations']),'translations;',len(m['hadith']),'hadith collections')"
           du -sh site/data
+          python -c "import json;m=json.load(open('site/data/manifest.json'));print('### Quran Sources build');print();print('- Word-by-word English:', 'yes' if m.get('wbwEnglish') else 'NO');print('- Translations:', len(m['translations']));print('- Hadith collections:', len(m['hadith']));print('- Problems:', '; '.join(m.get('errors') or []) or 'none')" >> "$GITHUB_STEP_SUMMARY"
+      - name: Stamp this deploy's version (so browsers load the new files)
+        run: bash scripts/stamp_version.sh "$GITHUB_SHA"
+      - name: Check the site before publishing (stops the deploy on any problem)
+        run: |
+          npm install --no-save --no-package-lock --silent playwright@1.63.0
+          npx playwright install --with-deps chromium
+          node scripts/smoke.mjs site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

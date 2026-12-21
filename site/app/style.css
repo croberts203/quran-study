@@ -508,3 +508,10 @@ a.ref { white-space: nowrap; }
 .doc-fig { margin: .6rem 0; } .doc-fig img { max-width: 100%; max-height: 420px; border-radius: 8px; border: 1px solid var(--line); display: block; }
 .doc-fig.sm img { max-height: 160px; } .doc-fig figcaption { margin-top: .3rem; }
 .card-thumb { float: right; margin: 0 0 .4rem .8rem; max-width: 40%; } .card-thumb figcaption { display: none; }
+
+/* Suggest a correction */
+.corr { margin-top: 1.5rem; padding-top: .6rem; border-top: 1px dashed var(--line); }
+.corr textarea, .corr input[type=text] { width: 100%; box-sizing: border-box; margin: .3rem 0; font: inherit; padding: .4rem; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: inherit; }
+.corr-row { display: flex; gap: 1rem; align-items: center; }
+.corr-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.corr-done { color: var(--ok, #2e7d32); }

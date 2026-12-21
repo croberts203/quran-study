@@ -96,8 +96,6 @@ export function entryBody(k, d, it) {
     it.hadith?.length ? h("div", {}, h("b", { class: "small" }, "Hadith: "), hadithChips(it.hadith)) : null,
     it.bible?.length ? h("p", { class: "small" }, h("b", {}, "In the Bible (biblestruth.com): "), it.bible.map((b, i) => [i ? " · " : "", bibleLink(b)])) : null,
     it.sources?.length ? h("div", { class: "refs-block" }, h("h4", {}, "Scholars and sources"), sourcesList(it.sources)) : null,
-    h("p", { class: "tiny muted" }, "See a mistake, or think a view is stated unfairly? ",
-      h("a", { href: `mailto:contact@quransources.com?subject=${encodeURIComponent("Correction: " + it.title)}&body=${encodeURIComponent("Entry: " + it.title + "\nLink: https://quransources.com/app/#/t/" + k + "#" + it.id + "\n\nWhat should change, and your source:\n")}` }, "Suggest a correction")),
     ["contradictions", "prophecies", "variants", "parallels", "abrogation", "claims"].includes(k) ? h("label", { class: "field small" }, "Your verdict: ",
       h("select", { onchange: (e) => store.set("verdicts", `${k}:${it.id}`, e.target.value || null) }, h("option", { value: "" }, "—"),
         VERDICTS.map((v) => h("option", { selected: store.get("verdicts", `${k}:${it.id}`) === v }, v)))) : null,
