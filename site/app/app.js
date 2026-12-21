@@ -517,7 +517,7 @@ function viewSettings() {
 function viewAbout() {
   fill(main(), h("h1", {}, "About Quran Sources"),
     h("p", {}, "A free study tool for the Quran and hadith, with what Muslim scholars and academic historians say about each passage. It takes no side: each entry gives the traditional Muslim view and the academic view, with sources. Part of CDR Studios, alongside ", extLink("https://biblestruth.com", "biblestruth.com"), "."),
-    h("p", {}, "Contact: ", h("a", { href: "mailto:chris@biblestruth.com" }, "chris@biblestruth.com")),
+    h("p", {}, "Contact: ", h("a", { href: "mailto:contact@quransources.com" }, "contact@quransources.com")),
     h("h2", {}, "Data and licences"),
     h("ul", {},
       h("li", {}, "Quran text (Hafs, Madina Mushaf) and translations: Tanzil.net and the King Fahd Complex via the fawazahmed0/quran-api collection. Translations are used under the terms their distributors give for free, non-commercial use, with attribution."),

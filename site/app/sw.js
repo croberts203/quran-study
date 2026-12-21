@@ -1,6 +1,6 @@
 // Offline support: the app shell is cached on install; Quran and hadith data
 // are cached as you open them.
-const VERSION = "v3";
+const VERSION = "v4";
 const SHELL = `shell-${VERSION}`;
 const DATA = `data-${VERSION}`;
 const SHELL_FILES = ["./", "index.html", "app.js", "util.js", "quran.js", "hadith.js", "research.js", "ask.js", "store.js", "i18n.js", "config.js", "style.css", "icon.svg", "manifest.webmanifest", "fonts/amiri-quran-arabic-400-normal.woff2", "fonts/amiri-arabic-400-normal.woff2",

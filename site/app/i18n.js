@@ -289,6 +289,8 @@ const DICTS = { es: {
 "Gathering…": "Reuniendo…",
 "Verse by verse": "Versículo a versículo",
 "Watch the video tour": "Ver el recorrido en vídeo",
+"See a mistake, or think a view is stated unfairly? ": "¿Ve un error, o cree que una opinión está expuesta de forma injusta? ",
+"Suggest a correction": "Sugerir una corrección",
 "Where it came from: ": "De dónde procede: ",
 "Where it is now: ": "Dónde está hoy: ",
 "Location: ": "Ubicación: ",
