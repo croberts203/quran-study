@@ -8,7 +8,7 @@ Every source is optional: if one fails, the site still builds without that
 feature and the problem is listed in site/data/manifest.json ("errors") and on
 the app's About page.
 """
-import argparse, json, os, re, sys, time, urllib.request, urllib.error
+import argparse, collections, json, math, os, re, sys, time, urllib.request, urllib.error
 from collections import defaultdict
 from pathlib import Path
 
@@ -381,14 +381,77 @@ def main():
     wbw = 0
     if not a.skip_words:
         wbw = build_morph_words(out, uthmani)
+    related = 0
+    try:
+        related = build_related(out)
+    except Exception as e:  # noqa: BLE001
+        errors.append(f"Related verses: {e}")
     hadith = [] if a.skip_hadith else build_hadith(out)
 
     manifest = {"built": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "arabic": arabic, "translations": trans,
-                "hadith": hadith, "words": bool(wbw) or (out / "words" / "1.json").exists(), "wbwEnglish": wbw, "biasTests": bias_tests or [], "errors": errors}
+                "hadith": hadith, "words": bool(wbw) or (out / "words" / "1.json").exists(), "wbwEnglish": wbw, "biasTests": bias_tests or [], "related": bool(related), "errors": errors}
     dump(out / "manifest.json", manifest)
     print(json.dumps({"translations": len(trans), "arabic": [x["id"] for x in arabic], "hadith": [x["id"] for x in hadith],
                       "wbw_surahs": wbw, "errors": errors}, indent=1, ensure_ascii=False))
 
+
+def build_related(out, top=6):
+    """Related verses: for each verse, the verses that share its rarest content words (lemmas with a root),
+    weighted by how rare each word is in the Quran. Also catches repeated phrases (shared consecutive lemmas)."""
+    verses, roots = {}, {}
+    for s in range(1, 115):
+        f = out / "words" / f"{s}.json"
+        if not f.exists(): return 0
+        for v, ws in enumerate(json.loads(f.read_text(encoding="utf-8")), 1):
+            lem = [w.get("l") for w in ws if w.get("r") and w.get("l")]
+            verses[(s, v)] = lem
+            roots[(s, v)] = {w["r"] for w in ws if w.get("r")}
+    df = collections.Counter(l for lem in verses.values() for l in set(lem))
+    N = len(verses)
+    idf = {l: math.log(N / c) for l, c in df.items()}
+    inv = collections.defaultdict(list)
+    for k, lem in verses.items():
+        for l in set(lem):
+            if df[l] <= 300: inv[l].append(k)
+    rdf = collections.Counter(r for rs in roots.values() for r in rs)
+    ridf = {r: math.log(N / c) for r, c in rdf.items()}
+    rinv = collections.defaultdict(list)
+    for k, rs in roots.items():
+        for r in rs:
+            if rdf[r] <= 200: rinv[r].append(k)
+    rel = {}
+    for k, lem in verses.items():
+        sc = collections.Counter()
+        ls = set(lem)
+        for l in ls:
+            if df[l] > 300: continue
+            for o in inv[l]:
+                if o != k: sc[o] += idf[l]
+        for r in roots[k]:
+            if rdf[r] > 200: continue
+            for o in rinv[r]:
+                if o != k: sc[o] += 0.5 * ridf[r]
+        # phrase bonus: shared lemma bigrams
+        bg = set(zip(lem, lem[1:]))
+        best = []
+        for o, x in sc.most_common(40):
+            ol = verses[o]; ob = set(zip(ol, ol[1:]))
+            x += 1.5 * sum(idf[a] + idf[b] for a, b in bg & ob) / 2
+            # normalise by length so long verses don't dominate
+            x /= math.sqrt(max(len(ls), 3) * max(len(set(ol)), 3)) ** 0.5
+            best.append((x, o))
+        best.sort(reverse=True)
+        per, pick = collections.Counter(), []
+        for x, o in best:
+            if x < 1.5 or per[o[0]] >= 3: continue
+            per[o[0]] += 1; pick.append([f"{o[0]}:{o[1]}", round(x, 1)])
+            if len(pick) >= top: break
+        rel[k] = pick
+    for s in range(1, 115):
+        n = max(v for (ss, v) in verses if ss == s)
+        (out / "related").mkdir(parents=True, exist_ok=True)
+        (out / "related" / f"{s}.json").write_text(json.dumps([rel[(s, v)] for v in range(1, n + 1)], ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return sum(1 for r in rel.values() if r)
 
 def faithfulness(bias_path, trans, texts):
     """How faithful is each English translation? Test its own text of the documented problem verses

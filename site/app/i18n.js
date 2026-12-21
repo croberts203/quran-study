@@ -289,6 +289,8 @@ const DICTS = { es: {
 "Gathering…": "Reuniendo…",
 "Verse by verse": "Versículo a versículo",
 "Watch the video tour": "Ver el recorrido en vídeo",
+"Related verses": "Versículos relacionados",
+"Verses that share this verse's rarer Arabic words and phrases, found automatically.": "Versículos que comparten las palabras y frases árabes menos comunes de este versículo, hallados automáticamente.",
 "How faithful is my translation?": "¿Qué tan fiel es mi traducción?",
 "Keeps to the Arabic": "Fiel al árabe",
 "✓ keeps to the Arabic here": "✓ fiel al árabe aquí",

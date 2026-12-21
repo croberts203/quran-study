@@ -194,7 +194,9 @@ function enableSwipe(s) {
 // ============================================================ verse panel
 async function versePanel(s, v, focus) {
   const key = `${s}:${v}`;
-  const [ar, idx, hidx, ms] = await Promise.all([edition("uthmani"), verseIndex(), getJSON(`${D}hadith/verses.json`), loadTab("manuscripts")]);
+  const [ar, idx, hidx, ms, relS, tr] = await Promise.all([edition("uthmani"), verseIndex(), getJSON(`${D}hadith/verses.json`), loadTab("manuscripts"),
+    manifest.related ? getJSON(`${D}related/${s}.json`) : null, edition(settings.trans[0] || "eng_ummmuhammad")]);
+  const related = relS?.[v - 1] || [];
   const ents = dedupe(entriesFor(idx, s, v).filter((e) => !e.cov));
   const earliest = (ms?.items || []).filter((m) => (m.coverage || []).some((r) => covers(r, s, v))).sort((a, b) => a.rank - b.rank);
   const tafsirBox = h("div", { class: "commentary-text" }, h("p", { class: "muted" }, "Loading commentary…"));
@@ -215,6 +217,9 @@ async function versePanel(s, v, focus) {
     earliest.length ? h("ul", {}, earliest.map((m) => h("li", {}, h("button", { class: "linkish", onclick: () => entryPanel("manuscripts", m.id) }, m.title), h("div", { class: "small muted" }, m.date)))) : h("p", { class: "small muted" }, "None of the manuscripts described in this app covers this verse."),
     h("p", { class: "small" }, extLink(`https://corpuscoranicum.de/en/verse-navigator/sura/${s}/verse/${v}`, "Manuscripts and variant readings for this verse (Corpus Coranicum)")),
     hidx?.[key]?.length ? h("div", {}, h("h3", {}, "Hadith that quote this verse"), hadithChips(hidx[key])) : null,
+    related.length ? h("div", {}, h("h3", {}, "Related verses"), h("ul", { class: "xrefs" }, related.map(([r]) => { const [rs, rv] = r.split(":").map(Number);
+      return h("li", {}, refLink(r), " ", h("span", { class: "small" }, (tr?.[rs - 1]?.[rv - 1] || "").slice(0, 140) + ((tr?.[rs - 1]?.[rv - 1] || "").length > 140 ? "…" : ""))); })),
+      h("p", { class: "tiny muted" }, "Verses that share this verse's rarer Arabic words and phrases, found automatically.")) : null,
     h("h3", {}, "Commentary (tafsir)"), tsel, tafsirBox,
     h("p", { class: "small muted" }, "Classical commentaries give the traditional Muslim reading, including stories of why a verse was revealed. For what historians say, see the research entries above."),
     h("p", { class: "small" }, extLink(`https://corpus.quran.com/wordbyword.jsp?chapter=${s}&verse=${v}`, "Grammar (Quranic Arabic Corpus)"), " · ", extLink(`https://quran.com/${s}/${v}`, "quran.com")));
