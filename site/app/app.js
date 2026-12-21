@@ -8,6 +8,7 @@ import { manifest, setManifest, edition, transInfo, arabicText, passageBox } fro
 import { viewHadith, viewHadithSearch, hadithPanel, hadithChips } from "./hadith.js";
 import { TABS, loadTab, verseIndex, entriesFor, entryPanel, viewTab, viewHistory } from "./research.js";
 import { viewAsk } from "./ask.js";
+import { setUiLang, uiLangDefault, UI_LANGS } from "./i18n.js";
 
 let INTROS = {};
 let KW = {};
@@ -502,6 +503,8 @@ function viewSettings() {
       [["#/surahs", "🧭", "All surahs", "In printed or revelation order"], ["#/search", "🔎", "Search", "Words, Arabic, roots, references"], ["#/plans", "🗓", "Reading plans", "Juz a day, order of revelation…"], ["#/saved", "★", "Saved", "Notes, bookmarks, highlights, backup"], ["#/translations", "🌐", "Which translation?", ""], ["#/about", "ℹ", "About this app", "Sources, licences, build status"]]
         .map(([href, i, t, s]) => h("a", { class: "card study-card", href }, h("span", { class: "study-icon" }, i), h("span", {}, h("b", {}, t), h("div", { class: "small muted" }, s))))),
     h("h2", {}, "Appearance"),
+    h("div", { class: "row" }, "Interface language: ", h("select", { onchange: (e) => { settings.uiLang = e.target.value; saveSettings(); location.reload(); } },
+      UI_LANGS.map(([k, l]) => h("option", { value: k, selected: (settings.uiLang || uiLangDefault()) === k }, l)))),
     h("div", { class: "row" }, "Theme: ", ["auto", "light", "sepia", "dark"].map((t) => h("button", { class: `chip${settings.theme === t ? " on" : ""}`, onclick: () => { settings.theme = t; saveSettings(); route(); } }, t))),
     h("h2", {}, "Colour key"),
     h("div", { class: "color-key" }, Object.entries(TABS).map(([k, t]) => h("div", { class: "ck-row" }, h("span", { class: "ck-sw", style: { background: t.color } }), h("span", {}, t.icon, " ", h("a", { href: `#/t/${k}` }, t.label)))),
@@ -556,6 +559,7 @@ function setupQuick() {
 }
 async function boot() {
   applySettings();
+  setUiLang(settings.uiLang || uiLangDefault());
   const [m, sd, intros, bible, kw, ppl] = await Promise.all([getJSON(`${D}manifest.json`), getJSON(`${D}surahs.json`), getJSON("../surah-intros.json"), getJSON("../books.json"), getJSON("../keywords.json"), getJSON("../people.json")]);
   KW = kw || {}; PEOPLE = ppl || {};
   setManifest(m);

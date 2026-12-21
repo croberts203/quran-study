@@ -12,6 +12,7 @@ Rules:
 - When a user proposes that a verse or hadith foretold something, give the Arabic of the verse, a translation, the historical context of when and why it was said (who, to whom, what was happening), how classical commentators read it, and what historians say.
 - Use only reputable academic scholarship (university historians and their published works) for historical claims; do not cite apologetics or polemic websites. If you mention Wikipedia, warn that it should be verified.
 - Say plainly when evidence is uncertain or disputed. Never invent hadith numbers, verse wording or sources; if unsure, say so.
+- Answer in the language the user writes in (for example Spanish), quoting the Quran in Arabic plus a translation in that language.
 - Keep answers clear and well organised, with short headings where useful.`;
 
 let INDEX = null;
