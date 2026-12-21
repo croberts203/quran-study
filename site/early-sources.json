@@ -1,88 +1,251 @@
 {
-  "title": "Outside sources: the earliest records of Islam",
-  "intro": "The Muslim biographies of Muhammad were written down 120–200 years after his death (Ibn Ishaq d. 767, as edited by Ibn Hisham d. 833; al-Waqidi d. 823; al-Tabari d. 923). Documents, inscriptions, coins and non-Muslim writers from the 7th century give an independent check. Each entry says whether it confirms, adds to, or conflicts with the traditional account, and how its text reached us.",
-  "statuses": {
-    "confirms": { "label": "Confirms", "color": "#2e7d32" },
-    "adds": { "label": "Adds details", "color": "#1565c0" },
-    "conflicts": { "label": "Conflicts", "color": "#c62828" }
+ "title": "Outside sources: the earliest records of Islam",
+ "intro": "The Muslim biographies of Muhammad were written down 120–200 years after his death (Ibn Ishaq d. 767, as edited by Ibn Hisham d. 833; al-Waqidi d. 823; al-Tabari d. 923). Documents, inscriptions, coins and non-Muslim writers from the 7th century give an independent check. Each entry says whether it confirms, adds to, or conflicts with the traditional account, and how its text reached us.",
+ "statuses": {
+  "confirms": {
+   "label": "Confirms",
+   "color": "#2e7d32"
   },
-  "categories": {
-    "christian": { "label": "Christian writers", "color": "#7a3d8a" },
-    "document": { "label": "Documents, coins and inscriptions", "color": "#5b6b2b" },
-    "muslim": { "label": "Early Muslim writings", "color": "#2b6a8a" }
+  "adds": {
+   "label": "Adds details",
+   "color": "#1565c0"
   },
-  "items": [
+  "conflicts": {
+   "label": "Conflicts",
+   "color": "#c62828"
+  }
+ },
+ "categories": {
+  "christian": {
+   "label": "Christian writers",
+   "color": "#7a3d8a"
+  },
+  "document": {
+   "label": "Documents, coins and inscriptions",
+   "color": "#5b6b2b"
+  },
+  "muslim": {
+   "label": "Early Muslim writings",
+   "color": "#2b6a8a"
+  }
+ },
+ "items": [
+  {
+   "id": "doctrina-jacobi",
+   "title": "Doctrina Jacobi (634)",
+   "cat": "christian",
+   "status": "conflicts",
+   "summary": "A Greek Christian anti-Jewish dialogue set in Carthage in July 634 reports 'a prophet has appeared among the Saracens' who is 'coming with the Saracens', proclaiming the coming of the Anointed One. It is the earliest outside mention of Muhammad's movement and implies the prophet was alive at the start of the conquest of Palestine (634), two years after the traditional date of his death.",
+   "transmission": "Survives in Greek manuscripts and Slavonic translation; generally accepted as written c. 634–640.",
+   "sources": [
     {
-      "id": "doctrina-jacobi", "title": "Doctrina Jacobi (634)", "cat": "christian", "status": "conflicts",
-      "summary": "A Greek Christian anti-Jewish dialogue set in Carthage in July 634 reports 'a prophet has appeared among the Saracens' who is 'coming with the Saracens', proclaiming the coming of the Anointed One. It is the earliest outside mention of Muhammad's movement and implies the prophet was alive at the start of the conquest of Palestine (634), two years after the traditional date of his death.",
-      "transmission": "Survives in Greek manuscripts and Slavonic translation; generally accepted as written c. 634–640.",
-      "sources": [{ "a": "Robert G. Hoyland", "t": "Seeing Islam as Others Saw It", "y": 1997 }, { "a": "Stephen J. Shoemaker", "t": "The Death of a Prophet: The End of Muhammad's Life and the Beginnings of Islam", "y": 2012 }]
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It",
+     "y": 1997
     },
     {
-      "id": "thomas-presbyter", "title": "Thomas the Presbyter (c. 640)", "cat": "christian", "status": "confirms",
-      "summary": "A Syriac chronicle records a battle in 634 between the Romans 'and the Arabs of Muhammad (ṭayyāyē d-Mḥmṭ)' near Gaza — the earliest text to name Muhammad.",
-      "transmission": "In a British Library Syriac manuscript (Add. 14643) of the 8th century.",
-      "sources": [{ "a": "Robert G. Hoyland", "t": "Seeing Islam as Others Saw It", "y": 1997 }]
-    },
-    {
-      "id": "sebeos", "title": "Sebeos, Armenian History (c. 660)", "cat": "christian", "status": "adds",
-      "summary": "Describes Muhammad as a merchant who taught the Arabs the God of Abraham, and says Jews expelled from Edessa joined the Arabs and claimed the Holy Land as Abraham's heritage — stressing Jewish–Arab cooperation more than Muslim sources do.",
-      "transmission": "Armenian manuscripts; the attribution to a bishop Sebeos is uncertain but the text is dated c. 660.",
-      "sources": [{ "a": "R. W. Thomson and James Howard-Johnston", "t": "The Armenian History Attributed to Sebeos", "y": 1999 }]
-    },
-    {
-      "id": "khuzistan", "title": "Khuzistan Chronicle (c. 660)", "cat": "christian", "status": "adds",
-      "summary": "A Syriac chronicle mentions the 'Dome of Abraham' in the desert as a place the Arabs venerate — possibly the Ka'ba — linking Arabs to Abraham.",
-      "transmission": "Single Syriac manuscript; dated c. 660 from internal evidence.",
-      "sources": [{ "a": "Robert G. Hoyland", "t": "Seeing Islam as Others Saw It", "y": 1997 }]
-    },
-    {
-      "id": "john-damascus", "title": "John of Damascus, On Heresies (c. 740s)", "cat": "christian", "status": "confirms",
-      "summary": "A Christian monk who had served at the Umayyad court describes the 'heresy of the Ishmaelites', citing surahs by name (The Woman, The Cow, The Table, The She-Camel) — evidence of a known, named Quranic text by the early 8th century.",
-      "transmission": "Greek manuscripts of his works; chapter 100's authenticity is generally accepted.",
-      "sources": [{ "a": "Daniel J. Sahas", "t": "John of Damascus on Islam", "y": 1972 }]
-    },
-    {
-      "id": "perf558", "title": "PERF 558: the first dated Arabic papyrus (643)", "cat": "document", "status": "confirms",
-      "summary": "A bilingual Greek–Arabic receipt for sheep from Herakleopolis, Egypt, dated Jumada I of 'the year 22' — confirming the Hijra calendar was in use by 643.",
-      "transmission": "Original papyrus, Austrian National Library, Vienna (Papyrus Erzherzog Rainer).",
-      "sources": [{ "a": "Petra M. Sijpesteijn", "t": "Shaping a Muslim State: The World of a Mid-Eighth-Century Egyptian Official", "y": 2013 }]
-    },
-    {
-      "id": "zuhayr", "title": "The Zuhayr inscription (644)", "cat": "document", "status": "confirms",
-      "summary": "A rock inscription near al-Hijr, Saudi Arabia: 'I am Zuhayr; I wrote this at the time 'Umar died, year 24' — matching the traditional date of 'Umar's death and using the Hijra era.",
-      "transmission": "In situ; published by 'Ali Ghabban and Robert Hoyland (2008).",
-      "sources": [{ "a": "Ali ibn Ibrahim Ghabban and Robert Hoyland", "t": "The Inscription of Zuhayr, the Oldest Islamic Inscription (24 AH/AD 644–645)", "y": 2008, "j": "Arabian Archaeology and Epigraphy 19" }]
-    },
-    {
-      "id": "coins", "title": "The first coins naming Muhammad (685–691)", "cat": "document", "status": "adds",
-      "summary": "Muhammad's name first appears on coins in 685–686, struck by the Zubayrid rebel governor in Bishapur, Iran ('Muhammad is the messenger of God'). Before then, Arab coins carried crosses and Byzantine or Persian images with short Arabic legends.",
-      "transmission": "Surviving coins in museum collections.",
-      "sources": [{ "a": "Robert G. Hoyland", "t": "New Documentary Texts and the Early Islamic State", "y": 2006, "j": "BSOAS 69" }]
-    },
-    {
-      "id": "dome", "title": "The Dome of the Rock (691–692)", "cat": "document", "status": "confirms",
-      "summary": "The earliest dated Quranic text and the earliest monument declaring Islam publicly against Christianity. See The oldest copies.",
-      "transmission": "In place, Jerusalem.",
-      "sources": [{ "a": "Oleg Grabar", "t": "The Dome of the Rock", "y": 2006 }]
-    },
-    {
-      "id": "constitution-medina", "title": "The Constitution of Medina", "cat": "muslim", "status": "adds",
-      "summary": "An agreement between Muhammad, the emigrants, the Medinan tribes and their Jewish allies, preserved by Ibn Ishaq and Abu 'Ubayd. It calls them 'one community (umma) apart from other people' and includes the Jews as allied members.",
-      "transmission": "Quoted in Ibn Hisham's edition of Ibn Ishaq (d. 767) and Abu 'Ubayd (d. 838). Most historians regard it as authentic in substance because its archaic language and arrangements fit no later period.",
-      "sources": [{ "a": "Michael Lecker", "t": "The 'Constitution of Medina': Muḥammad's First Legal Document", "y": 2004 }]
-    },
-    {
-      "id": "ibn-ishaq", "title": "Ibn Ishaq's biography of the Prophet (c. 750)", "cat": "muslim", "status": "adds",
-      "summary": "The earliest full biography (Sira), written c. 750 for the Abbasid court; survives in Ibn Hisham's edited version (c. 830) and in quotations by al-Tabari and others. It is the source of most of the familiar story of Muhammad's life.",
-      "transmission": "Ibn Hisham says he omitted material that might offend; Alfred Guillaume's English translation (1955) restores some from al-Tabari.",
-      "sources": [{ "a": "Alfred Guillaume (trans.)", "t": "The Life of Muhammad: A Translation of Ibn Isḥāq's Sīrat Rasūl Allāh", "y": 1955 }, { "a": "Gregor Schoeler", "t": "The Biography of Muḥammad: Nature and Authenticity", "y": 2011 }]
-    },
-    {
-      "id": "crone-meccan-trade", "title": "Was Mecca a great trading centre?", "cat": "muslim", "status": "conflicts",
-      "summary": "Muslim sources picture Mecca as a rich trade hub. Patricia Crone (Meccan Trade and the Rise of Islam, 1987) found no mention of Mecca in pre-Islamic non-Arabic sources and argued its trade was local and modest. Others (Peters; Heck) defend a more significant role. Mecca appears in no securely dated source before the 7th century.",
-      "transmission": "",
-      "sources": [{ "a": "Patricia Crone", "t": "Meccan Trade and the Rise of Islam", "y": 1987 }, { "a": "Gene W. Heck", "t": "'Arabia without Spices': An Alternate Hypothesis", "y": 2003, "j": "JAOS 123" }]
+     "a": "Stephen J. Shoemaker",
+     "t": "The Death of a Prophet: The End of Muhammad's Life and the Beginnings of Islam",
+     "y": 2012
     }
-  ]
+   ]
+  },
+  {
+   "id": "thomas-presbyter",
+   "title": "Thomas the Presbyter (c. 640)",
+   "cat": "christian",
+   "status": "confirms",
+   "summary": "A Syriac chronicle records a battle in 634 between the Romans 'and the Arabs of Muhammad (ṭayyāyē d-Mḥmṭ)' near Gaza — the earliest text to name Muhammad.",
+   "transmission": "In a British Library Syriac manuscript (Add. 14643) of the 8th century.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "sebeos",
+   "title": "Sebeos, Armenian History (c. 660)",
+   "cat": "christian",
+   "status": "adds",
+   "summary": "Describes Muhammad as a merchant who taught the Arabs the God of Abraham, and says Jews expelled from Edessa joined the Arabs and claimed the Holy Land as Abraham's heritage — stressing Jewish–Arab cooperation more than Muslim sources do.",
+   "transmission": "Armenian manuscripts; the attribution to a bishop Sebeos is uncertain but the text is dated c. 660.",
+   "sources": [
+    {
+     "a": "R. W. Thomson and James Howard-Johnston",
+     "t": "The Armenian History Attributed to Sebeos",
+     "y": 1999
+    }
+   ]
+  },
+  {
+   "id": "khuzistan",
+   "title": "Khuzistan Chronicle (c. 660)",
+   "cat": "christian",
+   "status": "adds",
+   "summary": "A Syriac chronicle mentions the 'Dome of Abraham' in the desert as a place the Arabs venerate — possibly the Ka'ba — linking Arabs to Abraham.",
+   "transmission": "Single Syriac manuscript; dated c. 660 from internal evidence.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "john-damascus",
+   "title": "John of Damascus, On Heresies (c. 740s)",
+   "cat": "christian",
+   "status": "confirms",
+   "summary": "A Christian monk who had served at the Umayyad court describes the 'heresy of the Ishmaelites', citing surahs by name (The Woman, The Cow, The Table, The She-Camel) — evidence of a known, named Quranic text by the early 8th century.",
+   "transmission": "Greek manuscripts of his works; chapter 100's authenticity is generally accepted.",
+   "sources": [
+    {
+     "a": "Daniel J. Sahas",
+     "t": "John of Damascus on Islam",
+     "y": 1972
+    }
+   ]
+  },
+  {
+   "id": "perf558",
+   "title": "PERF 558: the first dated Arabic papyrus (643)",
+   "cat": "document",
+   "status": "confirms",
+   "summary": "A bilingual Greek–Arabic receipt for sheep from Herakleopolis, Egypt, dated Jumada I of 'the year 22' — confirming the Hijra calendar was in use by 643.",
+   "transmission": "Original papyrus, Austrian National Library, Vienna (Papyrus Erzherzog Rainer).",
+   "sources": [
+    {
+     "a": "Petra M. Sijpesteijn",
+     "t": "Shaping a Muslim State: The World of a Mid-Eighth-Century Egyptian Official",
+     "y": 2013
+    }
+   ],
+   "img": {
+    "file": "PERF 558, recto.jpg",
+    "by": "Austrian National Library (Papyrussammlung)",
+    "lic": "Public domain"
+   }
+  },
+  {
+   "id": "zuhayr",
+   "title": "The Zuhayr inscription (644)",
+   "cat": "document",
+   "status": "confirms",
+   "summary": "A rock inscription near al-Hijr, Saudi Arabia: 'I am Zuhayr; I wrote this at the time 'Umar died, year 24' — matching the traditional date of 'Umar's death and using the Hijra era.",
+   "transmission": "In situ; published by 'Ali Ghabban and Robert Hoyland (2008).",
+   "sources": [
+    {
+     "a": "Ali ibn Ibrahim Ghabban and Robert Hoyland",
+     "t": "The Inscription of Zuhayr, the Oldest Islamic Inscription (24 AH/AD 644–645)",
+     "y": 2008,
+     "j": "Arabian Archaeology and Epigraphy 19"
+    }
+   ],
+   "img": {
+    "file": "Zuhayr inscription.png",
+    "lic": "Public domain (per Commons)"
+   }
+  },
+  {
+   "id": "coins",
+   "title": "The first coins naming Muhammad (685–691)",
+   "cat": "document",
+   "status": "adds",
+   "summary": "Muhammad's name first appears on coins in 685–686, struck by the Zubayrid rebel governor in Bishapur, Iran ('Muhammad is the messenger of God'). Before then, Arab coins carried crosses and Byzantine or Persian images with short Arabic legends.",
+   "transmission": "Surviving coins in museum collections.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "New Documentary Texts and the Early Islamic State",
+     "y": 2006,
+     "j": "BSOAS 69"
+    }
+   ],
+   "img": {
+    "file": "Pre-reform issues, Arab-Sasanian. Bishr b. Marwan. fl. AH 73-75 - AD 692-694. AR Drachm.jpg",
+    "lic": "See Commons page",
+    "cap": "Arab-Sasanian drachm of AH 74 (693/4) with 'bismillah Muhammad rasul Allah' in the margin"
+   }
+  },
+  {
+   "id": "dome",
+   "title": "The Dome of the Rock (691–692)",
+   "cat": "document",
+   "status": "confirms",
+   "summary": "The earliest dated Quranic text and the earliest monument declaring Islam publicly against Christianity. See The oldest copies.",
+   "transmission": "In place, Jerusalem.",
+   "sources": [
+    {
+     "a": "Oleg Grabar",
+     "t": "The Dome of the Rock",
+     "y": 2006
+    }
+   ],
+   "img": {
+    "file": "Jérusalem - Dôme du Rocher - mosaïque intérieure.jpg",
+    "by": "PRA",
+    "lic": "CC BY-SA (own work)"
+   }
+  },
+  {
+   "id": "constitution-medina",
+   "title": "The Constitution of Medina",
+   "cat": "muslim",
+   "status": "adds",
+   "summary": "An agreement between Muhammad, the emigrants, the Medinan tribes and their Jewish allies, preserved by Ibn Ishaq and Abu 'Ubayd. It calls them 'one community (umma) apart from other people' and includes the Jews as allied members.",
+   "transmission": "Quoted in Ibn Hisham's edition of Ibn Ishaq (d. 767) and Abu 'Ubayd (d. 838). Most historians regard it as authentic in substance because its archaic language and arrangements fit no later period.",
+   "sources": [
+    {
+     "a": "Michael Lecker",
+     "t": "The 'Constitution of Medina': Muḥammad's First Legal Document",
+     "y": 2004
+    }
+   ]
+  },
+  {
+   "id": "ibn-ishaq",
+   "title": "Ibn Ishaq's biography of the Prophet (c. 750)",
+   "cat": "muslim",
+   "status": "adds",
+   "summary": "The earliest full biography (Sira), written c. 750 for the Abbasid court; survives in Ibn Hisham's edited version (c. 830) and in quotations by al-Tabari and others. It is the source of most of the familiar story of Muhammad's life.",
+   "transmission": "Ibn Hisham says he omitted material that might offend; Alfred Guillaume's English translation (1955) restores some from al-Tabari.",
+   "sources": [
+    {
+     "a": "Alfred Guillaume (trans.)",
+     "t": "The Life of Muhammad: A Translation of Ibn Isḥāq's Sīrat Rasūl Allāh",
+     "y": 1955
+    },
+    {
+     "a": "Gregor Schoeler",
+     "t": "The Biography of Muḥammad: Nature and Authenticity",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "crone-meccan-trade",
+   "title": "Was Mecca a great trading centre?",
+   "cat": "muslim",
+   "status": "conflicts",
+   "summary": "Muslim sources picture Mecca as a rich trade hub. Patricia Crone (Meccan Trade and the Rise of Islam, 1987) found no mention of Mecca in pre-Islamic non-Arabic sources and argued its trade was local and modest. Others (Peters; Heck) defend a more significant role. Mecca appears in no securely dated source before the 7th century.",
+   "transmission": "",
+   "sources": [
+    {
+     "a": "Patricia Crone",
+     "t": "Meccan Trade and the Rise of Islam",
+     "y": 1987
+    },
+    {
+     "a": "Gene W. Heck",
+     "t": "'Arabia without Spices': An Alternate Hypothesis",
+     "y": 2003,
+     "j": "JAOS 123"
+    }
+   ]
+  }
+ ]
 }

@@ -504,3 +504,7 @@ a.ref { white-space: nowrap; }
 .quick { display: flex; gap: .3rem; align-items: center; }
 .mic { background: none; border: 0; font-size: 1.1rem; cursor: pointer; color: #fff; }
 .mic.on { animation: flash 1s infinite; }
+
+.doc-fig { margin: .6rem 0; } .doc-fig img { max-width: 100%; max-height: 420px; border-radius: 8px; border: 1px solid var(--line); display: block; }
+.doc-fig.sm img { max-height: 160px; } .doc-fig figcaption { margin-top: .3rem; }
+.card-thumb { float: right; margin: 0 0 .4rem .8rem; max-width: 40%; } .card-thumb figcaption { display: none; }

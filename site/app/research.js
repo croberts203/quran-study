@@ -21,6 +21,16 @@ export const TABS = {
 };
 export const loadTab = (k) => getJSON(`../${TABS[k].file}`);
 
+const commonsURL = (file, w) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file)}?width=${w}`;
+export function docFigure(img, alt, opts = {}) {
+  if (!img?.file) return null;
+  const page = `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(img.file.replace(/ /g, "_"))}`;
+  const credit = [img.by ? `Photo: ${img.by}` : null, img.lic, "via Wikimedia Commons"].filter(Boolean).join(" · ");
+  return h("figure", { class: `doc-fig${opts.small ? " sm" : ""}` },
+    h("a", { href: page, target: "_blank", rel: "noopener", title: "Open the full-size picture on Wikimedia Commons" },
+      h("img", { src: commonsURL(img.file, opts.small ? 480 : 1000), alt: `Photo: ${alt}`, loading: "lazy", onerror: (e) => e.target.closest("figure")?.remove() })),
+    h("figcaption", { class: "tiny muted" }, img.cap ? [img.cap, " · "] : null, credit, " · ", h("a", { href: page, target: "_blank", rel: "noopener" }, "full size ›")));
+}
 // verse → [{tab, item}] for markers in the reader
 let VIDX = null;
 export async function verseIndex() {
@@ -58,6 +68,7 @@ export function entryBody(k, d, it) {
   const views = it.views || [];
   return [
     h("div", { class: "chips" }, catChip(d, it), statusChip(d, it)),
+    docFigure(it.img, it.title),
     it.date ? h("p", { class: "small" }, h("b", {}, "Date: "), it.date) : null,
     it.held ? h("p", { class: "small" }, h("b", {}, "Held: "), it.held) : null,
     h("p", { class: "lead" }, it.summary),
@@ -112,6 +123,7 @@ export async function viewTab([k], q) {
       const color = d.categories?.[it.cat]?.color || d.statuses?.[it.status]?.color || T.color;
       return h("div", { class: "card disc-card", style: { "--sc": color }, id: it.id },
         h("div", { class: "disc-head" }, h("button", { class: "linkish disc-title", onclick: () => entryPanel(k, it.id) }, it.title), h("span", { class: "chips" }, catChip(d, it), statusChip(d, it))),
+        it.img ? h("div", { class: "card-thumb" }, docFigure(it.img, it.title, { small: true })) : null,
         h("p", { class: "disc-why" }, it.summary),
         h("div", { class: "row small" }, (it.refs || []).slice(0, 4).map((r) => refLink(r)), (it.coverage || []).slice(0, 3).map((r) => refLink(r)),
           h("button", { class: "btn small", onclick: () => entryPanel(k, it.id) }, "Details, views and sources")));

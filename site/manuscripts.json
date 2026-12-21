@@ -1,111 +1,320 @@
 {
-  "title": "The oldest copies",
-  "intro": "The oldest surviving Quran manuscripts are written on parchment in the slanted Hijazi script, without vowel marks and with few dots. Several have now been radiocarbon dated. Radiocarbon dates the death of the animal whose skin became the parchment, not the writing itself, so a text was written at or some years after that date. For every verse, the reader shows the oldest witness listed here and a link to the Corpus Coranicum project (Berlin-Brandenburg Academy), which photographs and transcribes early manuscripts verse by verse.",
-  "categories": {
-    "hijazi": { "label": "Hijazi script (7th century)", "color": "#8a5a2b" },
-    "kufic": { "label": "Early Kufic / Umayyad codices", "color": "#2b6a8a" },
-    "inscription": { "label": "Inscriptions", "color": "#5b6b2b" },
-    "project": { "label": "Research projects", "color": "#6a5acd" }
+ "title": "The oldest copies",
+ "intro": "The oldest surviving Quran manuscripts are written on parchment in the slanted Hijazi script, without vowel marks and with few dots. Several have now been radiocarbon dated. Radiocarbon dates the death of the animal whose skin became the parchment, not the writing itself, so a text was written at or some years after that date. For every verse, the reader shows the oldest witness listed here and a link to the Corpus Coranicum project (Berlin-Brandenburg Academy), which photographs and transcribes early manuscripts verse by verse.",
+ "categories": {
+  "hijazi": {
+   "label": "Hijazi script (7th century)",
+   "color": "#8a5a2b"
   },
-  "items": [
+  "kufic": {
+   "label": "Early Kufic / Umayyad codices",
+   "color": "#2b6a8a"
+  },
+  "inscription": {
+   "label": "Inscriptions",
+   "color": "#5b6b2b"
+  },
+  "project": {
+   "label": "Research projects",
+   "color": "#6a5acd"
+  }
+ },
+ "items": [
+  {
+   "id": "birmingham",
+   "title": "Birmingham Quran (Mingana 1572a)",
+   "cat": "hijazi",
+   "rank": 1,
+   "date": "Parchment radiocarbon dated 568–645 CE (95.4% probability)",
+   "held": "Cadbury Research Library, University of Birmingham (UK)",
+   "found": "Bought in the Middle East by the Assyrian scholar Alphonse Mingana in the 1920s–30s for Edward Cadbury's collection. In 2015 PhD student Alba Fedeli noticed the two leaves were different from the rest of the manuscript they had been bound with, and the University's radiocarbon test made headlines as possibly the oldest Quran leaves known.",
+   "coverage": [
+    "18:17-18:31",
+    "19:91-19:98",
+    "20:1-20:40"
+   ],
+   "summary": "Two leaves in Hijazi script, matching the standard text with small spelling differences. They belong to the same manuscript as leaves in Paris (BnF Arabe 328c).",
+   "details": [
+    "The early end of the date range is before the traditional start of Muhammad's preaching (c. 610), which led to speculation; most specialists read the result as consistent with the mid-7th century, since parchment could be stored before use and calibration ranges are wide."
+   ],
+   "views": [
     {
-      "id": "birmingham", "title": "Birmingham Quran (Mingana 1572a)", "cat": "hijazi", "rank": 1,
-      "date": "Parchment radiocarbon dated 568–645 CE (95.4% probability)",
-      "held": "Cadbury Research Library, University of Birmingham (UK)",
-      "found": "Bought in the Middle East by the Assyrian scholar Alphonse Mingana in the 1920s–30s for Edward Cadbury's collection. In 2015 PhD student Alba Fedeli noticed the two leaves were different from the rest of the manuscript they had been bound with, and the University's radiocarbon test made headlines as possibly the oldest Quran leaves known.",
-      "coverage": ["18:17-18:31", "19:91-19:98", "20:1-20:40"],
-      "summary": "Two leaves in Hijazi script, matching the standard text with small spelling differences. They belong to the same manuscript as leaves in Paris (BnF Arabe 328c).",
-      "details": ["The early end of the date range is before the traditional start of Muhammad's preaching (c. 610), which led to speculation; most specialists read the result as consistent with the mid-7th century, since parchment could be stored before use and calibration ranges are wide."],
-      "views": [{ "who": "Traditional", "text": "Confirms the Quran was written down in the Prophet's lifetime or soon after." }, { "who": "Academic", "text": "Strong evidence that the Uthmanic consonantal text existed early; it does not settle exactly when (Déroche; Fedeli; Sinai)." }],
-      "sources": [{ "a": "Alba Fedeli", "t": "Early Qur'ānic Manuscripts, Their Text, and the Alphonse Mingana Papers Held in the Department of Special Collections of the University of Birmingham", "y": 2015, "b": "PhD thesis, University of Birmingham" }]
+     "who": "Traditional",
+     "text": "Confirms the Quran was written down in the Prophet's lifetime or soon after."
     },
     {
-      "id": "tubingen", "title": "Tübingen fragment (Ma VI 165)", "cat": "hijazi", "rank": 2,
-      "date": "Radiocarbon dated 649–675 CE (95.4%)",
-      "held": "Tübingen University Library (Germany)",
-      "found": "In the library since the 19th century; dated in 2014 by the Coranica project (Corpus Coranicum and partners).",
-      "coverage": ["17:37-36:57"],
-      "summary": "77 leaves in an early Kufic hand covering a long continuous stretch from surah 17 to surah 36, matching the standard consonantal text.",
-      "details": [],
-      "views": [{ "who": "Academic", "text": "Shows the order and wording of these surahs was settled within a generation of Muhammad's death (Marx & Jocham)." }],
-      "sources": [{ "a": "Michael Marx and Tobias J. Jocham", "t": "Zu den Datierungen von Koranhandschriften durch die 14C-Methode", "y": 2015, "j": "Frankfurter Zeitschrift für islamisch-theologische Studien 2" }]
-    },
-    {
-      "id": "sanaa1", "title": "Sana'a palimpsest (DAM 01-27.1, \"Ṣan'ā' 1\")", "cat": "hijazi", "rank": 3,
-      "date": "Parchment from the first half of the 7th century (radiocarbon on a leaf sold at Christie's; Sadeghi & Bergmann)",
-      "held": "Dar al-Makhtutat (House of Manuscripts), Sana'a, Yemen; four stray leaves in private collections",
-      "found": "Discovered in 1972 when a false ceiling in the Great Mosque of Sana'a was opened during repairs. A German team led by Gerd-Rüdiger Puin and Hans-Caspar Graf von Bothmer restored and photographed the hoard in the 1980s.",
-      "coverage": [],
-      "summary": "The only known manuscript whose lower (erased) text is a non-Uthmanic Quran. The upper text follows the standard Quran. See Variant readings → Sana'a palimpsest.",
-      "details": ["The lower text survives for parts of about 30 surahs. Ultraviolet and X-ray fluorescence imaging have since recovered more of it (Hilali 2017)."],
-      "views": [{ "who": "Academic", "text": "Confirms the existence of Companion codices that differed in wording from the Uthmanic text (Sadeghi & Goudarzi)." }],
-      "sources": [{ "a": "Behnam Sadeghi and Mohsen Goudarzi", "t": "Ṣan'ā' 1 and the Origins of the Qur'ān", "y": 2012, "j": "Der Islam 87" }, { "a": "Asma Hilali", "t": "The Sanaa Palimpsest", "y": 2017 }]
-    },
-    {
-      "id": "parisino", "title": "Codex Parisino-petropolitanus", "cat": "hijazi", "rank": 4,
-      "date": "Third quarter of the 7th century (palaeography; Déroche)",
-      "held": "Split between the Bibliothèque nationale de France (Arabe 328a), the National Library of Russia in St Petersburg (Marcel 18), the Vatican Library and the Khalili Collection, London",
-      "found": "Leaves from the Mosque of 'Amr ibn al-'As in Fustat (Cairo), collected by the French scholar Jean-Louis Asselin de Cherville and others in the early 19th century.",
-      "coverage": ["2:275-72:2"],
-      "summary": "About 98 leaves, roughly 45% of the Quran, written by five copyists. It shows verse dividers that sometimes differ from the Cairo count and later corrections bringing the text into line with the standard.",
-      "details": ["Coverage is scattered between 2:275 and 72:2, so not every verse in that range survives in it."],
-      "views": [{ "who": "Academic", "text": "François Déroche's full study shows a text standardised in consonants but still fluid in verse division and spelling, with Umayyad-era corrections." }],
-      "sources": [{ "a": "François Déroche", "t": "La transmission écrite du Coran dans les débuts de l'islam: le codex Parisino-petropolitanus", "y": 2009 }]
-    },
-    {
-      "id": "wetzstein", "title": "Berlin Wetzstein II 1913", "cat": "hijazi", "rank": 5,
-      "date": "Radiocarbon dated about 606–652 CE (Coranica project)",
-      "held": "Staatsbibliothek zu Berlin",
-      "found": "Acquired by the Prussian consul Johann Gottfried Wetzstein in Damascus in the 19th century.",
-      "coverage": [],
-      "summary": "Hijazi leaves that, with Birmingham and Tübingen, put Quran parchments firmly in the 7th century.",
-      "details": [],
-      "views": [],
-      "sources": [{ "a": "Michael Marx and Tobias J. Jocham", "t": "Zu den Datierungen von Koranhandschriften durch die 14C-Methode", "y": 2015 }]
-    },
-    {
-      "id": "dome-rock", "title": "Dome of the Rock inscriptions (691–692 CE)", "cat": "inscription", "rank": 6,
-      "date": "Dated AH 72 (691–692 CE) in the inscription itself",
-      "held": "In place, Jerusalem",
-      "found": "Mosaic inscriptions in the octagonal arcade, built by the caliph 'Abd al-Malik.",
-      "coverage": ["4:171-4:172", "19:33-19:36", "3:18-3:19", "112:1-112:4", "33:56", "17:111", "64:1", "57:2"],
-      "summary": "The oldest dated Quranic text. About 240 metres of mosaic quote and paraphrase verses addressed to Christians about Jesus (4:171–172, 19:33–36) and God's oneness, mixed with phrases that are not in the Quran.",
-      "details": ["Some verses appear with changed persons and wording (e.g. 19:33 in the third person: 'peace be upon him'), which scholars debate: free quotation in a public monument, or evidence that the text was not yet fixed."],
-      "views": [{ "who": "Traditional", "text": "Architectural quotation, not a copy of the Quran; free adaptation is normal in inscriptions." }, { "who": "Academic", "text": "Shows Quranic material used in Umayyad religious polemic aimed at Christians; revisionists see it as evidence the text was still forming (Grabar; Whelan; de Prémare)." }],
-      "sources": [{ "a": "Estelle Whelan", "t": "Forgotten Witness: Evidence for the Early Codification of the Qur'ān", "y": 1998, "j": "Journal of the American Oriental Society 118" }, { "a": "Oleg Grabar", "t": "The Dome of the Rock", "y": 2006 }]
-    },
-    {
-      "id": "topkapi", "title": "Topkapı Palace codex (H.S. 44/32)", "cat": "kufic", "rank": 7,
-      "date": "Early 8th century (palaeography; Altıkulaç)",
-      "held": "Topkapı Palace Museum, Istanbul",
-      "found": "Traditionally said to be Uthman's own copy; kept by the Ottoman sultans.",
-      "coverage": [],
-      "summary": "A nearly complete large Kufic codex. Tayyar Altıkulaç's facsimile study (2007) concludes it was not written by Uthman's committee but in the Umayyad period.",
-      "details": [],
-      "views": [{ "who": "Academic", "text": "Useful for the early complete text; not an autograph of Uthman (Altıkulaç)." }],
-      "sources": [{ "a": "Tayyar Altıkulaç", "t": "Al-Muṣḥaf al-Sharīf attributed to 'Uthmān bin 'Affān (The Copy at the Topkapı Palace Museum)", "y": 2007 }]
-    },
-    {
-      "id": "samarkand", "title": "Samarkand (Tashkent) Kufic Quran", "cat": "kufic", "rank": 8,
-      "date": "Radiocarbon range 595–855 CE; palaeography suggests the 8th–9th century",
-      "held": "Muyi Mubarak Library, Hast Imam complex, Tashkent (Uzbekistan); some leaves in St Petersburg",
-      "found": "Said to be the Quran Uthman was reading when he was killed; taken to St Petersburg in 1869 and returned in 1924.",
-      "coverage": [],
-      "summary": "About a third of the text in large Kufic script. The traditional link to Uthman is not supported by its script or dating.",
-      "details": [],
-      "views": [],
-      "sources": [{ "a": "Efim Rezvan", "t": "On the Dating of an 'Uthmanic Qur'an' from St Petersburg", "y": 2000, "j": "Manuscripta Orientalia 6" }]
-    },
-    {
-      "id": "corpus-coranicum", "title": "Corpus Coranicum and the Bergsträsser photo archive", "cat": "project", "rank": 99,
-      "date": "Project founded 2007",
-      "held": "Berlin-Brandenburg Academy of Sciences and Humanities",
-      "found": "Gotthelf Bergsträsser began photographing early manuscripts in the 1920s–30s; the archive was thought destroyed in the Second World War but survived and was given to Angelika Neuwirth's team in the 1990s.",
-      "coverage": [],
-      "summary": "A long-term project publishing images and transcriptions of early manuscripts for every verse, a database of variant readings, and a commentary relating the Quran to its Late Antique setting.",
-      "details": ["Use the 'Manuscripts for this verse' link beside each verse to open its page."],
-      "views": [],
-      "sources": [{ "a": "Angelika Neuwirth, Nicolai Sinai and Michael Marx (eds.)", "t": "The Qur'ān in Context: Historical and Literary Investigations into the Qur'ānic Milieu", "y": 2010 }]
+     "who": "Academic",
+     "text": "Strong evidence that the Uthmanic consonantal text existed early; it does not settle exactly when (Déroche; Fedeli; Sinai)."
     }
-  ]
+   ],
+   "sources": [
+    {
+     "a": "Alba Fedeli",
+     "t": "Early Qur'ānic Manuscripts, Their Text, and the Alphonse Mingana Papers Held in the Department of Special Collections of the University of Birmingham",
+     "y": 2015,
+     "b": "PhD thesis, University of Birmingham"
+    }
+   ],
+   "img": {
+    "file": "Birmingham Quran manuscript.jpg",
+    "by": "Cadbury Research Library, University of Birmingham",
+    "lic": "Public domain (photograph of a 7th-century manuscript)"
+   }
+  },
+  {
+   "id": "tubingen",
+   "title": "Tübingen fragment (Ma VI 165)",
+   "cat": "hijazi",
+   "rank": 2,
+   "date": "Radiocarbon dated 649–675 CE (95.4%)",
+   "held": "Tübingen University Library (Germany)",
+   "found": "In the library since the 19th century; dated in 2014 by the Coranica project (Corpus Coranicum and partners).",
+   "coverage": [
+    "17:37-36:57"
+   ],
+   "summary": "77 leaves in an early Kufic hand covering a long continuous stretch from surah 17 to surah 36, matching the standard consonantal text.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Shows the order and wording of these surahs was settled within a generation of Muhammad's death (Marx & Jocham)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Michael Marx and Tobias J. Jocham",
+     "t": "Zu den Datierungen von Koranhandschriften durch die 14C-Methode",
+     "y": 2015,
+     "j": "Frankfurter Zeitschrift für islamisch-theologische Studien 2"
+    }
+   ],
+   "img": {
+    "file": "Tübingen fragment 01.jpg",
+    "lic": "Public domain (photograph of an ancient manuscript)"
+   }
+  },
+  {
+   "id": "sanaa1",
+   "title": "Sana'a palimpsest (DAM 01-27.1, \"Ṣan'ā' 1\")",
+   "cat": "hijazi",
+   "rank": 3,
+   "date": "Parchment from the first half of the 7th century (radiocarbon on a leaf sold at Christie's; Sadeghi & Bergmann)",
+   "held": "Dar al-Makhtutat (House of Manuscripts), Sana'a, Yemen; four stray leaves in private collections",
+   "found": "Discovered in 1972 when a false ceiling in the Great Mosque of Sana'a was opened during repairs. A German team led by Gerd-Rüdiger Puin and Hans-Caspar Graf von Bothmer restored and photographed the hoard in the 1980s.",
+   "coverage": [],
+   "summary": "The only known manuscript whose lower (erased) text is a non-Uthmanic Quran. The upper text follows the standard Quran. See Variant readings → Sana'a palimpsest.",
+   "details": [
+    "The lower text survives for parts of about 30 surahs. Ultraviolet and X-ray fluorescence imaging have since recovered more of it (Hilali 2017)."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Confirms the existence of Companion codices that differed in wording from the Uthmanic text (Sadeghi & Goudarzi)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Behnam Sadeghi and Mohsen Goudarzi",
+     "t": "Ṣan'ā' 1 and the Origins of the Qur'ān",
+     "y": 2012,
+     "j": "Der Islam 87"
+    },
+    {
+     "a": "Asma Hilali",
+     "t": "The Sanaa Palimpsest",
+     "y": 2017
+    }
+   ],
+   "img": {
+    "file": "SanaaQuoranDoubleVersions.jpg",
+    "by": "Gerd R. Puin",
+    "lic": "See Commons page",
+    "cap": "Sana'a fragment with surah 20:3–10"
+   }
+  },
+  {
+   "id": "parisino",
+   "title": "Codex Parisino-petropolitanus",
+   "cat": "hijazi",
+   "rank": 4,
+   "date": "Third quarter of the 7th century (palaeography; Déroche)",
+   "held": "Split between the Bibliothèque nationale de France (Arabe 328a), the National Library of Russia in St Petersburg (Marcel 18), the Vatican Library and the Khalili Collection, London",
+   "found": "Leaves from the Mosque of 'Amr ibn al-'As in Fustat (Cairo), collected by the French scholar Jean-Louis Asselin de Cherville and others in the early 19th century.",
+   "coverage": [
+    "2:275-72:2"
+   ],
+   "summary": "About 98 leaves, roughly 45% of the Quran, written by five copyists. It shows verse dividers that sometimes differ from the Cairo count and later corrections bringing the text into line with the standard.",
+   "details": [
+    "Coverage is scattered between 2:275 and 72:2, so not every verse in that range survives in it."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "François Déroche's full study shows a text standardised in consonants but still fluid in verse division and spelling, with Umayyad-era corrections."
+    }
+   ],
+   "sources": [
+    {
+     "a": "François Déroche",
+     "t": "La transmission écrite du Coran dans les débuts de l'islam: le codex Parisino-petropolitanus",
+     "y": 2009
+    }
+   ],
+   "img": {
+    "file": "Codex Parisino-petropolitanus, first leaf recto.jpg",
+    "by": "Bibliothèque nationale de France (Gallica)",
+    "lic": "Public domain",
+    "cap": "First leaf: 2:275–"
+   }
+  },
+  {
+   "id": "wetzstein",
+   "title": "Berlin Wetzstein II 1913",
+   "cat": "hijazi",
+   "rank": 5,
+   "date": "Radiocarbon dated about 606–652 CE (Coranica project)",
+   "held": "Staatsbibliothek zu Berlin",
+   "found": "Acquired by the Prussian consul Johann Gottfried Wetzstein in Damascus in the 19th century.",
+   "coverage": [],
+   "summary": "Hijazi leaves that, with Birmingham and Tübingen, put Quran parchments firmly in the 7th century.",
+   "details": [],
+   "views": [],
+   "sources": [
+    {
+     "a": "Michael Marx and Tobias J. Jocham",
+     "t": "Zu den Datierungen von Koranhandschriften durch die 14C-Methode",
+     "y": 2015
+    }
+   ]
+  },
+  {
+   "id": "dome-rock",
+   "title": "Dome of the Rock inscriptions (691–692 CE)",
+   "cat": "inscription",
+   "rank": 6,
+   "date": "Dated AH 72 (691–692 CE) in the inscription itself",
+   "held": "In place, Jerusalem",
+   "found": "Mosaic inscriptions in the octagonal arcade, built by the caliph 'Abd al-Malik.",
+   "coverage": [
+    "4:171-4:172",
+    "19:33-19:36",
+    "3:18-3:19",
+    "112:1-112:4",
+    "33:56",
+    "17:111",
+    "64:1",
+    "57:2"
+   ],
+   "summary": "The oldest dated Quranic text. About 240 metres of mosaic quote and paraphrase verses addressed to Christians about Jesus (4:171–172, 19:33–36) and God's oneness, mixed with phrases that are not in the Quran.",
+   "details": [
+    "Some verses appear with changed persons and wording (e.g. 19:33 in the third person: 'peace be upon him'), which scholars debate: free quotation in a public monument, or evidence that the text was not yet fixed."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Architectural quotation, not a copy of the Quran; free adaptation is normal in inscriptions."
+    },
+    {
+     "who": "Academic",
+     "text": "Shows Quranic material used in Umayyad religious polemic aimed at Christians; revisionists see it as evidence the text was still forming (Grabar; Whelan; de Prémare)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Estelle Whelan",
+     "t": "Forgotten Witness: Evidence for the Early Codification of the Qur'ān",
+     "y": 1998,
+     "j": "Journal of the American Oriental Society 118"
+    },
+    {
+     "a": "Oleg Grabar",
+     "t": "The Dome of the Rock",
+     "y": 2006
+    }
+   ],
+   "img": {
+    "file": "Jérusalem - Dôme du Rocher - mosaïque intérieure.jpg",
+    "by": "PRA",
+    "lic": "CC BY-SA (own work)",
+    "cap": "Mosaics inside the Dome of the Rock"
+   }
+  },
+  {
+   "id": "topkapi",
+   "title": "Topkapı Palace codex (H.S. 44/32)",
+   "cat": "kufic",
+   "rank": 7,
+   "date": "Early 8th century (palaeography; Altıkulaç)",
+   "held": "Topkapı Palace Museum, Istanbul",
+   "found": "Traditionally said to be Uthman's own copy; kept by the Ottoman sultans.",
+   "coverage": [],
+   "summary": "A nearly complete large Kufic codex. Tayyar Altıkulaç's facsimile study (2007) concludes it was not written by Uthman's committee but in the Umayyad period.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Useful for the early complete text; not an autograph of Uthman (Altıkulaç)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Tayyar Altıkulaç",
+     "t": "Al-Muṣḥaf al-Sharīf attributed to 'Uthmān bin 'Affān (The Copy at the Topkapı Palace Museum)",
+     "y": 2007
+    }
+   ],
+   "img": {
+    "file": "Topkapi 93.6-94-95.4.png",
+    "lic": "Public domain",
+    "cap": "Folio with 93:6–95:4"
+   }
+  },
+  {
+   "id": "samarkand",
+   "title": "Samarkand (Tashkent) Kufic Quran",
+   "cat": "kufic",
+   "rank": 8,
+   "date": "Radiocarbon tests have given dates ranging from the late 6th to the 9th century; the Kufic script points to the 8th–9th century",
+   "held": "Muyi Mubarak Library, Hast Imam complex, Tashkent (Uzbekistan); some leaves in St Petersburg",
+   "found": "Said to be the Quran Uthman was reading when he was killed; taken to St Petersburg in 1869 and returned in 1924.",
+   "coverage": [],
+   "summary": "Large Kufic codex covering parts of 2:7 to 43:10 (about a third of the text). The traditional link to Uthman is not supported by its script or dating.",
+   "details": [],
+   "views": [],
+   "sources": [
+    {
+     "a": "Efim Rezvan",
+     "t": "On the Dating of an 'Uthmanic Qur'an' from St Petersburg",
+     "y": 2000,
+     "j": "Manuscripta Orientalia 6"
+    }
+   ],
+   "img": {
+    "file": "Uthman Koran Taschkent a.jpg",
+    "lic": "Public domain (photograph of an early manuscript)"
+   }
+  },
+  {
+   "id": "corpus-coranicum",
+   "title": "Corpus Coranicum and the Bergsträsser photo archive",
+   "cat": "project",
+   "rank": 99,
+   "date": "Project founded 2007",
+   "held": "Berlin-Brandenburg Academy of Sciences and Humanities",
+   "found": "Gotthelf Bergsträsser began photographing early manuscripts in the 1920s–30s; the archive was thought destroyed in the Second World War but survived and was given to Angelika Neuwirth's team in the 1990s.",
+   "coverage": [],
+   "summary": "A long-term project publishing images and transcriptions of early manuscripts for every verse, a database of variant readings, and a commentary relating the Quran to its Late Antique setting.",
+   "details": [
+    "Use the 'Manuscripts for this verse' link beside each verse to open its page."
+   ],
+   "views": [],
+   "sources": [
+    {
+     "a": "Angelika Neuwirth, Nicolai Sinai and Michael Marx (eds.)",
+     "t": "The Qur'ān in Context: Historical and Literary Investigations into the Qur'ānic Milieu",
+     "y": 2010
+    }
+   ]
+  }
+ ]
 }

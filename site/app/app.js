@@ -11,6 +11,7 @@ import { viewAsk } from "./ask.js";
 import { setUiLang, uiLangDefault, UI_LANGS } from "./i18n.js";
 
 let INTROS = {};
+let CTX = null;
 let KW = {};
 let PEOPLE = {};
 let ROOTS = null;
@@ -100,7 +101,7 @@ async function viewRead([sArg, vArg]) {
       h("div", { class: "ar surah-ar", lang: "ar", dir: "rtl" }, S.ar),
       h("h1", { class: "ch-title" }, `${s}. ${S.name}`, h("span", { class: "muted" }, ` — ${S.en}`)),
       h("div", { class: "chapter-info" },
-        pill("🕋", S.type, `${n} verses · juz ${S.juz.join(", ")}`, () => openPanel("Meccan and Medinan", h("p", {}, "Printed Qurans label each surah Meccan (before 622) or Medinan, following the Cairo edition of 1924."), h("p", {}, h("a", { href: "#/t/composition#meccan-medinan" }, "How historians date the surahs →")))),
+        pill("🕋", `${S.type} · setting`, `${n} verses · juz ${S.juz.join(", ")}`, () => settingPanel(s)),
         pill("🧭", `Revelation order ${S.order}`, `Nöldeke: ${S.noldeke} (#${S.nseq})`, () => openPanel("Order of revelation", h("p", {}, `In the traditional Egyptian order this was the ${ordinal(S.order)} surah revealed. Theodor Nöldeke's chronology places it in the ${S.noldeke} period (${ordinal(S.nseq)} in his sequence).`), h("p", {}, h("a", { href: "#/surahs?sort=noldeke" }, "List the surahs in Nöldeke's order →")))),
         pill("📖", "Commentary", TAFSIRS.find((t) => t[0] === settings.tafsir)?.[1].split(",")[0] || "", () => versePanel(s, 1, "tafsir")),
         pill("▶", "Listen", RECITERS.find((r) => r[0] === settings.reciter)?.[1] || "", () => playSurah(s, 1))),
@@ -654,4 +655,19 @@ async function viewTopic(_p, q) {
       h("div", {}, h("h2", {}, h("span", { class: "pol aff" }, "Affirms"), ` ${aff.length}`), h("ul", { class: "pairs" }, aff.slice(0, 150).map(row))),
       h("div", {}, h("h2", {}, h("span", { class: "pol neg" }, "Negates or forbids"), ` ${ng.length}`), h("ul", { class: "pairs" }, ng.slice(0, 150).map(row)))),
     h("p", { class: "small muted" }, "Sorting is automatic (it looks for words like 'not', 'never' or 'forbidden' near the topic word), so check each verse in context."));
+}
+
+async function settingPanel(s) {
+  CTX ||= await getJSON("../surah-context.json");
+  const S = surah(s); const per = CTX?.periods?.[S.noldeke];
+  openPanel(`Setting: ${S.name}`,
+    h("dl", { class: "w5" },
+      h("dt", {}, "Printed label"), h("dd", {}, `${S.type} (Cairo edition, 1924)`),
+      h("dt", {}, "Traditional order"), h("dd", {}, `${ordinal(S.order)} of 114 surahs revealed`),
+      h("dt", {}, "Nöldeke period"), h("dd", {}, `${S.noldeke}${per ? ` (${per.dates})` : ""} · ${ordinal(S.nseq)} in his sequence`)),
+    h("h3", {}, "This surah"), h("p", {}, CTX?.surahs?.[s] || INTROS[s] || ""),
+    per ? h("div", { class: "card ctx-card" }, h("h3", {}, `${per.title} period, ${per.dates}`), h("p", {}, per.body), h("ul", { class: "small" }, per.sources.map((x) => h("li", {}, x)))) : null,
+    h("p", { class: "small muted" }, CTX?.intro || ""),
+    h("p", { class: "small" }, h("a", { href: "#/t/composition", onclick: closePanel }, "How historians date the surahs →"), " · ", h("a", { href: "#/history", onclick: closePanel }, "Timeline →")),
+    sourcesList((CTX?.sources || []).map((t) => ({ t }))));
 }
