@@ -35,7 +35,7 @@ const PD_LIBRARY = new Set(["eng-georgesale", "eng-johnmedowsrodwe", "eng-edward
 const routes = {
   read: viewRead, surahs: viewSurahs, search: viewSearch, hadith: viewHadith, hadithsearch: viewHadithSearch, study: viewStudy, t: viewTab,
   history: viewHistory, compare: viewCompare, full: viewFull, topic: viewTopic, ask: viewAsk, plans: viewPlans, saved: viewSaved, settings: viewSettings, about: viewAbout,
-  hard: () => viewTab(["hard"]), firsts: () => viewTab(["firsts"]), translations: viewTranslations,
+  hard: () => viewTab(["hard"]), firsts: () => viewTab(["firsts"]), translations: viewTranslations, accuracy: () => { viewTranslations(); setTimeout(() => document.getElementById("accuracy")?.scrollIntoView(), 50); },
 };
 function route() {
   const raw = location.hash.slice(2) || "read";
@@ -381,9 +381,20 @@ async function viewCompare([sArg, vArg]) {
     notes.length ? h("div", { class: "notice" }, h("b", {}, "Translation choices in this verse: "), notes.map((n) => h("div", {}, h("button", { class: "linkish", onclick: () => entryPanel("bias", n.id) }, n.title), h("p", { class: "small" }, n.summary)))) : null,
     h("p", { class: "small muted" }, "Words in [brackets] or (parentheses) are added by the translator and are not in the Arabic."),
     h("table", { class: "xsection narrow" }, h("tbody", {}, all.map((t, i) => h("tr", {}, h("td", {}, h("b", {}, t.short), h("div", { class: "tiny muted" }, t.name, t.approach ? ` · ${t.approach}` : "")),
-      h("td", { dir: t.dir }, markAdded(texts[i]?.[s - 1]?.[v - 1] || "—")))))),
+      h("td", { dir: t.dir }, markAdded(texts[i]?.[s - 1]?.[v - 1] || "—"), faithBadge(t, s, v)))))),
     h("div", { class: "chapter-nav" }, h("a", { class: "btn", href: `#/compare/${s}/${Math.max(1, v - 1)}` }, "← previous verse"), h("a", { class: "btn", href: `#/read/${s}/${v}` }, "Read in context"), h("a", { class: "btn", href: `#/compare/${s}/${Math.min(surah(s).verses, v + 1)}` }, "next verse →")));
 }
+// The build tests each English translation's own text of the documented problem verses (translation-bias.json).
+function faithBadge(t, s, v) {
+  if (!t.faith) return null;
+  const ref = `${s}:${v}`;
+  const tested = (BIAS_TESTED ||= new Set((manifest.biasTests || []).map((x) => x.ref)));
+  if (!tested.has(ref)) return null;
+  const f = t.faith.flags.filter((x) => x.ref === ref);
+  return f.length ? h("div", { class: "small faith-bad" }, "⚠ ", f.map((x) => x.label).join("; "), " ", h("button", { class: "linkish", onclick: () => entryPanel("bias", f[0].id) }, "why ›"))
+    : h("div", { class: "small faith-ok" }, "✓ keeps to the Arabic here");
+}
+let BIAS_TESTED = null;
 function markAdded(t) { return t.split(/(\[[^\]]*\]|\([^)]*\))/).map((p, i) => i % 2 ? h("mark", { class: "vs-add" }, p) : p); }
 
 function viewTranslations() {
@@ -395,8 +406,15 @@ function viewTranslations() {
       h("li", {}, h("b", {}, "Easy to read with explanations in brackets: "), "Sahih International. Its brackets are marked in Compare."),
       h("li", {}, h("b", {}, "Adds the most interpretation: "), "Hilali & Khan (Saudi Salafi), which inserts commentary into the text — see ", h("a", { href: "#/t/bias" }, "Translation choices"), "."),
       h("li", {}, h("b", {}, "Historic non-Muslim translations: "), "Sale (1734), Rodwell (1861, rearranged in chronological order), Palmer (1880).")),
-    h("table", { class: "xsection narrow" }, h("thead", {}, h("tr", {}, h("th", {}, "Translation"), h("th", {}, "Approach"), h("th", {}, "Words added in brackets"), h("th", {}, "Translator"))),
-      h("tbody", {}, en.map((t) => h("tr", {}, h("td", {}, h("b", {}, t.short), h("div", { class: "small" }, t.name)), h("td", {}, groups[t.approach] || t.approach), h("td", {}, t.addedPct != null ? `${t.addedPct}%` : "—"), h("td", { class: "small" }, t.who))))),
+    h("h2", { id: "accuracy" }, "How faithful is my translation?"),
+    h("p", {}, "The research lists ", h("a", { href: "#/t/bias" }, "places where translations add to or slant the Arabic"), ". The app checks each English translation's own text of those verses and counts how often it keeps to what the Arabic says. Tap a score to see where a translation adds something."),
+    h("table", { class: "xsection narrow" }, h("thead", {}, h("tr", {}, h("th", {}, "Translation"), h("th", {}, "Keeps to the Arabic"), h("th", {}, "Approach"), h("th", {}, "Words added in brackets"), h("th", {}, "Translator"))),
+      h("tbody", {}, [...en].sort((a, b) => (b.faith ? b.faith.kept / b.faith.tested : -1) - (a.faith ? a.faith.kept / a.faith.tested : -1) || a.addedPct - b.addedPct).map((t) => h("tr", {},
+        h("td", {}, h("b", {}, t.short), h("div", { class: "small" }, t.name)),
+        h("td", {}, t.faith ? h("details", {}, h("summary", { class: t.faith.kept === t.faith.tested ? "faith-ok" : t.faith.kept / t.faith.tested < 0.75 ? "faith-bad" : "" }, `${t.faith.kept} of ${t.faith.tested}`),
+          t.faith.flags.length ? h("ul", { class: "small" }, t.faith.flags.map((f) => h("li", {}, h("a", { href: `#/compare/${f.ref.replace(":", "/")}` }, f.ref), ": ", f.label, " ", h("button", { class: "linkish", onclick: () => entryPanel("bias", f.id) }, "why ›")))) : h("p", { class: "small" }, "No additions found in the tested verses.")) : "—"),
+        h("td", {}, groups[t.approach] || t.approach), h("td", {}, t.addedPct != null ? `${t.addedPct}%` : "—"), h("td", { class: "small" }, t.who))))),
+    h("p", { class: "small muted" }, "Keeps to the Arabic: of the verses tested, how many this translation renders without adding the documented interpretation. The test is small and only looks for the known additions, so a perfect score means 'no known slant found', not 'flawless'. Entries where scholars disagree about the Arabic itself (such as 3:7 or Allah/God) are not scored."),
     h("p", { class: "small muted" }, "Words added in brackets: the share of the translation's words that appear inside [ ] or ( ), i.e. that the translator marks as added to the Arabic. Some translators add words without marking them, so a low figure does not by itself mean a literal translation."),
     h("p", { class: "small muted" }, "Commercial translations (Abdel Haleem, The Study Quran, Dawood, Khattab's The Clear Quran) are not included because they are under copyright."));
 }

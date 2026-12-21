@@ -515,3 +515,8 @@ a.ref { white-space: nowrap; }
 .corr-row { display: flex; gap: 1rem; align-items: center; }
 .corr-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .corr-done { color: var(--ok, #2e7d32); }
+
+/* translation faithfulness */
+.faith-ok { color: var(--ok, #2e7d32); }
+.faith-bad { color: #b33a3a; }
+details > summary.faith-ok, details > summary.faith-bad { font-weight: 600; cursor: pointer; }

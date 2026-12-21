@@ -43,6 +43,13 @@
      "y": 2005,
      "j": "Middle East Quarterly 12"
     }
+   ],
+   "tests": [
+    {
+     "ref": "1:7",
+     "adds": "\\bjews?\\b|christians?",
+     "label": "names Jews or Christians"
+    }
    ]
   },
   {
@@ -59,6 +66,13 @@
      "a": "Ayesha S. Chaudhry",
      "t": "Domestic Violence and the Islamic Tradition",
      "y": 2013
+    }
+   ],
+   "tests": [
+    {
+     "ref": "4:34",
+     "adds": "lightly|go away from",
+     "label": "softens 'strike' (adds 'lightly' or 'go away')"
     }
    ]
   },
@@ -79,6 +93,13 @@
      "t": "Qur'ānic Christians: An Analysis of Classical and Modern Exegesis",
      "y": 1991
     }
+   ],
+   "tests": [
+    {
+     "ref": "5:51",
+     "friendsOnly": true,
+     "label": "says 'friends' only, not allies or protectors"
+    }
    ]
   },
   {
@@ -97,6 +118,18 @@
      "a": "Asma Afsaruddin",
      "t": "Striving in the Path of God: Jihād and Martyrdom in Islamic Thought",
      "y": 2013
+    }
+   ],
+   "tests": [
+    {
+     "ref": "2:193",
+     "adds": "disbelie|unbelie|polythe|worship(ping)? (of )?others|shirk|idolatr",
+     "label": "turns fitna into disbelief or idolatry"
+    },
+    {
+     "ref": "8:39",
+     "adds": "disbelie|unbelie|polythe|worship(ping)? (of )?others|shirk|idolatr|whole of the world",
+     "label": "turns fitna into disbelief or idolatry"
     }
    ]
   },
@@ -137,6 +170,13 @@
      "t": "Islam's Quantum Question: Reconciling Muslim Tradition and Modern Science",
      "y": 2011
     }
+   ],
+   "tests": [
+    {
+     "ref": "51:47",
+     "adds": "\\bexpand|vastness of space",
+     "label": "reads in an expanding universe"
+    }
    ]
   },
   {
@@ -153,6 +193,13 @@
      "a": "Gabriel Said Reynolds",
      "t": "The Qur'an and the Bible",
      "y": 2018
+    }
+   ],
+   "tests": [
+    {
+     "ref": "19:28",
+     "adds": "i\\.e\\.|not the brother|like of|descendant|lineage",
+     "label": "explains away 'sister of Aaron'"
     }
    ]
   },
@@ -190,6 +237,18 @@
      "t": "Believing Women in Islam",
      "y": 2002
     }
+   ],
+   "tests": [
+    {
+     "ref": "24:31",
+     "adds": "one eye|both eyes|palms",
+     "label": "adds face covering"
+    },
+    {
+     "ref": "33:59",
+     "adds": "one eye|both eyes|except the eyes|\\bfaces?\\b",
+     "label": "adds face covering"
+    }
    ]
   },
   {
@@ -209,6 +268,18 @@
      "t": "Sexual Ethics and Islam",
      "y": 2006
     }
+   ],
+   "tests": [
+    {
+     "ref": "4:24",
+     "adds": "by marriage|under your care",
+     "label": "removes the plain meaning (slave women)"
+    },
+    {
+     "ref": "23:6",
+     "adds": "by marriage|under your care",
+     "label": "removes the plain meaning (slave women)"
+    }
    ]
   },
   {
@@ -226,6 +297,13 @@
      "t": "Marriage and Slavery in Early Islam",
      "y": 2010
     }
+   ],
+   "tests": [
+    {
+     "ref": "65:4",
+     "adds": "immature|not reached|\\byoung",
+     "label": "adds 'immature'"
+    }
    ]
   },
   {
@@ -242,6 +320,13 @@
      "a": "Basim Musallam",
      "t": "Sex and Society in Islam",
      "y": 1983
+    }
+   ],
+   "tests": [
+    {
+     "ref": "86:7",
+     "adds": "\\b(man|woman|male|female)\\b",
+     "label": "adds man or woman"
     }
    ]
   },
@@ -279,7 +364,15 @@
      "t": "The Alexander Legend in the Qur'ān 18:83-102",
      "y": 2008
     }
+   ],
+   "tests": [
+    {
+     "ref": "18:86",
+     "adds": "as if|seemed|appeared|it looked|apparently",
+     "label": "adds 'as if'"
+    }
    ]
   }
- ]
+ ],
+ "testsNote": "Each test looks at one verse in each English translation's own text and flags it when the translation adds the documented interpretation, or narrows or widens the meaning in the documented way. Entries with no test are choices where scholars disagree about the Arabic itself."
 }

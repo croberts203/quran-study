@@ -334,6 +334,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
 
     arabic, trans = [], []
+    en_texts = {}
     uthmani = None
     for ed, name, key in ARABIC:
         try:
@@ -354,6 +355,8 @@ def main():
             q = quran_edition(ed)
             key = ed.replace("-", "_")
             dump(out / "quran" / f"{key}.json", q)
+            if lang == "en":
+                en_texts[key] = q
             txt = " ".join(v for ch in q for v in ch)
             words = len(txt.split()) or 1
             added = sum(len(m.split()) for m in re.findall(r"[\[(]([^\])]*)[\])]", txt))
@@ -362,6 +365,12 @@ def main():
             print(f"  {short}")
         except Exception as e:  # noqa: BLE001
             errors.append(f"Translation {name}: {e}")
+
+    bias_tests = []
+    try:
+        bias_tests = faithfulness(Path(__file__).resolve().parent.parent / "site" / "translation-bias.json", trans, en_texts)
+    except Exception as e:  # noqa: BLE001
+        errors.append(f"Translation faithfulness test: {e}")
 
     counts = [len(c) for c in uthmani] if uthmani else None
     try:
@@ -375,10 +384,39 @@ def main():
     hadith = [] if a.skip_hadith else build_hadith(out)
 
     manifest = {"built": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "arabic": arabic, "translations": trans,
-                "hadith": hadith, "words": bool(wbw) or (out / "words" / "1.json").exists(), "wbwEnglish": wbw, "errors": errors}
+                "hadith": hadith, "words": bool(wbw) or (out / "words" / "1.json").exists(), "wbwEnglish": wbw, "biasTests": bias_tests or [], "errors": errors}
     dump(out / "manifest.json", manifest)
     print(json.dumps({"translations": len(trans), "arabic": [x["id"] for x in arabic], "hadith": [x["id"] for x in hadith],
                       "wbw_surahs": wbw, "errors": errors}, indent=1, ensure_ascii=False))
+
+
+def faithfulness(bias_path, trans, texts):
+    """How faithful is each English translation? Test its own text of the documented problem verses
+    (tests in site/translation-bias.json) and record which ones add the documented interpretation."""
+    bias = json.loads(Path(bias_path).read_text(encoding="utf-8"))
+    tests = [(it["id"], it["title"], t) for it in bias.get("items", []) for t in it.get("tests", [])]
+    for tr in trans:
+        q = texts.get(tr["id"])
+        if not q or not tests:
+            continue
+        flags, tested = [], 0
+        for eid, title, t in tests:
+            s, v = map(int, t["ref"].split(":"))
+            try:
+                txt = q[s - 1][v - 1] or ""
+            except IndexError:
+                continue
+            if not txt.strip():
+                continue
+            tested += 1
+            if t.get("friendsOnly"):
+                bad = bool(re.search(r"friend", txt, re.I)) and not re.search(r"protect|all(y|ies)|guardian|patron|helper|supporter", txt, re.I)
+            else:
+                bad = bool(re.search(t["adds"], txt, re.I))
+            if bad:
+                flags.append({"id": eid, "ref": t["ref"], "label": t["label"]})
+        tr["faith"] = {"tested": tested, "kept": tested - len(flags), "flags": flags}
+    return [{"id": eid, "ref": t["ref"]} for eid, _, t in tests]
 
 
 if __name__ == "__main__":
