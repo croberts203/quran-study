@@ -128,7 +128,9 @@
     "file": "PERF 558, recto.jpg",
     "by": "Austrian National Library (Papyrussammlung)",
     "lic": "Public domain"
-   }
+   },
+   "held": "Austrian National Library, Papyrus Collection, Vienna (PERF 558)",
+   "found": "Found at Ihnasiya (ancient Herakleopolis) in Middle Egypt, among the papyri bought for Archduke Rainer's collection in the 1880s."
   },
   {
    "id": "zuhayr",
@@ -148,7 +150,9 @@
    "img": {
     "file": "Zuhayr inscription.png",
     "lic": "Public domain (per Commons)"
-   }
+   },
+   "held": "In place, carved on a sandstone boulder near al-Hijr (Mada'in Salih), north-west Saudi Arabia",
+   "found": "Recorded in 1999 by the Saudi archaeologist Ali Ibrahim al-Ghabban, who published it with Robert Hoyland in 2008."
   },
   {
    "id": "coins",
@@ -169,7 +173,9 @@
     "file": "Pre-reform issues, Arab-Sasanian. Bishr b. Marwan. fl. AH 73-75 - AD 692-694. AR Drachm.jpg",
     "lic": "See Commons page",
     "cap": "Arab-Sasanian drachm of AH 74 (693/4) with 'bismillah Muhammad rasul Allah' in the margin"
-   }
+   },
+   "held": "Examples are in museum and private collections; the pictured coin's owner is given on its photo page",
+   "found": "The earliest coins naming Muhammad were struck at Bishapur in Fars (south-west Iran) in AH 66 (685/686); the one pictured is a later issue of the governor Bishr ibn Marwan."
   },
   {
    "id": "dome",
@@ -189,7 +195,9 @@
     "file": "Jérusalem - Dôme du Rocher - mosaïque intérieure.jpg",
     "by": "PRA",
     "lic": "CC BY-SA (own work)"
-   }
+   },
+   "held": "In place, on the Temple Mount (Haram al-Sharif), Jerusalem",
+   "found": "Mosaic inscriptions around the inner octagonal arcade, put up by the caliph 'Abd al-Malik."
   },
   {
    "id": "constitution-medina",

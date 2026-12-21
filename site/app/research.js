@@ -29,7 +29,7 @@ export function docFigure(img, alt, opts = {}) {
   return h("figure", { class: `doc-fig${opts.small ? " sm" : ""}` },
     h("a", { href: page, target: "_blank", rel: "noopener", title: "Open the full-size picture on Wikimedia Commons" },
       h("img", { src: commonsURL(img.file, opts.small ? 480 : 1000), alt: `Photo: ${alt}`, loading: "lazy", onerror: (e) => e.target.closest("figure")?.remove() })),
-    h("figcaption", { class: "tiny muted" }, img.cap ? [img.cap, " · "] : null, credit, " · ", h("a", { href: page, target: "_blank", rel: "noopener" }, "full size ›")));
+    h("figcaption", { class: "tiny muted" }, img.cap ? [img.cap, " · "] : null, opts.where ? [h("b", {}, "Location: "), opts.where, " · "] : null, credit, " · ", h("a", { href: page, target: "_blank", rel: "noopener" }, "full size ›")));
 }
 // verse → [{tab, item}] for markers in the reader
 let VIDX = null;
@@ -68,9 +68,9 @@ export function entryBody(k, d, it) {
   const views = it.views || [];
   return [
     h("div", { class: "chips" }, catChip(d, it), statusChip(d, it)),
-    docFigure(it.img, it.title),
+    docFigure(it.img, it.title, { where: it.held }),
     it.date ? h("p", { class: "small" }, h("b", {}, "Date: "), it.date) : null,
-    it.held ? h("p", { class: "small" }, h("b", {}, "Held: "), it.held) : null,
+    it.held ? h("p", { class: "small" }, h("b", {}, "Where it is now: "), it.held) : null,
     h("p", { class: "lead" }, it.summary),
     it.context ? h("dl", { class: "w5" }, ...[["Who", it.context.who], ["When", it.context.when], ["Why", it.context.why], ["What it meant then", it.context.then]].filter((x) => x[1]).flatMap(([a, b]) => [h("dt", {}, a), h("dd", {}, b)])) : null,
     it.a && it.b ? h("div", { class: "disc-cols" },
@@ -83,7 +83,7 @@ export function entryBody(k, d, it) {
       h("div", { class: "disc-col" }, h("div", { class: "disc-label" }, "Replaced by"), it.to.slice(0, 2).map((r) => passageBox(r, { max: 5 })))) : null,
     !it.a && !it.from && it.refs?.length && k !== "manuscripts" ? fold(`The text: ${fmtRef(it.refs[0])}`, passageBox(it.refs[0])) : null,
     (it.details || []).map((p) => h("p", {}, p)),
-    it.found ? h("p", {}, h("b", {}, "How it was found: "), it.found) : null,
+    it.found ? h("p", {}, h("b", {}, "Where it came from: "), it.found) : null,
     it.transmission ? h("p", { class: "small" }, h("b", {}, "How the text reached us: "), it.transmission) : null,
     it.coverage?.length ? h("p", { class: "small" }, h("b", {}, "Covers: "), it.coverage.map((r, i) => [i ? ", " : "", refLink(r)])) : null,
     it.explanations?.length ? h("div", {}, h("h4", {}, "Explanations offered"), h("ul", {}, it.explanations.map((x) => h("li", {}, x)))) : null,
