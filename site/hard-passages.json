@@ -1482,6 +1482,179 @@
      "y": 2001
     }
    ]
+  },
+  {
+   "id": "confine-4-15",
+   "title": "Confine women who commit indecency 'until death' (4:15)",
+   "cat": "punish",
+   "stance": "law",
+   "refs": [
+    "4:15-4:16",
+    "24:2"
+   ],
+   "summary": "Women who commit indecency (fāḥisha), attested by four witnesses, are to be confined to their houses 'until death takes them or God makes a way for them'. Men who commit it are to be 'punished' (4:16).",
+   "readings": [
+    "Classical: an early punishment abrogated by 24:2 (flogging) and the stoning hadith — the 'way' God made.",
+    "Modern: cited as an example of the step-by-step development of penal law; no longer applied.",
+    "Historians: shows the law of zinā changing during Muhammad's lifetime (Peters)."
+   ],
+   "sources": [
+    {
+     "a": "Rudolph Peters",
+     "t": "Crime and Punishment in Islamic Law",
+     "y": 2005
+    }
+   ]
+  },
+  {
+   "id": "rib",
+   "title": "'A woman is created from a rib' (hadith)",
+   "cat": "women",
+   "stance": "reported",
+   "refs": [
+    "4:1"
+   ],
+   "hadith": [
+    "bukhari:3331"
+   ],
+   "summary": "Bukhari 3331: 'Treat women well, for woman is created from a rib, and the most crooked part of the rib is its top; if you try to straighten it, you will break it.' The Quran itself says only that humans were created from 'a single soul, and from it its mate' (4:1).",
+   "readings": [
+    "Classical: read as advice to be patient with women's nature.",
+    "Modern: many scholars read it as a call to kindness; feminist scholars note it imports the Genesis rib story into Islam, though the Quran does not tell it.",
+    "Historians: a clear borrowing from Genesis 2:21-22 (Hassan; Barlas)."
+   ],
+   "bible": [
+    "Gen.2.21"
+   ],
+   "sources": [
+    {
+     "a": "Riffat Hassan",
+     "t": "Made from Adam's Rib? The Woman's Creation Question",
+     "y": 1985,
+     "j": "al-Mushir 27"
+    },
+    {
+     "a": "Asma Barlas",
+     "t": "'Believing Women' in Islam",
+     "y": 2002
+    }
+   ]
+  },
+  {
+   "id": "prostrate-husband",
+   "title": "'I would order the wife to prostrate to her husband' (hadith)",
+   "cat": "women",
+   "stance": "reported",
+   "refs": [],
+   "hadith": [
+    "tirmidhi:1159"
+   ],
+   "summary": "Tirmidhi 1159: 'If I were to order anyone to prostrate to anyone, I would order the wife to prostrate to her husband.' Graded ḥasan ṣaḥīḥ; a similar report in Abu Dawud 2140 is graded weak.",
+   "readings": [
+    "Classical: expresses the husband's great right over his wife.",
+    "Modern: some scholars stress the conditional form (it was not commanded); critics see it as the clearest statement of wifely subordination in hadith.",
+    "Historians: reflects the patriarchal family of the period (Ali)."
+   ],
+   "sources": [
+    {
+     "a": "Kecia Ali",
+     "t": "Sexual Ethics and Islam",
+     "y": 2006
+    }
+   ]
+  },
+  {
+   "id": "omen",
+   "title": "'Bad omen is in the woman, the house and the horse' (hadith)",
+   "cat": "women",
+   "stance": "reported",
+   "refs": [],
+   "hadith": [
+    "bukhari:5093"
+   ],
+   "summary": "Bukhari 5093: 'Evil omen is in the woman, the house and the horse.' Other reports in Bukhari say 'if there is an omen in anything', and Aisha is reported to have rejected the saying as something said by people before Islam.",
+   "readings": [
+    "Classical: commentators narrowed it (a bad-tempered wife, a cramped house, a stubborn horse).",
+    "Modern: often cited, with Aisha's correction, as an example of hadith that need context.",
+    "Historians: pre-Islamic omen beliefs that the hadith partly preserve and partly reject."
+   ],
+   "sources": [
+    {
+     "a": "Jonathan A. C. Brown",
+     "t": "Misquoting Muhammad",
+     "y": 2014
+    }
+   ]
+  },
+  {
+   "id": "prayer-woman-dog",
+   "title": "'A woman, a donkey and a dog interrupt the prayer' (hadith)",
+   "cat": "women",
+   "stance": "reported",
+   "refs": [],
+   "hadith": [
+    "muslim:511",
+    "bukhari:514"
+   ],
+   "summary": "Muslim 511: a woman, a donkey and a dog passing in front of someone praying break their prayer. Aisha objected, 'You have compared us to donkeys and dogs!' (Bukhari 514).",
+   "readings": [
+    "Classical: most schools held that nothing breaks the prayer, citing Aisha's report; Ahmad ibn Hanbal held that a black dog does.",
+    "Modern: frequently cited as a case where the Prophet's wife corrected other narrators.",
+    "Historians: an example of early debates over women's status within hadith itself (Nadwi)."
+   ],
+   "sources": [
+    {
+     "a": "Mohammad Akram Nadwi",
+     "t": "Al-Muhaddithat: The Women Scholars in Islam",
+     "y": 2007
+    }
+   ]
+  },
+  {
+   "id": "ibn-abi-sarh",
+   "title": "The scribe who left Islam, and those excluded from the amnesty at Mecca (hadith)",
+   "cat": "apostasy",
+   "stance": "reported",
+   "refs": [
+    "6:93"
+   ],
+   "hadith": [
+    "abudawud:4359",
+    "bukhari:1846"
+   ],
+   "summary": "At the conquest of Mecca (630) a general amnesty was given, but a few people were to be killed. ʿAbd Allah ibn Saʿd ibn Abi Sarh, a former scribe of revelation who had apostatised, was spared when ʿUthman interceded (Abu Dawud 4359); Ibn Khatal was killed while clinging to the Kaaba's curtains (Bukhari 1846).",
+   "readings": [
+    "Classical: cited as precedent for executing apostates and those who mocked the Prophet.",
+    "Modern: some scholars stress the general amnesty and that those killed had also committed murder or treason.",
+    "Historians: the early biographies say Ibn Abi Sarh claimed he had altered revelation while writing it down, a story Muslim scholars reject (Rubin)."
+   ],
+   "sources": [
+    {
+     "a": "Uri Rubin",
+     "t": "The Eye of the Beholder: The Life of Muḥammad as Viewed by the Early Muslims",
+     "y": 1995
+    }
+   ]
+  },
+  {
+   "id": "kinana",
+   "title": "The torture of Kinana at Khaybar (biography)",
+   "cat": "war",
+   "stance": "reported",
+   "refs": [],
+   "summary": "Ibn Ishaq's biography reports that after Khaybar fell, Kinana ibn al-Rabiʿ, the husband of Safiyya, was tortured to reveal where the tribe's treasure was hidden, and then killed. The story is not in the canonical hadith collections.",
+   "readings": [
+    "Traditional: many Muslim scholars reject the report, since Ibn Ishaq's chains are weak by hadith standards.",
+    "Critics: cite it as evidence of brutality in the early campaigns.",
+    "Historians: comes from the earliest biography but cannot be verified; it is one of many episodes where biography and hadith differ (Rubin)."
+   ],
+   "sources": [
+    {
+     "a": "Alfred Guillaume (tr.)",
+     "t": "The Life of Muhammad: A Translation of Ibn Isḥāq's Sīrat Rasūl Allāh",
+     "y": 1955
+    }
+   ]
   }
  ]
 }

@@ -130,6 +130,16 @@
      "ref": "8:39",
      "adds": "disbelie|unbelie|polythe|worship(ping)? (of )?others|shirk|idolatr|whole of the world",
      "label": "turns fitna into disbelief or idolatry"
+    },
+    {
+     "ref": "2:191",
+     "adds": "idolatr|polythe|shirk",
+     "label": "turns fitna into idolatry"
+    },
+    {
+     "ref": "2:217",
+     "adds": "temptation to idolatry|polythe|shirk",
+     "label": "turns fitna into idolatry"
     }
    ]
   },
@@ -919,6 +929,140 @@
      "ref": "39:6",
      "adds": "trimester|veil|membrane",
      "label": "adds a scientific explanation"
+    }
+   ]
+  },
+  {
+   "id": "lamastum",
+   "title": "'Or you have touched women' — touched, or had intercourse? (4:43, 5:6)",
+   "cat": "theology",
+   "refs": [
+    "4:43",
+    "5:6"
+   ],
+   "word": "aw lāmastumu n-nisāʾ",
+   "summary": "Ablution is needed after relieving oneself 'or touching women'. Most translations keep 'touched', which follows the Shafiʿi view that skin contact breaks ritual purity; Hanafis read it as a euphemism for intercourse. Sahih International's 'contacted' and Yusuf Ali's 'been in contact with' leave the question open.",
+   "sources": [
+    {
+     "a": "Wael B. Hallaq",
+     "t": "Sharīʿa: Theory, Practice, Transformations",
+     "y": 2009
+    }
+   ]
+  },
+  {
+   "id": "lawaqih",
+   "title": "'Fertilizing winds' — rain clouds, or pollination? (15:22)",
+   "cat": "science",
+   "refs": [
+    "15:22"
+   ],
+   "word": "ar-riyāḥa lawāqiḥ",
+   "summary": "Lawāqiḥ means 'pregnant' or 'impregnating'. Classical commentators said the winds 'impregnate' clouds with rain, which the verse then mentions. Modern claims read pollination into it; the Literal translation writes 'pollinators'.",
+   "sources": [
+    {
+     "a": "Taner Edis",
+     "t": "An Illusion of Harmony: Science and Religion in Islam",
+     "y": 2007
+    }
+   ],
+   "tests": [
+    {
+     "ref": "15:22",
+     "adds": "pollinat",
+     "label": "reads in pollination"
+    }
+   ]
+  },
+  {
+   "id": "returning-sky",
+   "title": "'The sky that returns' — rain, or orbits? (86:11)",
+   "cat": "science",
+   "refs": [
+    "86:11"
+   ],
+   "word": "was-samāʾi dhāti r-rajʿ",
+   "summary": "Classical commentators read the sky 'of the return' as the sky that sends rain back again and again; most translations follow. Yusuf Ali adds '(in its round)', reading in the cycles of the heavens; modern claims link it to the atmosphere reflecting radiation.",
+   "sources": [
+    {
+     "a": "Taner Edis",
+     "t": "An Illusion of Harmony: Science and Religion in Islam",
+     "y": 2007
+    }
+   ],
+   "tests": [
+    {
+     "ref": "86:11",
+     "adds": "in its round|orbit|reflect",
+     "label": "reads in an astronomical cycle"
+    }
+   ]
+  },
+  {
+   "id": "nushuz",
+   "title": "Nushūz: arrogance, rebellion, or desertion? (4:34)",
+   "cat": "theology",
+   "refs": [
+    "4:34",
+    "4:128"
+   ],
+   "word": "wa-llātī takhāfūna nushūzahunna",
+   "summary": "Nushūz literally means rising up. Sahih International writes 'arrogance', Pickthall and Arberry 'rebellion', Yusuf Ali 'disloyalty and ill-conduct', Shakir 'desertion'. The same word is used of a husband in 4:128, where translations usually soften it to 'ill-conduct' or 'aversion'.",
+   "sources": [
+    {
+     "a": "Ayesha S. Chaudhry",
+     "t": "Domestic Violence and the Islamic Tradition",
+     "y": 2013
+    }
+   ]
+  },
+  {
+   "id": "wrist-5-38",
+   "title": "Cut off 'their hands' — 'from the wrist', 'the right'? (5:38)",
+   "cat": "added",
+   "refs": [
+    "5:38"
+   ],
+   "word": "fa-qṭaʿū aydiyahumā",
+   "summary": "The verse says 'cut off the hands' of the male and female thief. Which hand, from where, and for how much theft were set by hadith and jurists; Hilali-Khan writes these details into the verse: '(from the wrist joint) the (right) hand'.",
+   "sources": [
+    {
+     "a": "Rudolph Peters",
+     "t": "Crime and Punishment in Islamic Law",
+     "y": 2005
+    }
+   ],
+   "tests": [
+    {
+     "ref": "5:38",
+     "adds": "wrist|\\(right\\)",
+     "label": "adds which hand and where"
+    }
+   ]
+  },
+  {
+   "id": "apes-like",
+   "title": "'Be apes' — or 'be like apes'? (2:65)",
+   "cat": "softened",
+   "refs": [
+    "2:65",
+    "7:166",
+    "5:60"
+   ],
+   "word": "kūnū qiradatan khāsiʾīn",
+   "summary": "God tells the Sabbath-breakers 'Be apes, despised'. Most commentators took it as a real transformation; the early exegete Mujahid said it was a metaphor for their hearts. Shakir writes 'Be (as) apes' and Ahmed Ali 'Become (like) apes', following the metaphorical view.",
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ],
+   "tests": [
+    {
+     "ref": "2:65",
+     "adds": "\\((as|like)\\)",
+     "label": "makes it a comparison"
     }
    ]
   }

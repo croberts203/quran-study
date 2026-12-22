@@ -540,6 +540,82 @@
      "y": 1999
     }
    ]
+  },
+  {
+   "id": "anastasius",
+   "title": "Anastasius of Sinai (c. 690s)",
+   "cat": "christian",
+   "status": "adds",
+   "summary": "A monk at Mount Sinai writes stories about the Saracens and warns Christians against their teaching that Christ was not crucified; he reports Arabs working on the Temple Mount in Jerusalem.",
+   "transmission": "Greek, in his Narrations and the Hodegos (Guide).",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "john-sedra",
+   "title": "The debate of Patriarch John and an emir",
+   "cat": "christian",
+   "status": "adds",
+   "summary": "A Syriac account of a Jacobite patriarch answering an Arab emir's questions about Christ's divinity and the Gospels, said to be from about 644. The emir asks for the Gospel to be translated into Arabic, but the text may be later than it claims.",
+   "transmission": "Syriac manuscript; date disputed (644 or early 8th century).",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "theophanes",
+   "title": "Theophanes the Confessor (c. 815)",
+   "cat": "christian",
+   "status": "adds",
+   "summary": "A Byzantine chronicle that gives a hostile life of Muhammad and dates the conquests. It drew on an eastern source, now lost, written in the 8th century, so it is a later but independent witness.",
+   "transmission": "Greek chronicle, widely copied in Byzantium.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "qusayr-amra",
+   "title": "The painting of six kings at Qusayr ʿAmra (c. 730s)",
+   "cat": "document",
+   "status": "adds",
+   "summary": "A fresco in an Umayyad desert bathhouse in Jordan shows six rulers, labelled in Greek and Arabic — including the Byzantine emperor, the Sasanian shah and Roderic of Spain — as if acknowledging the Umayyad caliph.",
+   "transmission": "Painted building still standing; a UNESCO World Heritage site.",
+   "sources": [
+    {
+     "a": "Garth Fowden",
+     "t": "Qusayr ʿAmra: Art and the Umayyad Elite in Late Antique Syria",
+     "y": 2004
+    }
+   ]
+  },
+  {
+   "id": "milestones",
+   "title": "ʿAbd al-Malik's milestones (c. 690s)",
+   "cat": "document",
+   "status": "confirms",
+   "summary": "Milestones on the road from Damascus to Jerusalem name 'the servant of God ʿAbd al-Malik, commander of the faithful' and give distances in Arabic — part of his programme of making Arabic and Islam the public language of the empire.",
+   "transmission": "Several stones survive in museums.",
+   "sources": [
+    {
+     "a": "Amikam Elad",
+     "t": "The Southern Golan in the Early Muslim Period: The Significance of Two Newly Discovered Milestones of ʿAbd al-Malik",
+     "y": 1999,
+     "j": "Der Islam 76"
+    }
+   ]
   }
  ]
 }

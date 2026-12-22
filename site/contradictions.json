@@ -1802,6 +1802,127 @@
      "y": 923
     }
    ]
+  },
+  {
+   "id": "ad-wind",
+   "title": "Seven nights and eight days, or one day of calamity? (69:7, 54:19)",
+   "cat": "people",
+   "a": {
+    "label": "Seven nights and eight days",
+    "refs": [
+     "69:6-69:7"
+    ]
+   },
+   "b": {
+    "label": "A day of continuous calamity",
+    "refs": [
+     "54:19"
+    ]
+   },
+   "refs": [
+    "69:7",
+    "54:19"
+   ],
+   "summary": "The wind that destroyed ʿĀd blew 'seven nights and eight days in succession' (69:7), but 54:19 says 'We sent upon them a screaming wind on a day of continuous misfortune'.",
+   "explanations": [
+    "Commentators: the 'day' is the time of disaster in general, or the day it began, or 'day' in the sense of an era."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Discussed in the classical mushkil literature."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān",
+     "y": 880
+    }
+   ]
+  },
+  {
+   "id": "hell-food",
+   "title": "The only food in hell: zaqqūm, ghislīn, or ḍarīʿ?",
+   "cat": "theology",
+   "a": {
+    "label": "The tree of zaqqūm",
+    "refs": [
+     "37:62-37:66",
+     "44:43-44:46"
+    ]
+   },
+   "b": {
+    "label": "'No food except…' ghislīn / ḍarīʿ",
+    "refs": [
+     "69:36",
+     "88:6"
+    ]
+   },
+   "refs": [
+    "69:36",
+    "88:6"
+   ],
+   "summary": "The damned eat from the tree of zaqqūm (37:66), yet 69:36 says they have 'no food except ghislīn' (foul pus) and 88:6 'no food except ḍarīʿ' (a thorny plant).",
+   "explanations": [
+    "Commentators: different groups of the damned eat different foods, or the descriptions are of different stages and levels of hell."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Vivid imagery in different surahs, harmonised by later commentators."
+    }
+   ],
+   "sources": [
+    {
+     "a": "al-Tabari",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "y": 923
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Could Muhammad write?",
+   "cat": "people",
+   "a": {
+    "label": "The unlettered prophet",
+    "refs": [
+     "7:157",
+     "29:48"
+    ]
+   },
+   "b": {
+    "label": "He wrote at Hudaybiyya",
+    "refs": [
+     "48:1"
+    ]
+   },
+   "refs": [
+    "29:48",
+    "7:157"
+   ],
+   "hadith": [
+    "bukhari:4251"
+   ],
+   "summary": "'You did not recite any scripture before it, nor write one with your right hand' (29:48); Muhammad is al-nabī al-ummī (7:157). But Bukhari 4251 reports that at Hudaybiyya he took the treaty and wrote 'Muhammad son of ʿAbd Allah' himself after ʿAli refused to erase 'Messenger of God'.",
+   "explanations": [
+    "Some scholars (such as al-Bajī, d. 1081) accepted that he wrote miraculously or learned to; most said he had it written for him."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Ummī may mean 'gentile' rather than illiterate; 29:48 speaks only of the time before revelation (Günther)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Sebastian Günther",
+     "t": "Muḥammad, the Illiterate Prophet",
+     "y": 2002,
+     "j": "Journal of Qur'anic Studies 4"
+    }
+   ]
   }
  ]
 }
