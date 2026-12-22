@@ -982,6 +982,200 @@
      "y": 2018
     }
    ]
+  },
+  {
+   "id": "waiting-65-4",
+   "title": "Waiting period for those 'who have not menstruated' (65:4)",
+   "cat": "minors",
+   "stance": "law",
+   "refs": [
+    "65:4"
+   ],
+   "summary": "The waiting period after divorce is three months for women past menstruation 'and for those who have not menstruated'. Classical commentators read the second group as girls not yet of age who had been married, which assumes marriage before puberty is possible.",
+   "readings": [
+    "Classical: the verse was cited in law to show that marriage of a prepubescent girl was valid, though consummation was tied to physical readiness.",
+    "Modern: many scholars read 'have not menstruated' as women with absent periods, and most Muslim-majority states now set minimum marriage ages.",
+    "Historians: early marriage of girls was normal in the ancient and medieval world; see also 'Aisha's age' (Ali)."
+   ],
+   "sources": [
+    {
+     "a": "Kecia Ali",
+     "t": "Sexual Ethics and Islam",
+     "y": 2006
+    }
+   ]
+  },
+  {
+   "id": "mutah",
+   "title": "Temporary marriage (mutʿa) (4:24)",
+   "cat": "women",
+   "stance": "permitted",
+   "refs": [
+    "4:24"
+   ],
+   "hadith": [
+    "muslim:1406"
+   ],
+   "summary": "4:24 permits paying women 'for the enjoyment you have had of them' (istamtaʿtum). Muslim 1406 reports the Prophet permitting fixed-term marriage on campaigns and later forbidding it. Ibn ʿAbbas and Ibn Masʿud are reported to have read 'for a fixed term' in the verse.",
+   "readings": [
+    "Sunni: allowed for a time, then forbidden forever by the Prophet (or by ʿUmar).",
+    "Twelver Shiʿi: still lawful; ʿUmar had no authority to forbid what the Quran allowed.",
+    "Critics on both sides: Shiʿi scholars criticise its abuse as disguised prostitution; Sunni 'misyar' and other contracts raise similar questions (Haeri)."
+   ],
+   "sources": [
+    {
+     "a": "Shahla Haeri",
+     "t": "Law of Desire: Temporary Marriage in Shi'i Iran",
+     "y": 1989
+    }
+   ]
+  },
+  {
+   "id": "triple-divorce",
+   "title": "Divorce by the husband, and remarriage only after another husband (2:229-230)",
+   "cat": "women",
+   "stance": "law",
+   "refs": [
+    "2:228-2:232",
+    "65:1-65:2"
+   ],
+   "summary": "A husband may divorce twice and take his wife back; after a third divorce she may not return to him 'until she marries another husband' (2:230). The wife can obtain divorce only by giving back her dower (khulʿ, 2:229) or through a judge.",
+   "readings": [
+    "Classical: many jurists let a husband pronounce all three divorces at once; this led to 'ḥalāla' marriages arranged so a couple could reunite.",
+    "Modern: many countries count a triple pronouncement as one; India banned instant triple talaq in 2019.",
+    "Historians: the rules limited a husband's earlier unlimited power to divorce and take back, while keeping divorce in men's hands (Ali)."
+   ],
+   "sources": [
+    {
+     "a": "Kecia Ali",
+     "t": "Sexual Ethics and Islam",
+     "y": 2006
+    }
+   ]
+  },
+  {
+   "id": "stones-jews",
+   "title": "'The stone will say: there is a Jew behind me' (hadith)",
+   "cat": "others",
+   "stance": "reported",
+   "refs": [],
+   "hadith": [
+    "bukhari:2926"
+   ],
+   "summary": "Bukhari 2926: 'The Hour will not come until you fight the Jews, and the stone behind which a Jew hides will say: O Muslim, there is a Jew hiding behind me, so kill him.' The saying appears in the Hamas charter (1988).",
+   "readings": [
+    "Classical: an end-times prophecy tied to the battle against the Dajjal, whose followers are said to be Jews.",
+    "Modern: many Muslim scholars place it in the apocalyptic future, not politics today; its use in antisemitic propaganda is widely condemned and also widely circulated.",
+    "Historians: apocalyptic hadith reflect 8th-century conflicts and hopes rather than Muhammad's own time (Cook)."
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    }
+   ]
+  },
+  {
+   "id": "pray-polytheists",
+   "title": "No prayers of forgiveness for polytheist relatives (9:113-114)",
+   "cat": "others",
+   "stance": "commanded",
+   "refs": [
+    "9:113-9:114",
+    "60:4"
+   ],
+   "summary": "'It is not for the Prophet and the believers to ask forgiveness for the polytheists, even if they are relatives.' Tradition links it to Muhammad's uncle Abu Talib, who raised him but died a polytheist (Bukhari 1360).",
+   "readings": [
+    "Classical: forbids praying for the salvation of those who died as polytheists.",
+    "Modern: many scholars distinguish praying for forgiveness after death from kindness, grief and prayer for living relatives.",
+    "Historians: reflects the sharp line drawn between the Muslim community and pagan kin in Muhammad's last years."
+   ],
+   "hadith": [
+    "bukhari:1360"
+   ],
+   "sources": [
+    {
+     "a": "Mohammad Hassan Khalil",
+     "t": "Islam and the Fate of Others: The Salvation Question",
+     "y": 2012
+    }
+   ]
+  },
+  {
+   "id": "beat-children",
+   "title": "'Beat them for it at ten' (hadith on children and prayer)",
+   "cat": "punish",
+   "stance": "commanded",
+   "refs": [],
+   "hadith": [
+    "abudawud:495"
+   ],
+   "summary": "Abu Dawud 495: 'Command your children to pray at seven, and beat them for it at ten, and separate their beds.' Al-Albani graded it ḥasan ṣaḥīḥ.",
+   "readings": [
+    "Classical: permits light discipline; jurists set limits (not the face, no injury).",
+    "Modern: many scholars and Muslim-majority states discourage or ban physical punishment of children; others defend 'light' smacking.",
+    "Historians: corporal discipline of children was normal across pre-modern societies."
+   ],
+   "sources": [
+    {
+     "a": "Avner Giladi",
+     "t": "Children of Islam: Concepts of Childhood in Medieval Muslim Society",
+     "y": 1992
+    }
+   ]
+  },
+  {
+   "id": "drinking-lashes",
+   "title": "Lashes for drinking alcohol (hadith)",
+   "cat": "punish",
+   "stance": "law",
+   "refs": [
+    "5:90-5:91"
+   ],
+   "hadith": [
+    "bukhari:6773",
+    "bukhari:6779"
+   ],
+   "summary": "The Quran forbids wine but sets no worldly penalty. Hadith report drinkers beaten with palm stalks and shoes in the Prophet's time; Abu Bakr gave forty lashes and ʿUmar raised it to eighty (Bukhari 6773, 6779).",
+   "readings": [
+    "Classical: became a fixed (ḥadd) penalty of forty or eighty lashes.",
+    "Modern: applied in a few states; many scholars note it rests on hadith and the Companions' decisions, not the Quran.",
+    "Historians: an example of law developing after Muhammad (Peters)."
+   ],
+   "sources": [
+    {
+     "a": "Rudolph Peters",
+     "t": "Crime and Punishment in Islamic Law",
+     "y": 2005
+    }
+   ]
+  },
+  {
+   "id": "grave-punishment",
+   "title": "Punishment in the grave (hadith; 40:46)",
+   "cat": "hell",
+   "stance": "imagery",
+   "refs": [
+    "40:45-40:46"
+   ],
+   "hadith": [
+    "bukhari:1372",
+    "bukhari:1374"
+   ],
+   "summary": "Hadith describe two angels questioning the dead in the grave and punishing unbelievers and sinners there before the Day of Judgment. Bukhari 1372 says Aisha first heard of it from a Jewish woman, which the Prophet then confirmed.",
+   "readings": [
+    "Traditional: an article of Sunni creed, linked to 40:46 (Pharaoh's people exposed to the Fire morning and evening).",
+    "Some Muʿtazila and modern Quranists rejected it as not in the Quran.",
+    "Historians: the idea parallels Jewish teachings on judgment in the grave (ḥibbuṭ ha-qever) — as Bukhari 1372 itself suggests."
+   ],
+   "sources": [
+    {
+     "a": "Jane I. Smith and Yvonne Y. Haddad",
+     "t": "The Islamic Understanding of Death and Resurrection",
+     "y": 1981
+    }
+   ]
   }
  ]
 }

@@ -902,6 +902,418 @@
      "y": 1209
     }
    ]
+  },
+  {
+   "id": "god-knows",
+   "title": "'So that We may know' — doesn't God already know?",
+   "cat": "theology",
+   "a": {
+    "label": "God knows everything",
+    "refs": [
+     "6:59",
+     "57:22"
+    ]
+   },
+   "b": {
+    "label": "Tests 'so that God may know'",
+    "refs": [
+     "2:143",
+     "3:140",
+     "47:31"
+    ]
+   },
+   "refs": [
+    "2:143",
+    "6:59"
+   ],
+   "summary": "God knows the unseen and every leaf that falls (6:59), yet several verses say He tests people 'so that We may know' who follows the Messenger (2:143) or who strives (47:31).",
+   "explanations": [
+    "Commentators say it means 'so that it becomes known in fact' or 'so that We distinguish', not that God learns something new (al-Tabari; al-Razi)."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "The phrase belongs to the Quran's covenant language of testing, older than later theology of divine foreknowledge."
+    }
+   ],
+   "sources": [
+    {
+     "a": "al-Tabari",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "y": 923
+    },
+    {
+     "a": "Fakhr al-Din al-Razi",
+     "t": "Mafātīḥ al-ghayb (commentary)",
+     "y": 1209
+    }
+   ]
+  },
+  {
+   "id": "satan-power",
+   "title": "Does Satan have power over the believers?",
+   "cat": "theology",
+   "a": {
+    "label": "No authority over God's servants",
+    "refs": [
+     "15:42",
+     "16:99"
+    ]
+   },
+   "b": {
+    "label": "He made Adam slip and tempts prophets",
+    "refs": [
+     "2:36",
+     "22:52",
+     "7:200"
+    ]
+   },
+   "refs": [
+    "15:42",
+    "2:36"
+   ],
+   "summary": "Satan has 'no authority' over God's servants (15:42; 16:99), yet he made Adam and his wife slip (2:36) and casts into the wishes of every prophet (22:52).",
+   "explanations": [
+    "Satan can whisper and tempt but cannot compel; 'authority' (sulṭān) means power to force (al-Razi)."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Distinguishes temptation from domination, as in late antique Christian thought."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Fakhr al-Din al-Razi",
+     "t": "Mafātīḥ al-ghayb (commentary)",
+     "y": 1209
+    }
+   ]
+  },
+  {
+   "id": "deeds-weighed",
+   "title": "Will unbelievers' deeds be weighed?",
+   "cat": "theology",
+   "a": {
+    "label": "All deeds weighed",
+    "refs": [
+     "21:47",
+     "7:8-7:9"
+    ]
+   },
+   "b": {
+    "label": "No weight for them",
+    "refs": [
+     "18:105"
+    ]
+   },
+   "refs": [
+    "21:47",
+    "18:105"
+   ],
+   "summary": "'We will set up the just scales… no soul will be wronged at all' (21:47), but of the unbelievers: 'We will not assign them any weight on the Day of Resurrection' (18:105).",
+   "explanations": [
+    "Commentators: their deeds are weighed but count for nothing; or 'no weight' means they have no honour or standing."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "A pair treated in the early mushkil literature."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān",
+     "y": 880
+    }
+   ]
+  },
+  {
+   "id": "ask-each-other",
+   "title": "Will people ask each other on Judgment Day?",
+   "cat": "theology",
+   "a": {
+    "label": "They will not ask one another",
+    "refs": [
+     "23:101",
+     "28:66"
+    ]
+   },
+   "b": {
+    "label": "They will turn to question each other",
+    "refs": [
+     "37:27",
+     "52:25"
+    ]
+   },
+   "refs": [
+    "23:101",
+    "37:27"
+   ],
+   "summary": "'There will be no kinship between them that day, nor will they ask one another' (23:101), but 'they will turn to one another, questioning' (37:27).",
+   "explanations": [
+    "Ibn ʿAbbas is reported to have answered: at the first blowing of the trumpet they will not ask; later they will (Bukhari's commentary on surah 41)."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "One of the questions put to Ibn ʿAbbas in the same report as the creation-order question."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān",
+     "y": 880
+    }
+   ]
+  },
+  {
+   "id": "jonah-shore",
+   "title": "Was Jonah cast on the shore, or saved from it?",
+   "cat": "people",
+   "a": {
+    "label": "Cast on the shore, sick",
+    "refs": [
+     "37:139-37:146"
+    ]
+   },
+   "b": {
+    "label": "Would have been cast out blameworthy, but for grace",
+    "refs": [
+     "68:48-68:50"
+    ]
+   },
+   "refs": [
+    "37:145",
+    "68:49"
+   ],
+   "summary": "37:145 says 'We threw him onto the open shore while he was sick'; 68:49 says 'had not grace from his Lord reached him, he would have been thrown onto the open shore while blameworthy'.",
+   "explanations": [
+    "He was thrown out, but not 'blameworthy' — God's grace (his repentance in the fish) removed the blame."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Two retellings of the Jonah story with different emphases."
+    }
+   ],
+   "bible": [
+    "Jonah.2.10"
+   ],
+   "sources": [
+    {
+     "a": "al-Tabari",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "y": 923
+    }
+   ]
+  },
+  {
+   "id": "four-wives",
+   "title": "Marry up to four if you can be just — but you never can (4:3, 4:129)",
+   "cat": "law",
+   "a": {
+    "label": "Up to four, if just",
+    "refs": [
+     "4:3"
+    ]
+   },
+   "b": {
+    "label": "You will never be able to be just",
+    "refs": [
+     "4:129"
+    ]
+   },
+   "refs": [
+    "4:3",
+    "4:129"
+   ],
+   "summary": "4:3 allows up to four wives 'but if you fear you will not be just, then one'. 4:129 says 'you will never be able to be just between women, however much you wish'.",
+   "explanations": [
+    "Classical: 4:3 requires fair treatment in time and money; 4:129 refers to love, which cannot be equal, so it does not forbid polygyny.",
+    "Some modern scholars (Muhammad ʿAbduh; the Tunisian Code of 1956) read the two together as effectively forbidding it."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "The pair became the main Quranic argument for restricting polygyny in modern law (Ali)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Kecia Ali",
+     "t": "Sexual Ethics and Islam",
+     "y": 2006
+    }
+   ]
+  },
+  {
+   "id": "retaliation-pairs",
+   "title": "'The free for the free' or 'a life for a life'? (2:178, 5:45)",
+   "cat": "law",
+   "a": {
+    "label": "Like for like by status",
+    "refs": [
+     "2:178"
+    ]
+   },
+   "b": {
+    "label": "A life for a life",
+    "refs": [
+     "5:45"
+    ]
+   },
+   "refs": [
+    "2:178",
+    "5:45"
+   ],
+   "summary": "2:178 prescribes retaliation 'the free for the free, the slave for the slave, the female for the female'; 5:45 states 'a life for a life', which it says was written in the Torah.",
+   "explanations": [
+    "Hanafis used 5:45 to allow killing a free man for a slave or a Muslim for a non-Muslim; other schools did not, holding 2:178 decisive for Muslims."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "A long-running juristic disagreement over equality before the law (Peters)."
+    }
+   ],
+   "bible": [
+    "Exod.21.23"
+   ],
+   "sources": [
+    {
+     "a": "Rudolph Peters",
+     "t": "Crime and Punishment in Islamic Law",
+     "y": 2005
+    }
+   ]
+  },
+  {
+   "id": "jesus-death",
+   "title": "Did Jesus die? (3:55, 19:33, 4:157)",
+   "cat": "people",
+   "a": {
+    "label": "'I will take you' and 'the day I die'",
+    "refs": [
+     "3:55",
+     "5:117",
+     "19:33"
+    ]
+   },
+   "b": {
+    "label": "They did not kill him",
+    "refs": [
+     "4:157-4:158"
+    ]
+   },
+   "refs": [
+    "3:55",
+    "4:157"
+   ],
+   "summary": "God tells Jesus 'I will take you (mutawaffīka) and raise you to Me' (3:55); the infant Jesus speaks of 'the day I die' (19:33). But 4:157 says they did not kill or crucify him.",
+   "explanations": [
+    "Most commentators read mutawaffīka as 'taking' him alive, and his death as still to come after his return.",
+    "Some (Ahmadiyya; some modern scholars) say Jesus died a natural death later; 4:157 denies only that the Jews killed him."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "The verb normally means to take a soul at death; the denial in 4:157 may deny who caused the death rather than the death itself (Lawson; Reynolds)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Todd Lawson",
+     "t": "The Crucifixion and the Qur'an",
+     "y": 2009
+    }
+   ]
+  },
+  {
+   "id": "warner-or-fighter",
+   "title": "Only a warner, or a commander in war?",
+   "cat": "law",
+   "a": {
+    "label": "Only a reminder, not a controller",
+    "refs": [
+     "88:21-88:22",
+     "50:45",
+     "10:99"
+    ]
+   },
+   "b": {
+    "label": "Fight and be harsh",
+    "refs": [
+     "9:73",
+     "9:29",
+     "8:39"
+    ]
+   },
+   "refs": [
+    "88:21-88:22",
+    "9:73"
+   ],
+   "summary": "Muhammad is told 'you are only a reminder; you are not a controller over them' (88:21-22), yet also 'strive against the unbelievers and the hypocrites, and be harsh with them' (9:73).",
+   "explanations": [
+    "Classical: the Meccan verses were superseded by the Medinan war verses (see Abrogation).",
+    "Modern: the verses address different situations; preaching never becomes forced conversion (2:256)."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Reflects the move from a persecuted preacher in Mecca to a political and military leader in Medina."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Asma Afsaruddin",
+     "t": "Striving in the Path of God",
+     "y": 2013
+    }
+   ]
+  },
+  {
+   "id": "hell-eternal",
+   "title": "Is hell forever?",
+   "cat": "theology",
+   "a": {
+    "label": "Eternally, forever",
+    "refs": [
+     "4:169",
+     "72:23"
+    ]
+   },
+   "b": {
+    "label": "'For ages' and 'except as your Lord wills'",
+    "refs": [
+     "78:23",
+     "11:106-11:107",
+     "6:128"
+    ]
+   },
+   "refs": [
+    "4:169",
+    "11:107"
+   ],
+   "summary": "The damned abide in hell 'forever' (4:169), but also 'for ages' (78:23) and 'as long as the heavens and earth endure, except as your Lord wills' (11:107).",
+   "explanations": [
+    "The majority hold hell eternal for unbelievers; Ibn Taymiyya and Ibn al-Qayyim discussed (and Ibn al-Qayyim argued for) the eventual end of hell's punishment."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "A real debate within Islamic theology, not only an outside objection (Khalil)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Mohammad Hassan Khalil",
+     "t": "Islam and the Fate of Others: The Salvation Question",
+     "y": 2012
+    }
+   ]
   }
  ]
 }

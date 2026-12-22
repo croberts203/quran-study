@@ -569,6 +569,172 @@
      "y": 2002
     }
    ]
+  },
+  {
+   "id": "divorce-provision",
+   "title": "Provision and housing for divorced women",
+   "refs": [
+    "2:241",
+    "65:6",
+    "2:236"
+   ],
+   "summary": "'For divorced women, provision according to what is fair — a duty on the righteous' (2:241); they must be housed during the waiting period and supported if pregnant (65:6).",
+   "before": "Jewish marriage contracts (ketubah) already guaranteed a payment to a divorced wife.",
+   "tension": [
+    {
+     "refs": [
+      "2:228",
+      "2:230"
+     ],
+     "text": "Divorce remained the husband's unilateral right; a wife needed his agreement or a judge."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Kecia Ali",
+     "t": "Marriage and Slavery in Early Islam",
+     "y": 2010
+    }
+   ]
+  },
+  {
+   "id": "consent",
+   "title": "A woman's consent to marriage",
+   "refs": [
+    "4:19"
+   ],
+   "hadith": [
+    "bukhari:5136",
+    "bukhari:6946"
+   ],
+   "summary": "Men may not 'inherit women against their will' (4:19). Hadith require asking a previously married woman and having a virgin's permission, which may be her silence (Bukhari 5136; 6946).",
+   "before": "Roman law required the consent of both spouses (though fathers had great power).",
+   "tension": [
+    {
+     "refs": [
+      "65:4"
+     ],
+     "text": "Classical law let a father marry off a young daughter without her consent (ijbār), and a virgin's silence counted as consent."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Kecia Ali",
+     "t": "Marriage and Slavery in Early Islam",
+     "y": 2010
+    }
+   ]
+  },
+  {
+   "id": "rules-of-war",
+   "title": "Limits in war: do not transgress, spare women and children",
+   "refs": [
+    "2:190",
+    "8:61",
+    "9:6"
+   ],
+   "hadith": [
+    "bukhari:3015"
+   ],
+   "summary": "'Fight those who fight you, but do not transgress' (2:190); make peace if they incline to peace (8:61); give asylum to an enemy who asks (9:6). Bukhari 3015 reports the Prophet forbade killing women and children.",
+   "before": "Deuteronomy 20:19 forbids cutting down fruit trees in a siege; Christian just-war theory began with Augustine.",
+   "tension": [
+    {
+     "refs": [
+      "8:12",
+      "33:26"
+     ],
+     "text": "Strike above the necks (8:12); the execution of the men of Qurayza (33:26) — see Difficult Passages."
+    }
+   ],
+   "bible": [
+    "Deut.20.19"
+   ],
+   "sources": [
+    {
+     "a": "Asma Afsaruddin",
+     "t": "Striving in the Path of God",
+     "y": 2013
+    }
+   ]
+  },
+  {
+   "id": "wine-gambling",
+   "title": "Banning alcohol and gambling",
+   "refs": [
+    "5:90-5:91",
+    "2:219"
+   ],
+   "summary": "Intoxicants and games of chance are 'filth of Satan's work', which cause enmity and keep people from remembering God (5:90-91).",
+   "before": "Nazirite vows (Numbers 6) and some Christian ascetics abstained from wine; no earlier major religion banned it for everyone.",
+   "tension": [
+    {
+     "refs": [
+      "47:15",
+      "16:67"
+     ],
+     "text": "Wine is praised as good provision in 16:67 and promised in paradise (47:15) — see Passages that appear to conflict."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Jane Dammen McAuliffe (ed.)",
+     "t": "Encyclopaedia of the Qur'ān",
+     "y": 2006
+    }
+   ]
+  },
+  {
+   "id": "nursing",
+   "title": "Two years of nursing, with the father paying",
+   "refs": [
+    "2:233",
+    "31:14",
+    "65:6"
+   ],
+   "summary": "Mothers may nurse their children two full years; the father must provide their food and clothing fairly, and no parent should be harmed over the child (2:233).",
+   "before": "The Babylonian Talmud discusses nursing for about 24 months (Ketubot 60a).",
+   "tension": [
+    {
+     "refs": [],
+     "text": "After divorce, classical law usually gave custody of older children to the father."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Avner Giladi",
+     "t": "Infants, Parents and Wet Nurses: Medieval Islamic Views on Breastfeeding",
+     "y": 1999
+    }
+   ]
+  },
+  {
+   "id": "neighbors",
+   "title": "Kindness to neighbours, near and far",
+   "refs": [
+    "4:36",
+    "107:7"
+   ],
+   "summary": "'Do good to parents, relatives, orphans, the needy, the near neighbour and the distant neighbour, the companion at your side, the traveller and those your right hands possess' (4:36).",
+   "before": "Leviticus 19:18 commands 'love your neighbour as yourself', and Jesus extends it in the Good Samaritan parable.",
+   "tension": [
+    {
+     "refs": [
+      "4:36"
+     ],
+     "text": "The same verse lists slaves ('those your right hands possess') among those to be treated well, without questioning slavery."
+    }
+   ],
+   "bible": [
+    "Lev.19.18"
+   ],
+   "sources": [
+    {
+     "a": "Jane Dammen McAuliffe (ed.)",
+     "t": "Encyclopaedia of the Qur'ān",
+     "y": 2006
+    }
+   ]
   }
  ]
 }
