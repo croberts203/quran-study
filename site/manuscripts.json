@@ -17,6 +17,10 @@
   "project": {
    "label": "Research projects",
    "color": "#6a5acd"
+  },
+  "later": {
+   "label": "Later masterpieces (11th–15th century)",
+   "color": "#8a2b5a"
   }
  },
  "items": [
@@ -721,6 +725,165 @@
      "a": "François Déroche",
      "t": "The One and the Many: The Early History of the Qur'an",
      "y": 2022
+    }
+   ]
+  },
+  {
+   "id": "leiden-arabe331",
+   "title": "Leiden Or. 14.545b–c and Paris Arabe 331",
+   "cat": "hijazi",
+   "rank": 9,
+   "date": "Radiocarbon dated 652–763 CE (95.4%); the Leiden leaf 14.545b most likely 652–715",
+   "held": "Leiden University Library (Netherlands) and the Bibliothèque nationale de France, Paris",
+   "found": "Long thought to be from the late 8th century from its script. Corpus Coranicum's Coranica project had two Leiden leaves radiocarbon tested, and they came out much older.",
+   "coverage": [],
+   "summary": "Leaves of one early codex in a Hijazi-style script, split between Leiden and Paris (BnF Arabe 331), with further leaves sold at auction in 2019.",
+   "details": [
+    "Abdallah El-Khatib published an edition of the Leiden leaves in 2023, including their verse-division marks."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "One of the four fragments whose radiocarbon dates showed they were older than their handwriting suggested (Marx and Jocham)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Michael Josef Marx and Tobias J. Jocham",
+     "t": "Radiocarbon (14C) Dating of Qurʾān Manuscripts",
+     "y": 2019
+    },
+    {
+     "a": "Abdallah El-Khatib",
+     "t": "Editing mss Leiden Or. 14.545 b–c: The Oldest Qurʾān Fragments in Leiden University Library",
+     "y": 2023,
+     "j": "Journal of Islamic Manuscripts 14"
+    }
+   ]
+  },
+  {
+   "id": "marcel5",
+   "title": "Codex Marcel 5 / Arabe 335",
+   "cat": "hijazi",
+   "rank": 10,
+   "date": "Radiocarbon dated 652–763 CE (95.4%, combined result)",
+   "held": "National Library of Russia, St Petersburg (Marcel 5, 17 leaves); Bibliothèque nationale de France (Arabe 335, 10 leaves); Leiden University Library (Or. 14.545a, 4 leaves); the Khalili Collection and elsewhere",
+   "found": "From the Mosque of ʿAmr in Old Cairo (Fustat); many of its leaves were taken by Jean-Joseph Marcel, who was in Egypt with Napoleon's expedition around 1800, and later dispersed.",
+   "coverage": [
+    "2:269-2:282",
+    "5:91-5:102"
+   ],
+   "summary": "A first-century codex of about 35 surviving leaves split across four collections. Two Leiden leaves were radiocarbon tested.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Shows how one early codex ended up scattered between Russia, France, the Netherlands and private hands, a common fate of the Fustat leaves."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Michael Josef Marx and Tobias J. Jocham",
+     "t": "Radiocarbon (14C) Dating of Qurʾān Manuscripts",
+     "y": 2019
+    }
+   ]
+  },
+  {
+   "id": "nurse-quran",
+   "title": "The Nurse's Quran (Muṣḥaf al-Ḥāḍina), Kairouan 1020",
+   "cat": "later",
+   "rank": 30,
+   "date": "Dated by its endowment note to 410 AH / 1019–20 CE",
+   "held": "Most of it in the Raqqada National Museum of Islamic Art, Kairouan (Tunisia); leaves in the Metropolitan Museum, the Museum of Islamic Art in Doha and elsewhere",
+   "found": "Kept in the library of the Great Mosque of Kairouan for centuries; the collection came to wide notice after an Egyptian article of 1897 criticised how it was being kept.",
+   "coverage": [],
+   "summary": "A huge parchment Quran commissioned by Fatima, the nurse of the Zirid ruler al-Muʿizz ibn Badis, and given as an endowment to the Great Mosque. Its endowment note names the scribe ʿAli ibn Ahmad al-Warraq and says the work was done under Durra the scribe, a woman, though her exact role is not stated.",
+   "details": [
+    "The first known use of the Kairouan style of Kufic script."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "A rare medieval Quran whose patron and one of its makers were women."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Metropolitan Museum of Art",
+     "t": "Bifolium from the 'Nurse's Qur'an' (Mushaf al-Hadina), acc. 2007.191",
+     "y": 2007
+    },
+    {
+     "a": "Sheila S. Blair",
+     "t": "Islamic Calligraphy",
+     "y": 2006
+    }
+   ]
+  },
+  {
+   "id": "baybars",
+   "title": "Sultan Baybars' Quran, Cairo 1304–06",
+   "cat": "later",
+   "rank": 31,
+   "date": "704–705 AH / 1304–06 CE",
+   "held": "British Library, London (Add MS 22406–22412)",
+   "found": "Commissioned by the emir Rukn al-Din Baybars al-Jashnakir, later Sultan Baybars II, for his Sufi lodge in Cairo; it came to the British Museum in the 19th century.",
+   "coverage": [],
+   "summary": "A seven-volume Quran written entirely in gold by the calligrapher Muhammad ibn al-Wahid and illuminated by Abu Bakr 'Sandal', Muhammad ibn Mubadir and Aydughdi al-Badri. It is the earliest dated Quran of the Mamluk period.",
+   "details": [
+    "Ibn al-Wahid (died 1311) was famous in his day, but this is his only work that survives for certain."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "A key manuscript for the history of Mamluk book art (David James)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "David James",
+     "t": "Qur'ans of the Mamluks",
+     "y": 1988
+    },
+    {
+     "a": "Colin F. Baker",
+     "t": "Qur'an Manuscripts: Calligraphy, Illumination, Design",
+     "y": 2007
+    }
+   ]
+  },
+  {
+   "id": "timur-giant",
+   "title": "The giant 'Baysunghur' Quran (c. 1400)",
+   "cat": "later",
+   "rank": 32,
+   "date": "Around 1400–1405 (Timurid)",
+   "held": "Scattered leaves: Astan Quds Razavi in Mashhad, the Metropolitan Museum, the Khalili Collection, the Museum of Islamic Art in Doha and others",
+   "found": "Linked to Prince Baysunghur only in the early 19th century, after the traveller James Baillie Fraser saw part of it at Quchan in north-east Iran.",
+   "coverage": [
+    "31:6"
+   ],
+   "summary": "The largest Quran known from the Middle Ages: seven lines of muhaqqaq script on sheets about 177 × 101 cm, so the whole would have needed about 800 double pages.",
+   "details": [
+    "Most scholars now think it was made for Timur himself. The 16th-century writer Qadi Ahmad tells of the calligrapher ʿUmar Aqtaʿ making a giant Quran for Timur after Timur was unimpressed by a tiny one that fitted in a ring."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Whether the surviving leaves are ʿUmar Aqtaʿ's Quran or another giant copy is still debated."
+    }
+   ],
+   "sources": [
+    {
+     "a": "David James",
+     "t": "After Timur: Qur'ans of the 15th and 16th Centuries",
+     "y": 1992
+    },
+    {
+     "a": "Sheila S. Blair",
+     "t": "Islamic Calligraphy",
+     "y": 2006
     }
    ]
   }

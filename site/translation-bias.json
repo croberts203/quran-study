@@ -1065,6 +1065,120 @@
      "label": "makes it a comparison"
     }
    ]
+  },
+  {
+   "id": "jalabib",
+   "title": "'Draw their outer garments over them' — or cover all but one eye? (33:59)",
+   "cat": "added",
+   "refs": [
+    "33:59",
+    "24:31"
+   ],
+   "word": "yudnīna ʿalayhinna min jalābībihinna",
+   "summary": "Women of the believers are told to draw their jilbābs (outer garments) over themselves 'so that they will be known and not abused'. Most translations keep it general; Pickthall and Yusuf Ali add '(when abroad)'. Hilali-Khan adds the strictest classical reading: '(i.e. screen themselves completely except the eyes or one eye to see the way)', which comes from a report attributed to Ibn ʿAbbas.",
+   "sources": [
+    {
+     "a": "Fadwa El Guindi",
+     "t": "Veil: Modesty, Privacy and Resistance",
+     "y": 1999
+    },
+    {
+     "a": "al-Tabari",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "y": 923
+    }
+   ],
+   "tests": [
+    {
+     "ref": "33:59",
+     "adds": "one eye|except the eyes",
+     "label": "adds covering all but the eyes"
+    }
+   ]
+  },
+  {
+   "id": "harth",
+   "title": "'Your wives are a tilth' — when, how, or where? (2:223)",
+   "cat": "theology",
+   "refs": [
+    "2:222-2:223"
+   ],
+   "word": "nisāʾukum ḥarthun lakum fa-ʾtū ḥarthakum annā shiʾtum",
+   "summary": "Annā can mean 'how', 'when' or 'from where'. Hadith link the verse to a Jewish belief about intercourse from behind (Bukhari 4528); jurists read it as permitting any position but only the 'place of tilth'. Sahih International writes 'however you wish', Shakir, Qarai and Itani 'whenever you like', Yusuf Ali and Hilali-Khan 'when or how'. Hilali-Khan and Mubarakpuri also add '(…ask Allah to bestow upon you pious offspring)'.",
+   "hadith": [
+    "bukhari:4528"
+   ],
+   "sources": [
+    {
+     "a": "Kecia Ali",
+     "t": "Sexual Ethics and Islam",
+     "y": 2006
+    }
+   ],
+   "tests": [
+    {
+     "ref": "2:223",
+     "adds": "pious offspring",
+     "label": "adds a commentary gloss"
+    }
+   ]
+  },
+  {
+   "id": "musiun",
+   "title": "'We are its expander' — the expanding universe? (51:47)",
+   "cat": "science",
+   "refs": [
+    "51:47"
+   ],
+   "word": "wa-innā la-mūsiʿūn",
+   "summary": "Mūsiʿūn comes from a root meaning 'wide, ample'. Classical commentators read 'We have ample power' or 'We are rich', or 'We made it wide'. Since the 20th century many translators write 'We are expanding it' (Sahih International, Qarai, Itani), and the verse is cited for the expanding universe. Daryabadi keeps 'verily We are powerful', Shakir 'the makers of things ample'.",
+   "sources": [
+    {
+     "a": "Taner Edis",
+     "t": "An Illusion of Harmony: Science and Religion in Islam",
+     "y": 2007
+    },
+    {
+     "a": "Nidhal Guessoum",
+     "t": "Islam's Quantum Question",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "falak",
+   "title": "Floating in an orbit — or in a sphere? (21:33, 36:40)",
+   "cat": "science",
+   "refs": [
+    "21:33",
+    "36:40"
+   ],
+   "word": "kullun fī falakin yasbaḥūn",
+   "summary": "Falak meant the turning celestial sphere of ancient astronomy, the round 'whorl' that carries a star. Most modern translations write 'orbit'; Arberry and Palmer write 'each swimming in a sky', Shakir 'celestial spheres', Rodwell 'its sphere'. The verse names the sun and moon together, which suits the old geocentric picture as well as the modern one.",
+   "sources": [
+    {
+     "a": "Nidhal Guessoum",
+     "t": "Islam's Quantum Question",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "mountains-pass",
+   "title": "Mountains passing like clouds — now, or on Judgement Day? (27:88)",
+   "cat": "science",
+   "refs": [
+    "27:87-27:88"
+   ],
+   "word": "wa-hiya tamurru marra s-saḥāb",
+   "summary": "The verse follows the trumpet blast of Judgement Day (27:87), and classical commentators read it as the mountains moving at the end of the world. Most translations use the future, 'they shall pass away'; Qarai and Itani use the present ('they drift', 'they pass'), which modern writers read as the Earth's rotation.",
+   "sources": [
+    {
+     "a": "Taner Edis",
+     "t": "An Illusion of Harmony: Science and Religion in Islam",
+     "y": 2007
+    }
+   ]
   }
  ],
  "testsNote": "Each test looks at one verse in each English translation's own text and flags it when the translation adds the documented interpretation, or narrows or widens the meaning in the documented way. Entries with no test are choices where scholars disagree about the Arabic itself."
