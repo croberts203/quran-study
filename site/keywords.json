@@ -296,5 +296,75 @@
   "scholars": [
    "Jeffery, The Foreign Vocabulary of the Qur'ān (1938) — masjid is an Aramaic borrowing"
   ]
+ },
+ "ولي": {
+  "word": "walī, awliyāʾ",
+  "note": "An ally, protector, patron or close friend. God is the walī of the believers (2:257). The plural awliyāʾ is the word in 5:51 ('do not take Jews and Christians as awliyāʾ'), where 'friends' and 'allies' give very different meanings — see Translation choices.",
+  "scholars": [
+   "Encyclopaedia of the Qur'ān, 'Friends and Friendship' (2002)"
+  ]
+ },
+ "نفق": {
+  "word": "munāfiq, infāq",
+  "note": "The same root gives 'spending' (infāq, giving in God's cause) and munāfiq, a 'hypocrite' — literally one with an exit tunnel, who professes belief but slips away. The hypocrites of Medina are condemned throughout the Medinan surahs (surah 63).",
+  "scholars": [
+   "Encyclopaedia of the Qur'ān, 'Hypocrites and Hypocrisy' (2002)"
+  ]
+ },
+ "قدر": {
+  "word": "qadar, qadr",
+  "note": "Measure, power and decree. God creates everything 'by measure' (54:49); the Night of Qadr (97) is the night of decree or power. The question of predestination (qadar) split early theologians.",
+  "scholars": [
+   "W. Montgomery Watt, Free Will and Predestination in Early Islam (1948)"
+  ]
+ },
+ "شفع": {
+  "word": "shafāʿa",
+  "note": "Intercession. Some verses deny any intercession on the Day of Judgment (2:48), others allow it 'with God's permission' (20:109). Hadith give Muhammad a great intercession for his community — see Passages that appear to conflict.",
+  "scholars": [
+   "Encyclopaedia of the Qur'ān, 'Intercession' (2002)"
+  ]
+ },
+ "جزي": {
+  "word": "jaza, jizya",
+  "note": "Recompense, reward or penalty; the same root gives jizya, the tax on non-Muslims in 9:29, understood as payment in return (for protection or for exemption from fighting).",
+  "scholars": [
+   "Yohanan Friedmann, Tolerance and Coercion in Islam (2003)"
+  ]
+ },
+ "صبر": {
+  "word": "ṣabr",
+  "note": "Patience and steadfastness: endurance in hardship and constancy in faith. God is 'with the patient' (2:153), and ṣabr is among the most praised virtues in the Quran.",
+  "scholars": [
+   "Toshihiko Izutsu, Ethico-Religious Concepts in the Qur'ān (1966)"
+  ]
+ },
+ "شكر": {
+  "word": "shukr",
+  "note": "Gratitude. Its opposite is kufr, which originally meant ingratitude as well as unbelief: to deny God's gifts is to be ungrateful (14:7).",
+  "scholars": [
+   "Toshihiko Izutsu, Ethico-Religious Concepts in the Qur'ān (1966)"
+  ]
+ },
+ "عهد": {
+  "word": "ʿahd",
+  "note": "Covenant, pact or promise. The Quran speaks of God's covenant with the Children of Israel (2:40) and with all humanity before birth (7:172), and treaties between Muslims and others (9:1-7).",
+  "scholars": [
+   "Encyclopaedia of the Qur'ān, 'Covenant' (2001)"
+  ]
+ },
+ "نزل": {
+  "word": "tanzīl",
+  "note": "To send down. The Quran is 'sent down' (tanzīl) — the same verb used for rain, iron (57:25) and cattle (39:6), so it does not always mean coming from the sky.",
+  "scholars": [
+   "Daniel A. Madigan, The Qur'ân's Self-Image (2001)"
+  ]
+ },
+ "كتب": {
+  "word": "kitāb",
+  "note": "Writing, a book, or what is decreed. Al-kitāb can mean the Quran, earlier scriptures, or God's heavenly record; the People of the Book (ahl al-kitāb) are Jews and Christians. The Quran calls itself a kitāb even while it was being recited, before it was a book.",
+  "scholars": [
+   "Daniel A. Madigan, The Qur'ân's Self-Image (2001)"
+  ]
  }
 }

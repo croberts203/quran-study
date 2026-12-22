@@ -846,6 +846,81 @@
      "y": 1986
     }
    ]
+  },
+  {
+   "id": "command-obey",
+   "title": "'We command its affluent ones' — to obey? (17:16)",
+   "cat": "theology",
+   "refs": [
+    "17:16"
+   ],
+   "word": "amarnā mutrafīhā fa-fasaqū fīhā",
+   "summary": "'When We wish to destroy a town, We command its affluent ones, and they transgress in it.' The plain Arabic raises the question whether God commands them to sin. Qarai adds '[to obey Allah]', Sale 'to obey', and Ahmed Ali '(warn)'; others keep the bare 'We command'. A variant reading, ammarnā ('We make them many'), avoids the problem.",
+   "sources": [
+    {
+     "a": "Fakhr al-Din al-Razi",
+     "t": "Mafātīḥ al-ghayb (commentary)",
+     "y": 1209
+    }
+   ],
+   "tests": [
+    {
+     "ref": "17:16",
+     "adds": "to obey|\\(warn\\)",
+     "label": "adds 'to obey' or 'to warn'"
+    }
+   ]
+  },
+  {
+   "id": "sun-resting",
+   "title": "The sun runs 'to its resting place' — or in an orbit? (36:38)",
+   "cat": "science",
+   "refs": [
+    "36:38"
+   ],
+   "word": "tajrī li-mustaqarrin lahā",
+   "summary": "Mustaqarr means a resting place or fixed abode. Bukhari 4802 explains this verse: at sunset the sun goes and prostrates beneath God's Throne. Hilali-Khan and Mubarakpuri write 'on its fixed course', Ahmed Ali 'revolving in its orbit', Wahiduddin Khan 'its determined course', and Sahih International adds '[on course]' — modern astronomy read into the verse.",
+   "hadith": [
+    "bukhari:4802"
+   ],
+   "sources": [
+    {
+     "a": "Taner Edis",
+     "t": "An Illusion of Harmony: Science and Religion in Islam",
+     "y": 2007
+    }
+   ],
+   "tests": [
+    {
+     "ref": "36:38",
+     "adds": "orbit|fixed course|determined course|\\[on course\\]",
+     "label": "reads an orbit or course into 'resting place'"
+    }
+   ]
+  },
+  {
+   "id": "three-darknesses",
+   "title": "'Three darknesses' in the womb (39:6)",
+   "cat": "science",
+   "refs": [
+    "39:6"
+   ],
+   "word": "fī ẓulumātin thalāth",
+   "summary": "Classical commentators explained the three darknesses as the belly, the womb and the placenta (or the loins, womb and belly). Modern claims tie them to three membranes or three trimesters. Most translations keep 'three darknesses'; the Literal translation adds '(trimesters)' and Ahmed Ali 'three (veils)'.",
+   "sources": [
+    {
+     "a": "Taner Edis",
+     "t": "An Illusion of Harmony: Science and Religion in Islam",
+     "y": 2007
+    }
+   ],
+   "tests": [
+    {
+     "ref": "39:6",
+     "adds": "trimester|veil|membrane",
+     "label": "adds a scientific explanation"
+    }
+   ]
   }
  ],
  "testsNote": "Each test looks at one verse in each English translation's own text and flags it when the translation adds the documented interpretation, or narrows or widens the meaning in the documented way. Entries with no test are choices where scholars disagree about the Arabic itself."

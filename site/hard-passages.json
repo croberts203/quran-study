@@ -1361,6 +1361,127 @@
      "y": 2001
     }
    ]
+  },
+  {
+   "id": "fight-people",
+   "title": "'I have been ordered to fight the people until they testify…' (hadith)",
+   "cat": "war",
+   "stance": "commanded",
+   "refs": [
+    "9:5"
+   ],
+   "hadith": [
+    "bukhari:25"
+   ],
+   "summary": "Bukhari 25: 'I have been ordered to fight the people until they testify that there is no god but God and that Muhammad is God's messenger, perform the prayer and pay zakat.'",
+   "readings": [
+    "Classical: 'the people' read as the Arab polytheists, or more broadly; jurists debated whether non-Arabs could keep their religion by paying jizya (most said yes).",
+    "Modern: most scholars limit it to the Arabian polytheists at war with Muhammad, pointing to 2:256 and 9:6.",
+    "Historians: shows the link between conversion, prayer and the zakat tax in the wars after Muhammad's death (the Ridda)."
+   ],
+   "sources": [
+    {
+     "a": "Asma Afsaruddin",
+     "t": "Striving in the Path of God",
+     "y": 2013
+    }
+   ]
+  },
+  {
+   "id": "muslim-for-kafir",
+   "title": "'A Muslim is not killed for an unbeliever' (hadith)",
+   "cat": "others",
+   "stance": "law",
+   "refs": [
+    "2:178",
+    "5:45"
+   ],
+   "hadith": [
+    "bukhari:6903"
+   ],
+   "summary": "ʿAli's written sheet (Bukhari 6903; 111) contains the rule that a Muslim is not executed in retaliation for killing an unbeliever.",
+   "readings": [
+    "Classical: followed by most schools; the Hanafis disagreed and allowed retaliation for killing a protected non-Muslim (dhimmī), citing 5:45.",
+    "Modern: most Muslim-majority states apply equal criminal law; the rule survives in a few systems (for example in blood money rates).",
+    "Historians: one of the clearest cases of legal inequality between Muslims and non-Muslims in classical law (Friedmann)."
+   ],
+   "sources": [
+    {
+     "a": "Yohanan Friedmann",
+     "t": "Tolerance and Coercion in Islam",
+     "y": 2003
+    }
+   ]
+  },
+  {
+   "id": "greet-narrow",
+   "title": "'Do not greet Jews and Christians first… force them to the narrow part of the road' (hadith)",
+   "cat": "others",
+   "stance": "commanded",
+   "refs": [],
+   "hadith": [
+    "muslim:2167"
+   ],
+   "summary": "Muslim 2167: 'Do not greet the Jews and the Christians before they greet you, and when you meet one of them on the road, force him to its narrowest part.'",
+   "readings": [
+    "Classical: became part of the rules of conduct toward dhimmis (the 'Pact of ʿUmar').",
+    "Modern: many scholars limit it to a time of war with specific tribes and stress 4:86 (return greetings with better ones) and 60:8.",
+    "Historians: reflects the later codification of social inequality between Muslims and protected non-Muslims (Cohen; Friedmann)."
+   ],
+   "sources": [
+    {
+     "a": "Mark R. Cohen",
+     "t": "Under Crescent and Cross: The Jews in the Middle Ages",
+     "y": 1994
+    }
+   ]
+  },
+  {
+   "id": "mahram",
+   "title": "Women may not travel without a male relative (hadith)",
+   "cat": "women",
+   "stance": "law",
+   "refs": [],
+   "hadith": [
+    "bukhari:1088"
+   ],
+   "summary": "Bukhari 1088: a believing woman may not travel a day and a night except with a maḥram (a husband or a male relative she cannot marry).",
+   "readings": [
+    "Classical: applied to travel and even the pilgrimage; jurists differed on the distance and on travelling with a group of trustworthy women.",
+    "Modern: many scholars allow women to travel alone when the route is safe, reading the rule as about safety; Saudi Arabia relaxed its rules in 2019 and 2021.",
+    "Historians: a protective rule for desert travel that became a restriction on women's movement."
+   ],
+   "sources": [
+    {
+     "a": "Kecia Ali",
+     "t": "Sexual Ethics and Islam",
+     "y": 2006
+    }
+   ]
+  },
+  {
+   "id": "dogs",
+   "title": "The order to kill dogs (hadith)",
+   "cat": "punish",
+   "stance": "reported",
+   "refs": [],
+   "hadith": [
+    "muslim:1570",
+    "muslim:510"
+   ],
+   "summary": "Muslim 1570 reports Muhammad ordering the dogs of Medina killed, then exempting hunting, herding and guard dogs; Muslim 510 calls the black dog a devil. Other hadith praise a man forgiven for giving water to a thirsty dog (Bukhari 2363).",
+   "readings": [
+    "Classical: jurists differed on whether dogs are ritually impure and which dogs may be kept.",
+    "Modern: most scholars reject killing dogs and allow keeping them for many purposes; attitudes vary widely between countries.",
+    "Historians: the hadith may reflect a rabies or plague outbreak in Medina, or later disputes (Khaled Abou El Fadl wrote a well-known study on dogs in Islamic law)."
+   ],
+   "sources": [
+    {
+     "a": "Khaled Abou El Fadl",
+     "t": "The Search for Beauty in Islam: A Conference of the Books",
+     "y": 2001
+    }
+   ]
   }
  ]
 }

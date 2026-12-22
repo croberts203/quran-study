@@ -593,6 +593,136 @@
      "j": "Frankfurter Zeitschrift für islamisch-theologische Studien 2"
     }
    ]
+  },
+  {
+   "id": "venice-1537",
+   "title": "The first printed Quran (Venice, c. 1537–38)",
+   "cat": "project",
+   "rank": 60,
+   "date": "c. 1537–1538",
+   "held": "Library of the Franciscan friars of San Michele in Isola, Venice (the only known copy)",
+   "found": "Rediscovered in 1987 by Angela Nuovo after being thought lost for centuries.",
+   "coverage": [],
+   "summary": "Printed in Arabic by Paganino and Alessandro Paganini, probably for sale in the Ottoman Empire. It is full of errors in letters and dots, which may explain why it failed commercially.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "A curiosity of printing history, not a witness to the text (Nuovo)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Angela Nuovo",
+     "t": "A Lost Arabic Koran Rediscovered",
+     "y": 1990,
+     "j": "The Library, 6th series, 12"
+    }
+   ]
+  },
+  {
+   "id": "hamburg-1694",
+   "title": "Hinckelmann's Hamburg edition (1694)",
+   "cat": "project",
+   "rank": 61,
+   "date": "1694",
+   "held": "Libraries in Europe",
+   "found": "Printed in Hamburg by the Lutheran pastor Abraham Hinckelmann.",
+   "coverage": [],
+   "summary": "The oldest surviving complete printed Arabic text of the Quran that is reasonably accurate, made for European scholars. It was followed in 1698 by Ludovico Marracci's Arabic text with a Latin translation and refutation.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Marks the start of European philological study of the Quran."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Hartmut Bobzin",
+     "t": "Der Koran im Zeitalter der Reformation",
+     "y": 1995
+    }
+   ]
+  },
+  {
+   "id": "petersburg-1787",
+   "title": "The first Quran printed by Muslims (St Petersburg, 1787)",
+   "cat": "project",
+   "rank": 62,
+   "date": "1787",
+   "held": "Libraries in Russia and elsewhere",
+   "found": "Printed for Catherine the Great's Muslim subjects, set by the Muslim scholar Mulla Usman Ismail.",
+   "coverage": [],
+   "summary": "Printing the Quran was long resisted in the Muslim world. This edition, and those that followed in Kazan from 1803, were the first prepared by Muslims for Muslim readers.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Opened the way to mass-produced Qurans across the Muslim world in the 19th century."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Michael W. Albin",
+     "t": "Printing of the Qur'ān",
+     "y": 2004,
+     "j": "Encyclopaedia of the Qur'ān, vol. 4"
+    }
+   ]
+  },
+  {
+   "id": "flugel-1834",
+   "title": "Flügel's Leipzig edition (1834)",
+   "cat": "project",
+   "rank": 63,
+   "date": "1834",
+   "held": "Libraries worldwide",
+   "found": "Edited by the German orientalist Gustav Flügel.",
+   "coverage": [],
+   "summary": "The standard text for Western scholars for almost a century. Its verse numbering differs in places from the later Cairo edition, so older European books cite verses one or two numbers off.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Superseded by the Cairo edition of 1924, which is used by everyone today."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Michael W. Albin",
+     "t": "Printing of the Qur'ān",
+     "y": 2004,
+     "j": "Encyclopaedia of the Qur'ān, vol. 4"
+    }
+   ]
+  },
+  {
+   "id": "cairo-1924",
+   "title": "The Cairo edition (1924)",
+   "cat": "project",
+   "rank": 64,
+   "date": "1924 (revised 1936)",
+   "held": "Printed worldwide; the basis of almost every Quran today",
+   "found": "Prepared by a committee of al-Azhar scholars under King Fuʾad of Egypt.",
+   "coverage": [],
+   "summary": "A standard edition in the reading of Hafs from ʿAsim, with spelling reconstructed from classical works on the Uthmanic rasm rather than from early manuscripts. It fixed the verse numbering and the Meccan/Medinan labels now used everywhere, including this site.",
+   "details": [
+    "Its success made the Hafs reading dominant worldwide; before it, other readings such as Warsh were common in North and West Africa."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "The most influential edition in history; based on the written tradition about the Uthmanic text, not a critical edition from manuscripts (Bergsträßer; Déroche)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "François Déroche",
+     "t": "The One and the Many: The Early History of the Qur'an",
+     "y": 2022
+    }
+   ]
   }
  ]
 }
