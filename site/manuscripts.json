@@ -1039,6 +1039,233 @@
      "j": "Türk Kültürü ve Hacı Bektaş Velî Araştırma Dergisi 110"
     }
    ]
+  },
+  {
+   "id": "paper-earliest",
+   "title": "The earliest dated Qurans on paper (971 and 993)",
+   "cat": "kufic",
+   "rank": 18,
+   "date": "361 AH / 971 and 383 AH / 993",
+   "held": "Chester Beatty Library, Dublin (Is 1434, the Qur'an of Ibn Shadhan); the Isfahan Qur'an is dispersed, with leaves in the Khalili Collection (KFQ90) and the Metropolitan Museum",
+   "found": "Both were made in Iran as paper, which had spread west from Central Asia, began to replace parchment for Qurans.",
+   "coverage": [],
+   "summary": "Two of the earliest Qurans on paper that carry a date: one copied by ʿAli ibn Shadhan al-Razi in eastern Iran in 971, and one made in Isfahan in 993. Both use the new 'broken cursive' (New Style) script in an upright book format instead of the wide parchment format of earlier Kufic Qurans.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Paper made Qurans cheaper and changed both script and page shape (Déroche; Bloom)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Jonathan M. Bloom",
+     "t": "Paper before Print: The History and Impact of Paper in the Islamic World",
+     "y": 2001
+    },
+    {
+     "a": "François Déroche",
+     "t": "The Abbasid Tradition: Qur'ans of the 8th to the 10th Centuries AD",
+     "y": 1992
+    }
+   ]
+  },
+  {
+   "id": "palermo",
+   "title": "The Palermo Quran (982–83)",
+   "cat": "kufic",
+   "rank": 19,
+   "date": "Dated 372 AH / 982–83",
+   "held": "Mostly in the Nuruosmaniye Mosque library, Istanbul (Ms. 23); two quires in the Khalili Collection, London (QUR 261, QUR 368)",
+   "found": "Copied in Palermo while Sicily was ruled by the Fatimids; the manuscript later reached Ottoman Istanbul.",
+   "coverage": [
+    "21:62-26:113"
+   ],
+   "summary": "The earliest surviving Quran from Muslim Sicily and the only known Quran from a Fatimid workshop. It is in Kufic on parchment, an old-fashioned choice by then, and its reading marks follow the Warsh recitation used in North Africa.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Jeremy Johns called it the single most important object to survive from Muslim Sicily."
+    }
+   ],
+   "sources": [
+    {
+     "a": "François Déroche",
+     "t": "The Abbasid Tradition: Qur'ans of the 8th to the 10th Centuries AD",
+     "y": 1992
+    },
+    {
+     "a": "Jeremy Johns",
+     "t": "The Palermo Qurʾān (AH 372/982–83 AD) and its historical context",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "ceuta-1191",
+   "title": "The Ceuta Quran (1191)",
+   "cat": "later",
+   "rank": 29,
+   "date": "Dated 587 AH / 1191",
+   "held": "Topkapı Palace Library, Istanbul (R. 27)",
+   "found": "Copied in Ceuta on the North African coast; like many Maghribi manuscripts it later came into Ottoman collections.",
+   "coverage": [
+    "20:103-21:2"
+   ],
+   "summary": "A dated Quran in the rounded Maghribi script of the Islamic West, signed by the calligrapher Muhammad ibn Muhammad ibn ʿAli ibn Shuʿayb al-Ansari.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "One of the dated codices used to trace how the rounded Maghribi scripts developed (Bongianino)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Umberto Bongianino",
+     "t": "The Manuscript Tradition of the Islamic West: Maghribi Round Scripts and Andalusi Identity",
+     "y": 2022
+    }
+   ]
+  },
+  {
+   "id": "valencia-1199",
+   "title": "The Valencia Quran (1199–1200)",
+   "cat": "later",
+   "rank": 29,
+   "date": "Dated 596 AH / 1199–1200",
+   "held": "Khalili Collection, London (QUR 318)",
+   "found": "Made in Valencia in al-Andalus, about fifty years before the city fell to the Crown of Aragon.",
+   "coverage": [],
+   "summary": "A small single-volume Quran on vellum (122 leaves, 17 × 16 cm) with a two-page colophon in gold naming the scribe Yusuf ibn ʿAbdallah ibn ʿAbd al-Wahid ibn Yusuf ibn Khaldun.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "A rare Quran securely dated and placed in al-Andalus."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Umberto Bongianino",
+     "t": "The Manuscript Tradition of the Islamic West: Maghribi Round Scripts and Andalusi Identity",
+     "y": 2022
+    }
+   ]
+  },
+  {
+   "id": "ruzbihan",
+   "title": "The Ruzbihan Quran (Shiraz, c. 1550)",
+   "cat": "later",
+   "rank": 36,
+   "date": "Mid-16th century",
+   "held": "Chester Beatty Library, Dublin (Is 1558)",
+   "found": "Bought by Alfred Chester Beatty in the late 1920s. A copper-based green pigment had been eating through its pages, and the library carried out a long conservation before putting it on display.",
+   "coverage": [],
+   "summary": "An 890-page Quran copied in Shiraz by the calligrapher Ruzbihan Muhammad al-Tabʿi al-Shirazi and illuminated in lapis and gold by a team of artists. Only five Qurans signed by Ruzbihan survive.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Elaine Wright's 2018 monograph is one of the most detailed studies of any single Islamic manuscript."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Elaine Wright",
+     "t": "Lapis and Gold: Exploring Chester Beatty's Ruzbihan Qur'an",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "karahisari",
+   "title": "Ahmed Karahisari's Qurans (16th century)",
+   "cat": "later",
+   "rank": 37,
+   "date": "Mid-16th century",
+   "held": "Topkapı Palace Museum, Istanbul (including Y.Y. 999, dated 1546–47); other works in Istanbul museums",
+   "found": "Made in the Ottoman palace workshops for Sultan Süleyman.",
+   "coverage": [],
+   "summary": "Ahmed Karahisari (died 1556) was the leading Ottoman calligrapher under Süleyman and revived the style of the Abbasid master Yaqut. His great Quran for the sultan is one of the treasures of Topkapı; the Turkish Ministry of Culture published a facsimile of it in 2008.",
+   "details": [
+    "The 1546–47 copy was illuminated by Kara Memi, the head of the palace illuminators."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "His style was admired but, apart from his pupils, did not displace Şeyh Hamdullah's (Blair)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Sheila S. Blair",
+     "t": "Islamic Calligraphy",
+     "y": 2006
+    },
+    {
+     "a": "Nassar Mansour",
+     "t": "Sacred Script: Muhaqqaq in Islamic Calligraphy",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "kazan-1803",
+   "title": "The Kazan Quran (1803)",
+   "cat": "project",
+   "rank": 62.5,
+   "date": "August 1803",
+   "held": "Libraries in Russia, Central Asia and worldwide; a plaque marks the site at Kazan University",
+   "found": "Printed at the Asian Printing House in Kazan, set up by decree of Emperor Paul I in 1800.",
+   "coverage": [],
+   "summary": "Usually counted as the first Quran printed by Muslims: 1,500 copies were produced by the Tatar printer Gabdelgaziz Burnashev. Unlike earlier European printings it followed the ʿUthmanic spelling, and it was reprinted in 1809, 1820, 1842 and then almost every year.",
+   "details": [
+    "A Tokyo printing of 1934, made by Tatar emigrants from the Kazan type, shows how far the edition travelled."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Set the pattern for later printed Qurans: framed text, numbered pages and a clear script."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Michael W. Albin",
+     "t": "Printing of the Qurʾān",
+     "y": 2004,
+     "j": "Encyclopaedia of the Qurʾān, vol. 4"
+    }
+   ]
+  },
+  {
+   "id": "madinah-mushaf",
+   "title": "The Madinah Muṣḥaf (from 1985)",
+   "cat": "project",
+   "rank": 65,
+   "date": "King Fahd Complex opened 1984–85",
+   "held": "Printed in Medina and distributed worldwide",
+   "found": "The Saudi government built the King Fahd Complex for the Printing of the Holy Qur'an in Medina.",
+   "coverage": [],
+   "summary": "The complex prints about 10 million Qurans a year, over 200 million in total. Its standard text was written by the Syrian calligrapher ʿUthman Taha; it also issues Warsh editions for North Africa, translations and audio.",
+   "details": [
+    "ʿUthman Taha said the first muṣḥaf he wrote at the complex was a Warsh edition for the Maghreb."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Together with the 1924 Cairo edition, it has made one printed text near-universal; some of its translations have been criticised for adding interpretation."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Michael W. Albin",
+     "t": "Printing of the Qurʾān",
+     "y": 2004,
+     "j": "Encyclopaedia of the Qurʾān, vol. 4"
+    }
+   ]
   }
  ]
 }
