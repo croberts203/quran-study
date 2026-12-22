@@ -75,7 +75,9 @@ for (const route of routes) {
   page.on("pageerror", (e) => errors.push(e.message));
   try {
     await page.goto("http://localhost:8799" + route, { waitUntil: "load", timeout: 30000 });
-    await page.waitForTimeout(route.startsWith("/app/") ? 2500 : 500);
+    // wait for real content (slow pages such as Compare load many files), then let late scripts settle
+    await page.waitForFunction(() => ((document.querySelector("main") || document.body).innerText || "").trim().length >= 80, null, { timeout: 15000 }).catch(() => {});
+    await page.waitForTimeout(route.startsWith("/app/") ? 800 : 200);
     const text = await page.evaluate(() => (document.querySelector("main") || document.body).innerText.trim());
     if (errors.length) fail(`${route}: script error — ${errors[0].slice(0, 200)}`);
     else if (text.length < 80) fail(`${route}: page is (nearly) empty`);
