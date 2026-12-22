@@ -1601,6 +1601,207 @@
      "y": 1209
     }
    ]
+  },
+  {
+   "id": "jesus-gives-life",
+   "title": "Only God creates — yet Jesus makes birds of clay come alive",
+   "cat": "theology",
+   "a": {
+    "label": "Those you call on cannot create even a fly",
+    "refs": [
+     "22:73",
+     "16:20"
+    ]
+   },
+   "b": {
+    "label": "Jesus creates birds and raises the dead",
+    "refs": [
+     "3:49",
+     "5:110"
+    ]
+   },
+   "refs": [
+    "22:73",
+    "3:49"
+   ],
+   "summary": "Idols 'cannot create a fly' (22:73), and only God creates; but Jesus says 'I create (akhluqu) for you from clay the shape of a bird and breathe into it, and it becomes a bird by God's permission' (3:49).",
+   "explanations": [
+    "'By God's permission' is repeated each time: Jesus is the instrument, God the creator."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "The clay-birds story comes from the Infancy Gospel of Thomas; the Quran keeps it while adding the qualification (Reynolds)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "sacred-months",
+   "title": "Fighting in the sacred months: a great sin, or fight them all?",
+   "cat": "law",
+   "a": {
+    "label": "Fighting in them is a great sin",
+    "refs": [
+     "2:217",
+     "5:2"
+    ]
+   },
+   "b": {
+    "label": "Fight the polytheists all together",
+    "refs": [
+     "9:36",
+     "9:5"
+    ]
+   },
+   "refs": [
+    "2:217",
+    "9:36"
+   ],
+   "summary": "'Fighting in it is a great sin' (2:217), yet 9:36 says the four sacred months are not to be violated, and 'fight the polytheists all together as they fight you all together'.",
+   "explanations": [
+    "Most jurists held the ban on fighting in the sacred months abrogated; ʿAta and others said it still stands except in self-defence."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Shows the old Arabian truce months being reshaped in Medina (Firestone)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Reuven Firestone",
+     "t": "Jihad: The Origin of Holy War in Islam",
+     "y": 1999
+    }
+   ]
+  },
+  {
+   "id": "god-forgets",
+   "title": "Does God forget?",
+   "cat": "theology",
+   "a": {
+    "label": "My Lord does not forget",
+    "refs": [
+     "20:52",
+     "19:64"
+    ]
+   },
+   "b": {
+    "label": "'They forgot God, so He forgot them'",
+    "refs": [
+     "9:67",
+     "45:34",
+     "7:51"
+    ]
+   },
+   "refs": [
+    "20:52",
+    "9:67"
+   ],
+   "summary": "'My Lord neither errs nor forgets' (20:52), yet of the hypocrites: 'they forgot God, so He forgot them' (9:67), and 'today We forget you as you forgot this day' (45:34).",
+   "explanations": [
+    "Commentators read God's 'forgetting' as abandoning or ignoring them — a punishment matching their deed — not as lapse of memory."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "A rhetorical mirror ('as you did, so it is done to you') common in the Quran."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān",
+     "y": 880
+    }
+   ]
+  },
+  {
+   "id": "great-character",
+   "title": "'Of great character' — yet rebuked for frowning at a blind man",
+   "cat": "people",
+   "a": {
+    "label": "You are of great character",
+    "refs": [
+     "68:4",
+     "33:21"
+    ]
+   },
+   "b": {
+    "label": "He frowned and turned away",
+    "refs": [
+     "80:1-80:10"
+    ]
+   },
+   "refs": [
+    "68:4",
+    "80:1-80:10"
+   ],
+   "summary": "Muhammad is 'of a great moral character' (68:4) and the best example (33:21), but surah 80 rebukes him for frowning and turning away from a blind man while he courted a rich Meccan.",
+   "explanations": [
+    "Tradition names the blind man Ibn Umm Maktum and says Muhammad honoured him afterwards; many saw the rebuke as a sign of the Quran's honesty about the Prophet."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Commonly cited as an unlikely invention, since it does not flatter Muhammad."
+    }
+   ],
+   "sources": [
+    {
+     "a": "al-Tabari",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "y": 923
+    }
+   ]
+  },
+  {
+   "id": "ibn-ubayy",
+   "title": "Praying over the hypocrite: allowed, then forbidden (9:80, 9:84)",
+   "cat": "people",
+   "a": {
+    "label": "Muhammad prays over ʿAbd Allah ibn Ubayy",
+    "refs": [
+     "9:80"
+    ]
+   },
+   "b": {
+    "label": "'Never pray over any of them who dies'",
+    "refs": [
+     "9:84"
+    ]
+   },
+   "refs": [
+    "9:80",
+    "9:84"
+   ],
+   "hadith": [
+    "bukhari:4670"
+   ],
+   "summary": "Bukhari 4670: when the hypocrite ʿAbd Allah ibn Ubayy died, ʿUmar objected but Muhammad prayed over him, reading 9:80 ('ask forgiveness for them or not…') as giving him a choice; then 9:84 was revealed forbidding it.",
+   "explanations": [
+    "The hadith itself presents ʿUmar as having been proven right by the revelation."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "One of several reports where revelation is said to confirm ʿUmar's opinion (muwāfaqāt ʿUmar)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "al-Tabari",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "y": 923
+    }
+   ]
   }
  ]
 }

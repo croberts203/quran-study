@@ -869,6 +869,149 @@
      "y": 2005
     }
    ]
+  },
+  {
+   "id": "dignity",
+   "title": "Human dignity: 'We have honoured the children of Adam'",
+   "refs": [
+    "17:70",
+    "95:4",
+    "2:30"
+   ],
+   "summary": "'We have honoured the children of Adam… and preferred them over much of what We created' (17:70) — said of all humans, not only believers.",
+   "before": "Genesis 1:27: humans created in the image of God.",
+   "tension": [
+    {
+     "refs": [
+      "98:6",
+      "8:55"
+     ],
+     "text": "Unbelievers are called 'the worst of creatures' (98:6)."
+    }
+   ],
+   "bible": [
+    "Gen.1.27"
+   ],
+   "sources": [
+    {
+     "a": "Jane Dammen McAuliffe (ed.)",
+     "t": "Encyclopaedia of the Qur'ān",
+     "y": 2006
+    }
+   ]
+  },
+  {
+   "id": "intention",
+   "title": "Deeds are judged by intentions",
+   "refs": [
+    "2:225",
+    "33:5"
+   ],
+   "hadith": [
+    "bukhari:1"
+   ],
+   "summary": "'God will not take you to task for what is unintentional in your oaths, but for what your hearts have earned' (2:225). The first hadith in Bukhari: 'Deeds are only by intentions.'",
+   "before": "Rabbinic teaching on kavvanah (intention) in prayer and commandments; Jesus on the heart in Matthew 15:18-19.",
+   "tension": [
+    {
+     "refs": [],
+     "text": "Many legal rulings (such as unintentional killing requiring compensation, 4:92) still apply regardless of intention."
+    }
+   ],
+   "bible": [
+    "Matt.15.18"
+   ],
+   "sources": [
+    {
+     "a": "Paul R. Powers",
+     "t": "Intent in Islamic Law",
+     "y": 2006
+    }
+   ]
+  },
+  {
+   "id": "earth-care",
+   "title": "Do not cause corruption on the earth",
+   "refs": [
+    "7:56",
+    "7:31",
+    "2:205"
+   ],
+   "summary": "'Do not cause corruption on the earth after it has been set in order' (7:56); 'eat and drink, but do not waste' (7:31). Modern Muslim environmental thought builds on these and on humans as khalīfa (2:30).",
+   "before": "Genesis 2:15 puts Adam in the garden 'to work it and keep it'; Deuteronomy 20:19 protects trees in war.",
+   "tension": [
+    {
+     "refs": [
+      "45:13"
+     ],
+     "text": "God has made everything on earth subject (sakhkhara) to humans (45:13), a verse also read as permission to use nature freely."
+    }
+   ],
+   "bible": [
+    "Gen.2.15"
+   ],
+   "sources": [
+    {
+     "a": "Seyyed Hossein Nasr",
+     "t": "Religion and the Order of Nature",
+     "y": 1996
+    }
+   ]
+  },
+  {
+   "id": "shura",
+   "title": "Consultation in public affairs",
+   "refs": [
+    "42:38",
+    "3:159"
+   ],
+   "summary": "Believers conduct their affairs 'by consultation among themselves' (42:38), and Muhammad is told to 'consult them in the matter' (3:159).",
+   "before": "Councils of elders were common in tribal Arabia; Athens and Rome had developed far more formal assemblies.",
+   "tension": [
+    {
+     "refs": [
+      "4:59"
+     ],
+     "text": "'Obey God, the Messenger and those in authority among you' (4:59); classical theory made consultation advisory, not binding on the ruler."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Patricia Crone",
+     "t": "God's Rule: Government and Islam",
+     "y": 2004
+    }
+   ]
+  },
+  {
+   "id": "repel-evil",
+   "title": "Repel evil with what is better",
+   "refs": [
+    "41:34-41:35",
+    "23:96",
+    "13:22"
+   ],
+   "summary": "'Repel evil with what is better, and the one between whom and you there was enmity will become like a devoted friend' (41:34).",
+   "before": "'Do not resist the evildoer… turn the other cheek' (Matthew 5:39); 'if your enemy is hungry, feed him' (Proverbs 25:21).",
+   "tension": [
+    {
+     "refs": [
+      "2:194",
+      "42:40"
+     ],
+     "text": "'Whoever transgresses against you, transgress against him in the same way' (2:194); 'the recompense of an evil is an evil like it — but whoever pardons… his reward is with God' (42:40)."
+    }
+   ],
+   "bible": [
+    "Matt.5.39"
+   ],
+   "sources": [
+    {
+     "a": "Jane Dammen McAuliffe (ed.)",
+     "t": "Encyclopaedia of the Qur'ān",
+     "y": 2006
+    }
+   ]
   }
  ]
 }
