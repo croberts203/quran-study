@@ -616,6 +616,42 @@
      "j": "Der Islam 76"
     }
    ]
+  },
+  {
+   "id": "chronicle-754",
+   "title": "The Chronicle of 754",
+   "cat": "christian",
+   "status": "adds",
+   "summary": "A Latin chronicle written in Muslim Spain gives one of the earliest Western accounts of Muhammad and the conquests, and of the Arab conquest of Spain in 711 and the battle near Poitiers (732).",
+   "transmission": "Latin, anonymous, written in al-Andalus.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "leo-umar",
+   "title": "Correspondence of Leo III and ʿUmar II (c. 720)",
+   "cat": "christian",
+   "status": "adds",
+   "summary": "An exchange of letters between the Byzantine emperor and the caliph about Islam and Christianity survives in Armenian and Latin versions. Arthur Jeffery argued for an 8th-century core, but the texts were reworked and their authenticity is debated.",
+   "transmission": "Armenian (in Ghevond's history) and Latin versions.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It",
+     "y": 1997
+    },
+    {
+     "a": "Arthur Jeffery",
+     "t": "Ghevond's Text of the Correspondence between ʿUmar II and Leo III",
+     "y": 1944,
+     "j": "Harvard Theological Review 37"
+    }
+   ]
   }
  ]
 }

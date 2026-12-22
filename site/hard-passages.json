@@ -1655,6 +1655,100 @@
      "y": 1955
     }
    ]
+  },
+  {
+   "id": "like-cattle",
+   "title": "Unbelievers are 'like cattle — even more astray' (7:179, 25:44)",
+   "cat": "others",
+   "stance": "reported",
+   "refs": [
+    "7:179",
+    "25:44",
+    "8:22"
+   ],
+   "summary": "'We have created for Hell many of the jinn and humans… they are like cattle; rather, they are more astray' (7:179).",
+   "readings": [
+    "Classical: those who do not use the senses God gave them to find the truth are worse than animals, which at least follow their nature.",
+    "Modern: read as moral rhetoric about willful blindness, not a description of non-Muslims in general.",
+    "Historians: harsh rhetoric against opponents is typical of religious polemic of the period."
+   ],
+   "sources": [
+    {
+     "a": "Mohammad Hassan Khalil",
+     "t": "Islam and the Fate of Others",
+     "y": 2012
+    }
+   ]
+  },
+  {
+   "id": "wives-66-5",
+   "title": "Muhammad's wives warned they may be replaced (66:1-5)",
+   "cat": "women",
+   "stance": "reported",
+   "refs": [
+    "66:1-66:5"
+   ],
+   "summary": "After a dispute in the Prophet's household, two of his wives are told to repent, and 'perhaps his Lord, if he divorced you, would give him in exchange wives better than you' (66:5). Reports name Aisha and Hafsa and link the episode to honey or to Maria the Copt.",
+   "readings": [
+    "Classical: a lesson in the conduct expected of the Prophet's wives.",
+    "Critics: see revelation intervening in domestic quarrels in Muhammad's favour.",
+    "Historians: one of several passages showing the politics of Muhammad's household (Ali)."
+   ],
+   "sources": [
+    {
+     "a": "Kecia Ali",
+     "t": "The Lives of Muhammad",
+     "y": 2014
+    }
+   ]
+  },
+  {
+   "id": "double-punishment",
+   "title": "Double punishment for the Prophet's wives (33:30-32)",
+   "cat": "women",
+   "stance": "law",
+   "refs": [
+    "33:30-33:33"
+   ],
+   "summary": "'O wives of the Prophet, whoever of you commits a clear indecency, her punishment will be doubled', but obedience earns a double reward; they are 'not like any other women', must not speak softly to men, and must stay in their houses.",
+   "readings": [
+    "Classical: rules for the Prophet's wives, later extended by many jurists to all women as an ideal.",
+    "Modern: many scholars limit 33:32-33 to the Prophet's wives, as the verses say.",
+    "Historians: shows the special status of the Prophet's household (Ahmed)."
+   ],
+   "sources": [
+    {
+     "a": "Leila Ahmed",
+     "t": "Women and Gender in Islam",
+     "y": 1992
+    }
+   ]
+  },
+  {
+   "id": "orphan-girls",
+   "title": "Marrying the orphan girls in one's care (4:3, 4:127)",
+   "cat": "minors",
+   "stance": "permitted",
+   "refs": [
+    "4:3",
+    "4:127"
+   ],
+   "summary": "4:3 begins 'If you fear you will not deal justly with the orphans, then marry women who please you, two, three or four'. Aisha explained that guardians married orphan girls in their care to take their wealth without paying a fair dower (Bukhari 4574); 4:127 returns to 'the orphan girls whom you do not give what is prescribed for them, yet you desire to marry'.",
+   "readings": [
+    "Classical: the verses forbid guardians to exploit wealthy orphan girls, and permit polygyny as an alternative.",
+    "Modern: reformers argue the permission of polygyny was tied to protecting orphans and does not apply generally.",
+    "Historians: shows how polygyny and guardianship were bound up with property (Ali)."
+   ],
+   "hadith": [
+    "bukhari:4574"
+   ],
+   "sources": [
+    {
+     "a": "Kecia Ali",
+     "t": "Marriage and Slavery in Early Islam",
+     "y": 2010
+    }
+   ]
   }
  ]
 }

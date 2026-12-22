@@ -1923,6 +1923,171 @@
      "j": "Journal of Qur'anic Studies 4"
     }
    ]
+  },
+  {
+   "id": "universal-mission",
+   "title": "Sent to all humanity, or to the Arabs?",
+   "cat": "theology",
+   "a": {
+    "label": "To all people",
+    "refs": [
+     "34:28",
+     "7:158",
+     "21:107"
+    ]
+   },
+   "b": {
+    "label": "To warn the Mother of Cities and those around it, in Arabic",
+    "refs": [
+     "42:7",
+     "6:92",
+     "14:4"
+    ]
+   },
+   "refs": [
+    "34:28",
+    "42:7"
+   ],
+   "summary": "Muhammad is sent 'to all people' (34:28) and as 'a mercy to the worlds' (21:107), yet the Quran is in Arabic 'to warn the Mother of Cities (Mecca) and those around it' (42:7), and every messenger is sent in the language of his people (14:4).",
+   "explanations": [
+    "'Those around it' was read as the whole world; the Arabic Quran addresses Arabs first and all people through them."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Historians see the universal claim growing as the community expanded beyond Mecca (Donner)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Fred M. Donner",
+     "t": "Muhammad and the Believers",
+     "y": 2010
+    }
+   ]
+  },
+  {
+   "id": "guidance-will",
+   "title": "God guides whom He wills — or whoever wills may believe?",
+   "cat": "theology",
+   "a": {
+    "label": "God guides and misleads whom He wills",
+    "refs": [
+     "16:93",
+     "14:4",
+     "74:31"
+    ]
+   },
+   "b": {
+    "label": "Whoever wills, let him believe",
+    "refs": [
+     "18:29",
+     "76:3",
+     "41:17"
+    ]
+   },
+   "refs": [
+    "16:93",
+    "18:29"
+   ],
+   "summary": "'God misleads whom He wills and guides whom He wills' (16:93), yet 'whoever wills, let him believe, and whoever wills, let him disbelieve' (18:29).",
+   "explanations": [
+    "Sunni theology: God creates human acts while humans 'acquire' them (kasb); Muʿtazili theology: humans create their own acts, and God's 'misleading' means abandoning those who chose error."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "The central question of early Islamic theology, with Quranic verses on both sides (Watt)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Free Will and Predestination in Early Islam",
+     "y": 1948
+    }
+   ]
+  },
+  {
+   "id": "moses-forty",
+   "title": "Thirty nights or forty for Moses? (7:142, 2:51)",
+   "cat": "people",
+   "a": {
+    "label": "Thirty nights, completed with ten",
+    "refs": [
+     "7:142"
+    ]
+   },
+   "b": {
+    "label": "Forty nights",
+    "refs": [
+     "2:51"
+    ]
+   },
+   "refs": [
+    "7:142",
+    "2:51"
+   ],
+   "summary": "'We appointed for Moses thirty nights and completed them with ten, so the term of his Lord was forty nights' (7:142); 2:51 simply says forty nights.",
+   "explanations": [
+    "7:142 itself reconciles the two: thirty plus ten makes forty."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Forty days on the mountain matches Exodus 24:18; the thirty-plus-ten detail is the Quran's own."
+    }
+   ],
+   "bible": [
+    "Exod.24.18"
+   ],
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "angels-obey",
+   "title": "Can angels disobey?",
+   "cat": "theology",
+   "a": {
+    "label": "They never disobey God",
+    "refs": [
+     "66:6",
+     "21:26-21:27"
+    ]
+   },
+   "b": {
+    "label": "Harut and Marut teach magic; Iblis refuses",
+    "refs": [
+     "2:102",
+     "2:34"
+    ]
+   },
+   "refs": [
+    "66:6",
+    "2:102"
+   ],
+   "summary": "Angels 'do not disobey God in what He commands them' (66:6), but Iblis refuses to bow when the angels are commanded (2:34), and two angels, Harut and Marut, teach people magic in Babylon (2:102).",
+   "explanations": [
+    "Iblis was a jinn among the angels (18:50); Harut and Marut taught as a test, by God's leave, and warned those they taught. A minority reading has 'malikayn' (two kings) instead of 'malakayn' (two angels)."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "The Harut and Marut story parallels Jewish legends of fallen angels (Shemhazai and Azael)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
   }
  ]
 }
