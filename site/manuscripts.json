@@ -886,6 +886,159 @@
      "y": 2006
     }
    ]
+  },
+  {
+   "id": "qaf47",
+   "title": "Cairo Qāf 47 / Berlin Ms. or. fol. 4313",
+   "cat": "hijazi",
+   "rank": 11,
+   "date": "Radiocarbon dated 606–652 CE (95.4%)",
+   "held": "Dār al-Kutub, Cairo (Qāf 47 / 247 Maṣāḥif, about 30 leaves) and the Staatsbibliothek zu Berlin (Ms. or. fol. 4313, 7 leaves)",
+   "found": "The Berlin leaves came to the State Library with the papers of a German scholar bought after his death; the Cairo leaves were photographed for the Bergsträßer archive before the Second World War.",
+   "coverage": [
+    "4:119-4:155"
+   ],
+   "summary": "One early codex split between Cairo and Berlin: 36–38 parchment leaves, about 16% of the Quran. In 2015 the Berlin library announced that radiocarbon tests by Corpus Coranicum dated the parchment to 606–652.",
+   "details": [
+    "Elif Behnan Karabıyık published a study and edition of the seven Berlin leaves in 2017."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "With Birmingham and Tübingen, among the earliest radiocarbon-dated Quran leaves; the date is for the animal skin, not the writing (Marx and Jocham)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Michael Josef Marx and Tobias J. Jocham",
+     "t": "Radiocarbon (14C) Dating of Qurʾān Manuscripts",
+     "y": 2019
+    },
+    {
+     "a": "Elif Behnan Karabıyık",
+     "t": "Berlin Kur'an yazması ve metin tahlili – neşri (MA thesis, Marmara University)",
+     "y": 2017
+    }
+   ]
+  },
+  {
+   "id": "oljaytu-baghdad",
+   "title": "Sultan Öljeitü's Baghdad Quran (1306–1313)",
+   "cat": "later",
+   "rank": 33,
+   "date": "Begun 705 AH / 1306, completed by 1313",
+   "held": "Scattered: Museum of Turkish and Islamic Arts, Istanbul (TIEM 538), Leipzig University Library and other collections",
+   "found": "Made for the Ilkhanid sultan's mausoleum at Sultaniyya in Iran; parts reached Istanbul and Europe from the 16th century on.",
+   "coverage": [],
+   "summary": "A 30-volume Quran written in muhaqqaq by the calligrapher Ahmad al-Suhrawardi in Baghdad and illuminated by Muhammad ibn Aybak. At about 73 × 50 cm a page, it was the largest Quran of its time.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "A monument to the conversion of the Mongol rulers of Iran to Islam (Blair)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Sheila S. Blair",
+     "t": "Islamic Calligraphy",
+     "y": 2006
+    },
+    {
+     "a": "David James",
+     "t": "Master Scribes: Qur'ans of the 10th to 14th Centuries",
+     "y": 1992
+    }
+   ]
+  },
+  {
+   "id": "oljaytu-hamadan",
+   "title": "Öljeitü's Hamadan Quran (1313)",
+   "cat": "later",
+   "rank": 34,
+   "date": "Completed 713 AH / 1313",
+   "held": "Dār al-Kutub, Cairo (Rasid 72)",
+   "found": "Commissioned for the same Ilkhanid sultan; it reached Egypt in the 1320s, probably as a diplomatic gift, and has stayed intact there ever since.",
+   "coverage": [],
+   "summary": "A 30-part Quran with pages about 56 × 41 cm, still in its original Ilkhanid bindings.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Its bindings preserve a Persian geometric style that had disappeared by the mid-14th century (Ohta)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Alison Ohta",
+     "t": "The Hamadan Qur'an of Öljaytü: Vestiges of a Binding Tradition",
+     "y": 2022,
+     "j": "Journal of the Royal Asiatic Society 32"
+    },
+    {
+     "a": "David James",
+     "t": "Qur'ans of the Mamluks",
+     "y": 1988
+    }
+   ]
+  },
+  {
+   "id": "gwalior",
+   "title": "The Gwalior Quran (1399)",
+   "cat": "later",
+   "rank": 35,
+   "date": "Colophon dated 7 Dhu'l-Qaʿda 801 AH / 11 July 1399",
+   "held": "Aga Khan Museum, Toronto (AKM281)",
+   "found": "Copied by Mahmud Shaʿban and finished in Gwalior Fort, south of Delhi, soon after Timur sacked Delhi in 1398. Later Persian stories say it was carried there by the Sufi Gisu Daraz as he fled.",
+   "coverage": [],
+   "summary": "A richly illuminated Quran from the Delhi Sultanate in Bihari script, with a Persian interlinear translation, notes on reading, and the oldest dated fālnāma (a section for seeking omens) bound into a Quran.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "One of very few Qurans from India between Timur's invasion and the Mughals; studied at a 2016 Paris conference and in a book edited by Éloïse Brac de la Perrière."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Éloïse Brac de la Perrière and others",
+     "t": "Le Coran de Gwalior: polysémie d'un manuscrit à peintures",
+     "y": 2016
+    }
+   ]
+  },
+  {
+   "id": "istanbul-attributed",
+   "title": "The Istanbul Qurans attributed to ʿUthman and ʿAli",
+   "cat": "kufic",
+   "rank": 17,
+   "date": "Usually dated to the late 7th–8th centuries by script; no radiocarbon results published",
+   "held": "Museum of Turkish and Islamic Arts, Istanbul (a codex attributed to ʿUthman, and TIEM 458 attributed to ʿAli)",
+   "found": "Kept in Ottoman collections and moved to the museum in the 20th century.",
+   "coverage": [],
+   "summary": "Large, nearly complete early codices that tradition links to the caliphs ʿUthman and ʿAli. Tayyar Altıkulaç, former head of Turkey's Directorate of Religious Affairs, published a facsimile and full study of the ʿUthman copy.",
+   "details": [
+    "Altıkulaç cites the scholar Salah al-Din al-Munajjid's view that none of the codices in Istanbul, Cairo or Tashkent is actually one of ʿUthman's copies; they were named after him because they followed his text."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "The attributions are traditional, not historical; the value of these codices is that they are early and nearly complete (Altıkulaç; Déroche)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Tayyar Altıkulaç",
+     "t": "Al-Muṣḥaf al-Sharīf Attributed to ʿUthmān bin ʿAffān (the Topkapı copy), introduction",
+     "y": 2007
+    },
+    {
+     "a": "Fatih Cankurt",
+     "t": "An Ancient Mushaf Attributed to Hazrat Ali: TIEM 458",
+     "y": 2024,
+     "j": "Türk Kültürü ve Hacı Bektaş Velî Araştırma Dergisi 110"
+    }
+   ]
   }
  ]
 }
