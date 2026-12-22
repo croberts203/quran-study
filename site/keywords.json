@@ -191,5 +191,110 @@
   "scholars": [
    "Arthur Jeffery, The Foreign Vocabulary of the Qur'ān (1938)"
   ]
+ },
+ "نبأ": {
+  "word": "nabī, nabaʾ",
+  "note": "Prophet (nabī) and 'news, tidings' (nabaʾ) share this root. The Quran distinguishes prophets (anbiyāʾ) from messengers (rusul) without defining the difference; the word nabī itself was probably borrowed from Hebrew or Aramaic (navi).",
+  "scholars": [
+   "Arthur Jeffery, The Foreign Vocabulary of the Qur'ān (1938)"
+  ]
+ },
+ "رسل": {
+  "word": "rasūl",
+  "note": "Messenger, one sent with a message. 'Messenger of God' (rasūl Allāh) is Muhammad's most common title. In the Quran messengers are sent each to their own people (14:4), and every community has had one (10:47).",
+  "scholars": [
+   "Uri Rubin, 'Prophets and Prophethood', Encyclopaedia of the Qur'ān (2004)"
+  ]
+ },
+ "وحي": {
+  "word": "waḥy",
+  "note": "Revelation; originally a quick, hidden communication — God 'inspired' the bee (16:68) and Moses' mother (28:7) with the same verb. Later theology narrowed it to revelation to prophets.",
+  "scholars": [
+   "Daniel A. Madigan, The Qur'ân's Self-Image (2001)"
+  ]
+ },
+ "غيب": {
+  "word": "ghayb",
+  "note": "The unseen: what is hidden from human senses (God, angels, the afterlife, the future). Believers 'believe in the unseen' (2:3); the Quran repeatedly says only God knows the unseen (6:59), and that Muhammad does not (6:50; 7:188).",
+  "scholars": [
+   "Encyclopaedia of the Qur'ān, 'Hidden and the Hidden' (2002)"
+  ]
+ },
+ "ظلم": {
+  "word": "ẓulm",
+  "note": "Wrongdoing, injustice — literally putting something in the wrong place. The Quran often says people wrong themselves (ẓalamū anfusahum) and calls associating others with God 'a tremendous ẓulm' (31:13).",
+  "scholars": [
+   "Toshihiko Izutsu, Ethico-Religious Concepts in the Qur'ān (1966)"
+  ]
+ },
+ "عدل": {
+  "word": "ʿadl",
+  "note": "Justice, fairness, balance (4:58; 16:90). In 4:3 and 4:129 the same word is used for treating several wives fairly — 'you will never be able to be just between women'.",
+  "scholars": [
+   "Mohammad Hashim Kamali, Freedom, Equality and Justice in Islam (2002)"
+  ]
+ },
+ "توب": {
+  "word": "tawba",
+  "note": "Repentance: literally 'turning back'. The same verb is used for God 'turning' to people in forgiveness, and al-Tawwāb ('the Ever-Returning') is a name of God.",
+  "scholars": [
+   "Toshihiko Izutsu, Ethico-Religious Concepts in the Qur'ān (1966)"
+  ]
+ },
+ "غفر": {
+  "word": "maghfira",
+  "note": "Forgiveness: the root means to cover or conceal. God's names al-Ghafūr and al-Ghaffār (the Forgiving) are among the most frequent in the Quran.",
+  "scholars": [
+   "Daniel Gimaret, Les noms divins en Islam (1988)"
+  ]
+ },
+ "حجب": {
+  "word": "ḥijāb",
+  "note": "A screen, curtain or barrier — between the believers and the Prophet's wives (33:53), between paradise and hell (7:46), or between God and people (42:51). It does not mean a headscarf in the Quran; that sense came later.",
+  "scholars": [
+   "Leila Ahmed, Women and Gender in Islam (1992)"
+  ]
+ },
+ "خلف": {
+  "word": "khalīfa",
+  "note": "Successor, deputy, one who comes after. God makes Adam a khalīfa on earth (2:30) and David a khalīfa (38:26). Translated 'vicegerent', 'successor' or 'steward'; whether it means a deputy of God or a successor to earlier beings is debated. The title of the caliphs comes from it.",
+  "scholars": [
+   "Patricia Crone and Martin Hinds, God's Caliph (1986)"
+  ]
+ },
+ "روح": {
+  "word": "rūḥ",
+  "note": "Spirit, breath. God breathes 'of My spirit' into Adam (15:29); Jesus is 'a spirit from Him' (4:171); 'the Holy Spirit' (rūḥ al-qudus) supports Jesus (2:87) and brings revelation (16:102), later identified with Gabriel.",
+  "scholars": [
+   "Gabriel Said Reynolds, The Qur'an and the Bible (2018)"
+  ]
+ },
+ "أمم": {
+  "word": "umma, ummī",
+  "note": "Umma is a community or nation; each has its messenger (10:47), and the believers are 'a middle community' (2:143). Ummī — usually 'unlettered' — is debated: it may mean 'of the gentiles', people without a scripture (see Translation choices).",
+  "scholars": [
+   "Frederick M. Denny, 'Umma', Encyclopaedia of Islam (2000)"
+  ]
+ },
+ "شهد": {
+  "word": "shahīd",
+  "note": "Witness. In the Quran a shahīd is mostly a witness (2:282; 4:41); the later sense 'martyr', one who bears witness by dying, is clearly found only in hadith and later literature. The declaration of faith is the shahāda, 'testimony'.",
+  "scholars": [
+   "David Cook, Martyrdom in Islam (2007)"
+  ]
+ },
+ "حرم": {
+  "word": "ḥarām, ḥaram",
+  "note": "Sacred and forbidden at once: the Sacred Mosque (al-masjid al-ḥarām), the sacred months, and what God has forbidden. The opposite in law is ḥalāl, permitted.",
+  "scholars": [
+   "Encyclopaedia of the Qur'ān, 'Lawful and Unlawful' (2003)"
+  ]
+ },
+ "سجد": {
+  "word": "sajada, masjid",
+  "note": "To bow down or prostrate; a masjid (mosque) is a place of prostration. The angels prostrate to Adam (2:34), and even stars and trees prostrate to God (55:6).",
+  "scholars": [
+   "Jeffery, The Foreign Vocabulary of the Qur'ān (1938) — masjid is an Aramaic borrowing"
+  ]
  }
 }

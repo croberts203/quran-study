@@ -1,148 +1,942 @@
 {
-  "title": "Variant readings and lost verses",
-  "intro": "The Quran most people read today is the Cairo edition of 1924, which follows one reading (the recitation of Hafs from 'Asim). Early sources record other canonical readings, other Companions' codices, a manuscript with a different text underneath, and reports of verses that were never written into the standard text. Each entry gives the evidence, what Muslim tradition says about it, and what academic historians conclude.",
-  "categories": {
-    "qiraat": { "label": "Canonical readings (qira'at)", "color": "#2b6a8a", "desc": "Accepted alternative readings of the same consonantal text, standardised by Ibn Mujahid (d. 936)." },
-    "codex": { "label": "Companions' codices", "color": "#8a5a2b", "desc": "Codices of Ibn Mas'ud, Ubayy ibn Ka'b and others that differed from Uthman's and were suppressed." },
-    "sanaa": { "label": "Sana'a palimpsest", "color": "#7a3d8a", "desc": "The erased lower text of a 7th-century manuscript, which differs from the standard text." },
-    "missing": { "label": "Verses reported missing", "color": "#a33b3b", "desc": "Hadith reports of verses or whole surahs that are not in the written Quran." },
-    "editing": { "label": "Editing and standardisation", "color": "#5b6b2b", "desc": "How the text was collected, standardised and given dots and vowels." }
+ "title": "Variant readings and lost verses",
+ "intro": "The Quran most people read today is the Cairo edition of 1924, which follows one reading (the recitation of Hafs from 'Asim). Early sources record other canonical readings, other Companions' codices, a manuscript with a different text underneath, and reports of verses that were never written into the standard text. Each entry gives the evidence, what Muslim tradition says about it, and what academic historians conclude.",
+ "categories": {
+  "qiraat": {
+   "label": "Canonical readings (qira'at)",
+   "color": "#2b6a8a",
+   "desc": "Accepted alternative readings of the same consonantal text, standardised by Ibn Mujahid (d. 936)."
   },
-  "items": [
+  "codex": {
+   "label": "Companions' codices",
+   "color": "#8a5a2b",
+   "desc": "Codices of Ibn Mas'ud, Ubayy ibn Ka'b and others that differed from Uthman's and were suppressed."
+  },
+  "sanaa": {
+   "label": "Sana'a palimpsest",
+   "color": "#7a3d8a",
+   "desc": "The erased lower text of a 7th-century manuscript, which differs from the standard text."
+  },
+  "missing": {
+   "label": "Verses reported missing",
+   "color": "#a33b3b",
+   "desc": "Hadith reports of verses or whole surahs that are not in the written Quran."
+  },
+  "editing": {
+   "label": "Editing and standardisation",
+   "color": "#5b6b2b",
+   "desc": "How the text was collected, standardised and given dots and vowels."
+  }
+ },
+ "items": [
+  {
+   "id": "mlk-maalik",
+   "title": "Master or King of the Day of Judgement (1:4)",
+   "cat": "qiraat",
+   "refs": [
+    "1:4"
+   ],
+   "summary": "Hafs reads māliki (\"Master of\"); Warsh, Ibn Kathir, Abu 'Amr and others read maliki (\"King of\"). The consonants (mlk) are the same; only the unwritten long vowel differs.",
+   "details": [
+    "Early manuscripts wrote only the consonantal skeleton (rasm) without vowels, so both readings fit the written text. Al-Tabari (d. 923) discusses both and prefers maliki. The difference shows how the oral recitation, not the written page, fixed the meaning."
+   ],
+   "views": [
     {
-      "id": "mlk-maalik", "title": "Master or King of the Day of Judgement (1:4)", "cat": "qiraat", "refs": ["1:4"],
-      "summary": "Hafs reads māliki (\"Master of\"); Warsh, Ibn Kathir, Abu 'Amr and others read maliki (\"King of\"). The consonants (mlk) are the same; only the unwritten long vowel differs.",
-      "details": ["Early manuscripts wrote only the consonantal skeleton (rasm) without vowels, so both readings fit the written text. Al-Tabari (d. 923) discusses both and prefers maliki. The difference shows how the oral recitation, not the written page, fixed the meaning."],
-      "views": [{ "who": "Traditional", "text": "Both are revealed readings; the variety is a mercy and both meanings are true of God." }, { "who": "Academic", "text": "Variants of this kind arise naturally from an unvocalised consonantal text; readers filled in vowels from memory and grammar (Melchert; Nasser)." }],
-      "sources": [{ "a": "Shady Hekmat Nasser", "t": "The Transmission of the Variant Readings of the Qur'ān", "y": 2013 }, { "a": "Christopher Melchert", "t": "Ibn Mujāhid and the Establishment of Seven Qur'anic Readings", "y": 2000, "j": "Studia Islamica 91" }]
+     "who": "Traditional",
+     "text": "Both are revealed readings; the variety is a mercy and both meanings are true of God."
     },
     {
-      "id": "rum-ghulibat", "title": "\"The Romans have been defeated\" or \"have defeated\" (30:2-4)", "cat": "qiraat", "refs": ["30:2", "30:3", "30:4"],
-      "summary": "The standard reading is ghulibat ar-rūm (\"the Romans have been defeated… and they will win\"). A minority reading attributed to Ibn 'Umar, Abu Sa'id al-Khudri and others is ghalabat ar-rūm (\"the Romans have won… and they will be defeated\").",
-      "details": ["The two readings reverse who wins and who loses, with the same consonants. The standard reading is cited as a fulfilled prophecy (Byzantium recovered against Persia in 622–628). The minority reading instead looks back on a Byzantine victory and predicts the Romans' defeat, which Muslim commentators applied to the later Arab conquest of Syria. Al-Tabari and al-Zamakhshari both record the variant. A hadith in al-Tirmidhi (2935) says the passage was revealed when the Romans defeated the Persians on the day of Badr (624) — which fits the minority reading."],
-      "views": [{ "who": "Traditional", "text": "The majority reading is correct and its prophecy was fulfilled; the other is a shādhdh (irregular) reading." }, { "who": "Academic", "text": "Because the text was unvocalised, a 'prophecy' that can be read in both directions is weak evidence for prediction (Rippin; Sinai), though the passage clearly reflects the Byzantine–Persian war of the 610s–620s." }],
-      "hadith": ["tirmidhi:2935"],
-      "sources": [{ "a": "Nicolai Sinai", "t": "The Qur'an: A Historical-Critical Introduction", "y": 2017 }, { "a": "Nadia Maria El Cheikh", "t": "Sūrat al-Rūm: A Study of the Exegetical Literature", "y": 1998, "j": "Journal of the American Oriental Society 118" }]
-    },
-    {
-      "id": "ibad-inda", "title": "Angels: \"servants of\" or \"with\" the Merciful (43:19)", "cat": "qiraat", "refs": ["43:19"],
-      "summary": "Hafs reads 'ibādu r-raḥmān (\"the servants of the Merciful\"); Nafi', Ibn Kathir and Ibn 'Amir read 'inda r-raḥmān (\"those who are with the Merciful\"). Here the dotting and the long vowel both differ.",
-      "details": ["Unlike 1:4, this variant depends on dots that early manuscripts often lacked (ب/ن and the internal alif). It shows that dots as well as vowels were supplied by tradition."],
-      "views": [{ "who": "Traditional", "text": "Both readings are canonical and complementary." }, { "who": "Academic", "text": "Evidence that the oral and written traditions were reconciled after the fact (Déroche; Nasser)." }],
-      "sources": [{ "a": "François Déroche", "t": "The One and the Many: The Early History of the Qur'an", "y": 2022 }]
-    },
-    {
-      "id": "qatala-qutila", "title": "\"Fought alongside him\" or \"were killed alongside him\" (3:146)", "cat": "qiraat", "refs": ["3:146"],
-      "summary": "Hafs reads qātala (\"how many a prophet fought, and with him many godly men\"); Ibn Kathir, Nafi' and Abu 'Amr read qutila (\"how many a prophet was killed, and with him…\").",
-      "details": ["The meaning shifts from prophets fighting to prophets being killed, a sensitive point after the Battle of Uhud (625), when Muhammad was rumoured dead (3:144)."],
-      "views": [{ "who": "Traditional", "text": "Both readings are revealed; commentators explain them together." }, { "who": "Academic", "text": "A clear case where canonical readings carry different meanings, not just pronunciation (Nasser)." }],
-      "sources": [{ "a": "Shady Hekmat Nasser", "t": "The Second Canonization of the Qur'ān (324/936)", "y": 2020 }]
-    },
-    {
-      "id": "warsh-hafs", "title": "Hafs and Warsh: two printed Qurans", "cat": "qiraat", "refs": ["2:132", "2:140", "3:133", "5:54", "57:24", "91:15"],
-      "summary": "Most of the world reads the Hafs text; much of North and West Africa reads Warsh (from Nafi'). Beyond pronunciation they differ in hundreds of places, including a few consonants: e.g. wa-waṣṣā vs wa-awṣā (2:132), yartadda vs yartadid (5:54), fa-lā vs wa-lā (91:15), and huwa present or absent (57:24).",
-      "details": ["Ibn Mujahid (d. 936) fixed seven acceptable readers; later scholars added three, and each reading has two main transmitters (fourteen in total). Variants in the consonantal skeleton match differences between the regional codices Uthman is said to have sent to Medina, Kufa, Basra and Damascus, recorded by Ibn Abi Dawud (d. 929) in Kitab al-Masahif."],
-      "views": [{ "who": "Traditional", "text": "The readings go back to the 'seven ahruf' (modes) in which the Quran was revealed (Bukhari 4992)." }, { "who": "Academic", "text": "The regional codex variants are now confirmed in early manuscripts and show the text was copied from a written archetype with small differences between its copies (Cook; Sinai)." }],
-      "hadith": ["bukhari:4992"],
-      "sources": [{ "a": "Michael Cook", "t": "The Stemma of the Regional Codices of the Koran", "y": 2004, "j": "Graeco-Arabica 9-10" }, { "a": "Christopher Melchert", "t": "Ibn Mujāhid and the Establishment of Seven Qur'anic Readings", "y": 2000 }]
-    },
-    {
-      "id": "ibn-masud-1-113-114", "title": "Ibn Mas'ud's codex without the first and last two surahs", "cat": "codex", "refs": ["1:1", "113:1", "114:1"],
-      "summary": "'Abd Allah ibn Mas'ud, one of the earliest and most respected reciters, is reported not to have written al-Fatiha (1) or the two protective surahs (113 and 114) in his codex, treating the latter as prayers for protection rather than part of the Quran.",
-      "details": ["Bukhari 4977 records Ubayy ibn Ka'b being asked about Ibn Mas'ud's view. Later Muslim scholars (e.g. al-Nawawi) found the report troubling; some denied it, others explained he omitted al-Fatiha because everyone knew it by heart. Ibn Mas'ud also opposed Uthman's order to burn other codices and is reported to have refused to hand his over."],
-      "views": [{ "who": "Traditional", "text": "Ibn Mas'ud either did not hear these surahs recited as Quran or later accepted them; the consensus (ijma') of the Companions settled the matter." }, { "who": "Academic", "text": "One of several indications that the limits of the Quran were still debated among the first generation (Jeffery; Sinai; Comerro)." }],
-      "hadith": ["bukhari:4977", "bukhari:4987"],
-      "sources": [{ "a": "Arthur Jeffery", "t": "Materials for the History of the Text of the Qur'ān", "y": 1937 }, { "a": "Viviane Comerro", "t": "Les traditions sur la constitution du muṣḥaf de 'Uthmān", "y": 2012 }]
-    },
-    {
-      "id": "ubayy-khal-hafd", "title": "Ubayy ibn Ka'b's two extra surahs: al-Khal' and al-Hafd", "cat": "codex", "refs": ["114:1"],
-      "summary": "The codex of Ubayy ibn Ka'b is reported to have contained 116 surahs: two short prayers called Surat al-Khal' (\"the Separation\") and Surat al-Hafd (\"the Haste\") that are not in the standard Quran. They survive as the qunut prayer recited in the witr prayer by Hanafis.",
-      "details": ["The texts are quoted by al-Suyuti (al-Itqan) and in Ibn Abi Dawud's Kitab al-Masahif, and listed in the surah list of Ubayy's codex given by Ibn al-Nadim (Fihrist, 987). Ubayy's surah order also differed from Uthman's."],
-      "views": [{ "who": "Traditional", "text": "They were revealed as prayers (du'a) and Ubayy wrote them in his personal copy; they were not Quran." }, { "who": "Academic", "text": "Shows that 'what counts as Quran' was not identical in every early codex (Jeffery; Sinai)." }],
-      "sources": [{ "a": "Arthur Jeffery", "t": "Materials for the History of the Text of the Qur'ān", "y": 1937 }, { "a": "Bayard Dodge (trans.)", "t": "The Fihrist of al-Nadīm", "y": 1970 }]
-    },
-    {
-      "id": "ibn-masud-variants", "title": "Ibn Mas'ud's wording: \"three days in succession\" and other variants", "cat": "codex", "refs": ["5:89", "2:275", "5:38", "33:6"],
-      "summary": "Many differences in wording are attributed to Ibn Mas'ud's codex. In 5:89 he reads \"fast for three successive days\" (adding mutatābi'āt), which Hanafi law adopted. In 5:38 he is reported to read \"cut off their right hands\". In 33:6 Ubayy and Ibn Mas'ud add \"and he is a father to them\".",
-      "details": ["These readings were classed as irregular (shādhdh) and cannot be recited in prayer, yet jurists used several of them as evidence in law — a sign that they were once treated as authoritative."],
-      "views": [{ "who": "Traditional", "text": "Explanatory glosses the Companion wrote beside the text, or readings later abrogated." }, { "who": "Academic", "text": "Real textual variants from a time before Uthman's codex was imposed (Jeffery; Cook)." }],
-      "sources": [{ "a": "Arthur Jeffery", "t": "Materials for the History of the Text of the Qur'ān", "y": 1937 }, { "a": "Hythem Sidky", "t": "On the Regionality of Qur'ānic Codices", "y": 2021, "j": "Journal of the International Qur'anic Studies Association 6" }]
-    },
-    {
-      "id": "sanaa-lower", "title": "The Sana'a lower text", "cat": "sanaa", "refs": ["2:191", "2:196", "2:217", "5:41", "9:85", "19:1", "63:7"],
-      "summary": "In 1972 a hoard of Quran fragments was found in the roof of the Great Mosque of Sana'a, Yemen. One manuscript (DAM 01-27.1) is a palimpsest: its lower, erased text is a Quran that differs from the Uthmanic text in wording, word order and the order of surahs. Radiocarbon dating of its parchment points to the first half of the 7th century (Sadeghi & Bergmann: 95% probability before 660 CE).",
-      "details": ["The differences are mostly small (an added or missing word, a different particle, a synonym) but numerous — dozens of variants on every page studied. In 2:196, for example, the lower text words the rules for the pilgrimage offering differently in several places, and in at least one place the surahs follow a different order (surah 9 followed by surah 19). The upper text was written over it to match the standard text.", "Behnam Sadeghi and Mohsen Goudarzi (2012) conclude the lower text is a Companion codex outside the Uthmanic tradition, and that its variants are like the ones reported for Ibn Mas'ud and Ubayy. Asma Hilali (2017) argues the lower text may be a teaching or exercise text rather than a codex."],
-      "views": [{ "who": "Traditional", "text": "The lower text is a personal copy or a scribe's error, later corrected, which confirms that the standard text was enforced." }, { "who": "Academic", "text": "The only surviving witness to a non-Uthmanic Quran; it confirms the reports that other codices existed and shows how close but not identical they were (Sadeghi & Goudarzi; Hilali; Sinai)." }],
-      "sources": [{ "a": "Behnam Sadeghi and Mohsen Goudarzi", "t": "Ṣan'ā' 1 and the Origins of the Qur'ān", "y": 2012, "j": "Der Islam 87" }, { "a": "Behnam Sadeghi and Uwe Bergmann", "t": "The Codex of a Companion of the Prophet and the Qur'ān of the Prophet", "y": 2010, "j": "Arabica 57" }, { "a": "Asma Hilali", "t": "The Sanaa Palimpsest: The Transmission of the Qur'an in the First Centuries AH", "y": 2017 }]
-    },
-    {
-      "id": "stoning-verse", "title": "The stoning verse (āyat al-rajm)", "cat": "missing", "refs": ["24:2"],
-      "summary": "The caliph 'Umar is reported to have said in a sermon that God revealed a verse ordering adulterers who are married to be stoned, that the Prophet stoned and so did they, and that he feared people would later say 'we do not find stoning in the Book of God'. The verse is not in the written Quran, which prescribes 100 lashes (24:2).",
-      "details": ["Bukhari 6830 and Muslim 1691 record the sermon. Other reports give the verse's wording ('the old man and the old woman, if they commit adultery, stone them both…'). Muslim jurists classify it as a verse whose wording was removed but whose ruling remains (naskh al-tilāwa dūna l-ḥukm)."],
-      "views": [{ "who": "Traditional", "text": "The wording was abrogated by God while the ruling stands, so stoning is valid law (the majority of Sunni and Shi'i jurists)." }, { "who": "Reformist and Quran-only", "text": "Some Muslims reject stoning because it is not in the Quran and contradicts 24:2." }, { "who": "Academic", "text": "Stoning reflects Jewish law (Deut 22:22–24) absorbed into early Islamic law; the 'missing verse' explanation reconciled practice with the text (Burton; Hallaq)." }],
-      "hadith": ["bukhari:6830", "muslim:1691"],
-      "bible": ["Deut.22.22", "Lev.20.10"],
-      "sources": [{ "a": "John Burton", "t": "The Sources of Islamic Law: Islamic Theories of Abrogation", "y": 1990 }, { "a": "John Burton", "t": "The Collection of the Qur'ān", "y": 1977 }]
-    },
-    {
-      "id": "suckling-verse", "title": "The suckling verses", "cat": "missing", "refs": ["4:23"],
-      "summary": "'A'isha is reported as saying that a verse was revealed that ten sucklings make marriage unlawful, then replaced by five, and that the Prophet died while this was still being recited as Quran. Neither verse is in the written text.",
-      "details": ["Muslim 1452 records it. Another report (Ibn Majah 1944) says the sheet on which it was written was under 'A'isha's bed and was eaten by a domestic animal while the household was busy with the Prophet's death; al-Albani grades that report hasan (good), though some earlier scholars questioned its wording. The rule of five sucklings became Shafi'i and Hanbali law."],
-      "views": [{ "who": "Traditional", "text": "Its wording was abrogated late, which is why some Companions still recited it; the law remains (Shafi'i) or is replaced by a general rule (Hanafi, Maliki)." }, { "who": "Academic", "text": "A case in which jurists' theory of abrogation was used to justify a legal rule not found in the text (Burton)." }],
-      "hadith": ["muslim:1452", "ibnmajah:1944"],
-      "sources": [{ "a": "John Burton", "t": "The Sources of Islamic Law: Islamic Theories of Abrogation", "y": 1990 }]
-    },
-    {
-      "id": "two-valleys", "title": "A forgotten surah the length of Bara'a (surah 9)", "cat": "missing", "refs": ["9:1", "102:1"],
-      "summary": "Abu Musa al-Ash'ari told the reciters of Basra that they used to recite a surah similar in length and severity to Bara'a (surah 9) which he had forgotten, except the line 'If the son of Adam had two valleys of wealth, he would long for a third…', and another surah like the musabbihat that he had also forgotten.",
-      "details": ["Muslim 1050. The 'two valleys' saying is also reported by Bukhari as a hadith, and Ubayy ibn Ka'b says it was thought to be Quran until surah 102 (at-Takathur) was revealed (Bukhari 6440)."],
-      "views": [{ "who": "Traditional", "text": "These were abrogated by being caused to be forgotten (2:106: 'or cause to be forgotten')." }, { "who": "Academic", "text": "Evidence of material that circulated as Quran but was not kept in the final collection (Burton; Modarressi)." }],
-      "hadith": ["muslim:1050", "bukhari:6440"],
-      "sources": [{ "a": "Hossein Modarressi", "t": "Early Debates on the Integrity of the Qur'ān", "y": 1993, "j": "Studia Islamica 77" }]
-    },
-    {
-      "id": "ahzab-length", "title": "Surat al-Ahzab was once as long as al-Baqara", "cat": "missing", "refs": ["33:1", "33:23"],
-      "summary": "Reports attributed to Ubayy ibn Ka'b and 'A'isha say surah 33 was once as long as surah 2 (286 verses; today 33 has 73) and contained the stoning verse. Zayd ibn Thabit also said he found the verse 33:23 only with Khuzayma ibn Thabit when compiling the Quran.",
-      "details": ["The Ubayy report is in Musnad Ahmad and al-Nasa'i's al-Sunan al-Kubra; its chains are debated. Zayd's search for 33:23 is in Bukhari 4988, and his finding of the end of surah 9 with Abu Khuzayma in Bukhari 4986."],
-      "views": [{ "who": "Traditional", "text": "Most of the surah's wording was abrogated during the Prophet's lifetime; Zayd needed written as well as memorised evidence, so the verses were known to many." }, { "who": "Academic", "text": "The collection reports show the compilers worked from scattered material and, by their own account, relied in places on a single witness (Motzki; Comerro)." }],
-      "hadith": ["bukhari:4988", "bukhari:4986"],
-      "sources": [{ "a": "Harald Motzki", "t": "The Collection of the Qur'ān: A Reconsideration of Western Views in Light of Recent Methodological Developments", "y": 2001, "j": "Der Islam 78" }]
-    },
-    {
-      "id": "shia-tahrif", "title": "Shi'i reports that verses about 'Ali were removed", "cat": "missing", "refs": ["5:67", "33:33"],
-      "summary": "Some early Shi'i hadith collections (e.g. Kitab al-Qira'at of al-Sayyari, 9th century) contain reports that the Quran originally named 'Ali and the imams and that these words were removed. Most Shi'i scholars since the 10th century (al-Saduq, al-Sharif al-Murtada, al-Tusi) reject this and hold the Quran is complete.",
-      "details": ["Modern Shi'i authorities, including al-Khu'i, affirm the integrity of the standard text. The debate is documented in Etan Kohlberg and Mohammad Ali Amir-Moezzi's edition of al-Sayyari."],
-      "views": [{ "who": "Shi'i mainstream", "text": "The Quran is complete; the reports are weak or refer to commentary, not text." }, { "who": "Academic", "text": "The reports reflect early sectarian polemic about authority and the text, not evidence of an alternative Quran (Kohlberg & Amir-Moezzi; Modarressi)." }],
-      "sources": [{ "a": "Etan Kohlberg and Mohammad Ali Amir-Moezzi", "t": "Revelation and Falsification: The Kitāb al-qirā'āt of Aḥmad b. Muḥammad al-Sayyārī", "y": 2009 }, { "a": "Hossein Modarressi", "t": "Early Debates on the Integrity of the Qur'ān", "y": 1993, "j": "Studia Islamica 77" }]
-    },
-    {
-      "id": "uthman-codex", "title": "Uthman's standard codex and the burning of other copies (c. 650)", "cat": "editing", "refs": [],
-      "summary": "About 18 years after Muhammad's death, the caliph Uthman ordered Zayd ibn Thabit and a committee to produce a standard copy based on Hafsa's sheets, sent copies to the main cities, and ordered all other Quran material burned, after Hudhayfa reported soldiers quarrelling over different readings.",
-      "details": ["Bukhari 4987 is the main report. The committee was told to follow the dialect of Quraysh where they disagreed. Early manuscripts (Birmingham, Paris–Petropolitanus, Tübingen) agree with the Uthmanic consonantal text, with small regional variants, which supports an early standard text."],
-      "views": [{ "who": "Traditional", "text": "Uthman unified the Muslims on the text already compiled by Abu Bakr and confirmed by the Companions." }, { "who": "Academic", "text": "Most historians now accept a standardisation under Uthman or soon after (Sinai; Déroche; Sadeghi). A minority argue for a later, Umayyad standardisation under 'Abd al-Malik and al-Hajjaj (c. 690–705) (Shoemaker; de Prémare)." }],
-      "hadith": ["bukhari:4987", "bukhari:4986"],
-      "sources": [{ "a": "Nicolai Sinai", "t": "When Did the Consonantal Skeleton of the Quran Reach Closure?", "y": 2014, "j": "Bulletin of SOAS 77" }, { "a": "Stephen J. Shoemaker", "t": "Creating the Qur'an: A Historical-Critical Study", "y": 2022 }, { "a": "Alfred-Louis de Prémare", "t": "Aux origines du Coran", "y": 2004 }]
-    },
-    {
-      "id": "hajjaj", "title": "Al-Hajjaj's changes to the text (c. 700)", "cat": "editing", "refs": ["2:259", "5:48", "10:22", "12:45", "23:87", "26:116", "43:32", "47:15", "57:7"],
-      "summary": "Ibn Abi Dawud (d. 929) reports that the Umayyad governor al-Hajjaj ibn Yusuf changed eleven letters in the Uthmanic codex (e.g. yunashshirukum → yusayyirukum in 10:22) and sent new standard copies to the provinces. Other reports credit his time with adding dots and vowel signs.",
-      "details": ["François Déroche's study of the Paris–Petropolitanus codex shows Umayyad-era manuscripts being corrected and standardised, and Omar Hamdan connects the 'Masahif of al-Hajjaj' with a second phase of standardisation."],
-      "views": [{ "who": "Traditional", "text": "Al-Hajjaj only improved spelling and diacritics; the 'changes' were readings already known." }, { "who": "Academic", "text": "Shows the written text was still being refined about 70 years after Muhammad (Hamdan; Déroche); revisionists see this as the real moment of canonisation (de Prémare; Shoemaker)." }],
-      "sources": [{ "a": "Omar Hamdan", "t": "The Second Maṣāḥif Project: A Step Towards the Canonization of the Qur'anic Text", "y": 2010, "b": "in Neuwirth, Sinai & Marx (eds.), The Qur'ān in Context" }, { "a": "François Déroche", "t": "Qur'ans of the Umayyads: A First Overview", "y": 2014 }]
-    },
-    {
-      "id": "dots-vowels", "title": "Dots and vowel marks added later", "cat": "editing", "refs": ["2:259", "49:6"],
-      "summary": "The earliest manuscripts use the bare consonantal skeleton (rasm) with few or no dots to tell letters apart (ب ت ث ن ي share one shape) and no vowel marks. Red dots for vowels are attributed to Abu l-Aswad al-Du'ali (late 7th century) and the modern vowel signs to al-Khalil ibn Ahmad (d. 786).",
-      "details": ["Many canonical variants turn on dotting: in 49:6 fa-tabayyanū (\"verify\") vs fa-tathabbatū (\"make sure\"); in 2:259 nunshizuhā vs nunshiruhā (how God raises the bones). Switch the reader's script to \"Skeleton (no dots)\" to see roughly how a 7th-century reader saw the text."],
-      "views": [{ "who": "Traditional", "text": "The recitation was preserved orally; dots and vowels only recorded what was already recited." }, { "who": "Academic", "text": "The oral tradition and the written skeleton interacted; some readings look like attempts to make sense of the rasm (Nasser; Déroche; van Putten)." }],
-      "sources": [{ "a": "Marijn van Putten", "t": "Quranic Arabic: From Its Hijazi Origins to Its Classical Reading Traditions", "y": 2022 }, { "a": "Adam Gacek", "t": "Arabic Manuscripts: A Vademecum for Readers", "y": 2009 }]
-    },
-    {
-      "id": "van-putten-hamza", "title": "The Quran's original language: van Putten's findings", "cat": "editing", "refs": ["2:31", "12:13"],
-      "summary": "Marijn van Putten (Leiden) shows that the spelling of the earliest manuscripts reflects the spoken Hijazi Arabic of Mecca and Medina — for example, without the glottal stop (hamza) — while the canonical readings later 'classicised' the pronunciation to match the Arabic of poetry.",
-      "details": ["He also identifies spelling idiosyncrasies shared by all early manuscripts (e.g. how shay' 'thing' is spelled), arguing that every Quran manuscript descends from one written archetype — consistent with the Uthmanic standardisation."],
-      "views": [{ "who": "Traditional", "text": "The Quran was revealed in clear Arabic in the dialect of Quraysh." }, { "who": "Academic", "text": "Confirms an early single archetype but shows the recited pronunciation developed over the next two centuries (van Putten)." }],
-      "sources": [{ "a": "Marijn van Putten", "t": "Quranic Arabic: From Its Hijazi Origins to Its Classical Reading Traditions", "y": 2022 }, { "a": "Marijn van Putten", "t": "'The Grace of God' as Evidence for a Written Uthmanic Archetype", "y": 2019, "j": "Bulletin of SOAS 82" }]
+     "who": "Academic",
+     "text": "Variants of this kind arise naturally from an unvocalised consonantal text; readers filled in vowels from memory and grammar (Melchert; Nasser)."
     }
-  ]
+   ],
+   "sources": [
+    {
+     "a": "Shady Hekmat Nasser",
+     "t": "The Transmission of the Variant Readings of the Qur'ān",
+     "y": 2013
+    },
+    {
+     "a": "Christopher Melchert",
+     "t": "Ibn Mujāhid and the Establishment of Seven Qur'anic Readings",
+     "y": 2000,
+     "j": "Studia Islamica 91"
+    }
+   ]
+  },
+  {
+   "id": "rum-ghulibat",
+   "title": "\"The Romans have been defeated\" or \"have defeated\" (30:2-4)",
+   "cat": "qiraat",
+   "refs": [
+    "30:2",
+    "30:3",
+    "30:4"
+   ],
+   "summary": "The standard reading is ghulibat ar-rūm (\"the Romans have been defeated… and they will win\"). A minority reading attributed to Ibn 'Umar, Abu Sa'id al-Khudri and others is ghalabat ar-rūm (\"the Romans have won… and they will be defeated\").",
+   "details": [
+    "The two readings reverse who wins and who loses, with the same consonants. The standard reading is cited as a fulfilled prophecy (Byzantium recovered against Persia in 622–628). The minority reading instead looks back on a Byzantine victory and predicts the Romans' defeat, which Muslim commentators applied to the later Arab conquest of Syria. Al-Tabari and al-Zamakhshari both record the variant. A hadith in al-Tirmidhi (2935) says the passage was revealed when the Romans defeated the Persians on the day of Badr (624) — which fits the minority reading."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "The majority reading is correct and its prophecy was fulfilled; the other is a shādhdh (irregular) reading."
+    },
+    {
+     "who": "Academic",
+     "text": "Because the text was unvocalised, a 'prophecy' that can be read in both directions is weak evidence for prediction (Rippin; Sinai), though the passage clearly reflects the Byzantine–Persian war of the 610s–620s."
+    }
+   ],
+   "hadith": [
+    "tirmidhi:2935"
+   ],
+   "sources": [
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017
+    },
+    {
+     "a": "Nadia Maria El Cheikh",
+     "t": "Sūrat al-Rūm: A Study of the Exegetical Literature",
+     "y": 1998,
+     "j": "Journal of the American Oriental Society 118"
+    }
+   ]
+  },
+  {
+   "id": "ibad-inda",
+   "title": "Angels: \"servants of\" or \"with\" the Merciful (43:19)",
+   "cat": "qiraat",
+   "refs": [
+    "43:19"
+   ],
+   "summary": "Hafs reads 'ibādu r-raḥmān (\"the servants of the Merciful\"); Nafi', Ibn Kathir and Ibn 'Amir read 'inda r-raḥmān (\"those who are with the Merciful\"). Here the dotting and the long vowel both differ.",
+   "details": [
+    "Unlike 1:4, this variant depends on dots that early manuscripts often lacked (ب/ن and the internal alif). It shows that dots as well as vowels were supplied by tradition."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Both readings are canonical and complementary."
+    },
+    {
+     "who": "Academic",
+     "text": "Evidence that the oral and written traditions were reconciled after the fact (Déroche; Nasser)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "François Déroche",
+     "t": "The One and the Many: The Early History of the Qur'an",
+     "y": 2022
+    }
+   ]
+  },
+  {
+   "id": "qatala-qutila",
+   "title": "\"Fought alongside him\" or \"were killed alongside him\" (3:146)",
+   "cat": "qiraat",
+   "refs": [
+    "3:146"
+   ],
+   "summary": "Hafs reads qātala (\"how many a prophet fought, and with him many godly men\"); Ibn Kathir, Nafi' and Abu 'Amr read qutila (\"how many a prophet was killed, and with him…\").",
+   "details": [
+    "The meaning shifts from prophets fighting to prophets being killed, a sensitive point after the Battle of Uhud (625), when Muhammad was rumoured dead (3:144)."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Both readings are revealed; commentators explain them together."
+    },
+    {
+     "who": "Academic",
+     "text": "A clear case where canonical readings carry different meanings, not just pronunciation (Nasser)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Shady Hekmat Nasser",
+     "t": "The Second Canonization of the Qur'ān (324/936)",
+     "y": 2020
+    }
+   ]
+  },
+  {
+   "id": "warsh-hafs",
+   "title": "Hafs and Warsh: two printed Qurans",
+   "cat": "qiraat",
+   "refs": [
+    "2:132",
+    "2:140",
+    "3:133",
+    "5:54",
+    "57:24",
+    "91:15"
+   ],
+   "summary": "Most of the world reads the Hafs text; much of North and West Africa reads Warsh (from Nafi'). Beyond pronunciation they differ in hundreds of places, including a few consonants: e.g. wa-waṣṣā vs wa-awṣā (2:132), yartadda vs yartadid (5:54), fa-lā vs wa-lā (91:15), and huwa present or absent (57:24).",
+   "details": [
+    "Ibn Mujahid (d. 936) fixed seven acceptable readers; later scholars added three, and each reading has two main transmitters (fourteen in total). Variants in the consonantal skeleton match differences between the regional codices Uthman is said to have sent to Medina, Kufa, Basra and Damascus, recorded by Ibn Abi Dawud (d. 929) in Kitab al-Masahif."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "The readings go back to the 'seven ahruf' (modes) in which the Quran was revealed (Bukhari 4992)."
+    },
+    {
+     "who": "Academic",
+     "text": "The regional codex variants are now confirmed in early manuscripts and show the text was copied from a written archetype with small differences between its copies (Cook; Sinai)."
+    }
+   ],
+   "hadith": [
+    "bukhari:4992"
+   ],
+   "sources": [
+    {
+     "a": "Michael Cook",
+     "t": "The Stemma of the Regional Codices of the Koran",
+     "y": 2004,
+     "j": "Graeco-Arabica 9-10"
+    },
+    {
+     "a": "Christopher Melchert",
+     "t": "Ibn Mujāhid and the Establishment of Seven Qur'anic Readings",
+     "y": 2000
+    }
+   ]
+  },
+  {
+   "id": "ibn-masud-1-113-114",
+   "title": "Ibn Mas'ud's codex without the first and last two surahs",
+   "cat": "codex",
+   "refs": [
+    "1:1",
+    "113:1",
+    "114:1"
+   ],
+   "summary": "'Abd Allah ibn Mas'ud, one of the earliest and most respected reciters, is reported not to have written al-Fatiha (1) or the two protective surahs (113 and 114) in his codex, treating the latter as prayers for protection rather than part of the Quran.",
+   "details": [
+    "Bukhari 4977 records Ubayy ibn Ka'b being asked about Ibn Mas'ud's view. Later Muslim scholars (e.g. al-Nawawi) found the report troubling; some denied it, others explained he omitted al-Fatiha because everyone knew it by heart. Ibn Mas'ud also opposed Uthman's order to burn other codices and is reported to have refused to hand his over."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Ibn Mas'ud either did not hear these surahs recited as Quran or later accepted them; the consensus (ijma') of the Companions settled the matter."
+    },
+    {
+     "who": "Academic",
+     "text": "One of several indications that the limits of the Quran were still debated among the first generation (Jeffery; Sinai; Comerro)."
+    }
+   ],
+   "hadith": [
+    "bukhari:4977",
+    "bukhari:4987"
+   ],
+   "sources": [
+    {
+     "a": "Arthur Jeffery",
+     "t": "Materials for the History of the Text of the Qur'ān",
+     "y": 1937
+    },
+    {
+     "a": "Viviane Comerro",
+     "t": "Les traditions sur la constitution du muṣḥaf de 'Uthmān",
+     "y": 2012
+    }
+   ]
+  },
+  {
+   "id": "ubayy-khal-hafd",
+   "title": "Ubayy ibn Ka'b's two extra surahs: al-Khal' and al-Hafd",
+   "cat": "codex",
+   "refs": [
+    "114:1"
+   ],
+   "summary": "The codex of Ubayy ibn Ka'b is reported to have contained 116 surahs: two short prayers called Surat al-Khal' (\"the Separation\") and Surat al-Hafd (\"the Haste\") that are not in the standard Quran. They survive as the qunut prayer recited in the witr prayer by Hanafis.",
+   "details": [
+    "The texts are quoted by al-Suyuti (al-Itqan) and in Ibn Abi Dawud's Kitab al-Masahif, and listed in the surah list of Ubayy's codex given by Ibn al-Nadim (Fihrist, 987). Ubayy's surah order also differed from Uthman's."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "They were revealed as prayers (du'a) and Ubayy wrote them in his personal copy; they were not Quran."
+    },
+    {
+     "who": "Academic",
+     "text": "Shows that 'what counts as Quran' was not identical in every early codex (Jeffery; Sinai)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Arthur Jeffery",
+     "t": "Materials for the History of the Text of the Qur'ān",
+     "y": 1937
+    },
+    {
+     "a": "Bayard Dodge (trans.)",
+     "t": "The Fihrist of al-Nadīm",
+     "y": 1970
+    }
+   ]
+  },
+  {
+   "id": "ibn-masud-variants",
+   "title": "Ibn Mas'ud's wording: \"three days in succession\" and other variants",
+   "cat": "codex",
+   "refs": [
+    "5:89",
+    "2:275",
+    "5:38",
+    "33:6"
+   ],
+   "summary": "Many differences in wording are attributed to Ibn Mas'ud's codex. In 5:89 he reads \"fast for three successive days\" (adding mutatābi'āt), which Hanafi law adopted. In 5:38 he is reported to read \"cut off their right hands\". In 33:6 Ubayy and Ibn Mas'ud add \"and he is a father to them\".",
+   "details": [
+    "These readings were classed as irregular (shādhdh) and cannot be recited in prayer, yet jurists used several of them as evidence in law — a sign that they were once treated as authoritative."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Explanatory glosses the Companion wrote beside the text, or readings later abrogated."
+    },
+    {
+     "who": "Academic",
+     "text": "Real textual variants from a time before Uthman's codex was imposed (Jeffery; Cook)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Arthur Jeffery",
+     "t": "Materials for the History of the Text of the Qur'ān",
+     "y": 1937
+    },
+    {
+     "a": "Hythem Sidky",
+     "t": "On the Regionality of Qur'ānic Codices",
+     "y": 2021,
+     "j": "Journal of the International Qur'anic Studies Association 6"
+    }
+   ]
+  },
+  {
+   "id": "sanaa-lower",
+   "title": "The Sana'a lower text",
+   "cat": "sanaa",
+   "refs": [
+    "2:191",
+    "2:196",
+    "2:217",
+    "5:41",
+    "9:85",
+    "19:1",
+    "63:7"
+   ],
+   "summary": "In 1972 a hoard of Quran fragments was found in the roof of the Great Mosque of Sana'a, Yemen. One manuscript (DAM 01-27.1) is a palimpsest: its lower, erased text is a Quran that differs from the Uthmanic text in wording, word order and the order of surahs. Radiocarbon dating of its parchment points to the first half of the 7th century (Sadeghi & Bergmann: 95% probability before 660 CE).",
+   "details": [
+    "The differences are mostly small (an added or missing word, a different particle, a synonym) but numerous — dozens of variants on every page studied. In 2:196, for example, the lower text words the rules for the pilgrimage offering differently in several places, and in at least one place the surahs follow a different order (surah 9 followed by surah 19). The upper text was written over it to match the standard text.",
+    "Behnam Sadeghi and Mohsen Goudarzi (2012) conclude the lower text is a Companion codex outside the Uthmanic tradition, and that its variants are like the ones reported for Ibn Mas'ud and Ubayy. Asma Hilali (2017) argues the lower text may be a teaching or exercise text rather than a codex."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "The lower text is a personal copy or a scribe's error, later corrected, which confirms that the standard text was enforced."
+    },
+    {
+     "who": "Academic",
+     "text": "The only surviving witness to a non-Uthmanic Quran; it confirms the reports that other codices existed and shows how close but not identical they were (Sadeghi & Goudarzi; Hilali; Sinai)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Behnam Sadeghi and Mohsen Goudarzi",
+     "t": "Ṣan'ā' 1 and the Origins of the Qur'ān",
+     "y": 2012,
+     "j": "Der Islam 87"
+    },
+    {
+     "a": "Behnam Sadeghi and Uwe Bergmann",
+     "t": "The Codex of a Companion of the Prophet and the Qur'ān of the Prophet",
+     "y": 2010,
+     "j": "Arabica 57"
+    },
+    {
+     "a": "Asma Hilali",
+     "t": "The Sanaa Palimpsest: The Transmission of the Qur'an in the First Centuries AH",
+     "y": 2017
+    }
+   ]
+  },
+  {
+   "id": "stoning-verse",
+   "title": "The stoning verse (āyat al-rajm)",
+   "cat": "missing",
+   "refs": [
+    "24:2"
+   ],
+   "summary": "The caliph 'Umar is reported to have said in a sermon that God revealed a verse ordering adulterers who are married to be stoned, that the Prophet stoned and so did they, and that he feared people would later say 'we do not find stoning in the Book of God'. The verse is not in the written Quran, which prescribes 100 lashes (24:2).",
+   "details": [
+    "Bukhari 6830 and Muslim 1691 record the sermon. Other reports give the verse's wording ('the old man and the old woman, if they commit adultery, stone them both…'). Muslim jurists classify it as a verse whose wording was removed but whose ruling remains (naskh al-tilāwa dūna l-ḥukm)."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "The wording was abrogated by God while the ruling stands, so stoning is valid law (the majority of Sunni and Shi'i jurists)."
+    },
+    {
+     "who": "Reformist and Quran-only",
+     "text": "Some Muslims reject stoning because it is not in the Quran and contradicts 24:2."
+    },
+    {
+     "who": "Academic",
+     "text": "Stoning reflects Jewish law (Deut 22:22–24) absorbed into early Islamic law; the 'missing verse' explanation reconciled practice with the text (Burton; Hallaq)."
+    }
+   ],
+   "hadith": [
+    "bukhari:6830",
+    "muslim:1691"
+   ],
+   "bible": [
+    "Deut.22.22",
+    "Lev.20.10"
+   ],
+   "sources": [
+    {
+     "a": "John Burton",
+     "t": "The Sources of Islamic Law: Islamic Theories of Abrogation",
+     "y": 1990
+    },
+    {
+     "a": "John Burton",
+     "t": "The Collection of the Qur'ān",
+     "y": 1977
+    }
+   ]
+  },
+  {
+   "id": "suckling-verse",
+   "title": "The suckling verses",
+   "cat": "missing",
+   "refs": [
+    "4:23"
+   ],
+   "summary": "'A'isha is reported as saying that a verse was revealed that ten sucklings make marriage unlawful, then replaced by five, and that the Prophet died while this was still being recited as Quran. Neither verse is in the written text.",
+   "details": [
+    "Muslim 1452 records it. Another report (Ibn Majah 1944) says the sheet on which it was written was under 'A'isha's bed and was eaten by a domestic animal while the household was busy with the Prophet's death; al-Albani grades that report hasan (good), though some earlier scholars questioned its wording. The rule of five sucklings became Shafi'i and Hanbali law."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Its wording was abrogated late, which is why some Companions still recited it; the law remains (Shafi'i) or is replaced by a general rule (Hanafi, Maliki)."
+    },
+    {
+     "who": "Academic",
+     "text": "A case in which jurists' theory of abrogation was used to justify a legal rule not found in the text (Burton)."
+    }
+   ],
+   "hadith": [
+    "muslim:1452",
+    "ibnmajah:1944"
+   ],
+   "sources": [
+    {
+     "a": "John Burton",
+     "t": "The Sources of Islamic Law: Islamic Theories of Abrogation",
+     "y": 1990
+    }
+   ]
+  },
+  {
+   "id": "two-valleys",
+   "title": "A forgotten surah the length of Bara'a (surah 9)",
+   "cat": "missing",
+   "refs": [
+    "9:1",
+    "102:1"
+   ],
+   "summary": "Abu Musa al-Ash'ari told the reciters of Basra that they used to recite a surah similar in length and severity to Bara'a (surah 9) which he had forgotten, except the line 'If the son of Adam had two valleys of wealth, he would long for a third…', and another surah like the musabbihat that he had also forgotten.",
+   "details": [
+    "Muslim 1050. The 'two valleys' saying is also reported by Bukhari as a hadith, and Ubayy ibn Ka'b says it was thought to be Quran until surah 102 (at-Takathur) was revealed (Bukhari 6440)."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "These were abrogated by being caused to be forgotten (2:106: 'or cause to be forgotten')."
+    },
+    {
+     "who": "Academic",
+     "text": "Evidence of material that circulated as Quran but was not kept in the final collection (Burton; Modarressi)."
+    }
+   ],
+   "hadith": [
+    "muslim:1050",
+    "bukhari:6440"
+   ],
+   "sources": [
+    {
+     "a": "Hossein Modarressi",
+     "t": "Early Debates on the Integrity of the Qur'ān",
+     "y": 1993,
+     "j": "Studia Islamica 77"
+    }
+   ]
+  },
+  {
+   "id": "ahzab-length",
+   "title": "Surat al-Ahzab was once as long as al-Baqara",
+   "cat": "missing",
+   "refs": [
+    "33:1",
+    "33:23"
+   ],
+   "summary": "Reports attributed to Ubayy ibn Ka'b and 'A'isha say surah 33 was once as long as surah 2 (286 verses; today 33 has 73) and contained the stoning verse. Zayd ibn Thabit also said he found the verse 33:23 only with Khuzayma ibn Thabit when compiling the Quran.",
+   "details": [
+    "The Ubayy report is in Musnad Ahmad and al-Nasa'i's al-Sunan al-Kubra; its chains are debated. Zayd's search for 33:23 is in Bukhari 4988, and his finding of the end of surah 9 with Abu Khuzayma in Bukhari 4986."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Most of the surah's wording was abrogated during the Prophet's lifetime; Zayd needed written as well as memorised evidence, so the verses were known to many."
+    },
+    {
+     "who": "Academic",
+     "text": "The collection reports show the compilers worked from scattered material and, by their own account, relied in places on a single witness (Motzki; Comerro)."
+    }
+   ],
+   "hadith": [
+    "bukhari:4988",
+    "bukhari:4986"
+   ],
+   "sources": [
+    {
+     "a": "Harald Motzki",
+     "t": "The Collection of the Qur'ān: A Reconsideration of Western Views in Light of Recent Methodological Developments",
+     "y": 2001,
+     "j": "Der Islam 78"
+    }
+   ]
+  },
+  {
+   "id": "shia-tahrif",
+   "title": "Shi'i reports that verses about 'Ali were removed",
+   "cat": "missing",
+   "refs": [
+    "5:67",
+    "33:33"
+   ],
+   "summary": "Some early Shi'i hadith collections (e.g. Kitab al-Qira'at of al-Sayyari, 9th century) contain reports that the Quran originally named 'Ali and the imams and that these words were removed. Most Shi'i scholars since the 10th century (al-Saduq, al-Sharif al-Murtada, al-Tusi) reject this and hold the Quran is complete.",
+   "details": [
+    "Modern Shi'i authorities, including al-Khu'i, affirm the integrity of the standard text. The debate is documented in Etan Kohlberg and Mohammad Ali Amir-Moezzi's edition of al-Sayyari."
+   ],
+   "views": [
+    {
+     "who": "Shi'i mainstream",
+     "text": "The Quran is complete; the reports are weak or refer to commentary, not text."
+    },
+    {
+     "who": "Academic",
+     "text": "The reports reflect early sectarian polemic about authority and the text, not evidence of an alternative Quran (Kohlberg & Amir-Moezzi; Modarressi)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Etan Kohlberg and Mohammad Ali Amir-Moezzi",
+     "t": "Revelation and Falsification: The Kitāb al-qirā'āt of Aḥmad b. Muḥammad al-Sayyārī",
+     "y": 2009
+    },
+    {
+     "a": "Hossein Modarressi",
+     "t": "Early Debates on the Integrity of the Qur'ān",
+     "y": 1993,
+     "j": "Studia Islamica 77"
+    }
+   ]
+  },
+  {
+   "id": "uthman-codex",
+   "title": "Uthman's standard codex and the burning of other copies (c. 650)",
+   "cat": "editing",
+   "refs": [],
+   "summary": "About 18 years after Muhammad's death, the caliph Uthman ordered Zayd ibn Thabit and a committee to produce a standard copy based on Hafsa's sheets, sent copies to the main cities, and ordered all other Quran material burned, after Hudhayfa reported soldiers quarrelling over different readings.",
+   "details": [
+    "Bukhari 4987 is the main report. The committee was told to follow the dialect of Quraysh where they disagreed. Early manuscripts (Birmingham, Paris–Petropolitanus, Tübingen) agree with the Uthmanic consonantal text, with small regional variants, which supports an early standard text."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Uthman unified the Muslims on the text already compiled by Abu Bakr and confirmed by the Companions."
+    },
+    {
+     "who": "Academic",
+     "text": "Most historians now accept a standardisation under Uthman or soon after (Sinai; Déroche; Sadeghi). A minority argue for a later, Umayyad standardisation under 'Abd al-Malik and al-Hajjaj (c. 690–705) (Shoemaker; de Prémare)."
+    }
+   ],
+   "hadith": [
+    "bukhari:4987",
+    "bukhari:4986"
+   ],
+   "sources": [
+    {
+     "a": "Nicolai Sinai",
+     "t": "When Did the Consonantal Skeleton of the Quran Reach Closure?",
+     "y": 2014,
+     "j": "Bulletin of SOAS 77"
+    },
+    {
+     "a": "Stephen J. Shoemaker",
+     "t": "Creating the Qur'an: A Historical-Critical Study",
+     "y": 2022
+    },
+    {
+     "a": "Alfred-Louis de Prémare",
+     "t": "Aux origines du Coran",
+     "y": 2004
+    }
+   ]
+  },
+  {
+   "id": "hajjaj",
+   "title": "Al-Hajjaj's changes to the text (c. 700)",
+   "cat": "editing",
+   "refs": [
+    "2:259",
+    "5:48",
+    "10:22",
+    "12:45",
+    "23:87",
+    "26:116",
+    "43:32",
+    "47:15",
+    "57:7"
+   ],
+   "summary": "Ibn Abi Dawud (d. 929) reports that the Umayyad governor al-Hajjaj ibn Yusuf changed eleven letters in the Uthmanic codex (e.g. yunashshirukum → yusayyirukum in 10:22) and sent new standard copies to the provinces. Other reports credit his time with adding dots and vowel signs.",
+   "details": [
+    "François Déroche's study of the Paris–Petropolitanus codex shows Umayyad-era manuscripts being corrected and standardised, and Omar Hamdan connects the 'Masahif of al-Hajjaj' with a second phase of standardisation."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Al-Hajjaj only improved spelling and diacritics; the 'changes' were readings already known."
+    },
+    {
+     "who": "Academic",
+     "text": "Shows the written text was still being refined about 70 years after Muhammad (Hamdan; Déroche); revisionists see this as the real moment of canonisation (de Prémare; Shoemaker)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Omar Hamdan",
+     "t": "The Second Maṣāḥif Project: A Step Towards the Canonization of the Qur'anic Text",
+     "y": 2010,
+     "b": "in Neuwirth, Sinai & Marx (eds.), The Qur'ān in Context"
+    },
+    {
+     "a": "François Déroche",
+     "t": "Qur'ans of the Umayyads: A First Overview",
+     "y": 2014
+    }
+   ]
+  },
+  {
+   "id": "dots-vowels",
+   "title": "Dots and vowel marks added later",
+   "cat": "editing",
+   "refs": [
+    "2:259",
+    "49:6"
+   ],
+   "summary": "The earliest manuscripts use the bare consonantal skeleton (rasm) with few or no dots to tell letters apart (ب ت ث ن ي share one shape) and no vowel marks. Red dots for vowels are attributed to Abu l-Aswad al-Du'ali (late 7th century) and the modern vowel signs to al-Khalil ibn Ahmad (d. 786).",
+   "details": [
+    "Many canonical variants turn on dotting: in 49:6 fa-tabayyanū (\"verify\") vs fa-tathabbatū (\"make sure\"); in 2:259 nunshizuhā vs nunshiruhā (how God raises the bones). Switch the reader's script to \"Skeleton (no dots)\" to see roughly how a 7th-century reader saw the text."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "The recitation was preserved orally; dots and vowels only recorded what was already recited."
+    },
+    {
+     "who": "Academic",
+     "text": "The oral tradition and the written skeleton interacted; some readings look like attempts to make sense of the rasm (Nasser; Déroche; van Putten)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Marijn van Putten",
+     "t": "Quranic Arabic: From Its Hijazi Origins to Its Classical Reading Traditions",
+     "y": 2022
+    },
+    {
+     "a": "Adam Gacek",
+     "t": "Arabic Manuscripts: A Vademecum for Readers",
+     "y": 2009
+    }
+   ]
+  },
+  {
+   "id": "van-putten-hamza",
+   "title": "The Quran's original language: van Putten's findings",
+   "cat": "editing",
+   "refs": [
+    "2:31",
+    "12:13"
+   ],
+   "summary": "Marijn van Putten (Leiden) shows that the spelling of the earliest manuscripts reflects the spoken Hijazi Arabic of Mecca and Medina — for example, without the glottal stop (hamza) — while the canonical readings later 'classicised' the pronunciation to match the Arabic of poetry.",
+   "details": [
+    "He also identifies spelling idiosyncrasies shared by all early manuscripts (e.g. how shay' 'thing' is spelled), arguing that every Quran manuscript descends from one written archetype — consistent with the Uthmanic standardisation."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "The Quran was revealed in clear Arabic in the dialect of Quraysh."
+    },
+    {
+     "who": "Academic",
+     "text": "Confirms an early single archetype but shows the recited pronunciation developed over the next two centuries (van Putten)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Marijn van Putten",
+     "t": "Quranic Arabic: From Its Hijazi Origins to Its Classical Reading Traditions",
+     "y": 2022
+    },
+    {
+     "a": "Marijn van Putten",
+     "t": "'The Grace of God' as Evidence for a Written Uthmanic Archetype",
+     "y": 2019,
+     "j": "Bulletin of SOAS 82"
+    }
+   ]
+  },
+  {
+   "id": "feet-5-6",
+   "title": "Wash the feet, or wipe them? (5:6)",
+   "cat": "qiraat",
+   "refs": [
+    "5:6"
+   ],
+   "summary": "In the ablution verse, Hafs and Nafiʿ read arjulakum (accusative: 'and [wash] your feet'), while Ibn Kathir, Abu ʿAmr and Hamza read arjulikum (genitive: 'and [wipe over] your feet'). The consonants are identical.",
+   "details": [
+    "The difference underlies a lasting practical divide: Sunnis wash the feet in ablution, Twelver Shiʿis wipe them."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Both readings are valid; Sunni jurists reconcile them by hadith on washing, Shiʿi jurists follow the genitive."
+    },
+    {
+     "who": "Academic",
+     "text": "A clear case where an unwritten vowel carries legal weight (Nasser)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Shady Hekmat Nasser",
+     "t": "The Transmission of the Variant Readings of the Qur'ān",
+     "y": 2013
+    }
+   ]
+  },
+  {
+   "id": "purify-2-222",
+   "title": "'Until they are pure' or 'until they purify themselves'? (2:222)",
+   "cat": "qiraat",
+   "refs": [
+    "2:222"
+   ],
+   "summary": "Hafs reads ḥattā yaṭhurna ('until they become pure', i.e. bleeding stops); Hamza, al-Kisaʾi and Shuʿba read ḥattā yaṭṭahharna ('until they purify themselves', i.e. after washing).",
+   "details": [
+    "Jurists disagreed on whether intercourse is allowed once menstruation ends or only after the ritual bath, partly because of this variant."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Readings and law developed together; jurists cited whichever reading supported their position (Nasser)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Shady Hekmat Nasser",
+     "t": "The Transmission of the Variant Readings of the Qur'ān",
+     "y": 2013
+    }
+   ]
+  },
+  {
+   "id": "wombs-4-1",
+   "title": "'And the wombs' — respect them, or swear by them? (4:1)",
+   "cat": "qiraat",
+   "refs": [
+    "4:1"
+   ],
+   "summary": "Most readers have wa-l-arḥāma (accusative: 'fear God… and [respect] the wombs', i.e. family ties). Hamza reads wa-l-arḥāmi (genitive: '…by whom and by the wombs you ask one another').",
+   "details": [
+    "Early grammarians such as al-Mubarrad criticised Hamza's reading as bad Arabic, yet it remained canonical — showing the readings were transmitted rather than reconstructed by grammar."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "A classic case in debates between grammarians and readers (Melchert; Nasser)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Christopher Melchert",
+     "t": "Ibn Mujahid and the Establishment of Seven Qur'anic Readings",
+     "y": 2000,
+     "j": "Studia Islamica 91"
+    },
+    {
+     "a": "Shady Hekmat Nasser",
+     "t": "The Transmission of the Variant Readings of the Qur'ān",
+     "y": 2013
+    }
+   ]
+  },
+  {
+   "id": "spring-18-86",
+   "title": "A muddy spring, or a hot spring? (18:86)",
+   "cat": "qiraat",
+   "refs": [
+    "18:86"
+   ],
+   "summary": "Dhu l-Qarnayn finds the sun setting in ʿaynin ḥamiʾa ('a muddy spring', Hafs and others) or ʿaynin ḥāmiya ('a hot spring', Ibn ʿAmir, Hamza, al-Kisaʾi, Shuʿba).",
+   "details": [
+    "Early reports have Ibn ʿAbbas and Muʿāwiya arguing over which reading is right. See also Translation choices on how translators handle the setting sun."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "The variant arises from one letter's spelling; both readings keep the image of the sun setting into water, as in the Syriac Alexander Legend."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Shady Hekmat Nasser",
+     "t": "The Transmission of the Variant Readings of the Qur'ān",
+     "y": 2013
+    }
+   ]
+  },
+  {
+   "id": "station-2-125",
+   "title": "'Take the station of Abraham' or 'they took it'? (2:125)",
+   "cat": "qiraat",
+   "refs": [
+    "2:125"
+   ],
+   "summary": "Hafs reads wa-ttakhidhū (a command: 'take the station of Abraham as a place of prayer'); Nafiʿ and Ibn ʿAmir read wa-ttakhadhū (past tense: 'and they took…').",
+   "details": [
+    "Hadith link the command to ʿUmar's suggestion that the Prophet pray at the station of Abraham."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Changes a law into a description of the past with one vowel (Nasser)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Shady Hekmat Nasser",
+     "t": "The Transmission of the Variant Readings of the Qur'ān",
+     "y": 2013
+    }
+   ]
+  },
+  {
+   "id": "ubayy-33-6",
+   "title": "'And he is a father to them' (33:6 in Ubayy's codex)",
+   "cat": "codex",
+   "refs": [
+    "33:6",
+    "33:40"
+   ],
+   "summary": "The standard text says the Prophet's wives are the believers' mothers. Ubayy ibn Kaʿb's and Ibn Masʿud's codices are reported to add 'and he is a father to them'.",
+   "details": [
+    "The addition sits awkwardly with 33:40, 'Muhammad is not the father of any of your men'. David Powers argues the shorter standard text may reflect a deliberate change; most scholars see the longer reading as an explanatory gloss."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "A gloss or an abrogated reading."
+    },
+    {
+     "who": "Academic",
+     "text": "Debated: gloss, or evidence of editing (Powers)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Arthur Jeffery",
+     "t": "Materials for the History of the Text of the Qur'ān: The Old Codices",
+     "y": 1937
+    },
+    {
+     "a": "David S. Powers",
+     "t": "Muhammad Is Not the Father of Any of Your Men",
+     "y": 2009
+    }
+   ]
+  },
+  {
+   "id": "masud-5-89",
+   "title": "'Three consecutive days' of fasting (5:89 in Ibn Masʿud's codex)",
+   "cat": "codex",
+   "refs": [
+    "5:89"
+   ],
+   "summary": "The penalty for breaking an oath includes 'fasting three days'; Ibn Masʿud's codex is reported to read 'three consecutive days' (mutatābiʿāt).",
+   "details": [
+    "Hanafi jurists, who followed Ibn Masʿud's legal tradition, require the days to be consecutive — a codex reading still shaping law."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Shows non-Uthmanic readings surviving in law long after the codices themselves were suppressed (Jeffery; Nasser)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Arthur Jeffery",
+     "t": "Materials for the History of the Text of the Qur'ān: The Old Codices",
+     "y": 1937
+    },
+    {
+     "a": "Shady Hekmat Nasser",
+     "t": "The Transmission of the Variant Readings of the Qur'ān",
+     "y": 2013
+    }
+   ]
+  },
+  {
+   "id": "abbas-2-198",
+   "title": "'In the seasons of the Hajj' (2:198 as recited by Ibn ʿAbbas)",
+   "cat": "codex",
+   "refs": [
+    "2:198"
+   ],
+   "hadith": [
+    "bukhari:2050"
+   ],
+   "summary": "'There is no sin on you in seeking the bounty of your Lord' — Bukhari 2050 reports Ibn ʿAbbas reciting it with the words 'in the seasons of the Hajj', which are not in the standard text.",
+   "details": [
+    "Whether this was a reading of the text or an explanation spoken with it is debated; it is recorded in Bukhari itself."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "An explanatory addition (tafsīr) or a reading later dropped."
+    },
+    {
+     "who": "Academic",
+     "text": "Evidence of fluid boundaries between text and commentary in the first generation."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Arthur Jeffery",
+     "t": "Materials for the History of the Text of the Qur'ān: The Old Codices",
+     "y": 1937
+    }
+   ]
+  }
+ ]
 }

@@ -1,84 +1,507 @@
 {
-  "title": "How the Quran came together",
-  "intro": "Muslim tradition holds that the Quran was revealed to Muhammad over about 23 years (c. 610–632), memorised and written on various materials, collected under Abu Bakr and standardised under Uthman. Academic historians debate how the surahs were composed, their order and dates, and when the text was finalised. Each entry gives the evidence, the degree of agreement and the scholars on each side.",
+ "title": "How the Quran came together",
+ "intro": "Muslim tradition holds that the Quran was revealed to Muhammad over about 23 years (c. 610–632), memorised and written on various materials, collected under Abu Bakr and standardised under Uthman. Academic historians debate how the surahs were composed, their order and dates, and when the text was finalised. Each entry gives the evidence, the degree of agreement and the scholars on each side.",
+ "consensus": {
   "consensus": {
-    "consensus": { "label": "Broad agreement", "cls": "cons-consensus" },
-    "majority": { "label": "Majority view", "cls": "cons-majority" },
-    "debated": { "label": "Debated", "cls": "cons-debated" },
-    "minority": { "label": "Minority view", "cls": "cons-debated" }
+   "label": "Broad agreement",
+   "cls": "cons-consensus"
   },
-  "items": [
+  "majority": {
+   "label": "Majority view",
+   "cls": "cons-majority"
+  },
+  "debated": {
+   "label": "Debated",
+   "cls": "cons-debated"
+  },
+  "minority": {
+   "label": "Minority view",
+   "cls": "cons-debated"
+  }
+ },
+ "items": [
+  {
+   "id": "meccan-medinan",
+   "title": "Meccan and Medinan surahs",
+   "consensus": "consensus",
+   "refs": [
+    "96:1",
+    "2:1"
+   ],
+   "summary": "Surahs are labelled Meccan (before the Hijra of 622) or Medinan. Meccan surahs are mostly short, rhymed and focused on God, the Last Day and earlier prophets; Medinan surahs are longer and deal with law, the community, war, and Jews and Christians.",
+   "details": [
+    "The labels in printed Qurans follow the Cairo edition of 1924. Many Meccan surahs are said to contain Medinan verses (e.g. 73:20)."
+   ],
+   "views": [
     {
-      "id": "meccan-medinan", "title": "Meccan and Medinan surahs", "consensus": "consensus", "refs": ["96:1", "2:1"],
-      "summary": "Surahs are labelled Meccan (before the Hijra of 622) or Medinan. Meccan surahs are mostly short, rhymed and focused on God, the Last Day and earlier prophets; Medinan surahs are longer and deal with law, the community, war, and Jews and Christians.",
-      "details": ["The labels in printed Qurans follow the Cairo edition of 1924. Many Meccan surahs are said to contain Medinan verses (e.g. 73:20)."],
-      "views": [{ "who": "Traditional", "text": "Based on reports from the Companions about where each passage was revealed." }, { "who": "Academic", "text": "The distinction is confirmed by style and content; historians use it as a starting point for dating (Nöldeke; Neuwirth; Sinai)." }],
-      "sources": [{ "a": "Theodor Nöldeke, Friedrich Schwally et al.", "t": "The History of the Qur'ān (English trans. of Geschichte des Qorāns)", "y": 2013 }]
+     "who": "Traditional",
+     "text": "Based on reports from the Companions about where each passage was revealed."
     },
     {
-      "id": "noldeke", "title": "Nöldeke's chronology: four periods", "consensus": "majority", "refs": ["96:1", "74:1", "54:1", "32:1", "2:1"],
-      "summary": "Theodor Nöldeke (1860) arranged the surahs into Early, Middle and Late Meccan and Medinan periods by style and verse length. This order is shown in the surah list and used for the 'revelation order' reading plan. Angelika Neuwirth and Nicolai Sinai have refined it with computer-assisted measures of verse length.",
-      "details": ["Sinai (2017) shows that mean verse length rises steadily over time and correlates with Nöldeke's ordering."],
-      "views": [{ "who": "Academic", "text": "Widely used as a working hypothesis; precise ordering within periods is uncertain (Sinai; Neuwirth). Revisionists (Reynolds) question whether the biography-based framework is reliable at all." }],
-      "sources": [{ "a": "Nicolai Sinai", "t": "The Qur'an: A Historical-Critical Introduction", "y": 2017 }, { "a": "Angelika Neuwirth", "t": "Der Koran als Text der Spätantike", "y": 2010 }]
-    },
-    {
-      "id": "abu-bakr", "title": "The first collection under Abu Bakr (c. 633)", "consensus": "debated", "refs": ["9:128-9:129", "33:23"],
-      "summary": "After many reciters died at the Battle of Yamama, 'Umar urged Abu Bakr to collect the Quran; Zayd ibn Thabit gathered it from palm stalks, stones and people's memories into sheets kept by Hafsa (Bukhari 4986).",
-      "details": ["Other reports credit 'Umar, 'Ali or Uthman with the first collection. John Burton (1977) argued that the collection stories were invented to support jurists' theories of abrogation and that Muhammad himself left a complete text; Harald Motzki traced the Bukhari reports to the scholar al-Zuhri (d. 742), making them early but not eyewitness."],
-      "views": [{ "who": "Traditional", "text": "A historical account preserved by reliable narrators." }, { "who": "Academic", "text": "Early tradition, traceable to the early 8th century (Motzki), but its details cannot be confirmed; manuscripts support an early standard text either way." }],
-      "hadith": ["bukhari:4986"],
-      "sources": [{ "a": "Harald Motzki", "t": "The Collection of the Qur'ān", "y": 2001, "j": "Der Islam 78" }, { "a": "John Burton", "t": "The Collection of the Qur'ān", "y": 1977 }]
-    },
-    {
-      "id": "uthman", "title": "Uthman's standard text (c. 650)", "consensus": "majority", "refs": [],
-      "summary": "Most historians today accept that a standard consonantal text was produced around 650, as tradition says, because the earliest manuscripts share an archetype and some are radiocarbon dated to the 7th century. See Variant readings → Uthman's codex.",
-      "details": [],
-      "views": [{ "who": "Academic majority", "text": "Sinai (2014), Sadeghi (2010), Déroche (2014), van Putten (2019)." }, { "who": "Academic minority", "text": "A final standardisation under 'Abd al-Malik and al-Hajjaj (c. 690–705) (de Prémare; Shoemaker 2022)." }],
-      "hadith": ["bukhari:4987"],
-      "sources": [{ "a": "Nicolai Sinai", "t": "When Did the Consonantal Skeleton of the Quran Reach Closure?", "y": 2014, "j": "BSOAS 77" }, { "a": "Stephen J. Shoemaker", "t": "Creating the Qur'an", "y": 2022 }]
-    },
-    {
-      "id": "wansbrough", "title": "Wansbrough: a text that took two centuries to form", "consensus": "minority", "refs": [],
-      "summary": "John Wansbrough (Quranic Studies, 1977) argued from literary analysis that the Quran grew out of a sectarian Judaeo-Christian milieu in Iraq and reached its final form around 800. The early manuscript discoveries have made a date this late untenable, but his questions about the sources reshaped the field.",
-      "details": [],
-      "views": [{ "who": "Academic", "text": "Largely abandoned on dating; influential on method (Rippin; Sinai)." }],
-      "sources": [{ "a": "John Wansbrough", "t": "Quranic Studies: Sources and Methods of Scriptural Interpretation", "y": 1977 }]
-    },
-    {
-      "id": "hagarism", "title": "Crone and Cook: Hagarism (1977)", "consensus": "minority", "refs": [],
-      "summary": "Patricia Crone and Michael Cook reconstructed early Islam from non-Muslim 7th-century sources only, proposing a messianic movement allied with Jews, centred on Jerusalem. Both authors later moved away from the specific thesis, but the book established the use of outside sources (see Outside sources).",
-      "details": [],
-      "views": [{ "who": "Academic", "text": "A provocative experiment; its main conclusions are not accepted, its method is (Donner; Hoyland)." }],
-      "sources": [{ "a": "Patricia Crone and Michael Cook", "t": "Hagarism: The Making of the Islamic World", "y": 1977 }, { "a": "Robert G. Hoyland", "t": "Seeing Islam as Others Saw It", "y": 1997 }]
-    },
-    {
-      "id": "luxenberg", "title": "Luxenberg: a Syriac reading of the Quran", "consensus": "minority", "refs": ["44:54", "33:40", "24:31"],
-      "summary": "The pseudonymous Christoph Luxenberg (2000) argued that many obscure Quranic words are Syriac and that the text was misread — famously that the ḥūr 'īn of paradise (44:54) are 'white grapes', not maidens.",
-      "details": [],
-      "views": [{ "who": "Academic", "text": "Most specialists reject his method and conclusions while accepting that the Quran contains Syriac loanwords (de Blois; Stewart; Griffith)." }],
-      "sources": [{ "a": "Christoph Luxenberg", "t": "Die syro-aramäische Lesart des Koran", "y": 2000 }, { "a": "François de Blois", "t": "Review of Luxenberg", "y": 2003, "j": "Journal of Qur'anic Studies 5" }]
-    },
-    {
-      "id": "donner", "title": "Donner: the Believers' movement", "consensus": "debated", "refs": ["2:62", "5:69"],
-      "summary": "Fred Donner (2010) argues that Muhammad's early movement was an ecumenical community of 'Believers' (mu'minūn) that included pious Jews and Christians, and that a distinct 'Muslim' identity formed only around 680–700, under the Umayyads.",
-      "details": ["He points to the Constitution of Medina, which includes Jews in the umma, and to verses such as 2:62."],
-      "views": [{ "who": "Academic", "text": "Influential and debated (Hoyland; Crone)." }],
-      "sources": [{ "a": "Fred M. Donner", "t": "Muhammad and the Believers: At the Origins of Islam", "y": 2010 }]
-    },
-    {
-      "id": "loanwords", "title": "Foreign words in an 'Arabic Quran'", "consensus": "consensus", "refs": ["12:2", "16:103", "26:195"],
-      "summary": "The Quran calls itself 'an Arabic Quran' in 'clear Arabic', yet contains words from Syriac, Hebrew, Ethiopic, Persian and Greek: e.g. qur'ān (Syriac qeryānā, 'reading'), ṣalāt (prayer), zakāt, injīl (Greek euangelion), firdaws (Persian 'paradise'), sijill.",
-      "details": ["Early Muslim scholars debated this; al-Suyuti listed over 100 foreign words in the Quran."],
-      "views": [{ "who": "Traditional", "text": "Words that had become Arabic, or that Arabic shares with other languages." }, { "who": "Academic", "text": "Reflects the multilingual religious culture of late antique Arabia (Jeffery; Griffith)." }],
-      "sources": [{ "a": "Arthur Jeffery", "t": "The Foreign Vocabulary of the Qur'ān", "y": 1938 }]
-    },
-    {
-      "id": "late-antique", "title": "The Quran as a late antique text", "consensus": "majority", "refs": [],
-      "summary": "Most historians now read the Quran as part of the religious world of late antiquity — in conversation with Jewish, Christian and Arabian traditions — rather than as isolated from them (Neuwirth; Sinai; Reynolds; Griffith). See Earlier writings.",
-      "details": [],
-      "views": [],
-      "sources": [{ "a": "Angelika Neuwirth", "t": "The Qur'an and Late Antiquity: A Shared Heritage", "y": 2019 }]
+     "who": "Academic",
+     "text": "The distinction is confirmed by style and content; historians use it as a starting point for dating (Nöldeke; Neuwirth; Sinai)."
     }
-  ]
+   ],
+   "sources": [
+    {
+     "a": "Theodor Nöldeke, Friedrich Schwally et al.",
+     "t": "The History of the Qur'ān (English trans. of Geschichte des Qorāns)",
+     "y": 2013
+    }
+   ]
+  },
+  {
+   "id": "noldeke",
+   "title": "Nöldeke's chronology: four periods",
+   "consensus": "majority",
+   "refs": [
+    "96:1",
+    "74:1",
+    "54:1",
+    "32:1",
+    "2:1"
+   ],
+   "summary": "Theodor Nöldeke (1860) arranged the surahs into Early, Middle and Late Meccan and Medinan periods by style and verse length. This order is shown in the surah list and used for the 'revelation order' reading plan. Angelika Neuwirth and Nicolai Sinai have refined it with computer-assisted measures of verse length.",
+   "details": [
+    "Sinai (2017) shows that mean verse length rises steadily over time and correlates with Nöldeke's ordering."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Widely used as a working hypothesis; precise ordering within periods is uncertain (Sinai; Neuwirth). Revisionists (Reynolds) question whether the biography-based framework is reliable at all."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017
+    },
+    {
+     "a": "Angelika Neuwirth",
+     "t": "Der Koran als Text der Spätantike",
+     "y": 2010
+    }
+   ]
+  },
+  {
+   "id": "abu-bakr",
+   "title": "The first collection under Abu Bakr (c. 633)",
+   "consensus": "debated",
+   "refs": [
+    "9:128-9:129",
+    "33:23"
+   ],
+   "summary": "After many reciters died at the Battle of Yamama, 'Umar urged Abu Bakr to collect the Quran; Zayd ibn Thabit gathered it from palm stalks, stones and people's memories into sheets kept by Hafsa (Bukhari 4986).",
+   "details": [
+    "Other reports credit 'Umar, 'Ali or Uthman with the first collection. John Burton (1977) argued that the collection stories were invented to support jurists' theories of abrogation and that Muhammad himself left a complete text; Harald Motzki traced the Bukhari reports to the scholar al-Zuhri (d. 742), making them early but not eyewitness."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "A historical account preserved by reliable narrators."
+    },
+    {
+     "who": "Academic",
+     "text": "Early tradition, traceable to the early 8th century (Motzki), but its details cannot be confirmed; manuscripts support an early standard text either way."
+    }
+   ],
+   "hadith": [
+    "bukhari:4986"
+   ],
+   "sources": [
+    {
+     "a": "Harald Motzki",
+     "t": "The Collection of the Qur'ān",
+     "y": 2001,
+     "j": "Der Islam 78"
+    },
+    {
+     "a": "John Burton",
+     "t": "The Collection of the Qur'ān",
+     "y": 1977
+    }
+   ]
+  },
+  {
+   "id": "uthman",
+   "title": "Uthman's standard text (c. 650)",
+   "consensus": "majority",
+   "refs": [],
+   "summary": "Most historians today accept that a standard consonantal text was produced around 650, as tradition says, because the earliest manuscripts share an archetype and some are radiocarbon dated to the 7th century. See Variant readings → Uthman's codex.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic majority",
+     "text": "Sinai (2014), Sadeghi (2010), Déroche (2014), van Putten (2019)."
+    },
+    {
+     "who": "Academic minority",
+     "text": "A final standardisation under 'Abd al-Malik and al-Hajjaj (c. 690–705) (de Prémare; Shoemaker 2022)."
+    }
+   ],
+   "hadith": [
+    "bukhari:4987"
+   ],
+   "sources": [
+    {
+     "a": "Nicolai Sinai",
+     "t": "When Did the Consonantal Skeleton of the Quran Reach Closure?",
+     "y": 2014,
+     "j": "BSOAS 77"
+    },
+    {
+     "a": "Stephen J. Shoemaker",
+     "t": "Creating the Qur'an",
+     "y": 2022
+    }
+   ]
+  },
+  {
+   "id": "wansbrough",
+   "title": "Wansbrough: a text that took two centuries to form",
+   "consensus": "minority",
+   "refs": [],
+   "summary": "John Wansbrough (Quranic Studies, 1977) argued from literary analysis that the Quran grew out of a sectarian Judaeo-Christian milieu in Iraq and reached its final form around 800. The early manuscript discoveries have made a date this late untenable, but his questions about the sources reshaped the field.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Largely abandoned on dating; influential on method (Rippin; Sinai)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "John Wansbrough",
+     "t": "Quranic Studies: Sources and Methods of Scriptural Interpretation",
+     "y": 1977
+    }
+   ]
+  },
+  {
+   "id": "hagarism",
+   "title": "Crone and Cook: Hagarism (1977)",
+   "consensus": "minority",
+   "refs": [],
+   "summary": "Patricia Crone and Michael Cook reconstructed early Islam from non-Muslim 7th-century sources only, proposing a messianic movement allied with Jews, centred on Jerusalem. Both authors later moved away from the specific thesis, but the book established the use of outside sources (see Outside sources).",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "A provocative experiment; its main conclusions are not accepted, its method is (Donner; Hoyland)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Patricia Crone and Michael Cook",
+     "t": "Hagarism: The Making of the Islamic World",
+     "y": 1977
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "luxenberg",
+   "title": "Luxenberg: a Syriac reading of the Quran",
+   "consensus": "minority",
+   "refs": [
+    "44:54",
+    "33:40",
+    "24:31"
+   ],
+   "summary": "The pseudonymous Christoph Luxenberg (2000) argued that many obscure Quranic words are Syriac and that the text was misread — famously that the ḥūr 'īn of paradise (44:54) are 'white grapes', not maidens.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Most specialists reject his method and conclusions while accepting that the Quran contains Syriac loanwords (de Blois; Stewart; Griffith)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Christoph Luxenberg",
+     "t": "Die syro-aramäische Lesart des Koran",
+     "y": 2000
+    },
+    {
+     "a": "François de Blois",
+     "t": "Review of Luxenberg",
+     "y": 2003,
+     "j": "Journal of Qur'anic Studies 5"
+    }
+   ]
+  },
+  {
+   "id": "donner",
+   "title": "Donner: the Believers' movement",
+   "consensus": "debated",
+   "refs": [
+    "2:62",
+    "5:69"
+   ],
+   "summary": "Fred Donner (2010) argues that Muhammad's early movement was an ecumenical community of 'Believers' (mu'minūn) that included pious Jews and Christians, and that a distinct 'Muslim' identity formed only around 680–700, under the Umayyads.",
+   "details": [
+    "He points to the Constitution of Medina, which includes Jews in the umma, and to verses such as 2:62."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Influential and debated (Hoyland; Crone)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Fred M. Donner",
+     "t": "Muhammad and the Believers: At the Origins of Islam",
+     "y": 2010
+    }
+   ]
+  },
+  {
+   "id": "loanwords",
+   "title": "Foreign words in an 'Arabic Quran'",
+   "consensus": "consensus",
+   "refs": [
+    "12:2",
+    "16:103",
+    "26:195"
+   ],
+   "summary": "The Quran calls itself 'an Arabic Quran' in 'clear Arabic', yet contains words from Syriac, Hebrew, Ethiopic, Persian and Greek: e.g. qur'ān (Syriac qeryānā, 'reading'), ṣalāt (prayer), zakāt, injīl (Greek euangelion), firdaws (Persian 'paradise'), sijill.",
+   "details": [
+    "Early Muslim scholars debated this; al-Suyuti listed over 100 foreign words in the Quran."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Words that had become Arabic, or that Arabic shares with other languages."
+    },
+    {
+     "who": "Academic",
+     "text": "Reflects the multilingual religious culture of late antique Arabia (Jeffery; Griffith)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Arthur Jeffery",
+     "t": "The Foreign Vocabulary of the Qur'ān",
+     "y": 1938
+    }
+   ]
+  },
+  {
+   "id": "late-antique",
+   "title": "The Quran as a late antique text",
+   "consensus": "majority",
+   "refs": [],
+   "summary": "Most historians now read the Quran as part of the religious world of late antiquity — in conversation with Jewish, Christian and Arabian traditions — rather than as isolated from them (Neuwirth; Sinai; Reynolds; Griffith). See Earlier writings.",
+   "details": [],
+   "views": [],
+   "sources": [
+    {
+     "a": "Angelika Neuwirth",
+     "t": "The Qur'an and Late Antiquity: A Shared Heritage",
+     "y": 2019
+    }
+   ]
+  },
+  {
+   "id": "seven-ahruf",
+   "title": "'Revealed in seven aḥruf'",
+   "consensus": "debated",
+   "refs": [
+    "25:1"
+   ],
+   "hadith": [
+    "bukhari:4992"
+   ],
+   "summary": "Bukhari 4992 tells of ʿUmar hearing Hisham ibn Hakim recite surah 25 differently from him; the Prophet approved both and said the Quran was revealed in seven aḥruf ('modes' or 'ways').",
+   "details": [
+    "Scholars never agreed what the seven aḥruf are: dialects, kinds of wording, or something else. They are not the same as the seven canonical readings of Ibn Mujahid, though they are often confused."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "A concession allowing different tribes to recite in their own ways."
+    },
+    {
+     "who": "Academic",
+     "text": "Evidence of early textual flexibility later narrowed by Uthman's standard text (Nasser)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Shady Hekmat Nasser",
+     "t": "The Transmission of the Variant Readings of the Qur'ān",
+     "y": 2013
+    }
+   ]
+  },
+  {
+   "id": "surah-order",
+   "title": "The order of the surahs",
+   "consensus": "majority",
+   "refs": [
+    "1:1",
+    "2:1"
+   ],
+   "summary": "After the opening surah, surahs are arranged roughly from longest to shortest, not in order of revelation. The codices of Ibn Masʿud and Ubayy ibn Kaʿb are reported to have had different orders.",
+   "details": [
+    "Ibn Masʿud is reported not to have included surahs 1, 113 and 114 in his codex (see Variant readings)."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "The order was set by the Prophet (majority) or by the Companions (minority)."
+    },
+    {
+     "who": "Academic",
+     "text": "Arranged by length after Muhammad's death, typical of ancient collections (Nöldeke; Sinai)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017
+    },
+    {
+     "a": "Arthur Jeffery",
+     "t": "Materials for the History of the Text of the Qur'ān: The Old Codices",
+     "y": 1937
+    }
+   ]
+  },
+  {
+   "id": "muqattaat",
+   "title": "The mysterious letters",
+   "consensus": "debated",
+   "refs": [
+    "2:1",
+    "19:1",
+    "68:1"
+   ],
+   "summary": "Twenty-nine surahs begin with separate letters such as alif lām mīm. Their meaning is unknown; commentators proposed abbreviations of God's names, a code, or a sign of the Quran's miraculous nature.",
+   "details": [
+    "Western suggestions include the initials of early collectors (Nöldeke, later abandoned) and markers used when grouping surahs."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Only God knows their meaning."
+    },
+    {
+     "who": "Academic",
+     "text": "Unresolved; their distribution suggests a role in how surahs were grouped (Sinai)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017
+    }
+   ]
+  },
+  {
+   "id": "rhyme",
+   "title": "Rhymed prose and its revision",
+   "consensus": "majority",
+   "refs": [
+    "74:1-74:7",
+    "74:31"
+   ],
+   "summary": "Early Meccan surahs are in short, rhyming lines (sajʿ). Some longer verses stand out from their surroundings, such as 74:31, a long explanation inside a surah of very short lines.",
+   "details": [
+    "Historians see such verses as later additions within Muhammad's lifetime, adapting earlier passages to new questions."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "The style serves the meaning; nothing was added after revelation."
+    },
+    {
+     "who": "Academic",
+     "text": "Evidence that the Quran was revised during Muhammad's career (Neuwirth; Sinai)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017
+    },
+    {
+     "a": "Angelika Neuwirth",
+     "t": "Studien zur Komposition der mekkanischen Suren",
+     "y": 1981
+    }
+   ]
+  },
+  {
+   "id": "biblical-subtext",
+   "title": "A conversation with the Bible",
+   "consensus": "majority",
+   "refs": [
+    "12:3",
+    "7:157"
+   ],
+   "summary": "The Quran tells biblical stories allusively, assuming listeners already knew them, and often answers or corrects Jewish and Christian readings — such as rejecting Jesus' divinity or God's resting on the seventh day (50:38).",
+   "details": [],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "The Quran confirms and corrects earlier scripture (5:48)."
+    },
+    {
+     "who": "Academic",
+     "text": "Its audience knew biblical and post-biblical traditions, often through Syriac Christian and rabbinic retellings (Reynolds; Griffith)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'ān and Its Biblical Subtext",
+     "y": 2010
+    },
+    {
+     "a": "Sidney H. Griffith",
+     "t": "The Bible in Arabic",
+     "y": 2013
+    }
+   ]
+  },
+  {
+   "id": "recitation",
+   "title": "Recited before it was written",
+   "consensus": "consensus",
+   "refs": [
+    "73:4",
+    "75:16-75:18",
+    "96:1"
+   ],
+   "summary": "Qurʾān means 'recitation'. The text calls itself something recited (73:4) and describes Muhammad hurrying to memorise it (75:16-18). It circulated orally first, and recitation remained the main way it was transmitted.",
+   "details": [],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Memorised in full by many Companions."
+    },
+    {
+     "who": "Academic",
+     "text": "An oral liturgical text whose written form at first supported memory (Neuwirth; Déroche)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Angelika Neuwirth",
+     "t": "The Qur'an and Late Antiquity",
+     "y": 2019
+    }
+   ]
+  }
+ ]
 }

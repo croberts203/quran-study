@@ -1,109 +1,788 @@
 {
-  "title": "Prophecies in context",
-  "intro": "Predictions in the Quran and in hadith, each with its setting (who, when, why), what happened, how Muslim tradition reads it, and how historians assess it. Colour-coded verdicts follow the same scale as on biblestruth.com.",
-  "statuses": {
-    "matches": { "label": "Matches history", "color": "#2e7d32" },
-    "after": { "label": "Possibly written after the event", "color": "#6a1b9a" },
-    "partly": { "label": "Partly happened", "color": "#c9a227" },
-    "disputed": { "label": "Disputed", "color": "#6a5acd" },
-    "unfulfilled": { "label": "Not fulfilled as written", "color": "#c62828" },
-    "expected": { "label": "Still expected", "color": "#546e7a" }
+ "title": "Prophecies in context",
+ "intro": "Predictions in the Quran and in hadith, each with its setting (who, when, why), what happened, how Muslim tradition reads it, and how historians assess it. Colour-coded verdicts follow the same scale as on biblestruth.com.",
+ "statuses": {
+  "matches": {
+   "label": "Matches history",
+   "color": "#2e7d32"
   },
-  "categories": {
-    "quran": { "label": "In the Quran", "color": "#2b6a8a" },
-    "hadith": { "label": "In hadith", "color": "#8a5a2b" }
+  "after": {
+   "label": "Possibly written after the event",
+   "color": "#6a1b9a"
   },
-  "items": [
+  "partly": {
+   "label": "Partly happened",
+   "color": "#c9a227"
+  },
+  "disputed": {
+   "label": "Disputed",
+   "color": "#6a5acd"
+  },
+  "unfulfilled": {
+   "label": "Not fulfilled as written",
+   "color": "#c62828"
+  },
+  "expected": {
+   "label": "Still expected",
+   "color": "#546e7a"
+  }
+ },
+ "categories": {
+  "quran": {
+   "label": "In the Quran",
+   "color": "#2b6a8a"
+  },
+  "hadith": {
+   "label": "In hadith",
+   "color": "#8a5a2b"
+  }
+ },
+ "items": [
+  {
+   "id": "romans",
+   "title": "The Romans will win again within a few years (30:2-5)",
+   "cat": "quran",
+   "status": "disputed",
+   "refs": [
+    "30:2-30:5"
+   ],
+   "context": {
+    "who": "Revealed in Mecca according to tradition",
+    "when": "c. 615–620, after Persia took Jerusalem (614) and Egypt",
+    "why": "The Meccan polytheists sided with pagan Persia; the Muslims with Christian Byzantium, as fellow monotheists",
+    "then": "A promise that the Romans would recover 'within a few (biḍ') years' — classically three to nine"
+   },
+   "summary": "Heraclius defeated the Persians at Nineveh in 627 and recovered Jerusalem by 630, roughly 9–13 years after 614.",
+   "details": [
+    "The canonical vowels (ghulibat … sa-yaghlibūn: 'have been defeated… will win') make it a prediction; a minority reading reverses the roles (see Variant readings). Tirmidhi 2935 places the revelation at the battle of Badr (624), which would make it less a prediction of an unlikely event. Whether 627 falls within 'a few years' depends on when the verse was revealed."
+   ],
+   "views": [
     {
-      "id": "romans", "title": "The Romans will win again within a few years (30:2-5)", "cat": "quran", "status": "disputed", "refs": ["30:2-30:5"],
-      "context": { "who": "Revealed in Mecca according to tradition", "when": "c. 615–620, after Persia took Jerusalem (614) and Egypt", "why": "The Meccan polytheists sided with pagan Persia; the Muslims with Christian Byzantium, as fellow monotheists", "then": "A promise that the Romans would recover 'within a few (biḍ') years' — classically three to nine" },
-      "summary": "Heraclius defeated the Persians at Nineveh in 627 and recovered Jerusalem by 630, roughly 9–13 years after 614.",
-      "details": ["The canonical vowels (ghulibat … sa-yaghlibūn: 'have been defeated… will win') make it a prediction; a minority reading reverses the roles (see Variant readings). Tirmidhi 2935 places the revelation at the battle of Badr (624), which would make it less a prediction of an unlikely event. Whether 627 falls within 'a few years' depends on when the verse was revealed."],
-      "views": [{ "who": "Traditional", "text": "A clear, fulfilled prophecy and a sign of the Quran's divine origin." }, { "who": "Academic", "text": "The passage reflects the great war of 602–628 and its religious meaning for Arabian monotheists; the vocalisation and dating make it weak as proof of prediction (El Cheikh; Sinai)." }],
-      "hadith": ["tirmidhi:2935"],
-      "sources": [{ "a": "Nadia Maria El Cheikh", "t": "Sūrat al-Rūm: A Study of the Exegetical Literature", "y": 1998, "j": "JAOS 118" }, { "a": "James Howard-Johnston", "t": "Witnesses to a World Crisis", "y": 2010 }]
+     "who": "Traditional",
+     "text": "A clear, fulfilled prophecy and a sign of the Quran's divine origin."
     },
     {
-      "id": "abu-lahab", "title": "Abu Lahab will burn (surah 111)", "cat": "quran", "status": "matches", "refs": ["111:1-111:5"],
-      "context": { "who": "Abu Lahab, Muhammad's uncle and opponent, and his wife", "when": "Early Meccan period", "why": "Abu Lahab rejected Muhammad publicly (Bukhari 4971)", "then": "A curse on him and his wife" },
-      "summary": "Abu Lahab died around 624 without converting.",
-      "details": ["Muslim apologists argue he could have falsified the prophecy by pretending to convert. Historians note that curses of opponents are a common genre, and that Abu Lahab dying a non-Muslim is not surprising."],
-      "views": [{ "who": "Traditional", "text": "A fulfilled prophecy: Abu Lahab never accepted Islam." }, { "who": "Academic", "text": "A curse rather than a test prediction; consistent with history (Sinai)." }],
-      "hadith": ["bukhari:4971"],
-      "sources": [{ "a": "Uri Rubin", "t": "Abū Lahab and Sūra CXI", "y": 1979, "j": "Bulletin of SOAS 42" }]
-    },
-    {
-      "id": "mecca-entry", "title": "You will enter the Sacred Mosque in safety (48:27)", "cat": "quran", "status": "matches", "refs": ["48:27", "48:1"],
-      "context": { "who": "The Muslims turned back at al-Hudaybiyya", "when": "628", "why": "They had set out for pilgrimage and were stopped by the Meccans; the treaty allowed a pilgrimage the following year", "then": "A promise that they would perform the pilgrimage" },
-      "summary": "The Muslims made the pilgrimage in 629 under the treaty and took Mecca in 630.",
-      "details": ["Because the treaty itself provided for the next year's pilgrimage, the outcome was expected."],
-      "views": [{ "who": "Traditional", "text": "Fulfilled exactly." }, { "who": "Academic", "text": "Consistent with the agreed terms of the treaty (Watt; Donner)." }],
-      "sources": [{ "a": "W. Montgomery Watt", "t": "Muhammad at Medina", "y": 1956 }]
-    },
-    {
-      "id": "hour-near", "title": "The Hour has drawn near (54:1; 21:1; 16:1)", "cat": "quran", "status": "unfulfilled", "refs": ["54:1", "21:1", "16:1", "33:63", "42:17", "70:6-70:7", "79:42-79:46"],
-      "context": { "who": "The Meccan audience", "when": "Meccan period", "why": "Warning of imminent judgement to call people to repentance", "then": "The end was near: 'the Hour has drawn near' (iqtarabat as-sā'a)" },
-      "summary": "Many early surahs present the Day of Judgement as imminent. Hadith say the Prophet held up two fingers: 'I and the Hour were sent like these two' (Bukhari 6504), and said of a boy present that the Hour would come before he grew old (Muslim 2953).",
-      "details": ["Later tradition explained 'near' in God's terms (22:47). Other verses say only God knows when the Hour will come (7:187; 33:63)."],
-      "views": [{ "who": "Traditional", "text": "Near relative to the age of the world; the hadith about the boy refers to the 'hour' (death) of that generation." }, { "who": "Academic", "text": "Early Islam, like early Christianity, expected the end soon; the expectation was reinterpreted as time passed (Shoemaker; Donner; Cook)." }],
-      "hadith": ["bukhari:6504", "muslim:2953"],
-      "bible": ["Mark.9.1", "Mark.13.30"],
-      "sources": [{ "a": "Stephen J. Shoemaker", "t": "The Apocalypse of Empire: Imperial Eschatology in Late Antiquity and Early Islam", "y": 2018 }, { "a": "Fred M. Donner", "t": "Muhammad and the Believers", "y": 2010 }]
-    },
-    {
-      "id": "moon-split", "title": "The moon is split (54:1-2)", "cat": "quran", "status": "disputed", "refs": ["54:1-54:2"],
-      "context": { "who": "The Meccans, who asked for a sign", "when": "Meccan period", "why": "The surah answers people who reject signs", "then": "'The Hour has drawn near and the moon has split'" },
-      "summary": "Hadith (Bukhari 3637) report that the moon split in two as a miracle. No record from India, China, Persia or Byzantium mentions it.",
-      "details": ["Some early and modern commentators read the verse as about the end times ('the moon will split'), since the Arabic past tense is often used for certain future events."],
-      "views": [{ "who": "Traditional", "text": "A historical miracle seen in Mecca." }, { "who": "Academic", "text": "No outside evidence; the verse may describe the eschaton (Rubin; Sinai). Claims about lunar 'rilles' as evidence are rejected by planetary scientists." }],
-      "hadith": ["bukhari:3637"],
-      "sources": [{ "a": "Uri Rubin", "t": "The Eye of the Beholder: The Life of Muḥammad as Viewed by the Early Muslims", "y": 1995 }]
-    },
-    {
-      "id": "preserved", "title": "God will preserve the Reminder (15:9)", "cat": "quran", "status": "disputed", "refs": ["15:9", "41:42"],
-      "context": { "who": "Meccan audience mocking the revelation", "when": "Meccan period", "why": "Assurance to Muhammad", "then": "'We sent down the Reminder and We will guard it'" },
-      "summary": "Muslims understand this as a promise that the Quran's text will be preserved unchanged. The consonantal text has been remarkably stable since the 7th century; at the same time there are canonical variant readings, early codices that differed, and reports of lost verses.",
-      "details": ["See Variant readings and The oldest copies."],
-      "views": [{ "who": "Traditional", "text": "Fulfilled: the Quran recited today is the one revealed." }, { "who": "Academic", "text": "The Uthmanic text was transmitted with exceptional fidelity, but it is one of several early versions (Sadeghi & Goudarzi; Déroche)." }],
-      "sources": [{ "a": "François Déroche", "t": "The One and the Many: The Early History of the Qur'an", "y": 2022 }]
-    },
-    {
-      "id": "jesus-return", "title": "Jesus will return and break the cross (hadith)", "cat": "hadith", "status": "expected", "refs": ["43:61", "4:159"],
-      "context": { "who": "The Muslim community", "when": "Hadith collected in the 9th century", "why": "End-time teaching", "then": "Jesus will descend, break the cross, kill the pig and abolish the jizya, ruling by Islamic law" },
-      "summary": "Bukhari 3448 and Muslim 2937 (the Dajjal) describe Jesus' return. The Quran itself is less explicit: 43:61 says 'he is a sign of the Hour' (or 'knowledge of the Hour').",
-      "details": [],
-      "views": [{ "who": "Traditional", "text": "A future event." }, { "who": "Academic", "text": "Shares themes with Christian apocalyptic of the 7th century (e.g. the Apocalypse of Pseudo-Methodius) and reflects Muslim–Christian rivalry (Cook; Shoemaker)." }],
-      "hadith": ["bukhari:3448", "muslim:2937"],
-      "sources": [{ "a": "David Cook", "t": "Studies in Muslim Apocalyptic", "y": 2002 }]
-    },
-    {
-      "id": "constantinople", "title": "Constantinople will be conquered (hadith)", "cat": "hadith", "status": "partly",
-      "refs": [],
-      "context": { "who": "Muslim armies", "when": "Hadith in collections of the 9th century", "why": "Many attempts on Constantinople from 674 onwards", "then": "Romans will land at Dabiq; Muslims will conquer Constantinople; then the Dajjal will appear (Muslim 2897)" },
-      "summary": "The Ottomans took Constantinople in 1453. Muslim 2897 ties the conquest to the end times: the Dajjal appears straight after; this did not happen. Bukhari 2924 promises forgiveness to the first army to attack 'Caesar's city'.",
-      "details": ["Historians note that Constantinople was a prime target from the 670s, so such sayings reflect the hopes of the period when the hadith circulated (Cook)."],
-      "views": [{ "who": "Traditional", "text": "Fulfilled in 1453 (or awaiting a second, final conquest)." }, { "who": "Academic", "text": "Apocalyptic material reflecting Umayyad sieges, later applied to the Ottoman conquest (Cook)." }],
-      "hadith": ["muslim:2897", "bukhari:2924"],
-      "sources": [{ "a": "David Cook", "t": "Studies in Muslim Apocalyptic", "y": 2002 }]
-    },
-    {
-      "id": "tall-buildings", "title": "Barefoot shepherds competing in tall buildings (Gabriel hadith)", "cat": "hadith", "status": "disputed",
-      "refs": [],
-      "context": { "who": "The Companions", "when": "Hadith of Gabriel (Bukhari 50; Muslim 8)", "why": "Signs of the Hour", "then": "When the slave-woman gives birth to her master and barefoot, naked shepherds compete in building tall buildings" },
-      "summary": "Often cited today for skyscrapers in the Gulf states.",
-      "details": ["Classical commentators read it as a sign of social upheaval — the poor becoming rulers."],
-      "views": [{ "who": "Traditional", "text": "A sign being fulfilled." }, { "who": "Academic", "text": "A general image of a world turned upside down, common in apocalyptic literature (Cook)." }],
-      "hadith": ["bukhari:50", "muslim:8"],
-      "sources": [{ "a": "David Cook", "t": "Studies in Muslim Apocalyptic", "y": 2002 }]
-    },
-    {
-      "id": "ahmad", "title": "Muhammad foretold by Jesus and in the Torah (61:6; 7:157)", "cat": "quran", "status": "disputed", "refs": ["61:6", "7:157", "2:146"],
-      "context": { "who": "Jews and Christians of Arabia", "when": "Medinan period", "why": "Claim that earlier scriptures describe Muhammad", "then": "The Torah and Gospel contain his description" },
-      "summary": "Muslim writers point to Deuteronomy 18:18 (a prophet like Moses), John 14–16 (the Paraclete) and Isaiah 42. See Earlier writings → Ahmad and the Paraclete.",
-      "details": [],
-      "views": [{ "who": "Traditional", "text": "The prophecies refer to Muhammad; Christians and Jews misread or altered them." }, { "who": "Academic", "text": "In context Deut 18 refers to Israelite prophets and John to the Holy Spirit; the Muslim readings developed in polemic (Griffith; Lazarus-Yafeh)." }],
-      "bible": ["Deut.18.15-18", "John.14.16", "Isa.42.1-4"],
-      "sources": [{ "a": "Hava Lazarus-Yafeh", "t": "Intertwined Worlds: Medieval Islam and Bible Criticism", "y": 1992 }]
+     "who": "Academic",
+     "text": "The passage reflects the great war of 602–628 and its religious meaning for Arabian monotheists; the vocalisation and dating make it weak as proof of prediction (El Cheikh; Sinai)."
     }
-  ]
+   ],
+   "hadith": [
+    "tirmidhi:2935"
+   ],
+   "sources": [
+    {
+     "a": "Nadia Maria El Cheikh",
+     "t": "Sūrat al-Rūm: A Study of the Exegetical Literature",
+     "y": 1998,
+     "j": "JAOS 118"
+    },
+    {
+     "a": "James Howard-Johnston",
+     "t": "Witnesses to a World Crisis",
+     "y": 2010
+    }
+   ]
+  },
+  {
+   "id": "abu-lahab",
+   "title": "Abu Lahab will burn (surah 111)",
+   "cat": "quran",
+   "status": "matches",
+   "refs": [
+    "111:1-111:5"
+   ],
+   "context": {
+    "who": "Abu Lahab, Muhammad's uncle and opponent, and his wife",
+    "when": "Early Meccan period",
+    "why": "Abu Lahab rejected Muhammad publicly (Bukhari 4971)",
+    "then": "A curse on him and his wife"
+   },
+   "summary": "Abu Lahab died around 624 without converting.",
+   "details": [
+    "Muslim apologists argue he could have falsified the prophecy by pretending to convert. Historians note that curses of opponents are a common genre, and that Abu Lahab dying a non-Muslim is not surprising."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "A fulfilled prophecy: Abu Lahab never accepted Islam."
+    },
+    {
+     "who": "Academic",
+     "text": "A curse rather than a test prediction; consistent with history (Sinai)."
+    }
+   ],
+   "hadith": [
+    "bukhari:4971"
+   ],
+   "sources": [
+    {
+     "a": "Uri Rubin",
+     "t": "Abū Lahab and Sūra CXI",
+     "y": 1979,
+     "j": "Bulletin of SOAS 42"
+    }
+   ]
+  },
+  {
+   "id": "mecca-entry",
+   "title": "You will enter the Sacred Mosque in safety (48:27)",
+   "cat": "quran",
+   "status": "matches",
+   "refs": [
+    "48:27",
+    "48:1"
+   ],
+   "context": {
+    "who": "The Muslims turned back at al-Hudaybiyya",
+    "when": "628",
+    "why": "They had set out for pilgrimage and were stopped by the Meccans; the treaty allowed a pilgrimage the following year",
+    "then": "A promise that they would perform the pilgrimage"
+   },
+   "summary": "The Muslims made the pilgrimage in 629 under the treaty and took Mecca in 630.",
+   "details": [
+    "Because the treaty itself provided for the next year's pilgrimage, the outcome was expected."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled exactly."
+    },
+    {
+     "who": "Academic",
+     "text": "Consistent with the agreed terms of the treaty (Watt; Donner)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Medina",
+     "y": 1956
+    }
+   ]
+  },
+  {
+   "id": "hour-near",
+   "title": "The Hour has drawn near (54:1; 21:1; 16:1)",
+   "cat": "quran",
+   "status": "unfulfilled",
+   "refs": [
+    "54:1",
+    "21:1",
+    "16:1",
+    "33:63",
+    "42:17",
+    "70:6-70:7",
+    "79:42-79:46"
+   ],
+   "context": {
+    "who": "The Meccan audience",
+    "when": "Meccan period",
+    "why": "Warning of imminent judgement to call people to repentance",
+    "then": "The end was near: 'the Hour has drawn near' (iqtarabat as-sā'a)"
+   },
+   "summary": "Many early surahs present the Day of Judgement as imminent. Hadith say the Prophet held up two fingers: 'I and the Hour were sent like these two' (Bukhari 6504), and said of a boy present that the Hour would come before he grew old (Muslim 2953).",
+   "details": [
+    "Later tradition explained 'near' in God's terms (22:47). Other verses say only God knows when the Hour will come (7:187; 33:63)."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Near relative to the age of the world; the hadith about the boy refers to the 'hour' (death) of that generation."
+    },
+    {
+     "who": "Academic",
+     "text": "Early Islam, like early Christianity, expected the end soon; the expectation was reinterpreted as time passed (Shoemaker; Donner; Cook)."
+    }
+   ],
+   "hadith": [
+    "bukhari:6504",
+    "muslim:2953"
+   ],
+   "bible": [
+    "Mark.9.1",
+    "Mark.13.30"
+   ],
+   "sources": [
+    {
+     "a": "Stephen J. Shoemaker",
+     "t": "The Apocalypse of Empire: Imperial Eschatology in Late Antiquity and Early Islam",
+     "y": 2018
+    },
+    {
+     "a": "Fred M. Donner",
+     "t": "Muhammad and the Believers",
+     "y": 2010
+    }
+   ]
+  },
+  {
+   "id": "moon-split",
+   "title": "The moon is split (54:1-2)",
+   "cat": "quran",
+   "status": "disputed",
+   "refs": [
+    "54:1-54:2"
+   ],
+   "context": {
+    "who": "The Meccans, who asked for a sign",
+    "when": "Meccan period",
+    "why": "The surah answers people who reject signs",
+    "then": "'The Hour has drawn near and the moon has split'"
+   },
+   "summary": "Hadith (Bukhari 3637) report that the moon split in two as a miracle. No record from India, China, Persia or Byzantium mentions it.",
+   "details": [
+    "Some early and modern commentators read the verse as about the end times ('the moon will split'), since the Arabic past tense is often used for certain future events."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "A historical miracle seen in Mecca."
+    },
+    {
+     "who": "Academic",
+     "text": "No outside evidence; the verse may describe the eschaton (Rubin; Sinai). Claims about lunar 'rilles' as evidence are rejected by planetary scientists."
+    }
+   ],
+   "hadith": [
+    "bukhari:3637"
+   ],
+   "sources": [
+    {
+     "a": "Uri Rubin",
+     "t": "The Eye of the Beholder: The Life of Muḥammad as Viewed by the Early Muslims",
+     "y": 1995
+    }
+   ]
+  },
+  {
+   "id": "preserved",
+   "title": "God will preserve the Reminder (15:9)",
+   "cat": "quran",
+   "status": "disputed",
+   "refs": [
+    "15:9",
+    "41:42"
+   ],
+   "context": {
+    "who": "Meccan audience mocking the revelation",
+    "when": "Meccan period",
+    "why": "Assurance to Muhammad",
+    "then": "'We sent down the Reminder and We will guard it'"
+   },
+   "summary": "Muslims understand this as a promise that the Quran's text will be preserved unchanged. The consonantal text has been remarkably stable since the 7th century; at the same time there are canonical variant readings, early codices that differed, and reports of lost verses.",
+   "details": [
+    "See Variant readings and The oldest copies."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled: the Quran recited today is the one revealed."
+    },
+    {
+     "who": "Academic",
+     "text": "The Uthmanic text was transmitted with exceptional fidelity, but it is one of several early versions (Sadeghi & Goudarzi; Déroche)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "François Déroche",
+     "t": "The One and the Many: The Early History of the Qur'an",
+     "y": 2022
+    }
+   ]
+  },
+  {
+   "id": "jesus-return",
+   "title": "Jesus will return and break the cross (hadith)",
+   "cat": "hadith",
+   "status": "expected",
+   "refs": [
+    "43:61",
+    "4:159"
+   ],
+   "context": {
+    "who": "The Muslim community",
+    "when": "Hadith collected in the 9th century",
+    "why": "End-time teaching",
+    "then": "Jesus will descend, break the cross, kill the pig and abolish the jizya, ruling by Islamic law"
+   },
+   "summary": "Bukhari 3448 and Muslim 2937 (the Dajjal) describe Jesus' return. The Quran itself is less explicit: 43:61 says 'he is a sign of the Hour' (or 'knowledge of the Hour').",
+   "details": [],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "A future event."
+    },
+    {
+     "who": "Academic",
+     "text": "Shares themes with Christian apocalyptic of the 7th century (e.g. the Apocalypse of Pseudo-Methodius) and reflects Muslim–Christian rivalry (Cook; Shoemaker)."
+    }
+   ],
+   "hadith": [
+    "bukhari:3448",
+    "muslim:2937"
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    }
+   ]
+  },
+  {
+   "id": "constantinople",
+   "title": "Constantinople will be conquered (hadith)",
+   "cat": "hadith",
+   "status": "partly",
+   "refs": [],
+   "context": {
+    "who": "Muslim armies",
+    "when": "Hadith in collections of the 9th century",
+    "why": "Many attempts on Constantinople from 674 onwards",
+    "then": "Romans will land at Dabiq; Muslims will conquer Constantinople; then the Dajjal will appear (Muslim 2897)"
+   },
+   "summary": "The Ottomans took Constantinople in 1453. Muslim 2897 ties the conquest to the end times: the Dajjal appears straight after; this did not happen. Bukhari 2924 promises forgiveness to the first army to attack 'Caesar's city'.",
+   "details": [
+    "Historians note that Constantinople was a prime target from the 670s, so such sayings reflect the hopes of the period when the hadith circulated (Cook)."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled in 1453 (or awaiting a second, final conquest)."
+    },
+    {
+     "who": "Academic",
+     "text": "Apocalyptic material reflecting Umayyad sieges, later applied to the Ottoman conquest (Cook)."
+    }
+   ],
+   "hadith": [
+    "muslim:2897",
+    "bukhari:2924"
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    }
+   ]
+  },
+  {
+   "id": "tall-buildings",
+   "title": "Barefoot shepherds competing in tall buildings (Gabriel hadith)",
+   "cat": "hadith",
+   "status": "disputed",
+   "refs": [],
+   "context": {
+    "who": "The Companions",
+    "when": "Hadith of Gabriel (Bukhari 50; Muslim 8)",
+    "why": "Signs of the Hour",
+    "then": "When the slave-woman gives birth to her master and barefoot, naked shepherds compete in building tall buildings"
+   },
+   "summary": "Often cited today for skyscrapers in the Gulf states.",
+   "details": [
+    "Classical commentators read it as a sign of social upheaval — the poor becoming rulers."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "A sign being fulfilled."
+    },
+    {
+     "who": "Academic",
+     "text": "A general image of a world turned upside down, common in apocalyptic literature (Cook)."
+    }
+   ],
+   "hadith": [
+    "bukhari:50",
+    "muslim:8"
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    }
+   ]
+  },
+  {
+   "id": "ahmad",
+   "title": "Muhammad foretold by Jesus and in the Torah (61:6; 7:157)",
+   "cat": "quran",
+   "status": "disputed",
+   "refs": [
+    "61:6",
+    "7:157",
+    "2:146"
+   ],
+   "context": {
+    "who": "Jews and Christians of Arabia",
+    "when": "Medinan period",
+    "why": "Claim that earlier scriptures describe Muhammad",
+    "then": "The Torah and Gospel contain his description"
+   },
+   "summary": "Muslim writers point to Deuteronomy 18:18 (a prophet like Moses), John 14–16 (the Paraclete) and Isaiah 42. See Earlier writings → Ahmad and the Paraclete.",
+   "details": [],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "The prophecies refer to Muhammad; Christians and Jews misread or altered them."
+    },
+    {
+     "who": "Academic",
+     "text": "In context Deut 18 refers to Israelite prophets and John to the Holy Spirit; the Muslim readings developed in polemic (Griffith; Lazarus-Yafeh)."
+    }
+   ],
+   "bible": [
+    "Deut.18.15-18",
+    "John.14.16",
+    "Isa.42.1-4"
+   ],
+   "sources": [
+    {
+     "a": "Hava Lazarus-Yafeh",
+     "t": "Intertwined Worlds: Medieval Islam and Bible Criticism",
+     "y": 1992
+    }
+   ]
+  },
+  {
+   "id": "badr-54-45",
+   "title": "'The host will be routed' (54:45)",
+   "cat": "quran",
+   "status": "after",
+   "refs": [
+    "54:44-54:45"
+   ],
+   "context": {
+    "who": "Meccan opponents of Muhammad",
+    "when": "Surah 54 is traditionally dated to Mecca, before 622",
+    "why": "The Meccans boasted of their strength",
+    "then": "'The assembly will be routed and they will turn their backs'"
+   },
+   "summary": "Bukhari 4875 reports Muhammad reciting this verse during the battle of Badr (624), and tradition sees it as foretold in Mecca years before.",
+   "details": [
+    "Whether the verse was revealed in Mecca before Badr depends on the traditional dating of the surah, which cannot be checked independently."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "A Meccan prophecy fulfilled at Badr."
+    },
+    {
+     "who": "Academic",
+     "text": "The connection to Badr comes from later reports; the wording is general enough to fit many defeats."
+    }
+   ],
+   "hadith": [
+    "bukhari:4875"
+   ],
+   "sources": [
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017
+    }
+   ]
+  },
+  {
+   "id": "challenge",
+   "title": "'Produce a surah like it' (2:23-24)",
+   "cat": "quran",
+   "status": "disputed",
+   "refs": [
+    "2:23-2:24",
+    "17:88",
+    "10:38"
+   ],
+   "context": {
+    "who": "Those who doubted Muhammad's revelation",
+    "when": "Meccan and Medinan surahs",
+    "why": "Opponents said Muhammad made it up",
+    "then": "'If you do not — and you never will — then fear the Fire'"
+   },
+   "summary": "The Quran challenges doubters to produce a surah like it and predicts they never will. Muslim theology built the doctrine of the Quran's inimitability (iʿjāz) on these verses.",
+   "details": [
+    "Attempts have been made, from Musaylima in Muhammad's time to modern parodies; whether any is 'like it' depends on who judges and by what standard, so the claim cannot be tested objectively."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "No one has met the challenge in 1,400 years."
+    },
+    {
+     "who": "Academic",
+     "text": "A literary and theological claim, not a testable prediction."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Navid Kermani",
+     "t": "God Is Beautiful: The Aesthetic Experience of the Quran",
+     "y": 2015
+    }
+   ]
+  },
+  {
+   "id": "khosrau",
+   "title": "'When Khosrau perishes, there will be no Khosrau after him' (hadith)",
+   "cat": "hadith",
+   "status": "after",
+   "refs": [],
+   "context": {
+    "who": "The Persian and Byzantine empires",
+    "when": "Hadith collected in the 9th century",
+    "why": "Muslims fought both empires from the 630s",
+    "then": "Their treasures would be spent in God's cause"
+   },
+   "summary": "The Sasanian dynasty ended in 651; Byzantium lost Syria and Egypt but survived until 1453, so 'no Caesar after him' was true only for those provinces.",
+   "details": [
+    "Sayings that fit events exactly may have been put into circulation after the events, when hadith were being collected."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled by the early conquests."
+    },
+    {
+     "who": "Academic",
+     "text": "Likely shaped after the conquests (Cook)."
+    }
+   ],
+   "hadith": [
+    "bukhari:3120"
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    }
+   ]
+  },
+  {
+   "id": "safe-travel",
+   "title": "A woman will travel from al-Hira to Mecca fearing none but God (hadith)",
+   "cat": "hadith",
+   "status": "matches",
+   "refs": [],
+   "context": {
+    "who": "ʿAdi ibn Hatim, a Christian Arab chief who became Muslim",
+    "when": "Medina, c. 630",
+    "why": "Men complained of poverty and highway robbery",
+    "then": "Security would spread, Khosrau's treasures would be taken, and people would look for someone to accept their alms"
+   },
+   "summary": "In the hadith ʿAdi says he lived to see the first two things happen. Arabia was united under Muslim rule within a few years.",
+   "details": [],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Witnessed by ʿAdi himself."
+    },
+    {
+     "who": "Academic",
+     "text": "Reported after the conquests; it fits the outcome closely."
+    }
+   ],
+   "hadith": [
+    "bukhari:3595"
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    }
+   ]
+  },
+  {
+   "id": "ammar",
+   "title": "'ʿAmmar will be killed by the rebellious group' (hadith)",
+   "cat": "hadith",
+   "status": "after",
+   "refs": [],
+   "context": {
+    "who": "ʿAmmar ibn Yasir, an early Companion",
+    "when": "Said while building the mosque in Medina (622)",
+    "why": "—",
+    "then": "He would be killed by a rebellious, aggressive group"
+   },
+   "summary": "ʿAmmar was killed at Siffin in 657 fighting for ʿAli against Muʿāwiya. The saying became evidence that Muʿāwiya's side was in the wrong, which made it politically charged.",
+   "details": [
+    "The fit with a contested civil-war event is exactly the kind of saying historians suspect was circulated by one party."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "An authentic prophecy (in Bukhari and Muslim)."
+    },
+    {
+     "who": "Academic",
+     "text": "Probably circulated after Siffin by ʿAli's supporters (Madelung)."
+    }
+   ],
+   "hadith": [
+    "bukhari:2812"
+   ],
+   "sources": [
+    {
+     "a": "Wilferd Madelung",
+     "t": "The Succession to Muhammad: A Study of the Early Caliphate",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "gog-magog",
+   "title": "An opening in the wall of Gog and Magog (hadith; 18:94-99, 21:96)",
+   "cat": "hadith",
+   "status": "expected",
+   "refs": [
+    "18:94-18:99",
+    "21:96"
+   ],
+   "context": {
+    "who": "Gog and Magog, nations shut behind Dhu l-Qarnayn's wall",
+    "when": "Hadith from Muhammad's last years",
+    "why": "—",
+    "then": "'An opening has been made in the wall… like this', a sign the end is near"
+   },
+   "summary": "Muslims expect Gog and Magog to break out before the Day of Judgment. No such wall exists; the story comes from the Alexander legend (see Dhu l-Qarnayn under History claims).",
+   "details": [],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Still to come."
+    },
+    {
+     "who": "Academic",
+     "text": "Based on the late antique Alexander legend."
+    }
+   ],
+   "hadith": [
+    "bukhari:3346"
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    }
+   ]
+  },
+  {
+   "id": "sun-west",
+   "title": "The sun will rise from the west (hadith; 6:158)",
+   "cat": "hadith",
+   "status": "expected",
+   "refs": [
+    "6:158"
+   ],
+   "context": {
+    "who": "All people",
+    "when": "Hadith collections of the 9th century",
+    "why": "Commentary on 6:158 ('the day some of the signs of your Lord come')",
+    "then": "When people see it, all will believe, but faith will no longer help"
+   },
+   "summary": "One of the major signs of the Hour in Muslim belief; it has not happened.",
+   "details": [],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "A sign still to come."
+    },
+    {
+     "who": "Academic",
+     "text": "Part of a common late antique apocalyptic repertoire (Cook)."
+    }
+   ],
+   "hadith": [
+    "bukhari:4635"
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    }
+   ]
+  },
+  {
+   "id": "mahdi",
+   "title": "The Mahdi will fill the earth with justice (hadith)",
+   "cat": "hadith",
+   "status": "expected",
+   "refs": [],
+   "context": {
+    "who": "A man from Muhammad's family",
+    "when": "Not in Bukhari or Muslim; in Abu Dawud and others (9th century)",
+    "why": "Expectation of a just ruler after civil wars and injustice",
+    "then": "He will rule seven years and fill the earth with justice"
+   },
+   "summary": "Belief in the Mahdi is central to Shi'ism (the hidden twelfth Imam) and widespread among Sunnis. Many people have claimed to be the Mahdi, including the Sudanese Mahdi (1881) and the Grand Mosque seizure in Mecca (1979).",
+   "details": [
+    "The Mahdi does not appear in the Quran, and Bukhari and Muslim do not use the word."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Still to come."
+    },
+    {
+     "who": "Academic",
+     "text": "Grew out of political hopes during the Umayyad and Abbasid civil wars (Cook)."
+    }
+   ],
+   "hadith": [
+    "abudawud:4284",
+    "abudawud:4285"
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    }
+   ]
+  },
+  {
+   "id": "dajjal",
+   "title": "The Dajjal, the one-eyed deceiver (hadith)",
+   "cat": "hadith",
+   "status": "expected",
+   "refs": [],
+   "context": {
+    "who": "The Dajjal (Antichrist figure)",
+    "when": "Hadith collections of the 9th century",
+    "why": "—",
+    "then": "A false messiah will appear before the end; Jesus will return and kill him"
+   },
+   "summary": "The Dajjal is not named in the Quran; the hadith describe him in detail. The figure parallels the Christian Antichrist.",
+   "details": [],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Still to come."
+    },
+    {
+     "who": "Academic",
+     "text": "Shares much with Christian and Jewish apocalyptic of the 6th–7th centuries (Cook)."
+    }
+   ],
+   "hadith": [
+    "bukhari:3337"
+   ],
+   "bible": [
+    "2Thess.2.3"
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    }
+   ]
+  }
+ ]
 }

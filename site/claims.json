@@ -1,67 +1,636 @@
 {
-  "title": "History and science claims",
-  "intro": "Statements in the Quran and hadith about history and nature, rated against archaeology and modern science. Popular books and websites claim many 'scientific miracles' (i'jāz 'ilmī); several prominent Muslim scientists (e.g. Nidhal Guessoum, Pervez Hoodbhoy) argue that this approach misreads both the Quran and science. Ratings use the same scale as on biblestruth.com.",
-  "statuses": {
-    "confirmed": { "label": "Confirmed", "cls": "cs-confirmed" },
-    "partly": { "label": "Partly confirmed", "cls": "cs-partly" },
-    "debated": { "label": "Debated", "cls": "cs-debated" },
-    "none": { "label": "No evidence", "cls": "cs-none" },
-    "conflicts": { "label": "Conflicts", "cls": "cs-conflicts" }
+ "title": "History and science claims",
+ "intro": "Statements in the Quran and hadith about history and nature, rated against archaeology and modern science. Popular books and websites claim many 'scientific miracles' (i'jāz 'ilmī); several prominent Muslim scientists (e.g. Nidhal Guessoum, Pervez Hoodbhoy) argue that this approach misreads both the Quran and science. Ratings use the same scale as on biblestruth.com.",
+ "statuses": {
+  "confirmed": {
+   "label": "Confirmed",
+   "cls": "cs-confirmed"
   },
-  "categories": {
-    "history": { "label": "History and archaeology", "color": "#8a5a2b" },
-    "science": { "label": "Nature and science", "color": "#2b6a8a" }
+  "partly": {
+   "label": "Partly confirmed",
+   "cls": "cs-partly"
   },
-  "items": [
-    { "id": "marib", "title": "The flood of the dam of Sheba (34:15-16)", "cat": "history", "status": "confirmed", "refs": ["34:15-34:16"],
-      "summary": "The Quran tells of Saba's gardens destroyed by 'the flood of the dam' (sayl al-'arim). The great Marib dam in Yemen breached several times; inscriptions record repairs in 449–450 and 548, and its final collapse is dated to around 570–600.",
-      "sources": [{ "a": "Robert G. Hoyland", "t": "Arabia and the Arabs", "y": 2001 }] },
-    { "id": "elephant", "title": "Abraha's army and the Year of the Elephant (surah 105)", "cat": "history", "status": "partly", "refs": ["105:1-105:5"],
-      "summary": "Abraha, Christian ruler of Yemen, is real: his inscriptions record campaigns into central Arabia, including the Murayghan inscription of 552. Tradition dates his attack on Mecca to 570, the year of Muhammad's birth, but Abraha's known campaign is about 552, and no source outside Muslim tradition mentions Mecca or elephants destroyed by birds.",
-      "sources": [{ "a": "Christian Julien Robin", "t": "Abraha et la reconquête de l'Arabie déserte", "y": 2015, "j": "Jerusalem Studies in Arabic and Islam 42" }] },
-    { "id": "thamud", "title": "The people of Thamud (7:73-79)", "cat": "history", "status": "confirmed", "refs": ["7:73-7:79", "26:141-26:158"],
-      "summary": "Thamud are attested in Assyrian inscriptions of Sargon II (715 BCE), in Greek and Latin geographers, and in the Ruwafa temple inscription (c. 166–169 CE). The Quran places them at al-Hijr (Hegra/Mada'in Salih), whose rock tombs are Nabataean.",
-      "sources": [{ "a": "Robert G. Hoyland", "t": "Arabia and the Arabs", "y": 2001 }] },
-    { "id": "ad-iram", "title": "'Ad and Iram of the pillars (89:6-8)", "cat": "history", "status": "debated", "refs": ["89:6-89:8", "46:21"],
-      "summary": "No archaeological site is securely identified as 'Ad or 'Iram of the pillars'. The 1990s excavation at Shisr (Oman), publicised as 'Ubar', is a caravan site of uncertain identity.",
-      "sources": [{ "a": "Juris Zarins", "t": "The Land of Incense", "y": 2001 }] },
-    { "id": "exodus", "title": "Moses, Pharaoh and the Exodus", "cat": "history", "status": "none", "refs": ["20:77-20:79", "26:52-26:66"],
-      "summary": "As with the Bible, there is no Egyptian record or archaeological evidence of an Israelite exodus or Pharaoh's army drowning. Most archaeologists see Israel emerging within Canaan.",
-      "bible": ["Exod.14.1-31"],
-      "sources": [{ "a": "Israel Finkelstein and Neil Asher Silberman", "t": "The Bible Unearthed", "y": 2001 }] },
-    { "id": "kaaba-abraham", "title": "Abraham and Ishmael built the Ka'ba (2:125-127)", "cat": "history", "status": "none", "refs": ["2:125-2:127", "3:96", "14:37"],
-      "summary": "There is no evidence outside Muslim tradition that Abraham or Ishmael was in Mecca. Genesis places Abraham in Canaan and Ishmael in the wilderness of Paran (Sinai/Negev). Historians date Abraham traditions in Arabia to the late antique association of Arabs with Ishmael (Sozomen, 5th century).",
-      "bible": ["Gen.21.21"],
-      "sources": [{ "a": "Gerald R. Hawting", "t": "The Idea of Idolatry and the Emergence of Islam", "y": 1999 }] },
-    { "id": "crucifixion-egypt", "title": "Crucifixion in ancient Egypt (12:41; 7:124)", "cat": "history", "status": "debated", "refs": ["12:41", "7:124", "20:71"],
-      "summary": "Joseph's fellow prisoner will be 'crucified' (yuṣlab) and Pharaoh threatens to crucify the magicians. Genesis 40:19 says the baker will be 'hanged on a tree'. Crucifixion as such is known mainly from Persian, Carthaginian and Roman times, though impalement and display of bodies are attested in ancient Egypt.",
-      "bible": ["Gen.40.19"],
-      "sources": [{ "a": "John Granger Cook", "t": "Crucifixion in the Mediterranean World", "y": 2014 }] },
-    { "id": "embryo", "title": "Stages of the embryo (23:12-14)", "cat": "science", "status": "conflicts", "refs": ["23:12-23:14", "22:5", "96:2"],
-      "summary": "A drop (nuṭfa), then a clinging clot ('alaqa), then a lump of flesh (muḍgha), then bones, then flesh clothing the bones. The sequence closely matches Galen's (2nd century) and Hippocratic embryology, widely known in late antiquity. Bones and muscle actually develop together, not bones first; the 'clot' stage reflects ancient theory that the embryo forms from menstrual blood.",
-      "sources": [{ "a": "Basim Musallam", "t": "Sex and Society in Islam", "y": 1983 }, { "a": "Nidhal Guessoum", "t": "Islam's Quantum Question", "y": 2011 }] },
-    { "id": "big-bang", "title": "Heaven and earth joined then split; the expanding universe (21:30; 51:47)", "cat": "science", "status": "debated", "refs": ["21:30", "51:47", "41:11"],
-      "summary": "Read today as the Big Bang and cosmic expansion. Classical commentators read the verses quite differently (see Translation choices). Similar images of heaven and earth separated at creation are found in Genesis 1 and Mesopotamian myth (Enuma Elish).",
-      "sources": [{ "a": "Nidhal Guessoum", "t": "Islam's Quantum Question", "y": 2011 }] },
-    { "id": "mountains-pegs", "title": "Mountains as pegs that stop the earth shaking (78:7; 16:15)", "cat": "science", "status": "conflicts", "refs": ["78:6-78:7", "16:15", "21:31", "31:10"],
-      "summary": "Mountains are 'pegs' set so that the earth does not sway with you. Mountains do have deep roots (isostasy), as modern apologists note, but they do not stabilise the earth against shaking; mountain-building zones are where earthquakes are most common.",
-      "sources": [{ "a": "Nidhal Guessoum", "t": "Islam's Quantum Question", "y": 2011 }] },
-    { "id": "sun-throne", "title": "The sun prostrates beneath the Throne at night (hadith; 36:38)", "cat": "science", "status": "conflicts", "refs": ["36:38", "18:86"],
-      "summary": "Bukhari 3199: asked where the sun goes at sunset, the Prophet says it prostrates beneath the Throne and asks permission to rise again. Taken literally this conflicts with astronomy; commentators read it as obedience to God rather than location.",
-      "hadith": ["bukhari:3199"],
-      "sources": [{ "a": "Nidhal Guessoum", "t": "Islam's Quantum Question", "y": 2011 }] },
-    { "id": "shooting-stars", "title": "Shooting stars as missiles against devils (67:5; 37:6-10)", "cat": "science", "status": "conflicts", "refs": ["67:5", "37:6-37:10", "72:8-72:9"],
-      "summary": "The lamps of the lowest heaven are 'missiles against the devils' who try to eavesdrop on heaven. Meteors are small bodies burning up in the atmosphere; the stars are distant suns. The idea of eavesdropping spirits driven off by meteors was also current in late antiquity.",
-      "sources": [{ "a": "Patricia Crone", "t": "The Book of Watchers in the Qur'ān", "y": 2013, "b": "in Ben-Shammai et al. (eds.), Exchange and Transmission across Cultural Boundaries" }] },
-    { "id": "two-seas", "title": "A barrier between two seas (55:19-20; 25:53)", "cat": "science", "status": "partly", "refs": ["55:19-55:22", "25:53"],
-      "summary": "Two bodies of water meet with a barrier between them, one sweet and one salty. Fresh and salt water do form layers and fronts (haloclines) where rivers meet the sea — an observation available to sailors and coastal people. Apologists' claims of a scientific miracle go beyond the text.",
-      "sources": [{ "a": "Nidhal Guessoum", "t": "Islam's Quantum Question", "y": 2011 }] },
-    { "id": "fly-wing", "title": "A fly's wing has disease, the other the cure (hadith)", "cat": "science", "status": "none", "refs": [],
-      "summary": "Bukhari 3320: if a fly falls into your drink, dip it fully, since one wing carries disease and the other its cure. No microbiological evidence supports this; flies spread pathogens.",
-      "hadith": ["bukhari:3320"],
-      "sources": [{ "a": "Jonathan A. C. Brown", "t": "Misquoting Muhammad", "y": 2014 }] },
-    { "id": "honey-bee", "title": "The bee follows its Lord's ways; healing in honey (16:68-69)", "cat": "science", "status": "partly", "refs": ["16:68-16:69"],
-      "summary": "Honey has real antibacterial properties and is used in modern wound dressings. The verse's feminine verbs for the bee are cited as showing worker bees are female; Arabic treats naḥl ('bees') as grammatically feminine collective, so this is grammar rather than biology.",
-      "sources": [{ "a": "Nidhal Guessoum", "t": "Islam's Quantum Question", "y": 2011 }] }
-  ]
+  "debated": {
+   "label": "Debated",
+   "cls": "cs-debated"
+  },
+  "none": {
+   "label": "No evidence",
+   "cls": "cs-none"
+  },
+  "conflicts": {
+   "label": "Conflicts",
+   "cls": "cs-conflicts"
+  }
+ },
+ "categories": {
+  "history": {
+   "label": "History and archaeology",
+   "color": "#8a5a2b"
+  },
+  "science": {
+   "label": "Nature and science",
+   "color": "#2b6a8a"
+  }
+ },
+ "items": [
+  {
+   "id": "marib",
+   "title": "The flood of the dam of Sheba (34:15-16)",
+   "cat": "history",
+   "status": "confirmed",
+   "refs": [
+    "34:15-34:16"
+   ],
+   "summary": "The Quran tells of Saba's gardens destroyed by 'the flood of the dam' (sayl al-'arim). The great Marib dam in Yemen breached several times; inscriptions record repairs in 449–450 and 548, and its final collapse is dated to around 570–600.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Arabia and the Arabs",
+     "y": 2001
+    }
+   ]
+  },
+  {
+   "id": "elephant",
+   "title": "Abraha's army and the Year of the Elephant (surah 105)",
+   "cat": "history",
+   "status": "partly",
+   "refs": [
+    "105:1-105:5"
+   ],
+   "summary": "Abraha, Christian ruler of Yemen, is real: his inscriptions record campaigns into central Arabia, including the Murayghan inscription of 552. Tradition dates his attack on Mecca to 570, the year of Muhammad's birth, but Abraha's known campaign is about 552, and no source outside Muslim tradition mentions Mecca or elephants destroyed by birds.",
+   "sources": [
+    {
+     "a": "Christian Julien Robin",
+     "t": "Abraha et la reconquête de l'Arabie déserte",
+     "y": 2015,
+     "j": "Jerusalem Studies in Arabic and Islam 42"
+    }
+   ]
+  },
+  {
+   "id": "thamud",
+   "title": "The people of Thamud (7:73-79)",
+   "cat": "history",
+   "status": "confirmed",
+   "refs": [
+    "7:73-7:79",
+    "26:141-26:158"
+   ],
+   "summary": "Thamud are attested in Assyrian inscriptions of Sargon II (715 BCE), in Greek and Latin geographers, and in the Ruwafa temple inscription (c. 166–169 CE). The Quran places them at al-Hijr (Hegra/Mada'in Salih), whose rock tombs are Nabataean.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Arabia and the Arabs",
+     "y": 2001
+    }
+   ]
+  },
+  {
+   "id": "ad-iram",
+   "title": "'Ad and Iram of the pillars (89:6-8)",
+   "cat": "history",
+   "status": "debated",
+   "refs": [
+    "89:6-89:8",
+    "46:21"
+   ],
+   "summary": "No archaeological site is securely identified as 'Ad or 'Iram of the pillars'. The 1990s excavation at Shisr (Oman), publicised as 'Ubar', is a caravan site of uncertain identity.",
+   "sources": [
+    {
+     "a": "Juris Zarins",
+     "t": "The Land of Incense",
+     "y": 2001
+    }
+   ]
+  },
+  {
+   "id": "exodus",
+   "title": "Moses, Pharaoh and the Exodus",
+   "cat": "history",
+   "status": "none",
+   "refs": [
+    "20:77-20:79",
+    "26:52-26:66"
+   ],
+   "summary": "As with the Bible, there is no Egyptian record or archaeological evidence of an Israelite exodus or Pharaoh's army drowning. Most archaeologists see Israel emerging within Canaan.",
+   "bible": [
+    "Exod.14.1-31"
+   ],
+   "sources": [
+    {
+     "a": "Israel Finkelstein and Neil Asher Silberman",
+     "t": "The Bible Unearthed",
+     "y": 2001
+    }
+   ]
+  },
+  {
+   "id": "kaaba-abraham",
+   "title": "Abraham and Ishmael built the Ka'ba (2:125-127)",
+   "cat": "history",
+   "status": "none",
+   "refs": [
+    "2:125-2:127",
+    "3:96",
+    "14:37"
+   ],
+   "summary": "There is no evidence outside Muslim tradition that Abraham or Ishmael was in Mecca. Genesis places Abraham in Canaan and Ishmael in the wilderness of Paran (Sinai/Negev). Historians date Abraham traditions in Arabia to the late antique association of Arabs with Ishmael (Sozomen, 5th century).",
+   "bible": [
+    "Gen.21.21"
+   ],
+   "sources": [
+    {
+     "a": "Gerald R. Hawting",
+     "t": "The Idea of Idolatry and the Emergence of Islam",
+     "y": 1999
+    }
+   ]
+  },
+  {
+   "id": "crucifixion-egypt",
+   "title": "Crucifixion in ancient Egypt (12:41; 7:124)",
+   "cat": "history",
+   "status": "debated",
+   "refs": [
+    "12:41",
+    "7:124",
+    "20:71"
+   ],
+   "summary": "Joseph's fellow prisoner will be 'crucified' (yuṣlab) and Pharaoh threatens to crucify the magicians. Genesis 40:19 says the baker will be 'hanged on a tree'. Crucifixion as such is known mainly from Persian, Carthaginian and Roman times, though impalement and display of bodies are attested in ancient Egypt.",
+   "bible": [
+    "Gen.40.19"
+   ],
+   "sources": [
+    {
+     "a": "John Granger Cook",
+     "t": "Crucifixion in the Mediterranean World",
+     "y": 2014
+    }
+   ]
+  },
+  {
+   "id": "embryo",
+   "title": "Stages of the embryo (23:12-14)",
+   "cat": "science",
+   "status": "conflicts",
+   "refs": [
+    "23:12-23:14",
+    "22:5",
+    "96:2"
+   ],
+   "summary": "A drop (nuṭfa), then a clinging clot ('alaqa), then a lump of flesh (muḍgha), then bones, then flesh clothing the bones. The sequence closely matches Galen's (2nd century) and Hippocratic embryology, widely known in late antiquity. Bones and muscle actually develop together, not bones first; the 'clot' stage reflects ancient theory that the embryo forms from menstrual blood.",
+   "sources": [
+    {
+     "a": "Basim Musallam",
+     "t": "Sex and Society in Islam",
+     "y": 1983
+    },
+    {
+     "a": "Nidhal Guessoum",
+     "t": "Islam's Quantum Question",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "big-bang",
+   "title": "Heaven and earth joined then split; the expanding universe (21:30; 51:47)",
+   "cat": "science",
+   "status": "debated",
+   "refs": [
+    "21:30",
+    "51:47",
+    "41:11"
+   ],
+   "summary": "Read today as the Big Bang and cosmic expansion. Classical commentators read the verses quite differently (see Translation choices). Similar images of heaven and earth separated at creation are found in Genesis 1 and Mesopotamian myth (Enuma Elish).",
+   "sources": [
+    {
+     "a": "Nidhal Guessoum",
+     "t": "Islam's Quantum Question",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "mountains-pegs",
+   "title": "Mountains as pegs that stop the earth shaking (78:7; 16:15)",
+   "cat": "science",
+   "status": "conflicts",
+   "refs": [
+    "78:6-78:7",
+    "16:15",
+    "21:31",
+    "31:10"
+   ],
+   "summary": "Mountains are 'pegs' set so that the earth does not sway with you. Mountains do have deep roots (isostasy), as modern apologists note, but they do not stabilise the earth against shaking; mountain-building zones are where earthquakes are most common.",
+   "sources": [
+    {
+     "a": "Nidhal Guessoum",
+     "t": "Islam's Quantum Question",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "sun-throne",
+   "title": "The sun prostrates beneath the Throne at night (hadith; 36:38)",
+   "cat": "science",
+   "status": "conflicts",
+   "refs": [
+    "36:38",
+    "18:86"
+   ],
+   "summary": "Bukhari 3199: asked where the sun goes at sunset, the Prophet says it prostrates beneath the Throne and asks permission to rise again. Taken literally this conflicts with astronomy; commentators read it as obedience to God rather than location.",
+   "hadith": [
+    "bukhari:3199"
+   ],
+   "sources": [
+    {
+     "a": "Nidhal Guessoum",
+     "t": "Islam's Quantum Question",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "shooting-stars",
+   "title": "Shooting stars as missiles against devils (67:5; 37:6-10)",
+   "cat": "science",
+   "status": "conflicts",
+   "refs": [
+    "67:5",
+    "37:6-37:10",
+    "72:8-72:9"
+   ],
+   "summary": "The lamps of the lowest heaven are 'missiles against the devils' who try to eavesdrop on heaven. Meteors are small bodies burning up in the atmosphere; the stars are distant suns. The idea of eavesdropping spirits driven off by meteors was also current in late antiquity.",
+   "sources": [
+    {
+     "a": "Patricia Crone",
+     "t": "The Book of Watchers in the Qur'ān",
+     "y": 2013,
+     "b": "in Ben-Shammai et al. (eds.), Exchange and Transmission across Cultural Boundaries"
+    }
+   ]
+  },
+  {
+   "id": "two-seas",
+   "title": "A barrier between two seas (55:19-20; 25:53)",
+   "cat": "science",
+   "status": "partly",
+   "refs": [
+    "55:19-55:22",
+    "25:53"
+   ],
+   "summary": "Two bodies of water meet with a barrier between them, one sweet and one salty. Fresh and salt water do form layers and fronts (haloclines) where rivers meet the sea — an observation available to sailors and coastal people. Apologists' claims of a scientific miracle go beyond the text.",
+   "sources": [
+    {
+     "a": "Nidhal Guessoum",
+     "t": "Islam's Quantum Question",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "fly-wing",
+   "title": "A fly's wing has disease, the other the cure (hadith)",
+   "cat": "science",
+   "status": "none",
+   "refs": [],
+   "summary": "Bukhari 3320: if a fly falls into your drink, dip it fully, since one wing carries disease and the other its cure. No microbiological evidence supports this; flies spread pathogens.",
+   "hadith": [
+    "bukhari:3320"
+   ],
+   "sources": [
+    {
+     "a": "Jonathan A. C. Brown",
+     "t": "Misquoting Muhammad",
+     "y": 2014
+    }
+   ]
+  },
+  {
+   "id": "honey-bee",
+   "title": "The bee follows its Lord's ways; healing in honey (16:68-69)",
+   "cat": "science",
+   "status": "partly",
+   "refs": [
+    "16:68-16:69"
+   ],
+   "summary": "Honey has real antibacterial properties and is used in modern wound dressings. The verse's feminine verbs for the bee are cited as showing worker bees are female; Arabic treats naḥl ('bees') as grammatically feminine collective, so this is grammar rather than biology.",
+   "sources": [
+    {
+     "a": "Nidhal Guessoum",
+     "t": "Islam's Quantum Question",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "sleepers",
+   "title": "The Companions of the Cave (18:9-26)",
+   "cat": "history",
+   "status": "none",
+   "refs": [
+    "18:9-18:26"
+   ],
+   "summary": "Young believers sleep in a cave for 309 years. The story is the Christian legend of the Seven Sleepers of Ephesus, told in Syriac by Jacob of Serugh (d. 521) and others; the Quran even notes that people disputed how many they were (18:22). There is no historical evidence for the event itself.",
+   "sources": [
+    {
+     "a": "Sidney H. Griffith",
+     "t": "Christian Lore and the Arabic Qur'ān: The 'Companions of the Cave' in Sūrat al-Kahf and in Syriac Christian Tradition",
+     "y": 2008,
+     "j": "in G. S. Reynolds (ed.), The Qur'an in Its Historical Context"
+    }
+   ]
+  },
+  {
+   "id": "dhul-qarnayn",
+   "title": "Dhu l-Qarnayn and the wall against Gog and Magog (18:83-98)",
+   "cat": "history",
+   "status": "debated",
+   "refs": [
+    "18:83-18:98"
+   ],
+   "summary": "'The two-horned one' travels to where the sun sets in a muddy spring and builds an iron wall against Gog and Magog. The episode closely follows the Syriac Alexander Legend (c. 630), in which Alexander the Great, shown with horns on coins, does the same. Many Muslim scholars identified him with Alexander; some modern ones prefer Cyrus of Persia.",
+   "sources": [
+    {
+     "a": "Kevin van Bladel",
+     "t": "The Alexander Legend in the Qur'an 18:83-102",
+     "y": 2008,
+     "j": "in G. S. Reynolds (ed.), The Qur'an in Its Historical Context"
+    }
+   ]
+  },
+  {
+   "id": "haman",
+   "title": "Haman, Pharaoh's minister (28:6, 28:38, 40:36)",
+   "cat": "history",
+   "status": "conflicts",
+   "refs": [
+    "28:6",
+    "28:38",
+    "40:36-40:37"
+   ],
+   "summary": "Haman is Pharaoh's minister, told to build a tower of baked brick. In the Bible Haman is a Persian official in the book of Esther, about a thousand years after Moses, and the tower recalls Babel. Some apologists cite an Egyptian name 'Hmn' as proof; Egyptologists say it is the name of a god, not an official.",
+   "sources": [
+    {
+     "a": "Adam Silverstein",
+     "t": "Hāmān's Transition from Jāhiliyya to Islām",
+     "y": 2008,
+     "j": "Jerusalem Studies in Arabic and Islam 34"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ],
+   "bible": [
+    "Esth.3.1",
+    "Gen.11.3"
+   ]
+  },
+  {
+   "id": "samiri",
+   "title": "'The Samiri' who made the golden calf (20:85-97)",
+   "cat": "history",
+   "status": "conflicts",
+   "refs": [
+    "20:85-20:97"
+   ],
+   "summary": "At Sinai, al-Sāmirī leads the Israelites to make the calf. The word means 'the Samaritan', but Samaritans appear as a group many centuries after Moses. Commentators treat it as a personal name or place of origin; historians suggest it echoes the golden calves of the northern kingdom, centred on Samaria (1 Kings 12).",
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ],
+   "bible": [
+    "1Kgs.12.28"
+   ]
+  },
+  {
+   "id": "uzayr",
+   "title": "'The Jews say Ezra is the son of God' (9:30)",
+   "cat": "history",
+   "status": "none",
+   "refs": [
+    "9:30"
+   ],
+   "summary": "No Jewish source calls Ezra the son of God. Muslim commentators said it was said by a small group in Medina; historians suggest a reflection of the high status of Ezra (or of the angel-like figure Enoch-Metatron) in some Jewish circles.",
+   "sources": [
+    {
+     "a": "Steven M. Wasserstrom",
+     "t": "Between Muslim and Jew: The Problem of Symbiosis under Early Islam",
+     "y": 1995
+    }
+   ]
+  },
+  {
+   "id": "pharaoh-body",
+   "title": "Pharaoh's body preserved 'as a sign' (10:90-92)",
+   "cat": "history",
+   "status": "debated",
+   "refs": [
+    "10:90-10:92"
+   ],
+   "summary": "God tells the drowning Pharaoh: 'today We will save you in your body, that you may be a sign'. Maurice Bucaille linked this to the mummy of Merneptah; the Bible names no Pharaoh, and the identity and date of the Exodus Pharaoh are unknown — see 'The Exodus'. Commentators read it as his corpse washing ashore.",
+   "sources": [
+    {
+     "a": "Maurice Bucaille",
+     "t": "The Bible, the Qur'an and Science",
+     "y": 1976
+    },
+    {
+     "a": "Taner Edis",
+     "t": "An Illusion of Harmony: Science and Religion in Islam",
+     "y": 2007
+    }
+   ]
+  },
+  {
+   "id": "flood",
+   "title": "Noah's flood (11:40-44, 29:14)",
+   "cat": "history",
+   "status": "none",
+   "refs": [
+    "11:40-11:44",
+    "29:14",
+    "71:26"
+   ],
+   "summary": "Noah preached for 950 years (29:14) before a flood drowned his people. Geology finds no worldwide flood. The Quran speaks mainly of 'his people', and many modern Muslim scholars read it as a regional flood; Mesopotamian flood stories (Atrahasis, Gilgamesh) are far older.",
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ],
+   "bible": [
+    "Gen.7.17"
+   ]
+  },
+  {
+   "id": "cradle",
+   "title": "Jesus speaks in the cradle (19:29-33)",
+   "cat": "history",
+   "status": "none",
+   "refs": [
+    "19:29-19:33",
+    "3:46",
+    "5:110"
+   ],
+   "summary": "The newborn Jesus speaks to defend Mary. The canonical Gospels have no such story; a Jesus who speaks in the cradle appears in the Arabic and Syriac Infancy Gospels, and 3:49 and 5:110 also tell of clay birds brought to life, as in the Infancy Gospel of Thomas.",
+   "sources": [
+    {
+     "a": "Tarif Khalidi",
+     "t": "The Muslim Jesus: Sayings and Stories in Islamic Literature",
+     "y": 2001
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "orbits",
+   "title": "Sun and moon each 'swimming in an orbit' (21:33, 36:40)",
+   "cat": "science",
+   "status": "partly",
+   "refs": [
+    "21:33",
+    "36:38-36:40"
+   ],
+   "summary": "'It is not for the sun to overtake the moon… each floats in a falak (orbit, celestial sphere).' The moon does orbit the earth and the sun moves through the galaxy, but 36:38 has the sun 'running to its resting place', and the classical reading placed both on spheres around a stationary earth.",
+   "sources": [
+    {
+     "a": "Taner Edis",
+     "t": "An Illusion of Harmony: Science and Religion in Islam",
+     "y": 2007
+    },
+    {
+     "a": "Ahmad Dallal",
+     "t": "Islam, Science, and the Challenge of History",
+     "y": 2010
+    }
+   ]
+  },
+  {
+   "id": "iron",
+   "title": "'We sent down iron' (57:25)",
+   "cat": "science",
+   "status": "debated",
+   "refs": [
+    "57:25",
+    "39:6"
+   ],
+   "summary": "Modern claims say this shows iron came from space (meteorites, supernovae). The same verb 'sent down' (anzalnā) is used for cattle in 39:6 and for clothing in 7:26, where it means God provided them.",
+   "sources": [
+    {
+     "a": "Taner Edis",
+     "t": "An Illusion of Harmony: Science and Religion in Islam",
+     "y": 2007
+    }
+   ]
+  },
+  {
+   "id": "pairs",
+   "title": "Everything created in pairs (51:49, 36:36)",
+   "cat": "science",
+   "status": "partly",
+   "refs": [
+    "51:49",
+    "36:36",
+    "13:3"
+   ],
+   "summary": "'Of everything We created two mates.' Male and female are widespread in animals and plants, but many organisms reproduce asexually; modern readings extend 'pairs' to matter and antimatter or positive and negative charge.",
+   "sources": [
+    {
+     "a": "Taner Edis",
+     "t": "An Illusion of Harmony: Science and Religion in Islam",
+     "y": 2007
+    }
+   ]
+  },
+  {
+   "id": "backbone",
+   "title": "Fluid 'from between the backbone and the ribs' (86:6-7)",
+   "cat": "science",
+   "status": "debated",
+   "refs": [
+    "86:5-86:7"
+   ],
+   "summary": "Man is created from a gushing fluid 'that comes out from between the ṣulb (backbone, loins) and the tarāʾib (ribs, breastbones)'. Classical medicine placed the origin of semen in the back or kidneys. Apologists point to the embryonic origin of the testes near the kidneys; critics see an ancient physiology.",
+   "sources": [
+    {
+     "a": "Taner Edis",
+     "t": "An Illusion of Harmony: Science and Religion in Islam",
+     "y": 2007
+    },
+    {
+     "a": "Maurice Bucaille",
+     "t": "The Bible, the Qur'an and Science",
+     "y": 1976
+    }
+   ]
+  },
+  {
+   "id": "fingertips",
+   "title": "Restoring the fingertips (75:3-4)",
+   "cat": "science",
+   "status": "debated",
+   "refs": [
+    "75:3-75:4"
+   ],
+   "summary": "'Yes, We are able to put together even his fingertips (banān).' Modern claims link it to fingerprints. Classical commentators read it as God being able to restore even the smallest bones, or to make the fingers fused like a camel's hoof.",
+   "sources": [
+    {
+     "a": "Taner Edis",
+     "t": "An Illusion of Harmony: Science and Religion in Islam",
+     "y": 2007
+    }
+   ]
+  },
+  {
+   "id": "earth-spread",
+   "title": "The earth 'spread out' — flat or round? (88:20, 79:30)",
+   "cat": "science",
+   "status": "debated",
+   "refs": [
+    "88:20",
+    "79:30",
+    "15:19"
+   ],
+   "summary": "The earth is 'spread out' (suṭiḥat, 88:20) like a carpet. Some read 79:30 (daḥāhā) as 'egg-shaped', a meaning the word does not have in classical Arabic. Most classical scholars, including Ibn Hazm and Ibn Taymiyya, held the earth to be a sphere and read the verses as describing the earth's surface as people see it.",
+   "sources": [
+    {
+     "a": "Ahmad Dallal",
+     "t": "Islam, Science, and the Challenge of History",
+     "y": 2010
+    }
+   ]
+  },
+  {
+   "id": "lowest-land",
+   "title": "The Romans defeated 'in the nearest (lowest) land' (30:3)",
+   "cat": "science",
+   "status": "debated",
+   "refs": [
+    "30:2-30:3"
+   ],
+   "summary": "Adnā al-arḍ means 'the nearest land' (to Arabia). Modern claims read 'lowest', linking it to the Dead Sea, the lowest place on earth; the main defeat of 614 was the fall of Jerusalem, about 25 km away, and the Persians had already taken Antioch and Damascus.",
+   "sources": [
+    {
+     "a": "Taner Edis",
+     "t": "An Illusion of Harmony: Science and Religion in Islam",
+     "y": 2007
+    }
+   ]
+  }
+ ]
 }

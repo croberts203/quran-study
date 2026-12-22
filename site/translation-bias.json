@@ -372,6 +372,288 @@
      "label": "adds 'as if'"
     }
    ]
+  },
+  {
+   "id": "shubbiha",
+   "title": "'It was made to appear so to them' — or someone else was crucified? (4:157)",
+   "cat": "theology",
+   "refs": [
+    "4:157-4:158"
+   ],
+   "word": "shubbiha lahum",
+   "summary": "The Arabic says Jesus was not killed or crucified, 'but it was made to appear so to them' (shubbiha lahum). It does not say who, if anyone, died. Sahih International adds '[another] was made to resemble him', Hilali-Khan adds 'the resemblance of Jesus was put over another man', and Sale has 'he was represented by one in his likeness'. These follow the later substitution theory.",
+   "sources": [
+    {
+     "a": "Todd Lawson",
+     "t": "The Crucifixion and the Qur'an: A Study in the History of Muslim Thought",
+     "y": 2009
+    },
+    {
+     "a": "Khaleel Mohammed",
+     "t": "Assessing English Translations of the Qur'an",
+     "y": 2005,
+     "j": "Middle East Quarterly 12"
+    }
+   ],
+   "tests": [
+    {
+     "ref": "4:157",
+     "adds": "\\banother\\b|by one in his likeness",
+     "label": "adds that someone else was crucified"
+    }
+   ]
+  },
+  {
+   "id": "before-muhammad",
+   "title": "Jews, Christians and Sabians who believe — only 'before Muhammad'? (2:62)",
+   "cat": "added",
+   "refs": [
+    "2:62",
+    "5:69"
+   ],
+   "word": "inna lladhīna āmanū wa-lladhīna hādū…",
+   "summary": "The verse promises reward to believers, Jews, Christians and Sabians who believe in God and the Last Day and do good. Sahih International inserts '[before Prophet Muhammad]', limiting the promise to the past. That reading follows commentators who held the verse abrogated or restricted by 3:85; the verse itself has no such limit.",
+   "sources": [
+    {
+     "a": "Mun'im Sirry",
+     "t": "Scriptural Polemics: The Qur'an and Other Religions",
+     "y": 2014
+    },
+    {
+     "a": "Khaleel Mohammed",
+     "t": "Assessing English Translations of the Qur'an",
+     "y": 2005,
+     "j": "Middle East Quarterly 12"
+    }
+   ],
+   "tests": [
+    {
+     "ref": "2:62",
+     "adds": "before (the )?(prophet )?muhammad",
+     "label": "limits the promise to before Muhammad"
+    }
+   ]
+  },
+  {
+   "id": "unmarried-24-2",
+   "title": "Flogging for 'unmarried' adulterers only? (24:2)",
+   "cat": "added",
+   "refs": [
+    "24:2",
+    "4:15-4:16"
+   ],
+   "word": "az-zāniyatu wa-z-zānī",
+   "summary": "The verse orders a hundred lashes for the woman and the man who commit zinā, without distinguishing married from unmarried. Sahih International adds '[unmarried]' twice, and Hilali-Khan adds a note that married offenders are stoned. Stoning comes from hadith and the reported 'stoning verse', not from the Quran's text.",
+   "sources": [
+    {
+     "a": "Rudolph Peters",
+     "t": "Crime and Punishment in Islamic Law",
+     "y": 2005
+    }
+   ],
+   "tests": [
+    {
+     "ref": "24:2",
+     "adds": "unmarried|ston",
+     "label": "adds 'unmarried' or stoning"
+    }
+   ]
+  },
+  {
+   "id": "ahmad-61-6",
+   "title": "Jesus foretells 'Ahmad' — a name, or 'more praised'? (61:6)",
+   "cat": "theology",
+   "refs": [
+    "61:6"
+   ],
+   "word": "ismuhu aḥmad",
+   "summary": "Jesus announces 'a messenger who will come after me, ismuhu aḥmad' — 'whose name is Ahmad', or 'whose name is more praised'. Hilali-Khan adds '(Ahmad i.e. Muhammad SAW)'. Muslim tradition reads it as a prophecy of Muhammad, linked to the Paraclete of John 14–16.",
+   "sources": [
+    {
+     "a": "W. Montgomery Watt",
+     "t": "His Name Is Ahmad",
+     "y": 1953,
+     "j": "The Muslim World 43"
+    }
+   ],
+   "bible": [
+    "John.14.16"
+   ],
+   "tests": [
+    {
+     "ref": "61:6",
+     "adds": "muhammad",
+     "label": "names Muhammad in the verse"
+    }
+   ]
+  },
+  {
+   "id": "ummi",
+   "title": "The 'unlettered' prophet: illiterate, or 'of the gentiles'? (7:157)",
+   "cat": "theology",
+   "refs": [
+    "7:157-7:158",
+    "62:2",
+    "3:20"
+   ],
+   "word": "an-nabī al-ummī",
+   "summary": "Ummī comes from umma (nation, people). The Quran calls the Arabs ummiyyūn as people without a scripture (3:20; 62:2), like the Jewish term for gentiles (ummot ha-olam). Pickthall, Hilali-Khan and Mubarakpuri render 'who can neither read nor write', and Palmer 'the illiterate prophet'; Ahmed Ali has 'the gentile Prophet' and Arberry 'the Prophet of the common folk'.",
+   "sources": [
+    {
+     "a": "Sebastian Günther",
+     "t": "Muḥammad, the Illiterate Prophet: An Islamic Creed in the Qur'an and Qur'anic Exegesis",
+     "y": 2002,
+     "j": "Journal of Qur'anic Studies 4"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ],
+   "tests": [
+    {
+     "ref": "7:157",
+     "adds": "neither read nor write|the illiterate prophet",
+     "label": "makes ummī mean 'cannot read or write'"
+    }
+   ]
+  },
+  {
+   "id": "aqsa-jerusalem",
+   "title": "'The farthest mosque' — Jerusalem? (17:1)",
+   "cat": "added",
+   "refs": [
+    "17:1"
+   ],
+   "word": "al-masjid al-aqṣā",
+   "summary": "The night journey goes 'from the Sacred Mosque to the farthest mosque', with no place named. Hilali-Khan, Wahiduddin Khan and Sale add Jerusalem. Muslim tradition identifies it with Jerusalem; some early reports and some historians placed it in heaven or at al-Jiʿrāna near Mecca.",
+   "sources": [
+    {
+     "a": "Uri Rubin",
+     "t": "Between Arabia and the Holy Land: A Mecca-Jerusalem Axis of Sanctity",
+     "y": 2008,
+     "j": "Jerusalem Studies in Arabic and Islam 34"
+    }
+   ],
+   "tests": [
+    {
+     "ref": "17:1",
+     "adds": "jerusalem",
+     "label": "adds Jerusalem"
+    }
+   ]
+  },
+  {
+   "id": "alaqa",
+   "title": "ʿAlaqa: a blood clot, or something that clings? (96:2, 23:14)",
+   "cat": "science",
+   "refs": [
+    "96:2",
+    "23:14",
+    "22:5"
+   ],
+   "word": "ʿalaqa",
+   "summary": "Classical dictionaries and commentators gave ʿalaqa as 'a clot of blood'; the root also means to cling and gives the word for a leech. Older translations (Pickthall, Yusuf Ali, Arberry) say 'clot'; newer ones (Sahih International, Qarai, Wahiduddin Khan) say 'clinging substance' or 'clinging form', in line with modern claims that the verse describes the embryo attaching to the womb.",
+   "sources": [
+    {
+     "a": "Taner Edis",
+     "t": "An Illusion of Harmony: Science and Religion in Islam",
+     "y": 2007
+    }
+   ]
+  },
+  {
+   "id": "makr-jews",
+   "title": "'They schemed, and God schemed' — and who are 'they'? (3:54)",
+   "cat": "added",
+   "refs": [
+    "3:52-3:54"
+   ],
+   "word": "wa-makarū wa-makara llāh",
+   "summary": "Makr is scheming or plotting. Many translations soften it for God ('planned'), while Pickthall, Wahiduddin Khan and Daryabadi keep 'schemed' or 'plotted' for both. The subject is just 'they', following 'those of the Children of Israel who disbelieved' (3:52); Sale, Rodwell and Palmer write 'the Jews', and Hilali-Khan adds '[to kill Jesus]'.",
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ],
+   "tests": [
+    {
+     "ref": "3:54",
+     "adds": "\\bjews\\b",
+     "label": "adds 'the Jews'"
+    }
+   ]
+  },
+  {
+   "id": "at-war-9-5",
+   "title": "'Kill the polytheists' — 'who are at war with you'? (9:5)",
+   "cat": "softened",
+   "refs": [
+    "9:5",
+    "9:1-9:4"
+   ],
+   "word": "fa-qtulū l-mushrikīna ḥaythu wajadtumūhum",
+   "summary": "The verse says to kill the polytheists wherever you find them once the sacred months have passed, unless they repent, pray and pay zakat. Wahiduddin Khan adds '[who are at war with you]'. Context (9:1-4) concerns those who broke treaties, but the added words are not in the verse.",
+   "sources": [
+    {
+     "a": "Reuven Firestone",
+     "t": "Jihad: The Origin of Holy War in Islam",
+     "y": 1999
+    }
+   ],
+   "tests": [
+    {
+     "ref": "9:5",
+     "adds": "at war with you",
+     "label": "adds 'who are at war with you'"
+    }
+   ]
+  },
+  {
+   "id": "hang-5-33",
+   "title": "'Crucified' or 'hanged'? (5:33)",
+   "cat": "softened",
+   "refs": [
+    "5:33"
+   ],
+   "word": "aw yuṣallabū",
+   "summary": "The punishment for those who wage war against God and His messenger includes being 'crucified' (yuṣallabū, the same verb used for Jesus in 4:157). Almost all translations say crucified; Ahmed Ali writes 'hang them'.",
+   "sources": [
+    {
+     "a": "Rudolph Peters",
+     "t": "Crime and Punishment in Islamic Law",
+     "y": 2005
+    }
+   ],
+   "tests": [
+    {
+     "ref": "5:33",
+     "adds": "\\bhang",
+     "label": "softens 'crucified' to 'hanged'"
+    }
+   ]
+  },
+  {
+   "id": "islam-submission",
+   "title": "'Islam' or 'submission'? (3:19, 3:85)",
+   "cat": "theology",
+   "refs": [
+    "3:19",
+    "3:85",
+    "5:3"
+   ],
+   "word": "al-islām",
+   "summary": "Most translations print 'Islam' as the name of a religion; Pickthall ('the Surrender'), Ahmed Ali ('submission to God') and others translate the word. The choice decides whether 3:85 ('whoever seeks other than islām as religion…') rejects every other religion or praises submission to God in any community.",
+   "sources": [
+    {
+     "a": "Fred M. Donner",
+     "t": "Muhammad and the Believers: At the Origins of Islam",
+     "y": 2010
+    }
+   ]
   }
  ],
  "testsNote": "Each test looks at one verse in each English translation's own text and flags it when the translation adds the documented interpretation, or narrows or widens the meaning in the documented way. Entries with no test are choices where scholars disagree about the Arabic itself."

@@ -1,89 +1,563 @@
 {
-  "title": "Abrogation: verses that replace other verses",
-  "intro": "The Quran says 'We do not abrogate a verse or cause it to be forgotten without bringing a better one or one like it' (2:106; also 16:101, 13:39). Classical scholars built a science of abrogation (naskh) to explain verses whose rulings seem to conflict: the later verse replaces the earlier ruling. How many verses are abrogated was disputed — from over 200 (Ibn Salama, d. 1020) to 20 (al-Suyuti, d. 1505) to 5 (Shah Wali Allah, d. 1762) — and some modern Muslims deny abrogation within the Quran altogether. Each entry shows both passages.",
-  "categories": {
-    "ruling": { "label": "Ruling replaced", "color": "#2b6a8a" },
-    "stages": { "label": "Step-by-step law", "color": "#5b6b2b" },
-    "sword": { "label": "Peace and war", "color": "#a33b3b" },
-    "theory": { "label": "The theory itself", "color": "#6a5acd" }
+ "title": "Abrogation: verses that replace other verses",
+ "intro": "The Quran says 'We do not abrogate a verse or cause it to be forgotten without bringing a better one or one like it' (2:106; also 16:101, 13:39). Classical scholars built a science of abrogation (naskh) to explain verses whose rulings seem to conflict: the later verse replaces the earlier ruling. How many verses are abrogated was disputed — from over 200 (Ibn Salama, d. 1020) to 20 (al-Suyuti, d. 1505) to 5 (Shah Wali Allah, d. 1762) — and some modern Muslims deny abrogation within the Quran altogether. Each entry shows both passages.",
+ "categories": {
+  "ruling": {
+   "label": "Ruling replaced",
+   "color": "#2b6a8a"
   },
-  "items": [
+  "stages": {
+   "label": "Step-by-step law",
+   "color": "#5b6b2b"
+  },
+  "sword": {
+   "label": "Peace and war",
+   "color": "#a33b3b"
+  },
+  "theory": {
+   "label": "The theory itself",
+   "color": "#6a5acd"
+  }
+ },
+ "items": [
+  {
+   "id": "naskh-theory",
+   "title": "What 2:106 and 16:101 say",
+   "cat": "theory",
+   "refs": [
+    "2:106",
+    "16:101",
+    "13:39",
+    "22:52",
+    "87:6-87:7"
+   ],
+   "summary": "The verses establish that God replaces revelation. Classical scholars distinguished three kinds: ruling and wording both removed; wording removed but ruling kept (the stoning verse); ruling removed but wording kept (most cases in the written Quran).",
+   "details": [
+    "Some exegetes, from the Mu'tazili Abu Muslim al-Isfahani (d. 934) to modern scholars such as Muhammad al-Ghazali and Louay Safi, held that 2:106 refers to replacing earlier scriptures (the Torah and Gospel), not verses of the Quran itself."
+   ],
+   "views": [
     {
-      "id": "naskh-theory", "title": "What 2:106 and 16:101 say", "cat": "theory", "refs": ["2:106", "16:101", "13:39", "22:52", "87:6-87:7"],
-      "summary": "The verses establish that God replaces revelation. Classical scholars distinguished three kinds: ruling and wording both removed; wording removed but ruling kept (the stoning verse); ruling removed but wording kept (most cases in the written Quran).",
-      "details": ["Some exegetes, from the Mu'tazili Abu Muslim al-Isfahani (d. 934) to modern scholars such as Muhammad al-Ghazali and Louay Safi, held that 2:106 refers to replacing earlier scriptures (the Torah and Gospel), not verses of the Quran itself."],
-      "views": [{ "who": "Classical majority", "text": "Abrogation inside the Quran is real and necessary for deriving law." }, { "who": "Minority and modern reformist", "text": "No verse of the Quran cancels another; apparent conflicts are about different situations." }, { "who": "Academic", "text": "The theory developed largely in the 8th–9th centuries to reconcile the Quran, hadith and legal practice (Burton; Powers)." }],
-      "sources": [{ "a": "John Burton", "t": "The Sources of Islamic Law: Islamic Theories of Abrogation", "y": 1990 }, { "a": "David S. Powers", "t": "The Exegetical Genre nāsikh al-Qur'ān wa mansūkhuhu", "y": 1988, "b": "in Rippin (ed.), Approaches to the History of the Interpretation of the Qur'ān" }]
+     "who": "Classical majority",
+     "text": "Abrogation inside the Quran is real and necessary for deriving law."
     },
     {
-      "id": "wine", "title": "Wine: from sign of God's bounty to forbidden", "cat": "stages", "refs": ["16:67", "2:219", "4:43", "5:90-5:91"],
-      "from": ["16:67", "2:219", "4:43"], "to": ["5:90-5:91"],
-      "summary": "A Meccan verse lists intoxicating drink among God's gifts (16:67). Then wine is said to have some benefit but greater sin (2:219); believers must not pray while drunk (4:43); finally wine and gambling are 'filth from Satan's work — avoid it' (5:90).",
-      "details": ["The traditional account (Abu Dawud 3670; Tirmidhi 3049) has 'Umar asking for clear guidance and the verses coming in this order. The paradise of the Quran contains rivers of wine that does not intoxicate (47:15; 37:47)."],
-      "views": [{ "who": "Traditional", "text": "A gradual prohibition, out of mercy, for people used to drinking." }, { "who": "Academic", "text": "Shows the community's law developing over time in response to events (Sinai; Kueny)." }],
-      "hadith": ["abudawud:3670"],
-      "sources": [{ "a": "Kathryn Kueny", "t": "The Rhetoric of Sobriety: Wine in Early Islam", "y": 2001 }]
+     "who": "Minority and modern reformist",
+     "text": "No verse of the Quran cancels another; apparent conflicts are about different situations."
     },
     {
-      "id": "night-prayer", "title": "Night prayer: from most of the night to what is easy", "cat": "ruling", "refs": ["73:2-73:4", "73:20"], "from": ["73:2-73:4"], "to": ["73:20"],
-      "summary": "The opening of surah 73 commands praying half the night or a little less or more; the long final verse of the same surah relaxes this: 'recite what is easy of it'.",
-      "details": ["73:20 is in a different, longer style and mentions fighting in God's cause, so most scholars, traditional and academic, consider it a Medinan addition to a Meccan surah."],
-      "views": [{ "who": "Traditional", "text": "The second ruling lightened the first after a year (reports vary)." }, { "who": "Academic", "text": "A clear example of a later verse added to an earlier surah (Nöldeke; Neuwirth; Sinai)." }],
-      "sources": [{ "a": "Angelika Neuwirth", "t": "Studien zur Komposition der mekkanischen Suren", "y": 1981 }]
-    },
-    {
-      "id": "widows", "title": "A widow's waiting period: a year or four months and ten days", "cat": "ruling", "refs": ["2:240", "2:234"], "from": ["2:240"], "to": ["2:234"],
-      "summary": "2:240 says husbands should bequeath their widows a year's maintenance without turning them out; 2:234 sets the waiting period at four months and ten days. The abrogating verse comes earlier in the written order.",
-      "details": ["Bukhari 4530 records 'Uthman being asked why 2:240 was still written if it was abrogated; he answered that he would not change anything from its place. The inheritance verses (4:12) are also said to replace the year's maintenance."],
-      "views": [{ "who": "Traditional", "text": "2:234 abrogated 2:240 (the majority); a few (Mujahid) held both apply in different ways." }, { "who": "Academic", "text": "The order of the written text is not chronological, and the compilers kept superseded verses (Burton)." }],
-      "hadith": ["bukhari:4530"],
-      "sources": [{ "a": "John Burton", "t": "The Collection of the Qur'ān", "y": 1977 }]
-    },
-    {
-      "id": "odds", "title": "Fighting odds: ten to one, then two to one", "cat": "ruling", "refs": ["8:65", "8:66"], "from": ["8:65"], "to": ["8:66"],
-      "summary": "8:65 says twenty steadfast believers will overcome two hundred; the next verse says 'now God has lightened your burden, knowing there is weakness in you': a hundred will overcome two hundred.",
-      "details": ["Bukhari 4652–4653 (Ibn 'Abbas) say the first was hard on the Muslims and the second replaced it."],
-      "views": [{ "who": "Traditional", "text": "God lightened the duty to stand firm in battle." }],
-      "hadith": ["bukhari:4652"],
-      "sources": [{ "a": "David S. Powers", "t": "Studies in Qur'an and Hadith: The Formation of the Islamic Law of Inheritance", "y": 1986 }]
-    },
-    {
-      "id": "qibla", "title": "The direction of prayer: Jerusalem, then Mecca", "cat": "ruling", "refs": ["2:142-2:150", "2:115"], "from": ["2:115"], "to": ["2:144"],
-      "summary": "For about 16–17 months in Medina the Muslims prayed towards Jerusalem; 2:144 orders them to turn towards the Sacred Mosque in Mecca. The earlier practice is not in the Quran's text but is assumed by 2:142–143.",
-      "details": ["Bukhari 40 and 399 date the change to 16 or 17 months after the Hijra. The Quran calls the change a test of who follows the Messenger (2:143)."],
-      "views": [{ "who": "Traditional", "text": "The earlier practice was by the Prophet's own decision or an unrecorded revelation, replaced by 2:144." }, { "who": "Academic", "text": "Marks the community defining itself against the Jews of Medina (Rubin; Donner); Patricia Crone and Dan Gibson raised questions about the direction of early mosques, though Gibson's Petra theory is rejected by specialists (King)." }],
-      "hadith": ["bukhari:40"],
-      "sources": [{ "a": "Uri Rubin", "t": "The Direction of Prayer in Islam", "y": 2003, "b": "Encyclopaedia of the Qur'ān" }, { "a": "David A. King", "t": "From Petra Back to Makka: From 'Pibla' Back to Qibla", "y": 2018 }]
-    },
-    {
-      "id": "bequest", "title": "Bequests to parents versus fixed shares of inheritance", "cat": "ruling", "refs": ["2:180", "4:11-4:12"], "from": ["2:180"], "to": ["4:11-4:12"],
-      "summary": "2:180 makes it a duty to leave a bequest to parents and relatives; 4:11–12 lays down fixed shares. A hadith ('no bequest to an heir', Abu Dawud 2870; Tirmidhi 2120) is cited as abrogating 2:180 for heirs.",
-      "details": ["David Powers argues that the original system allowed freer bequests and that the fixed-share system was read back into the verses by later jurists."],
-      "views": [{ "who": "Traditional", "text": "The inheritance verses and the hadith abrogated the duty to bequeath to heirs." }, { "who": "Academic", "text": "Legal reasoning and hadith reshaped the meaning of the inheritance verses (Powers)." }],
-      "hadith": ["abudawud:2870", "tirmidhi:2120"],
-      "sources": [{ "a": "David S. Powers", "t": "Studies in Qur'an and Hadith: The Formation of the Islamic Law of Inheritance", "y": 1986 }]
-    },
-    {
-      "id": "sword-verse", "title": "The 'sword verse' (9:5) and the peaceful verses", "cat": "sword", "refs": ["9:5", "9:29", "2:256", "109:6", "15:94", "16:125", "88:21-88:22", "2:190", "8:61"], "from": ["2:256", "109:6", "16:125", "88:21-88:22", "8:61"], "to": ["9:5", "9:29"],
-      "summary": "9:5 ('when the sacred months have passed, kill the idolaters wherever you find them… but if they repent, pray and pay zakat, let them go') was claimed by some classical scholars, such as Ibn Salama and Ibn al-'Arabi, to abrogate over 100 verses urging patience, forgiveness and 'no compulsion in religion'.",
-      "details": ["Other scholars restricted 9:5 to the pagan Arabs who had broken treaties (9:1–4, 9:7 — 'as long as they keep faith with you, keep faith with them'). 8:61 ('if they incline to peace, incline to it') and 2:190 ('do not transgress') are cited against reading 9:5 as a general command."],
-      "views": [{ "who": "Classical maximal view", "text": "9:5 and 9:29 abrogate the earlier verses of tolerance; jihad against unbelievers is a standing duty." }, { "who": "Classical restrictive and modern mainstream", "text": "9:5 concerns specific treaty-breakers at a specific time; 2:256 and 8:61 still apply." }, { "who": "Academic", "text": "Reflects the shift from a persecuted minority in Mecca to a state at war in Medina; later jurists' use of abrogation tracked the politics of conquest (Firestone; Bonner)." }],
-      "sources": [{ "a": "Reuven Firestone", "t": "Jihād: The Origin of Holy War in Islam", "y": 1999 }, { "a": "Michael Bonner", "t": "Jihad in Islamic History", "y": 2006 }]
-    },
-    {
-      "id": "conversing", "title": "Paying charity before a private talk with the Prophet", "cat": "ruling", "refs": ["58:12", "58:13"], "from": ["58:12"], "to": ["58:13"],
-      "summary": "58:12 tells believers to give charity before consulting the Prophet privately; 58:13 withdraws the duty. Tradition says 'Ali was the only one who acted on it before it was lifted.",
-      "details": [],
-      "views": [{ "who": "Traditional", "text": "A short-lived ruling and a test." }],
-      "sources": [{ "a": "Jalal al-Din al-Suyuti", "t": "al-Itqān fī 'ulūm al-Qur'ān (chapter 47)", "y": 1494 }]
-    },
-    {
-      "id": "fornication", "title": "Punishing unlawful sex: confinement, then lashes (and stoning)", "cat": "ruling", "refs": ["4:15-4:16", "24:2"], "from": ["4:15-4:16"], "to": ["24:2"],
-      "summary": "4:15 says women guilty of indecency should be confined to their houses 'until death or until God makes a way for them'; 24:2 orders 100 lashes. A hadith (Muslim 1690) has the Prophet say 'God has made a way for them': 100 lashes and a year's exile for the unmarried, 100 lashes and stoning for the married.",
-      "details": ["See also Variant readings → the stoning verse."],
-      "views": [{ "who": "Traditional", "text": "4:15 was abrogated by 24:2 and the Sunna." }, { "who": "Academic", "text": "Shows how hadith supplemented and redirected the Quran in early Islamic law (Burton; Hallaq)." }],
-      "hadith": ["muslim:1690"],
-      "sources": [{ "a": "Wael B. Hallaq", "t": "The Origins and Evolution of Islamic Law", "y": 2005 }]
+     "who": "Academic",
+     "text": "The theory developed largely in the 8th–9th centuries to reconcile the Quran, hadith and legal practice (Burton; Powers)."
     }
-  ]
+   ],
+   "sources": [
+    {
+     "a": "John Burton",
+     "t": "The Sources of Islamic Law: Islamic Theories of Abrogation",
+     "y": 1990
+    },
+    {
+     "a": "David S. Powers",
+     "t": "The Exegetical Genre nāsikh al-Qur'ān wa mansūkhuhu",
+     "y": 1988,
+     "b": "in Rippin (ed.), Approaches to the History of the Interpretation of the Qur'ān"
+    }
+   ]
+  },
+  {
+   "id": "wine",
+   "title": "Wine: from sign of God's bounty to forbidden",
+   "cat": "stages",
+   "refs": [
+    "16:67",
+    "2:219",
+    "4:43",
+    "5:90-5:91"
+   ],
+   "from": [
+    "16:67",
+    "2:219",
+    "4:43"
+   ],
+   "to": [
+    "5:90-5:91"
+   ],
+   "summary": "A Meccan verse lists intoxicating drink among God's gifts (16:67). Then wine is said to have some benefit but greater sin (2:219); believers must not pray while drunk (4:43); finally wine and gambling are 'filth from Satan's work — avoid it' (5:90).",
+   "details": [
+    "The traditional account (Abu Dawud 3670; Tirmidhi 3049) has 'Umar asking for clear guidance and the verses coming in this order. The paradise of the Quran contains rivers of wine that does not intoxicate (47:15; 37:47)."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "A gradual prohibition, out of mercy, for people used to drinking."
+    },
+    {
+     "who": "Academic",
+     "text": "Shows the community's law developing over time in response to events (Sinai; Kueny)."
+    }
+   ],
+   "hadith": [
+    "abudawud:3670"
+   ],
+   "sources": [
+    {
+     "a": "Kathryn Kueny",
+     "t": "The Rhetoric of Sobriety: Wine in Early Islam",
+     "y": 2001
+    }
+   ]
+  },
+  {
+   "id": "night-prayer",
+   "title": "Night prayer: from most of the night to what is easy",
+   "cat": "ruling",
+   "refs": [
+    "73:2-73:4",
+    "73:20"
+   ],
+   "from": [
+    "73:2-73:4"
+   ],
+   "to": [
+    "73:20"
+   ],
+   "summary": "The opening of surah 73 commands praying half the night or a little less or more; the long final verse of the same surah relaxes this: 'recite what is easy of it'.",
+   "details": [
+    "73:20 is in a different, longer style and mentions fighting in God's cause, so most scholars, traditional and academic, consider it a Medinan addition to a Meccan surah."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "The second ruling lightened the first after a year (reports vary)."
+    },
+    {
+     "who": "Academic",
+     "text": "A clear example of a later verse added to an earlier surah (Nöldeke; Neuwirth; Sinai)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Angelika Neuwirth",
+     "t": "Studien zur Komposition der mekkanischen Suren",
+     "y": 1981
+    }
+   ]
+  },
+  {
+   "id": "widows",
+   "title": "A widow's waiting period: a year or four months and ten days",
+   "cat": "ruling",
+   "refs": [
+    "2:240",
+    "2:234"
+   ],
+   "from": [
+    "2:240"
+   ],
+   "to": [
+    "2:234"
+   ],
+   "summary": "2:240 says husbands should bequeath their widows a year's maintenance without turning them out; 2:234 sets the waiting period at four months and ten days. The abrogating verse comes earlier in the written order.",
+   "details": [
+    "Bukhari 4530 records 'Uthman being asked why 2:240 was still written if it was abrogated; he answered that he would not change anything from its place. The inheritance verses (4:12) are also said to replace the year's maintenance."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "2:234 abrogated 2:240 (the majority); a few (Mujahid) held both apply in different ways."
+    },
+    {
+     "who": "Academic",
+     "text": "The order of the written text is not chronological, and the compilers kept superseded verses (Burton)."
+    }
+   ],
+   "hadith": [
+    "bukhari:4530"
+   ],
+   "sources": [
+    {
+     "a": "John Burton",
+     "t": "The Collection of the Qur'ān",
+     "y": 1977
+    }
+   ]
+  },
+  {
+   "id": "odds",
+   "title": "Fighting odds: ten to one, then two to one",
+   "cat": "ruling",
+   "refs": [
+    "8:65",
+    "8:66"
+   ],
+   "from": [
+    "8:65"
+   ],
+   "to": [
+    "8:66"
+   ],
+   "summary": "8:65 says twenty steadfast believers will overcome two hundred; the next verse says 'now God has lightened your burden, knowing there is weakness in you': a hundred will overcome two hundred.",
+   "details": [
+    "Bukhari 4652–4653 (Ibn 'Abbas) say the first was hard on the Muslims and the second replaced it."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "God lightened the duty to stand firm in battle."
+    }
+   ],
+   "hadith": [
+    "bukhari:4652"
+   ],
+   "sources": [
+    {
+     "a": "David S. Powers",
+     "t": "Studies in Qur'an and Hadith: The Formation of the Islamic Law of Inheritance",
+     "y": 1986
+    }
+   ]
+  },
+  {
+   "id": "qibla",
+   "title": "The direction of prayer: Jerusalem, then Mecca",
+   "cat": "ruling",
+   "refs": [
+    "2:142-2:150",
+    "2:115"
+   ],
+   "from": [
+    "2:115"
+   ],
+   "to": [
+    "2:144"
+   ],
+   "summary": "For about 16–17 months in Medina the Muslims prayed towards Jerusalem; 2:144 orders them to turn towards the Sacred Mosque in Mecca. The earlier practice is not in the Quran's text but is assumed by 2:142–143.",
+   "details": [
+    "Bukhari 40 and 399 date the change to 16 or 17 months after the Hijra. The Quran calls the change a test of who follows the Messenger (2:143)."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "The earlier practice was by the Prophet's own decision or an unrecorded revelation, replaced by 2:144."
+    },
+    {
+     "who": "Academic",
+     "text": "Marks the community defining itself against the Jews of Medina (Rubin; Donner); Patricia Crone and Dan Gibson raised questions about the direction of early mosques, though Gibson's Petra theory is rejected by specialists (King)."
+    }
+   ],
+   "hadith": [
+    "bukhari:40"
+   ],
+   "sources": [
+    {
+     "a": "Uri Rubin",
+     "t": "The Direction of Prayer in Islam",
+     "y": 2003,
+     "b": "Encyclopaedia of the Qur'ān"
+    },
+    {
+     "a": "David A. King",
+     "t": "From Petra Back to Makka: From 'Pibla' Back to Qibla",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "bequest",
+   "title": "Bequests to parents versus fixed shares of inheritance",
+   "cat": "ruling",
+   "refs": [
+    "2:180",
+    "4:11-4:12"
+   ],
+   "from": [
+    "2:180"
+   ],
+   "to": [
+    "4:11-4:12"
+   ],
+   "summary": "2:180 makes it a duty to leave a bequest to parents and relatives; 4:11–12 lays down fixed shares. A hadith ('no bequest to an heir', Abu Dawud 2870; Tirmidhi 2120) is cited as abrogating 2:180 for heirs.",
+   "details": [
+    "David Powers argues that the original system allowed freer bequests and that the fixed-share system was read back into the verses by later jurists."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "The inheritance verses and the hadith abrogated the duty to bequeath to heirs."
+    },
+    {
+     "who": "Academic",
+     "text": "Legal reasoning and hadith reshaped the meaning of the inheritance verses (Powers)."
+    }
+   ],
+   "hadith": [
+    "abudawud:2870",
+    "tirmidhi:2120"
+   ],
+   "sources": [
+    {
+     "a": "David S. Powers",
+     "t": "Studies in Qur'an and Hadith: The Formation of the Islamic Law of Inheritance",
+     "y": 1986
+    }
+   ]
+  },
+  {
+   "id": "sword-verse",
+   "title": "The 'sword verse' (9:5) and the peaceful verses",
+   "cat": "sword",
+   "refs": [
+    "9:5",
+    "9:29",
+    "2:256",
+    "109:6",
+    "15:94",
+    "16:125",
+    "88:21-88:22",
+    "2:190",
+    "8:61"
+   ],
+   "from": [
+    "2:256",
+    "109:6",
+    "16:125",
+    "88:21-88:22",
+    "8:61"
+   ],
+   "to": [
+    "9:5",
+    "9:29"
+   ],
+   "summary": "9:5 ('when the sacred months have passed, kill the idolaters wherever you find them… but if they repent, pray and pay zakat, let them go') was claimed by some classical scholars, such as Ibn Salama and Ibn al-'Arabi, to abrogate over 100 verses urging patience, forgiveness and 'no compulsion in religion'.",
+   "details": [
+    "Other scholars restricted 9:5 to the pagan Arabs who had broken treaties (9:1–4, 9:7 — 'as long as they keep faith with you, keep faith with them'). 8:61 ('if they incline to peace, incline to it') and 2:190 ('do not transgress') are cited against reading 9:5 as a general command."
+   ],
+   "views": [
+    {
+     "who": "Classical maximal view",
+     "text": "9:5 and 9:29 abrogate the earlier verses of tolerance; jihad against unbelievers is a standing duty."
+    },
+    {
+     "who": "Classical restrictive and modern mainstream",
+     "text": "9:5 concerns specific treaty-breakers at a specific time; 2:256 and 8:61 still apply."
+    },
+    {
+     "who": "Academic",
+     "text": "Reflects the shift from a persecuted minority in Mecca to a state at war in Medina; later jurists' use of abrogation tracked the politics of conquest (Firestone; Bonner)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Reuven Firestone",
+     "t": "Jihād: The Origin of Holy War in Islam",
+     "y": 1999
+    },
+    {
+     "a": "Michael Bonner",
+     "t": "Jihad in Islamic History",
+     "y": 2006
+    }
+   ]
+  },
+  {
+   "id": "conversing",
+   "title": "Paying charity before a private talk with the Prophet",
+   "cat": "ruling",
+   "refs": [
+    "58:12",
+    "58:13"
+   ],
+   "from": [
+    "58:12"
+   ],
+   "to": [
+    "58:13"
+   ],
+   "summary": "58:12 tells believers to give charity before consulting the Prophet privately; 58:13 withdraws the duty. Tradition says 'Ali was the only one who acted on it before it was lifted.",
+   "details": [],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "A short-lived ruling and a test."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Jalal al-Din al-Suyuti",
+     "t": "al-Itqān fī 'ulūm al-Qur'ān (chapter 47)",
+     "y": 1494
+    }
+   ]
+  },
+  {
+   "id": "fornication",
+   "title": "Punishing unlawful sex: confinement, then lashes (and stoning)",
+   "cat": "ruling",
+   "refs": [
+    "4:15-4:16",
+    "24:2"
+   ],
+   "from": [
+    "4:15-4:16"
+   ],
+   "to": [
+    "24:2"
+   ],
+   "summary": "4:15 says women guilty of indecency should be confined to their houses 'until death or until God makes a way for them'; 24:2 orders 100 lashes. A hadith (Muslim 1690) has the Prophet say 'God has made a way for them': 100 lashes and a year's exile for the unmarried, 100 lashes and stoning for the married.",
+   "details": [
+    "See also Variant readings → the stoning verse."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "4:15 was abrogated by 24:2 and the Sunna."
+    },
+    {
+     "who": "Academic",
+     "text": "Shows how hadith supplemented and redirected the Quran in early Islamic law (Burton; Hallaq)."
+    }
+   ],
+   "hadith": [
+    "muslim:1690"
+   ],
+   "sources": [
+    {
+     "a": "Wael B. Hallaq",
+     "t": "The Origins and Evolution of Islamic Law",
+     "y": 2005
+    }
+   ]
+  },
+  {
+   "id": "fasting-ransom",
+   "title": "Fasting, or feeding a poor person instead? (2:184-185)",
+   "cat": "ruling",
+   "refs": [
+    "2:183-2:185"
+   ],
+   "from": [
+    "2:184"
+   ],
+   "to": [
+    "2:185"
+   ],
+   "summary": "2:184 lets 'those who are able' to fast give food to a poor person instead. 2:185 then says whoever is present in the month must fast it. Bukhari 4507 reports that the second verse abrogated the first.",
+   "details": [
+    "Ibn ʿAbbas is reported to have held that 2:184 was not abrogated but applies to the very old who cannot fast (Bukhari 4505)."
+   ],
+   "views": [
+    {
+     "who": "Classical majority",
+     "text": "Abrogated for the healthy; still applies to those unable to fast."
+    },
+    {
+     "who": "Academic",
+     "text": "Shows the Ramadan fast developing in stages in Medina."
+    }
+   ],
+   "hadith": [
+    "bukhari:4507"
+   ],
+   "sources": [
+    {
+     "a": "John Burton",
+     "t": "The Sources of Islamic Law: Islamic Theories of Abrogation",
+     "y": 1990
+    }
+   ]
+  },
+  {
+   "id": "migrant-inheritance",
+   "title": "Inheritance between Emigrants and Helpers (8:72, 8:75)",
+   "cat": "ruling",
+   "refs": [
+    "8:72",
+    "8:75",
+    "33:6"
+   ],
+   "from": [
+    "8:72"
+   ],
+   "to": [
+    "8:75",
+    "33:6"
+   ],
+   "summary": "In early Medina the Emigrants and the Helpers who were paired as brothers inherited from each other. 8:75 and 33:6 restore inheritance to blood relatives.",
+   "details": [],
+   "views": [
+    {
+     "who": "Classical",
+     "text": "Brotherhood inheritance abrogated by kinship inheritance."
+    },
+    {
+     "who": "Academic",
+     "text": "Reflects the shift from an emergency community of migrants to settled family law."
+    }
+   ],
+   "sources": [
+    {
+     "a": "John Burton",
+     "t": "The Sources of Islamic Law: Islamic Theories of Abrogation",
+     "y": 1990
+    }
+   ]
+  },
+  {
+   "id": "satanic-verses",
+   "title": "The 'satanic verses' (53:19-23, 22:52)",
+   "cat": "theory",
+   "refs": [
+    "53:19-53:23",
+    "22:52-22:53"
+   ],
+   "summary": "Early biographies (Ibn Ishaq via al-Tabari, Ibn Saʿd) report that Muhammad once recited words praising the goddesses al-Lāt, al-ʿUzzā and Manāt as intercessors, which Satan had cast into his recitation; God removed them, and 22:52 says Satan interferes with every prophet's wishes.",
+   "details": [
+    "Shahab Ahmed showed the story was widely accepted by early scholars; from about the 10th century it was increasingly rejected as incompatible with prophetic infallibility, and today most Muslims reject it."
+   ],
+   "views": [
+    {
+     "who": "Traditional (later)",
+     "text": "A fabrication; prophets are protected from such error."
+    },
+    {
+     "who": "Academic",
+     "text": "Its acceptance by early authorities, despite being embarrassing, is a reason many historians take it seriously (Ahmed)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Shahab Ahmed",
+     "t": "Before Orthodoxy: The Satanic Verses in Early Islam",
+     "y": 2017
+    }
+   ]
+  },
+  {
+   "id": "how-many",
+   "title": "How many verses are abrogated?",
+   "cat": "theory",
+   "refs": [
+    "2:106"
+   ],
+   "summary": "Counts shrank over time. Early books on abrogation listed over 200 verses; al-Suyuti (d. 1505) accepted about 20; Shah Wali Allah of Delhi (d. 1762) reduced them to five; many modern scholars accept none.",
+   "details": [],
+   "views": [
+    {
+     "who": "Classical",
+     "text": "Abrogation is needed to derive law correctly."
+    },
+    {
+     "who": "Modern",
+     "text": "Most apparent conflicts are about different circumstances, not cancellation."
+    }
+   ],
+   "sources": [
+    {
+     "a": "David S. Powers",
+     "t": "The Exegetical Genre nāsikh al-Qurʾān wa mansūkhuhu",
+     "y": 1988,
+     "j": "in A. Rippin (ed.), Approaches to the History of the Interpretation of the Qur'ān"
+    }
+   ]
+  }
+ ]
 }

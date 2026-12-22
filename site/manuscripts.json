@@ -315,6 +315,284 @@
      "y": 2010
     }
    ]
+  },
+  {
+   "id": "amrensis",
+   "title": "Codex Amrensis 1",
+   "cat": "hijazi",
+   "rank": 12,
+   "date": "Second half of the 7th century or early 8th (palaeography)",
+   "held": "Split between the Bibliothèque nationale de France (Paris), the Vatican Library, the National Library of Russia (St Petersburg) and the Khalili Collection (London)",
+   "found": "From the old Mosque of ʿAmr ibn al-ʿĀṣ in Fustat (Old Cairo), where European collectors acquired leaves in the early 19th century.",
+   "coverage": [],
+   "summary": "Leaves of one Hijazi codex scattered across four collections and reassembled on paper by Éléonore Cellard, who published the full text. It follows the Uthmanic consonantal text, with spelling and verse-division features typical of the earliest copies.",
+   "details": [
+    "Its spelling varies more than later copies, which helps scholars study how the written text was standardised."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "One of the best-preserved examples of the earliest written transmission (Cellard)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Éléonore Cellard",
+     "t": "Codex Amrensis 1",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "bl-or2165",
+   "title": "British Library Or. 2165",
+   "cat": "hijazi",
+   "rank": 13,
+   "date": "Late 7th or early 8th century (palaeography)",
+   "held": "British Library, London",
+   "found": "Acquired by the British Museum in the 19th century.",
+   "coverage": [],
+   "summary": "A large Hijazi (slanting) manuscript covering much of the Quran. Its verse endings and spellings match the reading of Ibn ʿĀmir, the Syrian reader, showing a regional reading already in use.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Evidence that regional reading traditions (here Syria's) shaped early copies (Dutton)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Yasin Dutton",
+     "t": "An Early Muṣḥaf According to the Reading of Ibn ʿĀmir",
+     "y": 2001,
+     "j": "Journal of Qur'anic Studies 3"
+    }
+   ]
+  },
+  {
+   "id": "mingana-lewis",
+   "title": "Mingana-Lewis palimpsest",
+   "cat": "hijazi",
+   "rank": 14,
+   "date": "7th century (Hijazi script)",
+   "held": "Cambridge University Library",
+   "found": "Bought by Agnes Smith Lewis and published with Alphonse Mingana in 1914 as 'Leaves from Three Ancient Qurâns, possibly pre-ʿOthmânic'.",
+   "coverage": [],
+   "summary": "Leaves on which an early Hijazi Quran was washed off and overwritten with Christian Arabic texts. Mingana and Lewis thought the erased text might predate Uthman's edition.",
+   "details": [
+    "Later study by Alba Fedeli found the lower text fits the standard consonantal text with minor spelling differences, unlike the Sana'a palimpsest's lower text."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Its 'pre-Uthmanic' label has not held up; it is an early copy of the standard text (Fedeli)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Alba Fedeli",
+     "t": "Early Qur'ānic Manuscripts, Their Text, and the Alphonse Mingana Papers (PhD thesis, University of Birmingham)",
+     "y": 2015
+    }
+   ]
+  },
+  {
+   "id": "cairo-husayni",
+   "title": "The 'Uthman' Quran of the al-Husayn Mosque, Cairo",
+   "cat": "kufic",
+   "rank": 15,
+   "date": "Late 7th or early 8th century (palaeography)",
+   "held": "Mosque of al-Husayn, Cairo",
+   "found": "Long kept in Cairo and traditionally attributed to the caliph Uthman.",
+   "coverage": [],
+   "summary": "A very large, nearly complete early codex traditionally said to be one of Uthman's copies. Tayyar Altıkulaç published it in facsimile in 2009 and dated it on script and decoration to after Uthman's time.",
+   "details": [
+    "Several manuscripts claim to be Uthman's own copy; none is accepted by historians as such."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Linked to Uthman's official copies."
+    },
+    {
+     "who": "Academic",
+     "text": "Umayyad, not Uthman's own, but a witness to the standard text a few decades later (Altıkulaç; Déroche)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Tayyar Altıkulaç",
+     "t": "al-Muṣḥaf al-sharīf al-mansūb ilā ʿUthmān ibn ʿAffān: nuskhat al-Mashhad al-Ḥusaynī bi-l-Qāhira",
+     "y": 2009
+    },
+    {
+     "a": "François Déroche",
+     "t": "Qur'ans of the Umayyads: A First Overview",
+     "y": 2014
+    }
+   ]
+  },
+  {
+   "id": "sanaa-umayyad",
+   "title": "The Great Umayyad Quran of Sana'a (DAM 20-33.1)",
+   "cat": "kufic",
+   "rank": 16,
+   "date": "c. 690–715 (script and decoration)",
+   "held": "Dar al-Makhtutat, Sana'a",
+   "found": "Part of the 1972 discovery in the Great Mosque of Sana'a.",
+   "coverage": [],
+   "summary": "A large, richly illuminated early codex whose frontispieces show mosque architecture. Hans-Caspar von Bothmer linked its decoration to the age of al-Walid I, when the great Umayyad mosques were built.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Shows that by around 700 the Quran was being copied in prestige editions sponsored by the state (von Bothmer; Déroche)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Hans-Caspar Graf von Bothmer",
+     "t": "Architekturbilder im Koran: Eine Prachthandschrift der Umayyadenzeit aus dem Yemen",
+     "y": 1987,
+     "j": "Pantheon 45"
+    },
+    {
+     "a": "François Déroche",
+     "t": "Qur'ans of the Umayyads: A First Overview",
+     "y": 2014
+    }
+   ]
+  },
+  {
+   "id": "amajur",
+   "title": "The Amajur Quran (dated 876)",
+   "cat": "kufic",
+   "rank": 20,
+   "date": "Endowed in 262 AH / 876 CE",
+   "held": "Dispersed; leaves in the Khalili Collection, the Chester Beatty Library and elsewhere",
+   "found": "An endowment note says Amajur, Abbasid governor of Damascus, gave it to a mosque in Tyre.",
+   "coverage": [],
+   "summary": "A multi-volume Quran in early Abbasid Kufic, important because its endowment note gives a firm date, which helps date other undated Kufic copies by comparison.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "One of the anchors for dating early Kufic manuscripts (Déroche)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "François Déroche",
+     "t": "The Abbasid Tradition: Qur'ans of the 8th to the 10th Centuries AD",
+     "y": 1992
+    }
+   ]
+  },
+  {
+   "id": "blue-quran",
+   "title": "The Blue Quran",
+   "cat": "kufic",
+   "rank": 22,
+   "date": "9th or 10th century",
+   "held": "Leaves in the Raqqada Museum (Kairouan, Tunisia) and in museums worldwide",
+   "found": "Kept for centuries in the Great Mosque of Kairouan.",
+   "coverage": [],
+   "summary": "Gold Kufic letters on indigo-dyed parchment, one of the most famous Quran manuscripts. Scholars disagree whether it was made in North Africa, Spain or the eastern caliphate.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Later than the Hijazi copies; important for the art of the book, not for the early text (Bloom)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Jonathan M. Bloom",
+     "t": "The Blue Koran Revisited",
+     "y": 2015,
+     "j": "Journal of Islamic Manuscripts 6"
+    }
+   ]
+  },
+  {
+   "id": "ibn-bawwab",
+   "title": "Ibn al-Bawwab's Quran (1000-1001)",
+   "cat": "kufic",
+   "rank": 25,
+   "date": "Dated 391 AH / 1000–1001 CE, Baghdad",
+   "held": "Chester Beatty Library, Dublin",
+   "found": "Copied in Baghdad by the calligrapher Ibn al-Bawwab; signed and dated.",
+   "coverage": [],
+   "summary": "The oldest surviving complete Quran copied in a rounded script (naskh) rather than Kufic, with full vowels, marking the move to the scripts used in Qurans ever since.",
+   "details": [],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "A dated landmark in the history of Arabic script (Rice)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "D. S. Rice",
+     "t": "The Unique Ibn al-Bawwab Manuscript",
+     "y": 1955
+    }
+   ]
+  },
+  {
+   "id": "bergstrasser",
+   "title": "The Bergsträßer photo archive",
+   "cat": "project",
+   "rank": 90,
+   "date": "Photographs taken 1920s–1930s",
+   "held": "Corpus Coranicum, Berlin-Brandenburg Academy of Sciences",
+   "found": "Gotthelf Bergsträßer and Otto Pretzl photographed early Quran manuscripts across the Middle East for a critical edition. The archive was long believed destroyed in the Second World War.",
+   "coverage": [],
+   "summary": "Its survival became public in the 1990s, and it became a basis of the Corpus Coranicum project, which compares early manuscripts verse by verse.",
+   "details": [
+    "Pretzl died in 1941; the planned critical edition of the Quran was never completed."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Made systematic manuscript comparison possible again (Neuwirth)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Angelika Neuwirth",
+     "t": "Der Koran als Text der Spätantike",
+     "y": 2010
+    }
+   ]
+  },
+  {
+   "id": "radiocarbon",
+   "title": "What radiocarbon dating can and cannot tell us",
+   "cat": "project",
+   "rank": 91,
+   "date": "—",
+   "held": "—",
+   "found": "—",
+   "coverage": [],
+   "summary": "Radiocarbon dates the death of the animal whose skin became the parchment, with a range of several decades. Writing came at or after that date. Some results (such as Birmingham's 568–645) overlap Muhammad's lifetime, which has led to claims that the text is older than tradition says; most specialists think the later part of each range is more likely.",
+   "details": [
+    "Different laboratories have sometimes produced different dates for the same manuscript, and contamination or reused parchment can skew results."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "The early dates firmly rule out theories that the Quran took shape only in the 8th or 9th century (Marx & Jocham; Déroche)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Michael Marx and Tobias J. Jocham",
+     "t": "Zu den Datierungen von Koranhandschriften durch die 14C-Methode",
+     "y": 2015,
+     "j": "Frankfurter Zeitschrift für islamisch-theologische Studien 2"
+    }
+   ]
   }
  ]
 }

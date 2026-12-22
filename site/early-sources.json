@@ -254,6 +254,186 @@
      "j": "JAOS 123"
     }
    ]
+  },
+  {
+   "id": "sophronius",
+   "title": "Sophronius of Jerusalem's Christmas sermon (634)",
+   "cat": "christian",
+   "status": "confirms",
+   "summary": "The patriarch of Jerusalem tells his congregation they cannot go to Bethlehem for Christmas because 'the Saracens' hold the road. It confirms Arab raids in Palestine in 634, at the date Muslim histories give for the first campaigns.",
+   "transmission": "Greek sermon preserved in church manuscripts; Sophronius died in 638, soon after surrendering Jerusalem.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "fredegar",
+   "title": "Chronicle of Fredegar (c. 660)",
+   "cat": "christian",
+   "status": "adds",
+   "summary": "A Frankish chronicle tells of Heraclius being warned in a dream that a circumcised people would ravage his empire, and of the Saracens defeating the Byzantines. It shows how quickly news of the conquests spread to western Europe.",
+   "transmission": "Latin, compiled in Burgundy around 658–660.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "maronite",
+   "title": "Maronite Chronicle (c. 660s)",
+   "cat": "christian",
+   "status": "adds",
+   "summary": "Records Muʿāwiya being made king in Jerusalem in 660 and praying at Golgotha, Gethsemane and Mary's tomb, and says his gold and silver coins without a cross were rejected. It shows an early caliph honouring Christian holy places and the slow move to Islamic coinage.",
+   "transmission": "Syriac, surviving in one damaged manuscript; written close to the events.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "arculf",
+   "title": "Arculf's report of a mosque on the Temple Mount (c. 680)",
+   "cat": "christian",
+   "status": "confirms",
+   "summary": "The Frankish pilgrim Arculf, as recorded by Adomnán of Iona, saw a rectangular house of prayer built by the Saracens from planks and beams over ruins on the Temple site, holding some 3,000 people — before the Dome of the Rock was built.",
+   "transmission": "Latin, in Adomnán's De Locis Sanctis, written in the 680s.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "bar-penkaye",
+   "title": "John bar Penkaye (c. 687)",
+   "cat": "christian",
+   "status": "adds",
+   "summary": "A Syriac monk writes that the Arabs had a 'guide' whose instruction they held to, that they demanded only tribute and let each person keep his faith, and that some Christians had joined them. He does not mention a scripture.",
+   "transmission": "Syriac, written in northern Mesopotamia during the second civil war.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "pseudo-methodius",
+   "title": "Apocalypse of Pseudo-Methodius (c. 691)",
+   "cat": "christian",
+   "status": "adds",
+   "summary": "A Syriac apocalypse foretells that a Roman emperor will soon defeat the 'sons of Ishmael' and end their rule. Written around the time the Dome of the Rock was built, it shows Christians expecting Arab rule to be temporary.",
+   "transmission": "Syriac original, quickly translated into Greek and Latin and widely read in medieval Europe.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "nessana",
+   "title": "The Nessana papyri (670s–680s)",
+   "cat": "document",
+   "status": "confirms",
+   "summary": "Greek and Arabic papyri from a village in the Negev record tax demands and requisitions sent by Arab governors, using the Hijri calendar. They show Arab administration working alongside existing Greek-speaking officials.",
+   "transmission": "Excavated in 1935–37; published by Casper Kraemer.",
+   "sources": [
+    {
+     "a": "Casper J. Kraemer",
+     "t": "Excavations at Nessana III: Non-Literary Papyri",
+     "y": 1958
+    }
+   ]
+  },
+  {
+   "id": "coin-reform",
+   "title": "ʿAbd al-Malik's coin reform (696–697)",
+   "cat": "document",
+   "status": "confirms",
+   "summary": "After experimental 'standing caliph' coins, ʿAbd al-Malik issued gold dinars in AH 77 with no images, only Arabic text: the declaration of faith and words of surah 112 ('God is One, God the Eternal; He does not beget and is not begotten'). They are among the earliest dated Quranic texts.",
+   "transmission": "Thousands of coins survive in museum and private collections.",
+   "sources": [
+    {
+     "a": "Clive Foss",
+     "t": "Arab-Byzantine Coins: An Introduction, with a Catalogue of the Dumbarton Oaks Collection",
+     "y": 2008
+    }
+   ]
+  },
+  {
+   "id": "urwa",
+   "title": "ʿUrwa ibn al-Zubayr's reports (d. c. 712)",
+   "cat": "muslim",
+   "status": "adds",
+   "summary": "ʿUrwa, a nephew of Aisha, is said to have written answers to questions from the caliph ʿAbd al-Malik about Muhammad's life. They survive only quoted in later books, but scholars have reconstructed a core going back to him — the earliest layer of the biography.",
+   "transmission": "Quoted by al-Tabari, Ibn Hisham and others; reconstructed by Görke and Schoeler.",
+   "sources": [
+    {
+     "a": "Andreas Görke and Gregor Schoeler",
+     "t": "Die ältesten Berichte über das Leben Muḥammads: Das Korpus ʿUrwa ibn az-Zubair",
+     "y": 2008
+    }
+   ]
+  },
+  {
+   "id": "waqidi",
+   "title": "al-Waqidi's Book of Campaigns (d. 823)",
+   "cat": "muslim",
+   "status": "adds",
+   "summary": "A detailed history of Muhammad's raids and battles. It is richer in detail than Ibn Ishaq, which some historians see as a sign that detail grew as the stories were retold.",
+   "transmission": "Survives in manuscript; English translation by Rizwi Faizer (2011).",
+   "sources": [
+    {
+     "a": "Patricia Crone",
+     "t": "Meccan Trade and the Rise of Islam",
+     "y": 1987
+    }
+   ]
+  },
+  {
+   "id": "ibn-sad",
+   "title": "Ibn Saʿd's Book of the Classes (d. 845)",
+   "cat": "muslim",
+   "status": "adds",
+   "summary": "A huge biographical dictionary of Muhammad, his Companions and later scholars. It is a main source for the lives of Muhammad's wives and early Muslims, and for judging hadith narrators.",
+   "transmission": "Survives complete; Arabic edition by Eduard Sachau and others (1904–1940).",
+   "sources": [
+    {
+     "a": "Chase F. Robinson",
+     "t": "Islamic Historiography",
+     "y": 2003
+    }
+   ]
+  },
+  {
+   "id": "tabari-history",
+   "title": "al-Tabari's History of Prophets and Kings (d. 923)",
+   "cat": "muslim",
+   "status": "adds",
+   "summary": "A universal history from creation to 915, built from many earlier reports with their chains of narrators. Al-Tabari often gives several conflicting versions side by side and says he only passes on what he received.",
+   "transmission": "Survives complete; English translation in 40 volumes (SUNY, 1985–2007).",
+   "sources": [
+    {
+     "a": "Chase F. Robinson",
+     "t": "Islamic Historiography",
+     "y": 2003
+    }
+   ]
   }
  ]
 }
