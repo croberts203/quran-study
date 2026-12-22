@@ -1314,6 +1314,293 @@
      "y": 2012
     }
    ]
+  },
+  {
+   "id": "prisoners",
+   "title": "Kill captives, or free them? (8:67, 47:4)",
+   "cat": "law",
+   "a": {
+    "label": "No captives until subdued",
+    "refs": [
+     "8:67-8:68"
+    ]
+   },
+   "b": {
+    "label": "Free them as a favour or for ransom",
+    "refs": [
+     "47:4"
+    ]
+   },
+   "refs": [
+    "8:67",
+    "47:4"
+   ],
+   "summary": "8:67 rebukes taking captives before the enemy is crushed; 47:4 says after battle, 'either a favour (release) afterwards or ransom'.",
+   "explanations": [
+    "Some jurists held 47:4 was abrogated by 9:5; others the reverse. Many said the verses apply to different stages of war."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "A clear case where law was derived from verses revealed in different situations."
+    }
+   ],
+   "sources": [
+    {
+     "a": "al-Tabari",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "y": 923
+    }
+   ]
+  },
+  {
+   "id": "all-must-go",
+   "title": "Must everyone go to war? (9:41, 9:122)",
+   "cat": "law",
+   "a": {
+    "label": "Go forth, light or heavy",
+    "refs": [
+     "9:39",
+     "9:41"
+    ]
+   },
+   "b": {
+    "label": "Not all should go out",
+    "refs": [
+     "9:122"
+    ]
+   },
+   "refs": [
+    "9:41",
+    "9:122"
+   ],
+   "summary": "'Go forth, light and heavy, and strive' (9:41), and those who stay behind will be punished (9:39); but 'it is not for the believers to go forth all together' — some should stay to learn the religion (9:122).",
+   "explanations": [
+    "Some said 9:122 abrogated 9:41; others that 9:41 applies when the ruler calls everyone out, 9:122 otherwise. Jurists made jihad a collective duty (farḍ kifāya)."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "The basis of the classical distinction between collective and individual duty."
+    }
+   ],
+   "sources": [
+    {
+     "a": "al-Tabari",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "y": 923
+    }
+   ]
+  },
+  {
+   "id": "prophet-sin",
+   "title": "Was Muhammad free of sin?",
+   "cat": "theology",
+   "a": {
+    "label": "Asked to seek forgiveness for his sin",
+    "refs": [
+     "47:19",
+     "48:2",
+     "40:55"
+    ]
+   },
+   "b": {
+    "label": "Guided and protected",
+    "refs": [
+     "53:2-53:3",
+     "33:21"
+    ]
+   },
+   "refs": [
+    "48:2",
+    "53:2"
+   ],
+   "summary": "God tells Muhammad to 'ask forgiveness for your sin' (47:19) and promises to forgive 'your past and future sins' (48:2); 80:1-10 rebukes him for frowning at a blind man. Later doctrine held prophets protected from sin (ʿiṣma).",
+   "explanations": [
+    "Commentators read 'sin' as minor lapses or as 'what would be a sin for others', or say it is addressed to his community through him."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "The doctrine of prophetic sinlessness developed after the Quran and led to reinterpreting these verses (Ahmed)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Fakhr al-Din al-Razi",
+     "t": "Mafātīḥ al-ghayb (commentary)",
+     "y": 1209
+    },
+    {
+     "a": "Shahab Ahmed",
+     "t": "Before Orthodoxy",
+     "y": 2017
+    }
+   ]
+  },
+  {
+   "id": "unseen",
+   "title": "Did Muhammad know the unseen?",
+   "cat": "theology",
+   "a": {
+    "label": "He does not know the unseen",
+    "refs": [
+     "6:50",
+     "7:188"
+    ]
+   },
+   "b": {
+    "label": "God reveals the unseen to messengers",
+    "refs": [
+     "72:26-72:27",
+     "3:179"
+    ]
+   },
+   "refs": [
+    "6:50",
+    "72:26"
+   ],
+   "summary": "Muhammad is told to say 'I do not know the unseen' (6:50; 7:188); 72:26-27 says God discloses His unseen to none 'except a messenger He approves'.",
+   "explanations": [
+    "He knew only what God revealed to him, not the unseen by himself."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "The tension grew as later piety attributed wide knowledge of the future to the Prophet (see Prophecies)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Fakhr al-Din al-Razi",
+     "t": "Mafātīḥ al-ghayb (commentary)",
+     "y": 1209
+    }
+   ]
+  },
+  {
+   "id": "abraham-lies",
+   "title": "Did Abraham lie? (21:63, 37:89; hadith)",
+   "cat": "people",
+   "a": {
+    "label": "A truthful prophet",
+    "refs": [
+     "19:41"
+    ]
+   },
+   "b": {
+    "label": "'The biggest of them did it'; 'I am sick'",
+    "refs": [
+     "21:62-21:63",
+     "37:88-37:89"
+    ]
+   },
+   "refs": [
+    "19:41",
+    "21:63"
+   ],
+   "hadith": [
+    "bukhari:3358"
+   ],
+   "summary": "Abraham is 'a man of truth, a prophet' (19:41), but tells his people the biggest idol smashed the others (21:63) and says 'I am sick' to avoid their festival (37:89). Bukhari 3358 says he lied three times, twice for God's sake.",
+   "explanations": [
+    "Many theologians, including al-Razi, rejected the hadith as contradicting prophetic truthfulness; others accepted it and called the statements permitted ruses (maʿārīḍ)."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "A case where a sound hadith was rejected by major theologians on doctrinal grounds."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Fakhr al-Din al-Razi",
+     "t": "Mafātīḥ al-ghayb (commentary)",
+     "y": 1209
+    }
+   ]
+  },
+  {
+   "id": "god-where",
+   "title": "Is God on the throne, or nearer than the jugular vein?",
+   "cat": "theology",
+   "a": {
+    "label": "Established on the throne",
+    "refs": [
+     "20:5",
+     "7:54"
+    ]
+   },
+   "b": {
+    "label": "Nearer than the jugular vein; wherever you turn",
+    "refs": [
+     "50:16",
+     "2:115",
+     "57:4"
+    ]
+   },
+   "refs": [
+    "20:5",
+    "50:16"
+   ],
+   "summary": "God 'established Himself on the throne' (20:5), yet is 'nearer to him than his jugular vein' (50:16) and 'with you wherever you are' (57:4).",
+   "explanations": [
+    "Traditionalists affirm both without asking how; Ashʿari and Muʿtazili theologians read 'nearness' as knowledge and 'the throne' as dominion."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "Central to the theological debates over anthropomorphism in the 8th–10th centuries."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Fakhr al-Din al-Razi",
+     "t": "Mafātīḥ al-ghayb (commentary)",
+     "y": 1209
+    }
+   ]
+  },
+  {
+   "id": "god-hands",
+   "title": "God's hands — yet 'nothing is like Him'",
+   "cat": "theology",
+   "a": {
+    "label": "Created with My two hands",
+    "refs": [
+     "38:75",
+     "5:64",
+     "48:10"
+    ]
+   },
+   "b": {
+    "label": "There is nothing like Him",
+    "refs": [
+     "42:11",
+     "112:4"
+    ]
+   },
+   "refs": [
+    "38:75",
+    "42:11"
+   ],
+   "summary": "God created Adam 'with My two hands' (38:75), and 'His hands are outstretched' (5:64); but 'there is nothing like Him' (42:11).",
+   "explanations": [
+    "Hanbalis affirmed hands 'without how'; Ashʿaris and Muʿtazila interpreted them as power or blessing."
+   ],
+   "views": [
+    {
+     "who": "Academic",
+     "text": "One of the main disputes that divided early Muslim theologians."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Fakhr al-Din al-Razi",
+     "t": "Mafātīḥ al-ghayb (commentary)",
+     "y": 1209
+    }
+   ]
   }
  ]
 }

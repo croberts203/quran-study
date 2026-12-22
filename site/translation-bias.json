@@ -654,6 +654,198 @@
      "y": 2010
     }
    ]
+  },
+  {
+   "id": "spirit-created",
+   "title": "Jesus, 'a spirit from Him' — or 'created by Him'? (4:171)",
+   "cat": "theology",
+   "refs": [
+    "4:171"
+   ],
+   "word": "wa-rūḥun minhu",
+   "summary": "The verse calls Jesus 'God's word, which He cast to Mary, and a spirit from Him' while rejecting the Trinity. Hilali-Khan writes 'a spirit created by Him' and Mubarakpuri 'from [created by] Him', closing off a reading Christians had used in debate since John of Damascus.",
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "Khaleel Mohammed",
+     "t": "Assessing English Translations of the Qur'an",
+     "y": 2005,
+     "j": "Middle East Quarterly 12"
+    }
+   ],
+   "tests": [
+    {
+     "ref": "4:171",
+     "adds": "created by",
+     "label": "adds 'created by'"
+    }
+   ]
+  },
+  {
+   "id": "spirit-gabriel",
+   "title": "'Our spirit' and 'the holy spirit' named as Gabriel (19:17, 2:87)",
+   "cat": "theology",
+   "refs": [
+    "19:17",
+    "2:87",
+    "16:102"
+   ],
+   "word": "rūḥanā; rūḥ al-qudus",
+   "summary": "The Quran says God sent 'Our spirit' to Mary and strengthened Jesus with 'the holy spirit'. It never names Gabriel in these verses (he is named only in 2:97-98 and 66:4). Hilali-Khan and Sale insert Gabriel, following later commentary.",
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ],
+   "tests": [
+    {
+     "ref": "19:17",
+     "adds": "gabriel|jibr",
+     "label": "names the spirit as Gabriel"
+    },
+    {
+     "ref": "2:87",
+     "adds": "gabriel|jibr",
+     "label": "names the holy spirit as Gabriel"
+    }
+   ]
+  },
+  {
+   "id": "seal-last",
+   "title": "'Seal of the prophets' or 'last of the prophets'? (33:40)",
+   "cat": "theology",
+   "refs": [
+    "33:40"
+   ],
+   "word": "khātam an-nabiyyīn",
+   "summary": "Khātam means a seal or signet ring. Sahih International, Hilali-Khan, Shakir and Mubarakpuri translate it 'last of the prophets', the standard Sunni and Shiʿi understanding. The Ahmadiyya read 'seal' as the prophet who confirms, not necessarily the last, so the translation decides a live dispute.",
+   "sources": [
+    {
+     "a": "Yohanan Friedmann",
+     "t": "Prophecy Continuous: Aspects of Aḥmadī Religious Thought and Its Medieval Background",
+     "y": 1989
+    }
+   ]
+  },
+  {
+   "id": "apes-jews",
+   "title": "Those cursed and made apes and pigs — 'the Jews'? (5:60)",
+   "cat": "added",
+   "refs": [
+    "5:60",
+    "2:65",
+    "7:166"
+   ],
+   "word": "wa-jaʿala minhumu l-qiradata wa-l-khanāzīra",
+   "summary": "5:60 speaks of 'those whom God cursed… and made some of them apes and pigs'. The verse addresses the People of the Book in context but names no group; Hilali-Khan adds '(Jews)'. 2:65 and 7:166 tell of Sabbath-breakers turned into apes. See also Difficult Passages.",
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ],
+   "tests": [
+    {
+     "ref": "5:60",
+     "adds": "\\bjews\\b",
+     "label": "adds 'Jews'"
+    }
+   ]
+  },
+  {
+   "id": "naskh-earlier",
+   "title": "What is abrogated: Quranic verses, or earlier scripture? (2:106)",
+   "cat": "theology",
+   "refs": [
+    "2:106"
+   ],
+   "word": "mā nansakh min āyatin",
+   "summary": "'Whatever āya We abrogate or cause to be forgotten, We bring better or similar.' Āya can mean a verse or a sign. Most translations leave it open; Ahmed Ali writes 'a message (sent to an earlier prophet)', the minority view that no verse of the Quran abrogates another — see Abrogation.",
+   "sources": [
+    {
+     "a": "John Burton",
+     "t": "The Sources of Islamic Law: Islamic Theories of Abrogation",
+     "y": 1990
+    }
+   ],
+   "tests": [
+    {
+     "ref": "2:106",
+     "adds": "earlier prophet",
+     "label": "limits abrogation to earlier scripture"
+    }
+   ]
+  },
+  {
+   "id": "heads-8-12",
+   "title": "'Strike above the necks' — or 'strike off their heads'? (8:12)",
+   "cat": "hardened",
+   "refs": [
+    "8:12"
+   ],
+   "word": "fa-ḍribū fawqa l-aʿnāq",
+   "summary": "At Badr the angels are told to 'strike above the necks and strike every fingertip'. Shakir and Rodwell render 'strike off their heads', which is stronger than the Arabic; most translations keep 'above the necks'.",
+   "sources": [
+    {
+     "a": "Reuven Firestone",
+     "t": "Jihad: The Origin of Holy War in Islam",
+     "y": 1999
+    }
+   ],
+   "tests": [
+    {
+     "ref": "8:12",
+     "adds": "\\bheads\\b",
+     "label": "makes it 'strike off their heads'"
+    }
+   ]
+  },
+  {
+   "id": "qawwamun",
+   "title": "Men are qawwāmūn over women: in charge, maintainers or protectors? (4:34)",
+   "cat": "theology",
+   "refs": [
+    "4:34"
+   ],
+   "word": "ar-rijālu qawwāmūna ʿalā n-nisāʾ",
+   "summary": "Qawwām is one who stands over or takes care of something. Translations range from 'in charge of' (Sahih International, Pickthall) and 'managers' (Arberry, Qarai) to 'protectors and maintainers' (Yusuf Ali, Hilali-Khan, Itani) and 'the support of women' (Ahmed Ali). The choice shifts the verse between authority and responsibility.",
+   "sources": [
+    {
+     "a": "Amina Wadud",
+     "t": "Qur'an and Woman",
+     "y": 1999
+    },
+    {
+     "a": "Ayesha S. Chaudhry",
+     "t": "Domestic Violence and the Islamic Tradition",
+     "y": 2013
+    }
+   ]
+  },
+  {
+   "id": "khalifa",
+   "title": "A khalīfa on earth: viceroy, successor, or generations? (2:30)",
+   "cat": "theology",
+   "refs": [
+    "2:30",
+    "38:26"
+   ],
+   "word": "innī jāʿilun fī l-arḍi khalīfa",
+   "summary": "Pickthall and Arberry say 'viceroy', Yusuf Ali and Palmer 'vicegerent' (acting for God), Wahiduddin Khan and Itani 'successor', and Hilali-Khan and Mubarakpuri '(mankind) generations after generations'. Whether humans are God's deputies or successors to earlier beings is debated, and the caliphs' title came from this word.",
+   "sources": [
+    {
+     "a": "Patricia Crone and Martin Hinds",
+     "t": "God's Caliph: Religious Authority in the First Centuries of Islam",
+     "y": 1986
+    }
+   ]
   }
  ],
  "testsNote": "Each test looks at one verse in each English translation's own text and flags it when the translation adds the documented interpretation, or narrows or widens the meaning in the documented way. Entries with no test are choices where scholars disagree about the Arabic itself."

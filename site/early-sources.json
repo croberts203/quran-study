@@ -434,6 +434,112 @@
      "y": 2003
     }
    ]
+  },
+  {
+   "id": "syriac-637",
+   "title": "Syriac note on the battles of 634–636",
+   "cat": "christian",
+   "status": "confirms",
+   "summary": "A fragmentary note written on the flyleaf of a Syriac Gospel book records battles with 'the Arabs of Muhammad' around Damascus and Emesa (Homs) in the 630s — one of the earliest mentions of Muhammad's name.",
+   "transmission": "Syriac, damaged; usually dated close to the events (c. 636).",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "ishoyahb",
+   "title": "Letters of Patriarch Ishoʿyahb III (c. 650s)",
+   "cat": "christian",
+   "status": "adds",
+   "summary": "The head of the Church of the East writes that the Arabs 'not only do not fight Christianity, they even commend our religion, honour our priests and saints', blaming Christians who converted for their own weakness.",
+   "transmission": "Syriac letters preserved in church manuscripts.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "jacob-edessa",
+   "title": "Jacob of Edessa (c. 705)",
+   "cat": "christian",
+   "status": "adds",
+   "summary": "A Syriac scholar notes that the 'Mahgraye' (Muslims) pray facing south towards the Kaaba, 'the place of their fathers' worship', and in a letter states that the Muslims confess Jesus as the Messiah.",
+   "transmission": "Syriac letters and scholia.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "hammat-gader",
+   "title": "Muʿāwiya's bathhouse inscription at Hammat Gader (662)",
+   "cat": "document",
+   "status": "confirms",
+   "summary": "A Greek inscription records the restoration of hot baths 'in the days of the servant of God Muʿāwiya, commander of the faithful', dated by the 'year 42 according to the Arabs' — official use of the Hijri era and the title amīr al-muʾminīn, with no mention of Muhammad.",
+   "transmission": "Stone inscription found in excavations in the Golan region.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "taif-dam",
+   "title": "Muʿāwiya's dam inscription near Taʾif (677–678)",
+   "cat": "document",
+   "status": "confirms",
+   "summary": "An Arabic inscription on a dam near Taʾif says it was built for 'the servant of God Muʿāwiya, commander of the faithful' in the year 58, asking God's forgiveness for him.",
+   "transmission": "Rock inscription still in place in Saudi Arabia.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Arabia and the Arabs: From the Bronze Age to the Coming of Islam",
+     "y": 2001
+    }
+   ]
+  },
+  {
+   "id": "muqatil",
+   "title": "Muqatil ibn Sulayman's commentary (d. 767)",
+   "cat": "muslim",
+   "status": "adds",
+   "summary": "The earliest complete commentary on the Quran to survive. It identifies the unnamed people and places in the text, often in ways later commentators rejected as too literal or anthropomorphic.",
+   "transmission": "Survives in manuscript; Arabic edition by ʿAbd Allah Shihata (1979–89).",
+   "sources": [
+    {
+     "a": "Claude Gilliot",
+     "t": "Muqātil, grand exégète, traditionniste et théologien maudit",
+     "y": 1991,
+     "j": "Journal Asiatique 279"
+    }
+   ]
+  },
+  {
+   "id": "muwatta",
+   "title": "Malik's al-Muwattaʾ (d. 795)",
+   "cat": "muslim",
+   "status": "adds",
+   "summary": "The earliest surviving book of Islamic law and hadith, recording the practice of Medina. It mixes Prophetic hadith with Companions' opinions and local custom, showing law before hadith became the sole standard.",
+   "transmission": "Survives in several recensions, the best known by Yahya al-Laythi.",
+   "sources": [
+    {
+     "a": "Yasin Dutton",
+     "t": "The Origins of Islamic Law: The Qur'an, the Muwaṭṭaʾ and Madinan ʿAmal",
+     "y": 1999
+    }
+   ]
   }
  ]
 }

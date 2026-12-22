@@ -631,6 +631,128 @@
      "y": 2007
     }
    ]
+  },
+  {
+   "id": "tubba",
+   "title": "The people of Tubbaʿ (44:37, 50:14)",
+   "cat": "history",
+   "status": "confirmed",
+   "refs": [
+    "44:37",
+    "50:14"
+   ],
+   "summary": "Tubbaʿ was the title of the kings of Himyar in Yemen. Inscriptions confirm a powerful Himyarite kingdom whose rulers adopted a form of Judaism in the late 4th century.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Arabia and the Arabs: From the Bronze Age to the Coming of Islam",
+     "y": 2001
+    }
+   ]
+  },
+  {
+   "id": "ditch",
+   "title": "The people of the ditch (85:4-8)",
+   "cat": "history",
+   "status": "confirmed",
+   "refs": [
+    "85:4-85:8"
+   ],
+   "summary": "Most commentators link the burning of believers in a trench to the massacre of Christians at Najran by the Himyarite king Yusuf Dhu Nuwas around 523, recorded in Syriac letters and confirmed by Himyarite inscriptions.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Arabia and the Arabs: From the Bronze Age to the Coming of Islam",
+     "y": 2001
+    }
+   ]
+  },
+  {
+   "id": "sheba",
+   "title": "Solomon and the Queen of Sheba (27:20-44)",
+   "cat": "history",
+   "status": "partly",
+   "refs": [
+    "27:20-27:44",
+    "34:15"
+   ],
+   "summary": "The kingdom of Saba in Yemen is well documented. No evidence outside the Bible and Quran confirms a queen who visited Solomon; the Quran's version, with the hoopoe and the glass floor, shares details with the Jewish Targum Sheni to Esther.",
+   "bible": [
+    "1Kgs.10.1"
+   ],
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Arabia and the Arabs: From the Bronze Age to the Coming of Islam",
+     "y": 2001
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "sodom",
+   "title": "The destruction of Lot's towns (11:82-83, 15:73-76)",
+   "cat": "history",
+   "status": "none",
+   "refs": [
+    "11:82-11:83",
+    "15:73-15:76"
+   ],
+   "summary": "The towns were overturned and stones rained on them; the ruins lie 'on an established road' (15:76). A 2021 claim that an airburst destroyed Tall el-Hammam near the Dead Sea has been heavily criticised; no site is accepted as Sodom.",
+   "bible": [
+    "Gen.19.24"
+   ],
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "joseph-king",
+   "title": "Joseph's 'king' and Moses' 'Pharaoh'",
+   "cat": "history",
+   "status": "debated",
+   "refs": [
+    "12:43",
+    "12:50",
+    "7:104"
+   ],
+   "summary": "In the Joseph story the Quran calls Egypt's ruler 'the king' (al-malik), while in the Moses story he is always 'Pharaoh'. Apologists say this fits the Hyksos period when foreign kings ruled; others note that 'pharaoh' as a title was used from about the 15th century BCE and the distinction may simply reflect different narrative traditions.",
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "midian",
+   "title": "Midian and the prophet Shuʿayb (7:85-93, 11:84-95)",
+   "cat": "history",
+   "status": "partly",
+   "refs": [
+    "7:85-7:93",
+    "11:84-11:95"
+   ],
+   "summary": "Midian was a real region in north-west Arabia, with sites such as Qurayyah and later the Nabataean town of Madyan (al-Bidʿ). No outside evidence names Shuʿayb, whom tradition identifies with Jethro, Moses' father-in-law.",
+   "bible": [
+    "Exod.3.1"
+   ],
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Arabia and the Arabs: From the Bronze Age to the Coming of Islam",
+     "y": 2001
+    }
+   ]
   }
  ]
 }

@@ -735,6 +735,140 @@
      "y": 2006
     }
    ]
+  },
+  {
+   "id": "bribery",
+   "title": "No bribing judges",
+   "refs": [
+    "2:188"
+   ],
+   "summary": "'Do not consume one another's wealth unjustly, nor offer it to the judges to consume part of people's wealth sinfully' (2:188).",
+   "before": "Exodus 23:8 and Deuteronomy 16:19: 'you shall not take a bribe'.",
+   "tension": [
+    {
+     "refs": [],
+     "text": "None in the text."
+    }
+   ],
+   "bible": [
+    "Exod.23.8"
+   ],
+   "sources": [
+    {
+     "a": "Jane Dammen McAuliffe (ed.)",
+     "t": "Encyclopaedia of the Qur'ān",
+     "y": 2006
+    }
+   ]
+  },
+  {
+   "id": "wealth-circulation",
+   "title": "Wealth should not circulate only among the rich",
+   "refs": [
+    "59:7"
+   ],
+   "summary": "Spoils are given to relatives, orphans, the poor and travellers 'so that it does not circulate only among the rich among you' (59:7).",
+   "before": "The Torah's sabbatical and jubilee years (Leviticus 25; Deuteronomy 15) released debts and returned land.",
+   "tension": [
+    {
+     "refs": [
+      "4:32",
+      "43:32"
+     ],
+     "text": "'Do not covet what God has given some of you over others' (4:32); God has raised some above others in rank (43:32)."
+    }
+   ],
+   "bible": [
+    "Lev.25.10"
+   ],
+   "sources": [
+    {
+     "a": "Jane Dammen McAuliffe (ed.)",
+     "t": "Encyclopaedia of the Qur'ān",
+     "y": 2006
+    }
+   ]
+  },
+  {
+   "id": "poor-right",
+   "title": "The poor have a right in your wealth",
+   "refs": [
+    "51:19",
+    "70:24-70:25"
+   ],
+   "summary": "'In their wealth was a known right for the beggar and the deprived' (70:24-25) — charity described as the poor's right, not just the giver's kindness.",
+   "before": "Deuteronomy 15:7-11 commands open-handed giving to the poor; the Hebrew word for charity, tzedakah, means justice.",
+   "tension": [
+    {
+     "refs": [],
+     "text": "None in the text."
+    }
+   ],
+   "bible": [
+    "Deut.15.7"
+   ],
+   "sources": [
+    {
+     "a": "Amy Singer",
+     "t": "Charity in Islamic Societies",
+     "y": 2008
+    }
+   ]
+  },
+  {
+   "id": "feed-captives",
+   "title": "Feeding the captive",
+   "refs": [
+    "76:8-76:9"
+   ],
+   "summary": "The righteous 'give food, despite their love for it, to the needy, the orphan and the captive (asīr)' (76:8), seeking only God's face.",
+   "before": "'If your enemy is hungry, give him bread to eat' (Proverbs 25:21; Romans 12:20).",
+   "tension": [
+    {
+     "refs": [
+      "8:67"
+     ],
+     "text": "8:67 rebukes taking captives before the enemy is crushed (see Difficult Passages)."
+    }
+   ],
+   "bible": [
+    "Prov.25.21"
+   ],
+   "sources": [
+    {
+     "a": "Jane Dammen McAuliffe (ed.)",
+     "t": "Encyclopaedia of the Qur'ān",
+     "y": 2006
+    }
+   ]
+  },
+  {
+   "id": "slander",
+   "title": "Punishing false accusations of adultery",
+   "refs": [
+    "24:4-24:5",
+    "24:11-24:20"
+   ],
+   "summary": "Anyone who accuses a chaste woman of adultery without four witnesses receives eighty lashes and their testimony is never accepted again (24:4). Tradition links it to the false accusation against Aisha (24:11-20).",
+   "before": "Deuteronomy 22:13-19 fines a husband who falsely accuses his bride.",
+   "tension": [
+    {
+     "refs": [
+      "24:4"
+     ],
+     "text": "The four-witness rule protects reputations, but in some modern legal systems it has made rape hard to prove and exposed victims to punishment for zinā."
+    }
+   ],
+   "bible": [
+    "Deut.22.13"
+   ],
+   "sources": [
+    {
+     "a": "Rudolph Peters",
+     "t": "Crime and Punishment in Islamic Law",
+     "y": 2005
+    }
+   ]
   }
  ]
 }

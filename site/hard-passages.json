@@ -1176,6 +1176,191 @@
      "y": 1981
     }
    ]
+  },
+  {
+   "id": "prisoners-8-67",
+   "title": "'Not for a prophet to take captives until he has made slaughter' (8:67)",
+   "cat": "war",
+   "stance": "commanded",
+   "refs": [
+    "8:67-8:69",
+    "47:4"
+   ],
+   "summary": "After Badr the Muslims ransomed their prisoners; 8:67 rebukes them: 'It is not for a prophet to have captives until he has thoroughly subdued (yuthkhina) the land.' 47:4 later allows freeing prisoners as a favour or for ransom once the fighting is over.",
+   "readings": [
+    "Classical: commentators report ʿUmar had advised killing the prisoners and the verse supported him; jurists gave the ruler a choice of killing, enslaving, ransoming or freeing captives.",
+    "Modern: most scholars hold that 47:4 (ransom or release) governs, and that prisoners must not be killed.",
+    "Historians: reflects debates in the community after its first major victory (Firestone)."
+   ],
+   "sources": [
+    {
+     "a": "Reuven Firestone",
+     "t": "Jihad: The Origin of Holy War in Islam",
+     "y": 1999
+    }
+   ]
+  },
+  {
+   "id": "interfaith-marriage",
+   "title": "Muslim men may marry Jewish and Christian women, Muslim women may not marry non-Muslims (2:221, 5:5, 60:10)",
+   "cat": "women",
+   "stance": "law",
+   "refs": [
+    "2:221",
+    "5:5",
+    "60:10"
+   ],
+   "summary": "Believers must not marry polytheists (2:221); chaste women of the People of the Book are lawful for Muslim men (5:5); believing women are 'not lawful' for unbelievers (60:10). Classical law therefore let men marry Jewish and Christian women but forbade Muslim women to marry any non-Muslim.",
+   "readings": [
+    "Classical: the asymmetry was justified by the husband's authority over the household and children's religion.",
+    "Modern: a few scholars argue 5:5 does not forbid women marrying People of the Book; Tunisia lifted its ban in 2017. Most jurists keep the rule.",
+    "Historians: rules on intermarriage served to keep children within the community, as in Jewish and Christian law (Friedmann)."
+   ],
+   "sources": [
+    {
+     "a": "Yohanan Friedmann",
+     "t": "Tolerance and Coercion in Islam",
+     "y": 2003
+    }
+   ]
+  },
+  {
+   "id": "slave-half",
+   "title": "Half the punishment for enslaved women (4:25)",
+   "cat": "slavery",
+   "stance": "law",
+   "refs": [
+    "4:25"
+   ],
+   "summary": "Men who cannot afford to marry free believing women may marry believing slave women with their owners' permission; if such a wife commits adultery, 'hers is half the punishment of free women'.",
+   "readings": [
+    "Classical: jurists applied half penalties (fifty lashes) to slaves; since stoning cannot be halved, they took this as evidence that the Quran's penalty is flogging.",
+    "Modern: irrelevant in practice since slavery ended, but cited in debates about whether stoning is Quranic.",
+    "Historians: shows slavery assumed as a normal part of society in the Quran's law (Brown; Ali)."
+   ],
+   "sources": [
+    {
+     "a": "Jonathan A. C. Brown",
+     "t": "Slavery and Islam",
+     "y": 2019
+    }
+   ]
+  },
+  {
+   "id": "burn-houses",
+   "title": "Burning the houses of men who miss congregational prayer (hadith)",
+   "cat": "punish",
+   "stance": "reported",
+   "refs": [],
+   "hadith": [
+    "bukhari:644"
+   ],
+   "summary": "Bukhari 644: the Prophet said he was about to order firewood gathered, have the prayer begin, and then go to the men who do not attend and burn their houses over them.",
+   "readings": [
+    "Classical: read as a warning showing the importance of praying in congregation; he did not carry it out.",
+    "Modern: cited by some to argue congregational prayer is obligatory; others note the threat was not acted on.",
+    "Historians: reflects the pressure for public conformity in the Medinan community."
+   ],
+   "sources": [
+    {
+     "a": "Jonathan A. C. Brown",
+     "t": "Misquoting Muhammad",
+     "y": 2014
+    }
+   ]
+  },
+  {
+   "id": "angels-curse",
+   "title": "'The angels curse her till morning' (hadith on refusing the husband)",
+   "cat": "women",
+   "stance": "reported",
+   "refs": [],
+   "hadith": [
+    "bukhari:3237"
+   ],
+   "summary": "Bukhari 3237: if a husband calls his wife to bed and she refuses, so that he spends the night angry, the angels curse her until morning.",
+   "readings": [
+    "Classical: the basis for a wife's duty of sexual availability, with exceptions for illness and menstruation.",
+    "Modern: scholars and activists debate whether this allows marital rape; many argue other teachings forbid harm and require kindness (Ali; Chaudhry).",
+    "Historians: marital duties of this kind were standard in medieval Jewish, Christian and Islamic law."
+   ],
+   "sources": [
+    {
+     "a": "Kecia Ali",
+     "t": "Sexual Ethics and Islam",
+     "y": 2006
+    }
+   ]
+  },
+  {
+   "id": "safiyya",
+   "title": "Safiyya, taken captive at Khaybar and married by Muhammad (hadith)",
+   "cat": "women",
+   "stance": "reported",
+   "refs": [],
+   "hadith": [
+    "bukhari:371",
+    "bukhari:4200"
+   ],
+   "summary": "After the conquest of Khaybar (628), where her husband was killed, the Jewish noblewoman Safiyya bint Huyayy was among the captives; Muhammad freed and married her, making her freedom her dower (Bukhari 371; 4200).",
+   "readings": [
+    "Traditional: an honour; she became a 'mother of the believers' and is praised in hadith.",
+    "Critical: she married the leader of the army that had just killed her husband and father, so her consent is questioned.",
+    "Historians: marriages to women of defeated tribes were common alliance-making in Arabia."
+   ],
+   "sources": [
+    {
+     "a": "Kecia Ali",
+     "t": "The Lives of Muhammad",
+     "y": 2014
+    }
+   ]
+  },
+  {
+   "id": "image-makers",
+   "title": "Image makers will receive the severest punishment (hadith)",
+   "cat": "punish",
+   "stance": "imagery",
+   "refs": [],
+   "hadith": [
+    "bukhari:5950"
+   ],
+   "summary": "Bukhari 5950: 'The people who will receive the severest punishment from God on the Day of Resurrection are the picture makers.' Other hadith say angels do not enter a house with pictures or a dog.",
+   "readings": [
+    "Classical: the basis for avoiding images of living beings, especially in religious settings.",
+    "Modern: views range from banning photographs to permitting them, with many limiting the ban to idols or three-dimensional figures.",
+    "Historians: Islamic art developed rich figurative traditions in palaces and books alongside aniconic religious art."
+   ],
+   "sources": [
+    {
+     "a": "Oleg Grabar",
+     "t": "The Formation of Islamic Art",
+     "y": 1973
+    }
+   ]
+  },
+  {
+   "id": "circumcision-women",
+   "title": "Female circumcision: 'Do not cut severely' (hadith)",
+   "cat": "women",
+   "stance": "permitted",
+   "refs": [],
+   "hadith": [
+    "abudawud:5271"
+   ],
+   "summary": "Abu Dawud 5271: the Prophet told a woman who circumcised girls in Medina not to cut severely. Abu Dawud himself called the report weak; al-Albani graded it sound. The Quran does not mention female circumcision.",
+   "readings": [
+    "Classical: Shafiʿis held it obligatory, other schools recommended or honourable.",
+    "Modern: al-Azhar and many scholars and states condemn female genital cutting as harmful and not required; it continues in some regions among Muslims and Christians alike.",
+    "Historians: the practice predates Islam and is strongest in parts of Africa, regardless of religion."
+   ],
+   "sources": [
+    {
+     "a": "Sami A. Aldeeb Abu-Sahlieh",
+     "t": "Male and Female Circumcision among Jews, Christians and Muslims",
+     "y": 2001
+    }
+   ]
   }
  ]
 }

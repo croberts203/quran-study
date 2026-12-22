@@ -783,6 +783,79 @@
      "y": 2002
     }
    ]
+  },
+  {
+   "id": "prevail",
+   "title": "'To make it prevail over all religion' (9:33, 61:9)",
+   "cat": "quran",
+   "status": "partly",
+   "refs": [
+    "9:33",
+    "48:28",
+    "61:9"
+   ],
+   "context": {
+    "who": "Muhammad's community",
+    "when": "Late Medinan surahs",
+    "why": "Facing opposition from pagans, Jews and Christians",
+    "then": "God sent His messenger 'to make it prevail over all religion, even if the polytheists dislike it'"
+   },
+   "summary": "Islam spread rapidly and became the religion of a vast empire within a century, but it has not prevailed over all other religions; Christianity has more followers today.",
+   "details": [],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled in the dominance of Islam, or still to come before the end."
+    },
+    {
+     "who": "Academic",
+     "text": "An expression of confidence typical of the conquest period."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Fred M. Donner",
+     "t": "Muhammad and the Believers",
+     "y": 2010
+    }
+   ]
+  },
+  {
+   "id": "hijaz-fire",
+   "title": "A fire in the Hijaz lighting up camels' necks at Busra (hadith)",
+   "cat": "hadith",
+   "status": "matches",
+   "refs": [],
+   "context": {
+    "who": "People of the Hijaz and Syria",
+    "when": "Recorded by al-Bukhari (d. 870)",
+    "why": "Signs of the Hour",
+    "then": "A fire will come out of the land of Hijaz and light the necks of camels at Busra (in Syria)"
+   },
+   "summary": "In 1256 a volcanic eruption near Medina sent lava flows that lasted for weeks; medieval writers such as Abu Shama reported its glow was seen far away, and they linked it to this hadith.",
+   "details": [
+    "Unlike many prophecies, this one was written down in Bukhari's collection about four centuries before the eruption. Whether its light could be seen at Busra, about 1,000 km away, is doubted."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled in 1256."
+    },
+    {
+     "who": "Academic",
+     "text": "The collection predates the event; the fit depends on how literally 'Busra' is taken."
+    }
+   ],
+   "hadith": [
+    "bukhari:7118"
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    }
+   ]
   }
  ]
 }
