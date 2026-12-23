@@ -64,6 +64,30 @@
    ]
   },
   {
+   "id": "khadija",
+   "dates": "c. 595–605",
+   "title": "Marriage to Khadija; rebuilding the Kaaba",
+   "body": "Tradition says Muhammad, then about 25 and working in the caravan trade, married Khadija, a wealthy widowed merchant. Around 605 he settled a dispute among the clans over who would replace the Black Stone when the Kaaba was rebuilt.",
+   "scholarly": "The stories show Muhammad as a trusted man (al-Amīn) before his call. Historians accept the marriage to Khadija; ages and dates come from later biographies and vary.",
+   "sources": [
+    {
+     "a": "Alfred Guillaume (tr.)",
+     "t": "The Life of Muhammad: A Translation of Ibn Isḥāq's Sīrat Rasūl Allāh",
+     "y": 1955
+    },
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Mecca",
+     "y": 1953
+    },
+    {
+     "a": "Jonathan A. C. Brown",
+     "t": "Muhammad: A Very Short Introduction",
+     "y": 2011
+    }
+   ]
+  },
+  {
    "id": "first-rev",
    "dates": "c. 610",
    "title": "First revelation",
@@ -135,6 +159,101 @@
    ]
   },
   {
+   "id": "abyssinia",
+   "dates": "c. 615",
+   "title": "Migration to Abyssinia",
+   "body": "Facing persecution in Mecca, a group of Muslims, including Muhammad's daughter Ruqayya and her husband ʿUthman, took refuge with the Christian king (Negus) of Aksum. Tradition says Jaʿfar ibn Abi Talib recited the opening of surah Maryam to him.",
+   "scholarly": "The Ethiopian connection is widely accepted and fits Aksum's ties with Arabia. Some historians see in it signs of early sympathy between Muhammad's followers and Christians (Donner).",
+   "refs": [
+    "19:16-19:33"
+   ],
+   "surahs": [
+    19
+   ],
+   "sources": [
+    {
+     "a": "Alfred Guillaume (tr.)",
+     "t": "The Life of Muhammad: A Translation of Ibn Isḥāq's Sīrat Rasūl Allāh",
+     "y": 1955
+    },
+    {
+     "a": "Fred M. Donner",
+     "t": "Muhammad and the Believers",
+     "y": 2010
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Arabia and the Arabs",
+     "y": 2001
+    }
+   ]
+  },
+  {
+   "id": "boycott",
+   "dates": "c. 616–619",
+   "title": "The boycott of the Banu Hashim; the 'Year of Sorrow'",
+   "body": "The Meccan clans boycotted Muhammad's clan, Hashim, for about two to three years. Soon after it ended, his wife Khadija and his uncle and protector Abu Talib both died (c. 619), remembered as the Year of Sorrow. Muhammad's appeal to the town of Taʾif was rejected.",
+   "scholarly": "The boycott and the loss of clan protection explain why Muhammad sought a new base. The account of the Taʾif journey comes from Ibn Ishaq.",
+   "sources": [
+    {
+     "a": "Alfred Guillaume (tr.)",
+     "t": "The Life of Muhammad: A Translation of Ibn Isḥāq's Sīrat Rasūl Allāh",
+     "y": 1955
+    },
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Mecca",
+     "y": 1953
+    }
+   ]
+  },
+  {
+   "id": "night-journey",
+   "dates": "c. 620–621",
+   "title": "The Night Journey and Ascension",
+   "body": "Surah 17 opens with God carrying his servant by night from the Sacred Mosque to 'the furthest mosque' (al-masjid al-aqṣā). Hadith describe the journey to Jerusalem and the ascent through the heavens (miʿrāj), where the five daily prayers were set.",
+   "scholarly": "Early sources differ on whether it was a vision or bodily, and whether the 'furthest mosque' meant Jerusalem or a heavenly place; the link to Jerusalem became firm under the Umayyads (Busse; Colby).",
+   "refs": [
+    "17:1",
+    "53:1-53:18"
+   ],
+   "hadith": [
+    "bukhari:3887"
+   ],
+   "sources": [
+    {
+     "a": "Frederick S. Colby",
+     "t": "Narrating Muḥammad's Night Journey: Tracing the Development of the Ibn ʿAbbās Ascension Discourse",
+     "y": 2008
+    },
+    {
+     "a": "Heribert Busse",
+     "t": "Jerusalem in the Story of Muḥammad's Night Journey and Ascension",
+     "y": 1991,
+     "j": "Jerusalem Studies in Arabic and Islam 14"
+    }
+   ]
+  },
+  {
+   "id": "aqaba",
+   "dates": "621–622",
+   "title": "The pledges of ʿAqaba",
+   "body": "Pilgrims from Yathrib (Medina) met Muhammad at ʿAqaba near Mecca, first pledging to follow him and the next year to protect him as one of their own. This opened the way to the Hijra.",
+   "scholarly": "Historians see the pledges as the political basis of the Medinan community; the Aws and Khazraj hoped Muhammad would end their feuds (Watt).",
+   "sources": [
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Mecca",
+     "y": 1953
+    },
+    {
+     "a": "Alfred Guillaume (tr.)",
+     "t": "The Life of Muhammad: A Translation of Ibn Isḥāq's Sīrat Rasūl Allāh",
+     "y": 1955
+    }
+   ]
+  },
+  {
    "id": "hijra",
    "dates": "622",
    "title": "The Hijra to Medina",
@@ -188,6 +307,57 @@
      "a": "Andreas Görke and Gregor Schoeler",
      "t": "Die ältesten Berichte über das Leben Muḥammads: Das Korpus ʿUrwa ibn az-Zubair",
      "y": 2008
+    }
+   ]
+  },
+  {
+   "id": "qibla",
+   "dates": "624",
+   "title": "The change of the qibla",
+   "body": "About sixteen or seventeen months after the Hijra, the direction of prayer was changed from Jerusalem to the Kaaba in Mecca.",
+   "scholarly": "The change marks the Muslim community separating from the Jews of Medina and focusing on Abraham's sanctuary (Watt; Rubin).",
+   "refs": [
+    "2:142-2:150"
+   ],
+   "hadith": [
+    "bukhari:40"
+   ],
+   "sources": [
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Medina",
+     "y": 1956
+    },
+    {
+     "a": "Uri Rubin",
+     "t": "Between Bible and Qur'ān",
+     "y": 1999
+    }
+   ]
+  },
+  {
+   "id": "qaynuqa",
+   "dates": "624–625",
+   "title": "Expulsion of the Banu Qaynuqaʿ and Banu Nadir",
+   "body": "After Badr, the Jewish clan of Qaynuqaʿ was besieged and expelled from Medina; after Uhud, the Banu Nadir were expelled and settled at Khaybar (surah 59).",
+   "scholarly": "The conflicts reflect Muhammad's consolidation of power in Medina and Jewish rejection of his prophethood; details come from later sources (Lecker; Newby).",
+   "refs": [
+    "59:2-59:4",
+    "3:12-3:13"
+   ],
+   "surahs": [
+    59
+   ],
+   "sources": [
+    {
+     "a": "Michael Lecker",
+     "t": "Muslims, Jews and Pagans: Studies on Early Islamic Medina",
+     "y": 1995
+    },
+    {
+     "a": "Gordon D. Newby",
+     "t": "A History of the Jews of Arabia",
+     "y": 1988
     }
    ]
   },
@@ -246,8 +416,8 @@
   {
    "id": "hudaybiyya",
    "dates": "628",
-   "title": "Treaty of al-Hudaybiyya; Khaybar",
-   "body": "Truce with Mecca; conquest of the Jewish oasis of Khaybar.",
+   "title": "Treaty of al-Hudaybiyya",
+   "body": "Muhammad set out for Mecca with about 1,400 followers to perform the pilgrimage, was stopped at al-Hudaybiyya, and agreed a ten-year truce with the Quraysh: the Muslims would return home that year and come back the next.",
    "refs": [
     "48:1-48:27"
    ],
@@ -266,6 +436,51 @@
      "t": "The Historical Tradition about al-Ḥudaybiya: A Study of ʿUrwa b. al-Zubayr's Account",
      "y": 2000,
      "j": "in Harald Motzki (ed.), The Biography of Muḥammad: The Issue of the Sources"
+    }
+   ]
+  },
+  {
+   "id": "khaybar",
+   "dates": "628",
+   "title": "Khaybar",
+   "body": "Weeks after Hudaybiyya, the Muslims took the oasis of Khaybar, north of Medina, home to Jewish tribes including the exiled Banu Nadir. The Jews were allowed to keep farming in return for half the harvest. Safiyya, whose husband was killed, became Muhammad's wife.",
+   "scholarly": "The settlement became a model for treaties with conquered peoples (Watt). ʿUmar later expelled the Jews of Khaybar.",
+   "hadith": [
+    "bukhari:4200"
+   ],
+   "sources": [
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Medina",
+     "y": 1956
+    },
+    {
+     "a": "Michael Lecker",
+     "t": "Muslims, Jews and Pagans",
+     "y": 1995
+    }
+   ]
+  },
+  {
+   "id": "muta-tabuk",
+   "dates": "629–630",
+   "title": "Muʾta and Tabuk: first clashes with Byzantium",
+   "body": "In 629 a Muslim army was defeated by Byzantine-allied forces at Muʾta in Jordan; Zayd ibn Haritha and Jaʿfar ibn Abi Talib were killed. In 630 Muhammad led a large expedition to Tabuk in north-west Arabia; there was no battle, but local towns made treaties.",
+   "scholarly": "Theophanes mentions a battle near Muʾta, one of the few events of Muhammad's life noted by a Byzantine source. Surah 9 reflects the Tabuk campaign and those who stayed behind (Hoyland).",
+   "refs": [
+    "9:38-9:49",
+    "9:81-9:96"
+   ],
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It",
+     "y": 1997
+    },
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Medina",
+     "y": 1956
     }
    ]
   },
@@ -289,6 +504,29 @@
      "a": "Fred M. Donner",
      "t": "Muhammad and the Believers: At the Origins of Islam",
      "y": 2010
+    }
+   ]
+  },
+  {
+   "id": "farewell",
+   "dates": "632",
+   "title": "The Farewell Pilgrimage; Ghadir Khumm",
+   "body": "Muhammad led the pilgrimage to Mecca, giving the Farewell Sermon on the equality of believers and the sanctity of life and property. On the way back, at Ghadir Khumm, he declared: 'For whomever I am his master (mawlā), ʿAli is his master.'",
+   "scholarly": "Sunnis read Ghadir Khumm as praise of ʿAli; Shiʿa as his designation as successor. Both accept the event; its meaning divides them (Madelung; Dakake).",
+   "refs": [
+    "5:3",
+    "5:67"
+   ],
+   "sources": [
+    {
+     "a": "Wilferd Madelung",
+     "t": "The Succession to Muhammad",
+     "y": 1997
+    },
+    {
+     "a": "Maria Massi Dakake",
+     "t": "The Charismatic Community: Shiʿite Identity in Early Islam",
+     "y": 2007
     }
    ]
   },
@@ -443,6 +681,45 @@
    ]
   },
   {
+   "id": "karbala",
+   "dates": "680",
+   "title": "Karbala",
+   "body": "Al-Husayn, son of ʿAli and grandson of Muhammad, refused to accept Yazid as caliph and was killed with most of his family at Karbala in Iraq on 10 Muharram (ʿAshura).",
+   "scholarly": "Karbala became the defining event of Shiʿi Islam, commemorated every year; it also opened the second civil war (Hawting).",
+   "sources": [
+    {
+     "a": "G. R. Hawting",
+     "t": "The First Dynasty of Islam",
+     "y": 2000
+    },
+    {
+     "a": "Mahmoud M. Ayoub",
+     "t": "Redemptive Suffering in Islām",
+     "y": 1978
+    }
+   ]
+  },
+  {
+   "id": "fitna2",
+   "dates": "680–692",
+   "title": "The second civil war",
+   "body": "ʿAbd Allah ibn al-Zubayr ruled as caliph from Mecca; the Kaaba was damaged by fire in 683 during a siege. ʿAbd al-Malik's general al-Hajjaj took Mecca in 692.",
+   "scholarly": "The war prompted ʿAbd al-Malik to assert Islamic identity publicly: the Dome of the Rock, new coins and Arabic administration. The first coin naming Muhammad was struck by a Zubayrid governor (Robinson; Hoyland).",
+   "sources": [
+    {
+     "a": "Chase F. Robinson",
+     "t": "ʿAbd al-Malik",
+     "y": 2005
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "New Documentary Texts and the Early Islamic State",
+     "y": 2006,
+     "j": "Bulletin of the School of Oriental and African Studies 69"
+    }
+   ]
+  },
+  {
    "id": "abbasids",
    "dates": "750–1258",
    "title": "The Abbasid caliphate (Baghdad)",
@@ -463,6 +740,47 @@
      "a": "Gregor Schoeler",
      "t": "The Oral and the Written in Early Islam",
      "y": 2006
+    }
+   ]
+  },
+  {
+   "id": "mihna",
+   "dates": "833–848",
+   "title": "The Mihna: is the Quran created?",
+   "body": "The caliph al-Maʾmun required scholars to affirm that the Quran was created, a Muʿtazili doctrine. Ahmad ibn Hanbal refused and was imprisoned. The policy was dropped under al-Mutawakkil, and the uncreated Quran became Sunni doctrine.",
+   "scholarly": "The Mihna marked a shift of religious authority from caliphs to scholars (Hinds; Melchert).",
+   "sources": [
+    {
+     "a": "Martin Hinds",
+     "t": "Miḥna",
+     "y": 1993,
+     "j": "Encyclopaedia of Islam, 2nd ed., vol. 7"
+    },
+    {
+     "a": "Christopher Melchert",
+     "t": "Ahmad ibn Hanbal",
+     "y": 2006
+    }
+   ]
+  },
+  {
+   "id": "printing",
+   "dates": "1537–1803",
+   "title": "The first printed Qurans",
+   "body": "The first printed Quran was made in Venice around 1537–38 by Paganino and Alessandro Paganini, probably for export, and was full of errors. Hamburg (1694) and Padua (1698, Marracci) followed. The first printed by Muslims appeared in St Petersburg (1787) and Kazan (1803).",
+   "scholarly": "Muslim scholars long resisted printing the Quran; Ottoman printing of it began only in the 1870s (Albin).",
+   "sources": [
+    {
+     "a": "Michael W. Albin",
+     "t": "Printing of the Qurʾān",
+     "y": 2004,
+     "j": "Encyclopaedia of the Qurʾān, vol. 4"
+    },
+    {
+     "a": "Angela Nuovo",
+     "t": "A Lost Arabic Koran Rediscovered",
+     "y": 1990,
+     "j": "The Library 12"
     }
    ]
   },

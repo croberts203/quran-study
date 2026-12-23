@@ -402,12 +402,25 @@ function faithBadge(t, s, v) {
 let BIAS_TESTED = null;
 function markAdded(t) { return t.split(/(\[[^\]]*\]|\([^)]*\))/).map((p, i) => i % 2 ? h("mark", { class: "vs-add" }, p) : p); }
 
-function viewTranslations() {
+async function viewTranslations() {
+  const guide = await getJSON("../translations-guide.json");
+  const tById = Object.fromEntries(manifest.translations.map((t) => [t.id, t]));
   const groups = { "word-for-word": "Word for word", literal: "Literal", literary: "Literary", interpretive: "Interpretive", dynamic: "Plain modern English", "commentary-in-text": "Commentary added in the text", commentary: "Commentary" };
   const en = manifest.translations.filter((t) => t.lang === "en");
   fill(main(), h("h1", {}, "Which translation?"),
     h("p", { class: "lead" }, "No translation is the Quran itself: Muslims regard only the Arabic as the Quran, and translations are 'interpretations of its meaning'. They differ in how literal they are and in how much of a particular school of interpretation they add."),
-    h("ul", {}, h("li", {}, h("b", {}, "Closest to the Arabic: "), "Arberry (a non-Muslim Cambridge scholar), Pickthall, and the Literal edition."),
+    guide ? [h("h2", { id: "reliable" }, "Which English translations are most reliable?"), h("p", {}, guide.intro),
+      h("table", { class: "xsection narrow" }, h("tbody", {}, guide.picks.map(([k, v]) => h("tr", {}, h("td", {}, h("b", {}, k)), h("td", {}, v))))),
+      h("div", { class: "cards" }, guide.items.map((g) => { const t = g.tid && tById[g.tid]; return h("div", { class: "card" },
+        h("strong", {}, g.name), h("div", { class: "muted small" }, `${g.year} · ${g.who} · ${g.approach}`),
+        h("p", { class: "small" }, g.summary),
+        h("p", { class: "small" }, h("b", {}, "Strengths: "), g.good), h("p", { class: "small" }, h("b", {}, "Watch for: "), g.watch),
+        h("p", { class: "small" }, h("b", {}, "Verdict: "), g.best),
+        t?.faith ? h("p", { class: "small" }, h("span", { class: t.faith.kept / t.faith.tested < 0.75 ? "faith-bad" : "faith-ok" }, `Kept to the Arabic in ${t.faith.kept} of ${t.faith.tested} tested verses`), " · ", h("a", { href: "#/compare/1/7" }, "compare in this app ›")) : h("p", { class: "small muted" }, g.inApp ? "" : "Not in this app (under copyright)."),
+        h("details", { class: "small" }, h("summary", {}, "Sources"), sourcesList(g.sources))); })),
+      h("details", {}, h("summary", {}, "Studies of English Quran translations"), sourcesList(guide.sources))] : null,
+    h("h2", {}, "Quick guide to the translations in this app"),
+    h("ul", {}, h("li", {}, h("b", {}, "Closest to the Arabic: "), "Arberry (a non-Muslim Cambridge scholar), Daryabadi, Itani, Pickthall, and the Literal edition."),
       h("li", {}, h("b", {}, "Easy to read with explanations in brackets: "), "Sahih International. Its brackets are marked in Compare."),
       h("li", {}, h("b", {}, "Adds the most interpretation: "), "Hilali & Khan (Saudi Salafi), which inserts commentary into the text — see ", h("a", { href: "#/t/bias" }, "Translation choices"), "."),
       h("li", {}, h("b", {}, "Historic non-Muslim translations: "), "Sale (1734), Rodwell (1861, rearranged in chronological order), Palmer (1880).")),
@@ -450,7 +463,7 @@ async function viewStudy(_p, q) {
       h("a", { class: "card study-card", href: "#/hadith" }, h("span", { class: "study-icon" }, "📜"), h("span", {}, h("b", {}, "Hadith collections"), h("div", { class: "small muted" }, "Nine collections with grades"))),
       h("a", { class: "card study-card", href: "#/settold" }, h("span", { class: "study-icon" }, "🕰"), h("span", {}, h("b", {}, "When each story is set vs when it was told"), h("div", { class: "small muted" }, "Prophets' stories, earlier written versions and the Quran on one timeline"))),
       h("a", { class: "card study-card", href: "#/scholars" }, h("span", { class: "study-icon" }, "🎓"), h("span", {}, h("b", {}, "Scholars and works cited"), h("div", { class: "small muted" }, "Every book and article the research draws on"))),
-      h("a", { class: "card study-card", href: "#/translations" }, h("span", { class: "study-icon" }, "🌐"), h("span", {}, h("b", {}, "Which translation?"), h("div", { class: "small muted" }, "How the translations differ"))),
+      h("a", { class: "card study-card", href: "#/translations" }, h("span", { class: "study-icon" }, "🌐"), h("span", {}, h("b", {}, "Which translation?"), h("div", { class: "small muted" }, "The most reliable English translations, and how faithful each is"))),
       h("a", { class: "card study-card", href: "https://biblestruth.com", target: "_blank", rel: "noopener" }, h("span", { class: "study-icon" }, "✡✝"), h("span", {}, h("b", {}, "Bible Sources (biblestruth.com)"), h("div", { class: "small muted" }, "The sister site: the Bible in Hebrew and Greek, with the same kind of research"))))),
     h("p", { class: "small muted" }, "Sources are published scholarship: classical Muslim scholars, modern Muslim scholars and academic historians. Wikipedia is not used as a source."));
   if (term) search(term);

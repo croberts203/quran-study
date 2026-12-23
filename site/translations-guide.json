@@ -1,0 +1,435 @@
+{
+ "intro": "Scholars agree there is no perfect translation, but some are far more reliable than others. These assessments combine what specialists have written with the app's own test of 40 verses where translations are known to add interpretation.",
+ "picks": [
+  [
+   "Most readable and accurate (book)",
+   "Abdel Haleem (2004)"
+  ],
+  [
+   "For study with Muslim commentary",
+   "The Study Quran (2015)"
+  ],
+  [
+   "Closest to the Arabic in this app",
+   "Arberry, Daryabadi, Itani, Pickthall"
+  ],
+  [
+   "Popular but read the brackets as commentary",
+   "Sahih International"
+  ],
+  [
+   "For historical-critical study",
+   "Droge (2013)"
+  ],
+  [
+   "Not reliable as a translation",
+   "Hilali & Khan, The Noble Qur'an"
+  ]
+ ],
+ "items": [
+  {
+   "id": "abdel-haleem",
+   "name": "M. A. S. Abdel Haleem, The Qur'an (Oxford World's Classics)",
+   "year": 2004,
+   "who": "Muslim; Egyptian-born professor at SOAS, London",
+   "inApp": false,
+   "tid": null,
+   "approach": "Plain modern English",
+   "summary": "A clear, accurate translation in modern English by a leading Arabic scholar, with short notes on context. Widely used in universities and by English-speaking Muslims.",
+   "good": "Accurate, readable, free of sectarian additions; explains difficult passages in notes rather than in the text.",
+   "watch": "Smooths some difficult Arabic into easy English; few notes.",
+   "best": "Best single translation for most readers.",
+   "sources": [
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017
+    },
+    {
+     "a": "Abdur Raheem Kidwai",
+     "t": "Translating the Untranslatable: A Critical Guide to 60 English Translations of the Quran",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "study-quran",
+   "name": "The Study Quran (ed. Seyyed Hossein Nasr, with Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom)",
+   "year": 2015,
+   "who": "Muslim scholars at American universities",
+   "inApp": false,
+   "tid": null,
+   "approach": "Careful literal translation with full commentary",
+   "summary": "A new translation with verse-by-verse commentary summarising classical Sunni and Shiʿi commentators, plus essays.",
+   "good": "The best way in English to see how Muslims have interpreted each verse; balanced across schools.",
+   "watch": "Large and expensive; commentary reflects traditional rather than historical-critical scholarship.",
+   "best": "Best for serious study of how Muslims read the Quran.",
+   "sources": [
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017
+    }
+   ]
+  },
+  {
+   "id": "arberry",
+   "name": "A. J. Arberry, The Koran Interpreted",
+   "year": 1955,
+   "who": "Non-Muslim; Cambridge professor of Arabic",
+   "inApp": true,
+   "tid": "eng_ajarberry",
+   "approach": "Literary, close to the Arabic",
+   "summary": "Tries to reproduce the rhythm of the Arabic while keeping close to its wording, with no added commentary.",
+   "good": "Very close to the Arabic; adds almost nothing (0.1% bracketed words). Kept to the Arabic in 39 of 40 tested verses.",
+   "watch": "Older English; no notes, so difficult passages are left difficult.",
+   "best": "Best in this app for what the Arabic says, without interpretation.",
+   "sources": [
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017
+    },
+    {
+     "a": "Abdur Raheem Kidwai",
+     "t": "Translating the Untranslatable: A Critical Guide to 60 English Translations of the Quran",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "pickthall",
+   "name": "Marmaduke Pickthall, The Meaning of the Glorious Koran",
+   "year": 1930,
+   "who": "Muslim convert, British novelist",
+   "inApp": true,
+   "tid": "eng_mohammedmarmadu",
+   "approach": "Literal, King James English",
+   "summary": "The first widely used English translation by a Muslim; Pickthall consulted scholars at al-Azhar while finishing it.",
+   "good": "Faithful and restrained; 38 of 40 tested verses.",
+   "watch": "Archaic language ('thee', 'ye'); some phrases obscure today.",
+   "best": "Good for a literal reading by a Muslim translator.",
+   "sources": [
+    {
+     "a": "Peter Clark",
+     "t": "Marmaduke Pickthall: British Muslim",
+     "y": 1986
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017
+    }
+   ]
+  },
+  {
+   "id": "itani",
+   "name": "Talal Itani, The Quran: English Translation (Clear, Pure, Easy to Read)",
+   "year": 2012,
+   "who": "Muslim",
+   "inApp": true,
+   "tid": "eng_talalitani",
+   "approach": "Plain modern English",
+   "summary": "A short, modern English version without notes or brackets (not to be confused with Mustafa Khattab's The Clear Quran).",
+   "good": "Readable and restrained; 39 of 40 tested verses.",
+   "watch": "No notes; less known in scholarship.",
+   "best": "Best easy-to-read translation in this app.",
+   "sources": [
+    {
+     "a": "Abdur Raheem Kidwai",
+     "t": "Translating the Untranslatable: A Critical Guide to 60 English Translations of the Quran",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "daryabadi",
+   "name": "Abdul Majid Daryabadi, The Holy Qur'an",
+   "year": 1957,
+   "who": "Muslim, Indian scholar",
+   "inApp": true,
+   "tid": "eng_abdulmajiddarya",
+   "approach": "Literal",
+   "summary": "A literal translation, originally published with extensive notes drawing on classical commentary and comparative religion.",
+   "good": "Close to the Arabic; 39 of 40 tested verses.",
+   "watch": "Old-fashioned English; notes not included here.",
+   "best": "Good literal alternative.",
+   "sources": [
+    {
+     "a": "Abdur Raheem Kidwai",
+     "t": "Translating the Untranslatable: A Critical Guide to 60 English Translations of the Quran",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "yusuf-ali",
+   "name": "Abdullah Yusuf Ali, The Holy Qur'an: Text, Translation and Commentary",
+   "year": 1934,
+   "who": "Muslim, Indian civil servant",
+   "inApp": true,
+   "tid": "eng_abdullahyusufal",
+   "approach": "Interpretive, poetic",
+   "summary": "For most of the 20th century the most widely read English translation, with thousands of notes. Later Saudi-published revisions changed some notes and wording.",
+   "good": "Elegant; generally faithful (37 of 40).",
+   "watch": "Poetic paraphrase in places and added words in brackets (6%); check which edition you are reading.",
+   "best": "Classic, good for reading aloud.",
+   "sources": [
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017
+    },
+    {
+     "a": "Abdur Raheem Kidwai",
+     "t": "Translating the Untranslatable: A Critical Guide to 60 English Translations of the Quran",
+     "y": 2011
+    },
+    {
+     "a": "Neal Robinson",
+     "t": "Sectarian and Ideological Bias in Muslim Translations of the Qur'an",
+     "y": 1997,
+     "j": "Islam and Christian–Muslim Relations 8"
+    }
+   ]
+  },
+  {
+   "id": "sahih",
+   "name": "Sahih International",
+   "year": 1997,
+   "who": "Muslim; three American converts, published in Saudi Arabia",
+   "inApp": true,
+   "tid": "eng_ummmuhammad",
+   "approach": "Literal with explanations in brackets",
+   "summary": "The most popular translation online today. Clear modern English with bracketed explanations.",
+   "good": "Clear and close to the Arabic in most verses.",
+   "watch": "Brackets sometimes add a particular theological reading (34 of 40 tested verses).",
+   "best": "Popular and clear, but read the brackets as commentary.",
+   "sources": [
+    {
+     "a": "Abdur Raheem Kidwai",
+     "t": "Translating the Untranslatable: A Critical Guide to 60 English Translations of the Quran",
+     "y": 2011
+    },
+    {
+     "a": "Khaleel Mohammed",
+     "t": "Assessing English Translations of the Qur'an",
+     "y": 2005,
+     "j": "Middle East Quarterly 12"
+    }
+   ]
+  },
+  {
+   "id": "hilali-khan",
+   "name": "Muhammad Taqi-ud-Din al-Hilali and Muhammad Muhsin Khan, The Noble Qur'an",
+   "year": 1977,
+   "who": "Muslim; published and distributed free by the Saudi government",
+   "inApp": true,
+   "tid": "eng_muhammadtaqiudd",
+   "approach": "Commentary inserted in the text",
+   "summary": "Inserts long Salafi interpretations into the text in brackets, for example 'the Jews' and 'the Christians' in 1:7.",
+   "good": "Shows one influential reading clearly marked in brackets.",
+   "watch": "About 20% of the words are added; kept to the Arabic in only 17 of 40 tested verses. Criticised by scholars across the spectrum.",
+   "best": "Not recommended as a translation; useful only to see a Salafi interpretation.",
+   "sources": [
+    {
+     "a": "Khaleel Mohammed",
+     "t": "Assessing English Translations of the Qur'an",
+     "y": 2005,
+     "j": "Middle East Quarterly 12"
+    },
+    {
+     "a": "Neal Robinson",
+     "t": "Sectarian and Ideological Bias in Muslim Translations of the Qur'an",
+     "y": 1997,
+     "j": "Islam and Christian–Muslim Relations 8"
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017
+    }
+   ]
+  },
+  {
+   "id": "asad",
+   "name": "Muhammad Asad, The Message of the Qur'an",
+   "year": 1980,
+   "who": "Muslim convert, Austrian-born",
+   "inApp": false,
+   "tid": null,
+   "approach": "Interpretive with notes",
+   "summary": "An influential rationalist translation that often reads miracles and eschatology figuratively, with extensive notes.",
+   "good": "Thoughtful notes; popular with modernist Muslims.",
+   "watch": "Interpretive; some renderings reflect Asad's own theology.",
+   "best": "Good for a modernist reading.",
+   "sources": [
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017
+    },
+    {
+     "a": "Abdur Raheem Kidwai",
+     "t": "Translating the Untranslatable: A Critical Guide to 60 English Translations of the Quran",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "khattab",
+   "name": "Mustafa Khattab, The Clear Quran",
+   "year": 2015,
+   "who": "Muslim; Egyptian-Canadian imam",
+   "inApp": false,
+   "tid": null,
+   "approach": "Plain modern English",
+   "summary": "A popular modern translation with short notes, approved by al-Azhar.",
+   "good": "Very readable; widely used by Muslims in the West.",
+   "watch": "Some interpretive choices reflect mainstream Sunni views.",
+   "best": "Good modern Muslim translation.",
+   "sources": [
+    {
+     "a": "Abdur Raheem Kidwai",
+     "t": "Translating the Untranslatable: A Critical Guide to 60 English Translations of the Quran",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "droge",
+   "name": "A. J. Droge, The Qur'an: A New Annotated Translation",
+   "year": 2013,
+   "who": "Non-Muslim; historian of religion",
+   "inApp": false,
+   "tid": null,
+   "approach": "Literal with historical-critical notes",
+   "summary": "A literal translation with notes linking the text to Jewish and Christian traditions and modern scholarship.",
+   "good": "The best English version for the academic, historical approach.",
+   "watch": "Notes assume a critical perspective that many Muslims reject.",
+   "best": "Best for historical study.",
+   "sources": [
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017
+    }
+   ]
+  },
+  {
+   "id": "khalidi",
+   "name": "Tarif Khalidi, The Qur'an (Penguin Classics)",
+   "year": 2008,
+   "who": "Muslim; historian at the American University of Beirut",
+   "inApp": false,
+   "tid": null,
+   "approach": "Literary",
+   "summary": "A literary translation that sets out the Quran's prose and poetry in different layouts.",
+   "good": "Elegant; conveys the text's varied styles.",
+   "watch": "Few notes.",
+   "best": "Good literary reading.",
+   "sources": [
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017
+    }
+   ]
+  },
+  {
+   "id": "shakir",
+   "name": "M. H. Shakir",
+   "year": 1959,
+   "who": "Muslim (Shiʿi edition)",
+   "inApp": true,
+   "tid": "eng_mohammadhabibsh",
+   "approach": "Literal",
+   "summary": "A widely reprinted translation, largely based on the 1917 translation by the Ahmadi scholar Muhammad Ali.",
+   "good": "Literal; 37 of 40 tested verses.",
+   "watch": "Its origin is disputed; dated English.",
+   "best": "Usable literal version.",
+   "sources": [
+    {
+     "a": "Abdur Raheem Kidwai",
+     "t": "Translating the Untranslatable: A Critical Guide to 60 English Translations of the Quran",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "qarai",
+   "name": "Ali Quli Qaraʾi, The Qur'an with a Phrase-by-Phrase English Translation",
+   "year": 2004,
+   "who": "Muslim (Shiʿi scholar)",
+   "inApp": true,
+   "tid": "eng_aliquliqarai",
+   "approach": "Literal",
+   "summary": "A careful phrase-by-phrase translation; also the base translation in Reynolds' The Qur'an and the Bible.",
+   "good": "Accurate and modern; 37 of 40.",
+   "watch": "Some notes reflect Shiʿi readings.",
+   "best": "Good modern literal translation.",
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "sale",
+   "name": "George Sale, The Koran",
+   "year": 1734,
+   "who": "Non-Muslim, Anglican",
+   "inApp": true,
+   "tid": "eng_georgesale",
+   "approach": "Commentary inserted in italics",
+   "summary": "The first English translation made directly from Arabic, using Muslim commentaries; read by Voltaire, Gibbon and Thomas Jefferson.",
+   "good": "Historically important and surprisingly accurate for its time.",
+   "watch": "Adds commentary into the text; 18th-century English.",
+   "best": "Historical interest.",
+   "sources": [
+    {
+     "a": "Alexander Bevilacqua",
+     "t": "The Qur'an Translations of Marracci and Sale",
+     "y": 2013,
+     "j": "Journal of the Warburg and Courtauld Institutes 76"
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "a": "Bruce B. Lawrence",
+   "t": "The Koran in English: A Biography",
+   "y": 2017
+  },
+  {
+   "a": "Abdur Raheem Kidwai",
+   "t": "Translating the Untranslatable: A Critical Guide to 60 English Translations of the Quran",
+   "y": 2011
+  },
+  {
+   "a": "Khaleel Mohammed",
+   "t": "Assessing English Translations of the Qur'an",
+   "y": 2005,
+   "j": "Middle East Quarterly 12"
+  },
+  {
+   "a": "Neal Robinson",
+   "t": "Sectarian and Ideological Bias in Muslim Translations of the Qur'an",
+   "y": 1997,
+   "j": "Islam and Christian–Muslim Relations 8"
+  },
+  {
+   "a": "Hussein Abdul-Raof",
+   "t": "Qur'an Translation: Discourse, Texture and Exegesis",
+   "y": 2001
+  }
+ ]
+}
