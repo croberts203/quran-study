@@ -1,0 +1,2173 @@
+{
+ "title": "The Quran and the Bible: where they differ",
+ "intro": "Where the Quran retells or judges Biblical beliefs, laws and stories differently. Each entry sets the Quran beside the Bible, with how Muslims, Jews and Christians read the difference and what historians conclude. For retold stories and their sources outside the Bible, see 'The Quran and earlier Jewish and Christian writings'.",
+ "categories": {
+  "god": {
+   "label": "God",
+   "color": "#5b6b2b"
+  },
+  "jesus": {
+   "label": "Jesus and Mary",
+   "color": "#2b6a8a"
+  },
+  "prophets": {
+   "label": "Prophets",
+   "color": "#8a5a2b"
+  },
+  "law": {
+   "label": "Law",
+   "color": "#7a3d8a"
+  },
+  "salvation": {
+   "label": "Sin, salvation and paradise",
+   "color": "#a33b3b"
+  },
+  "scripture": {
+   "label": "Scripture",
+   "color": "#6a5acd"
+  },
+  "story": {
+   "label": "Stories",
+   "color": "#ef6c00"
+  }
+ },
+ "items": [
+  {
+   "id": "trinity",
+   "cat": "god",
+   "title": "God is one — or Father, Son and Holy Spirit?",
+   "a": {
+    "label": "The Quran: 'Do not say Three'",
+    "refs": [
+     "4:171",
+     "5:73",
+     "5:116"
+    ]
+   },
+   "b": {
+    "label": "The New Testament",
+    "bible": [
+     "Matt.28.19",
+     "John.1.1",
+     "2Cor.13.14"
+    ]
+   },
+   "refs": [
+    "4:171",
+    "5:73",
+    "5:116"
+   ],
+   "bible": [
+    "Matt.28.19",
+    "John.1.1",
+    "2Cor.13.14"
+   ],
+   "summary": "The Quran rejects 'three' and calls Jesus a messenger, word and spirit from God. 5:116 has God ask Jesus whether he told people to take him and his mother as gods. Christian creeds speak of one God in three persons (Father, Son and Holy Spirit), a formula worked out at Nicaea (325) and Constantinople (381).",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "God is absolutely one (tawḥīd); the Trinity is a later corruption of Jesus' message."
+    },
+    {
+     "who": "Christian",
+     "text": "The Trinity is one God, not three, and Mary is not part of it; the Quran rejects a belief Christians do not hold."
+    },
+    {
+     "who": "Academic",
+     "text": "5:116 may answer popular Marian devotion or be deliberate rhetoric; the Quran's polemic engages real Christian language of the 7th century (Griffith; Reynolds)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "David Thomas",
+     "t": "Early Muslim Polemic against Christianity: Abū ʿĪsā al-Warrāq's 'Against the Trinity'",
+     "y": 1992
+    },
+    {
+     "a": "Sidney H. Griffith",
+     "t": "The Church in the Shadow of the Mosque",
+     "y": 2008
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "Allah: God in the Qur'an",
+     "y": 2020
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 4:171"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 4:171"
+    }
+   ]
+  },
+  {
+   "id": "son-of-god",
+   "cat": "god",
+   "title": "Jesus 'Son of God'?",
+   "a": {
+    "label": "The Quran: God 'neither begets nor is begotten'",
+    "refs": [
+     "112:3",
+     "19:35",
+     "19:88-19:92",
+     "9:30"
+    ]
+   },
+   "b": {
+    "label": "The Bible",
+    "bible": [
+     "Ps.2.7",
+     "Matt.3.17",
+     "John.3.16"
+    ]
+   },
+   "refs": [
+    "112:3",
+    "19:35",
+    "19:88-19:92",
+    "9:30"
+   ],
+   "bible": [
+    "Ps.2.7",
+    "Matt.3.17",
+    "John.3.16"
+   ],
+   "summary": "The Quran repeatedly denies that God has a son (19:35, 112:3) and calls the claim monstrous (19:88–92). In the Hebrew Bible 'son of God' is a title for Israel's king (Psalm 2:7) and for Israel (Exodus 4:22); the New Testament uses it of Jesus in a unique sense.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "God has no offspring; Jesus is a servant and prophet (19:30)."
+    },
+    {
+     "who": "Christian",
+     "text": "Sonship is eternal, not physical begetting; the Quran rejects a crude idea of God having a child."
+    },
+    {
+     "who": "Academic",
+     "text": "The Quran's language ('take a son', walad) also targets Arabian beliefs in God's daughters (53:19–22) and Jewish claims about Ezra (9:30) (Reynolds)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "Neal Robinson",
+     "t": "Christ in Islam and Christianity",
+     "y": 1991
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "Allah: God in the Qur'an",
+     "y": 2020
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 112:3"
+    }
+   ]
+  },
+  {
+   "id": "god-rests",
+   "cat": "god",
+   "title": "Did God rest on the seventh day?",
+   "a": {
+    "label": "The Quran: 'no weariness touched Us'",
+    "refs": [
+     "50:38"
+    ]
+   },
+   "b": {
+    "label": "The Torah",
+    "bible": [
+     "Gen.2.2",
+     "Exod.31.17"
+    ]
+   },
+   "refs": [
+    "50:38"
+   ],
+   "bible": [
+    "Gen.2.2",
+    "Exod.31.17"
+   ],
+   "summary": "Genesis says God rested on the seventh day, and Exodus 31:17 adds 'and was refreshed'. The Quran, after six days of creation, adds 'and no weariness touched Us', which many scholars read as a deliberate answer to the Biblical wording.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "God does not tire or need rest (2:255)."
+    },
+    {
+     "who": "Jewish and Christian",
+     "text": "God's 'rest' sets the pattern of the Sabbath; it does not imply fatigue."
+    },
+    {
+     "who": "Academic",
+     "text": "A clear example of the Quran correcting a Biblical expression (Reynolds; Zellentin)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "Holger M. Zellentin",
+     "t": "The Qur'ān's Legal Culture: The Didascalia Apostolorum as a Point of Departure",
+     "y": 2013
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 50:38"
+    }
+   ]
+  },
+  {
+   "id": "image",
+   "cat": "god",
+   "title": "Made in God's image?",
+   "a": {
+    "label": "The Quran: 'Nothing is like Him'",
+    "refs": [
+     "42:11",
+     "112:4"
+    ]
+   },
+   "b": {
+    "label": "Genesis",
+    "bible": [
+     "Gen.1.27",
+     "Gen.5.1"
+    ]
+   },
+   "refs": [
+    "42:11",
+    "112:4"
+   ],
+   "bible": [
+    "Gen.1.27",
+    "Gen.5.1"
+   ],
+   "summary": "Genesis says humans were made in God's image. The Quran stresses that nothing resembles God (42:11). Yet a hadith says 'God created Adam in his image' (Bukhari 6227), which Muslim theologians interpreted in different ways — some taking 'his' to mean Adam's own form.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "God is beyond comparison; the hadith is read carefully, often as Adam's image."
+    },
+    {
+     "who": "Jewish and Christian",
+     "text": "The image is human dignity and rule over creation, not God's body."
+    },
+    {
+     "who": "Academic",
+     "text": "The hadith shows Biblical ideas circulating in early Islam (Melchert)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Christopher Melchert",
+     "t": "God Created Adam in His Image",
+     "y": 2011,
+     "j": "Journal of Qur'anic Studies 13"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "Allah: God in the Qur'an",
+     "y": 2020
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 42:11"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 42:11"
+    }
+   ],
+   "hadith": [
+    "bukhari:6227"
+   ]
+  },
+  {
+   "id": "chosen",
+   "cat": "god",
+   "title": "A chosen people?",
+   "a": {
+    "label": "The Quran: favoured, but not unconditionally",
+    "refs": [
+     "2:47",
+     "2:124",
+     "5:18",
+     "62:6"
+    ]
+   },
+   "b": {
+    "label": "The Torah",
+    "bible": [
+     "Deut.7.6",
+     "Gen.17.7"
+    ]
+   },
+   "refs": [
+    "2:47",
+    "2:124",
+    "5:18",
+    "62:6"
+   ],
+   "bible": [
+    "Deut.7.6",
+    "Gen.17.7"
+   ],
+   "summary": "The Quran agrees that God favoured the Children of Israel above the worlds (2:47), but says the covenant does not pass to wrongdoers (2:124) and rejects the claim to be God's beloved (5:18). In the Torah, the covenant with Abraham's descendants through Isaac is everlasting (Genesis 17:7, 19).",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "Favour depends on faith and deeds; the covenant passed to the community of Muhammad."
+    },
+    {
+     "who": "Jewish",
+     "text": "The covenant is permanent, even when Israel sins."
+    },
+    {
+     "who": "Academic",
+     "text": "The Quran adopts and redefines a Biblical idea, as Christian writers had already done (Firestone)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Reuven Firestone",
+     "t": "Who Are the Real Chosen People? The Meaning of Chosenness in Judaism, Christianity and Islam",
+     "y": 2008
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:47"
+    }
+   ]
+  },
+  {
+   "id": "crucifixion",
+   "cat": "jesus",
+   "title": "Was Jesus crucified?",
+   "a": {
+    "label": "The Quran: 'they did not kill him or crucify him'",
+    "refs": [
+     "4:157-4:158"
+    ]
+   },
+   "b": {
+    "label": "The Gospels and Paul",
+    "bible": [
+     "Mark.15.24",
+     "Mark.15.37",
+     "1Cor.15.3"
+    ]
+   },
+   "refs": [
+    "4:157-4:158"
+   ],
+   "bible": [
+    "Mark.15.24",
+    "Mark.15.37",
+    "1Cor.15.3"
+   ],
+   "summary": "The four Gospels and Paul say Jesus died on the cross. The Quran says it only 'appeared so to them' and that God raised Jesus to himself. Most Muslim commentators say someone else was made to look like him and crucified.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "God saved Jesus; another was crucified in his place."
+    },
+    {
+     "who": "Christian",
+     "text": "The crucifixion is the centre of the faith; it is also one of the best-attested facts about Jesus."
+    },
+    {
+     "who": "Academic",
+     "text": "Historians accept the crucifixion; the Quran's verse may deny that the Jews killed him rather than that he died (Lawson; Reynolds)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Todd Lawson",
+     "t": "The Crucifixion and the Qur'an: A Study in the History of Muslim Thought",
+     "y": 2009
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Muslim Jesus: Dead or Alive?",
+     "y": 2009,
+     "j": "Bulletin of the School of Oriental and African Studies 72"
+    },
+    {
+     "a": "Neal Robinson",
+     "t": "Christ in Islam and Christianity",
+     "y": 1991
+    },
+    {
+     "a": "Sidney H. Griffith",
+     "t": "The Bible in Arabic: The Scriptures of the 'People of the Book' in the Language of Islam",
+     "y": 2013,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 4:157–158"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 4:157–158"
+    }
+   ]
+  },
+  {
+   "id": "return",
+   "cat": "jesus",
+   "title": "Jesus' return",
+   "a": {
+    "label": "The Quran and hadith: he will come back",
+    "refs": [
+     "43:61",
+     "4:159"
+    ]
+   },
+   "b": {
+    "label": "The New Testament",
+    "bible": [
+     "Acts.1.11",
+     "Matt.24.30"
+    ]
+   },
+   "refs": [
+    "43:61",
+    "4:159"
+   ],
+   "bible": [
+    "Acts.1.11",
+    "Matt.24.30"
+   ],
+   "summary": "Both expect Jesus to return. In hadith he descends as a just ruler who will 'break the cross, kill the pig and abolish the jizya' (Bukhari 2222), kill the Dajjal, live as a Muslim and die. In the New Testament he returns in glory to judge the living and the dead.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "Jesus returns to correct Christian belief and rule by Islamic law."
+    },
+    {
+     "who": "Christian",
+     "text": "Jesus returns as Lord and judge."
+    },
+    {
+     "who": "Academic",
+     "text": "Islamic end-time traditions draw on Christian apocalyptic and rework it (Cook)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    },
+    {
+     "a": "Tarif Khalidi",
+     "t": "The Muslim Jesus: Sayings and Stories in Islamic Literature",
+     "y": 2001
+    },
+    {
+     "a": "Sidney H. Griffith",
+     "t": "The Bible in Arabic: The Scriptures of the 'People of the Book' in the Language of Islam",
+     "y": 2013,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 43:61"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 43:61"
+    }
+   ],
+   "hadith": [
+    "bukhari:2222"
+   ]
+  },
+  {
+   "id": "virgin-birth",
+   "cat": "jesus",
+   "title": "The virgin birth: agreement, with differences",
+   "a": {
+    "label": "The Quran: Mary conceives without a man",
+    "refs": [
+     "19:16-19:35",
+     "3:42-3:47"
+    ]
+   },
+   "b": {
+    "label": "Matthew and Luke",
+    "bible": [
+     "Luke.1.26-35",
+     "Matt.1.18-25",
+     "Luke.2.7"
+    ]
+   },
+   "refs": [
+    "19:16-19:35",
+    "3:42-3:47"
+   ],
+   "bible": [
+    "Luke.1.26-35",
+    "Matt.1.18-25",
+    "Luke.2.7"
+   ],
+   "summary": "Both affirm the virginal conception. The Quran has no Joseph, no Bethlehem stable and no wise men; Mary gives birth alone under a palm tree, and baby Jesus speaks to defend her. Mary is the only woman named in the Quran, with a surah of her own.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "A miracle like Adam's creation (3:59), not a sign of divinity."
+    },
+    {
+     "who": "Christian",
+     "text": "The conception reveals Jesus as Son of God."
+    },
+    {
+     "who": "Academic",
+     "text": "The Quran's nativity matches Christian traditions outside the Gospels, such as the palm tree of the Kathisma church (Shoemaker; Mourad)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Stephen J. Shoemaker",
+     "t": "Christmas in the Qur'ān: The Qur'ānic Account of Jesus' Nativity and Palestinian Local Tradition",
+     "y": 2003,
+     "j": "Jerusalem Studies in Arabic and Islam 28"
+    },
+    {
+     "a": "Suleiman A. Mourad",
+     "t": "Mary in the Qur'ān: A Reexamination of Her Presentation",
+     "y": 2008,
+     "j": "in Gabriel Said Reynolds (ed.), The Qur'ān in Its Historical Context"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "Sidney H. Griffith",
+     "t": "The Bible in Arabic: The Scriptures of the 'People of the Book' in the Language of Islam",
+     "y": 2013,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 19:16–35"
+    }
+   ]
+  },
+  {
+   "id": "messiah",
+   "cat": "jesus",
+   "title": "'The Messiah' — what does it mean?",
+   "a": {
+    "label": "The Quran: al-Masīḥ ʿĪsā ibn Maryam",
+    "refs": [
+     "3:45",
+     "4:171",
+     "5:75"
+    ]
+   },
+   "b": {
+    "label": "The Bible",
+    "bible": [
+     "Matt.1.1",
+     "Isa.11.1",
+     "2Sam.7.12"
+    ]
+   },
+   "refs": [
+    "3:45",
+    "4:171",
+    "5:75"
+   ],
+   "bible": [
+    "Matt.1.1",
+    "Isa.11.1",
+    "2Sam.7.12"
+   ],
+   "summary": "The Quran calls Jesus 'the Messiah' eleven times but never explains the title, and does not link him to David. In the Bible the Messiah is God's anointed king from David's line.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "An honorific title of Jesus; commentators explained it as 'anointed' or 'traveller'."
+    },
+    {
+     "who": "Christian",
+     "text": "Jesus is the promised son of David who fulfils the prophets."
+    },
+    {
+     "who": "Academic",
+     "text": "The Quran uses a title already fixed as Jesus' name among Arabic-speaking Christians (Reynolds; Griffith)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "Sidney H. Griffith",
+     "t": "The Bible in Arabic: The Scriptures of the 'People of the Book' in the Language of Islam",
+     "y": 2013
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 3:45"
+    }
+   ]
+  },
+  {
+   "id": "word",
+   "cat": "jesus",
+   "title": "Jesus as God's 'Word'",
+   "a": {
+    "label": "The Quran: 'His word cast to Mary and a spirit from Him'",
+    "refs": [
+     "4:171",
+     "3:45"
+    ]
+   },
+   "b": {
+    "label": "John's Gospel",
+    "bible": [
+     "John.1.1",
+     "John.1.14"
+    ]
+   },
+   "refs": [
+    "4:171",
+    "3:45"
+   ],
+   "bible": [
+    "John.1.1",
+    "John.1.14"
+   ],
+   "summary": "The Quran calls Jesus 'a word from God' and 'a spirit from Him', language close to John's Gospel ('the Word became flesh'). But it insists he is a created servant, created like Adam by the word 'Be' (3:59).",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "Jesus came into being through God's creative word; the titles honour him without making him divine."
+    },
+    {
+     "who": "Christian",
+     "text": "The eternal Word of God became human in Jesus."
+    },
+    {
+     "who": "Academic",
+     "text": "The shared vocabulary became a key topic in early Muslim–Christian debate, e.g. John of Damascus (Griffith)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Sidney H. Griffith",
+     "t": "The Church in the Shadow of the Mosque",
+     "y": 2008
+    },
+    {
+     "a": "Mona Siddiqui",
+     "t": "Christians, Muslims, and Jesus",
+     "y": 2013
+    },
+    {
+     "a": "Sidney H. Griffith",
+     "t": "The Bible in Arabic: The Scriptures of the 'People of the Book' in the Language of Islam",
+     "y": 2013,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 4:171"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 4:171"
+    }
+   ]
+  },
+  {
+   "id": "which-son",
+   "cat": "prophets",
+   "title": "Which son did Abraham offer: Isaac or Ishmael?",
+   "a": {
+    "label": "The Quran: an unnamed son",
+    "refs": [
+     "37:99-37:113"
+    ]
+   },
+   "b": {
+    "label": "Genesis 22",
+    "bible": [
+     "Gen.22.2"
+    ]
+   },
+   "refs": [
+    "37:99-37:113"
+   ],
+   "bible": [
+    "Gen.22.2"
+   ],
+   "summary": "Genesis names Isaac, 'your only son'. The Quran does not name the son, and mentions Isaac's birth as good news after the story (37:112). Early Muslim scholars were divided; from about the 9th century most said Ishmael.",
+   "views": [
+    {
+     "who": "Muslim (majority)",
+     "text": "Ishmael, the firstborn; the sacrifice is remembered at the Hajj."
+    },
+    {
+     "who": "Jewish and Christian",
+     "text": "Isaac, as Genesis says."
+    },
+    {
+     "who": "Academic",
+     "text": "Early commentators largely favoured Isaac; the shift to Ishmael reflects Arab identity with Ishmael (Firestone)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Reuven Firestone",
+     "t": "Journeys in Holy Lands: The Evolution of the Abraham-Ishmael Legends in Islamic Exegesis",
+     "y": 1990
+    },
+    {
+     "a": "Paula Ann Lowin",
+     "t": "The Making of a Forefather: Abraham in Islamic and Jewish Exegetical Narratives",
+     "y": 2006
+    },
+    {
+     "a": "Brannon M. Wheeler",
+     "t": "Prophets in the Quran: An Introduction to the Quran and Muslim Exegesis",
+     "y": 2002,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 37:99–113"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 37:99–113"
+    }
+   ]
+  },
+  {
+   "id": "kaaba",
+   "cat": "prophets",
+   "title": "Did Abraham build the Kaaba?",
+   "a": {
+    "label": "The Quran: Abraham and Ishmael raise the House",
+    "refs": [
+     "2:125-2:129",
+     "3:96-3:97",
+     "14:37"
+    ]
+   },
+   "b": {
+    "label": "Genesis",
+    "bible": [
+     "Gen.12.6",
+     "Gen.21.14-21"
+    ]
+   },
+   "refs": [
+    "2:125-2:129",
+    "3:96-3:97",
+    "14:37"
+   ],
+   "bible": [
+    "Gen.12.6",
+    "Gen.21.14-21"
+   ],
+   "summary": "The Quran says Abraham and Ishmael raised the foundations of 'the House' and prayed for a messenger from their descendants. Genesis places Abraham in Canaan and sends Hagar and Ishmael to the wilderness of Paran, and never mentions Mecca.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "Mecca's sanctuary goes back to Abraham, restoring pure monotheism."
+    },
+    {
+     "who": "Academic",
+     "text": "The Abrahamic origin of the Kaaba is not attested outside Islamic sources; it ties the new religion to Abraham (Hawting; Firestone)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Gerald R. Hawting",
+     "t": "The Idea of Idolatry and the Emergence of Islam",
+     "y": 1999
+    },
+    {
+     "a": "Reuven Firestone",
+     "t": "Journeys in Holy Lands: The Evolution of the Abraham-Ishmael Legends in Islamic Exegesis",
+     "y": 1990
+    },
+    {
+     "a": "Brannon M. Wheeler",
+     "t": "Prophets in the Quran: An Introduction to the Quran and Muslim Exegesis",
+     "y": 2002,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:125–129"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 2:125–129"
+    }
+   ]
+  },
+  {
+   "id": "sinless-prophets",
+   "cat": "prophets",
+   "title": "Do prophets sin?",
+   "a": {
+    "label": "The Quran: prophets as models",
+    "refs": [
+     "38:21-38:25",
+     "20:121",
+     "33:21"
+    ]
+   },
+   "b": {
+    "label": "The Bible",
+    "bible": [
+     "2Sam.11.2-4",
+     "Gen.9.21",
+     "Gen.19.33"
+    ]
+   },
+   "refs": [
+    "38:21-38:25",
+    "20:121",
+    "33:21"
+   ],
+   "bible": [
+    "2Sam.11.2-4",
+    "Gen.9.21",
+    "Gen.19.33"
+   ],
+   "summary": "The Bible tells of Noah's drunkenness, Lot's daughters, and David's adultery with Bathsheba and murder of Uriah. The Quran omits these; David asks forgiveness after a parable of two litigants (38:21–25) with no Bathsheba. Muslim theology developed the doctrine that prophets are protected from serious sin (ʿiṣma).",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "Prophets are protected from major sins; the Biblical stories are corruptions."
+    },
+    {
+     "who": "Jewish and Christian",
+     "text": "The Bible shows heroes' failures honestly."
+    },
+    {
+     "who": "Academic",
+     "text": "The Quran presents prophets as idealised types; ʿiṣma was developed by later theologians (Wheeler)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Brannon M. Wheeler",
+     "t": "Prophets in the Quran: An Introduction to the Quran and Muslim Exegesis",
+     "y": 2002
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 38:21–25"
+    }
+   ]
+  },
+  {
+   "id": "solomon",
+   "cat": "prophets",
+   "title": "Solomon: a faithful prophet or an idolater in old age?",
+   "a": {
+    "label": "The Quran: 'Solomon did not disbelieve'",
+    "refs": [
+     "2:102",
+     "27:15-27:44",
+     "34:12-34:14",
+     "38:30-38:40"
+    ]
+   },
+   "b": {
+    "label": "1 Kings",
+    "bible": [
+     "1Kgs.11.4",
+     "1Kgs.11.9"
+    ]
+   },
+   "refs": [
+    "2:102",
+    "27:15-27:44",
+    "34:12-34:14",
+    "38:30-38:40"
+   ],
+   "bible": [
+    "1Kgs.11.4",
+    "1Kgs.11.9"
+   ],
+   "summary": "In 1 Kings, Solomon's wives turn his heart to other gods. In the Quran he is a prophet who commands jinn, the winds and the birds, and 2:102 states that he did not disbelieve; it was the devils who taught magic.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "Solomon was a righteous prophet-king."
+    },
+    {
+     "who": "Jewish and Christian",
+     "text": "Solomon's later failure explains the division of the kingdom."
+    },
+    {
+     "who": "Academic",
+     "text": "The Quran's Solomon follows Jewish legends of his power over demons (Lassner; Reynolds)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Jacob Lassner",
+     "t": "Demonizing the Queen of Sheba",
+     "y": 1993
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "Brannon M. Wheeler",
+     "t": "Prophets in the Quran: An Introduction to the Quran and Muslim Exegesis",
+     "y": 2002,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:102"
+    }
+   ]
+  },
+  {
+   "id": "calf",
+   "cat": "prophets",
+   "title": "Who made the golden calf?",
+   "a": {
+    "label": "The Quran: al-Sāmirī",
+    "refs": [
+     "20:85-20:97",
+     "7:148-7:150"
+    ]
+   },
+   "b": {
+    "label": "Exodus 32",
+    "bible": [
+     "Exod.32.2-4",
+     "Exod.32.24"
+    ]
+   },
+   "refs": [
+    "20:85-20:97",
+    "7:148-7:150"
+   ],
+   "bible": [
+    "Exod.32.2-4",
+    "Exod.32.24"
+   ],
+   "summary": "In Exodus, Aaron makes the calf. In the Quran, a man called al-Sāmirī makes it, while Aaron tries to stop the people and is blamed only for not resisting harder.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "Aaron, a prophet, could not have made an idol."
+    },
+    {
+     "who": "Academic",
+     "text": "'Samiri' may echo the Samaritans or the calf cult of Samaria (1 Kings 12:28–29), an anachronism for Moses' time (Reynolds; Rubin)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "Uri Rubin",
+     "t": "Between Bible and Qur'ān: The Children of Israel and the Islamic Self-Image",
+     "y": 1999
+    },
+    {
+     "a": "Brannon M. Wheeler",
+     "t": "Prophets in the Quran: An Introduction to the Quran and Muslim Exegesis",
+     "y": 2002,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 20:85–97"
+    }
+   ]
+  },
+  {
+   "id": "noah-family",
+   "cat": "prophets",
+   "title": "Was all of Noah's family saved?",
+   "a": {
+    "label": "The Quran: one son drowns; his wife was unfaithful",
+    "refs": [
+     "11:42-11:46",
+     "66:10"
+    ]
+   },
+   "b": {
+    "label": "Genesis",
+    "bible": [
+     "Gen.7.7",
+     "Gen.7.13"
+    ]
+   },
+   "refs": [
+    "11:42-11:46",
+    "66:10"
+   ],
+   "bible": [
+    "Gen.7.7",
+    "Gen.7.13"
+   ],
+   "summary": "Genesis says Noah, his wife, his three sons and their wives entered the ark. The Quran has a son who refuses to board and drowns, and names Noah's wife as an unbeliever (66:10).",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "Faith, not family, saves."
+    },
+    {
+     "who": "Academic",
+     "text": "The drowned son fits the Quran's theme that kinship cannot save unbelievers; it has no clear earlier source (Reynolds)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "Brannon M. Wheeler",
+     "t": "Prophets in the Quran: An Introduction to the Quran and Muslim Exegesis",
+     "y": 2002
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 11:42–46"
+    }
+   ]
+  },
+  {
+   "id": "ishmael",
+   "cat": "prophets",
+   "title": "Ishmael: a prophet or 'a wild donkey of a man'?",
+   "a": {
+    "label": "The Quran: a messenger and prophet",
+    "refs": [
+     "19:54-19:55",
+     "2:127-2:129"
+    ]
+   },
+   "b": {
+    "label": "Genesis",
+    "bible": [
+     "Gen.16.12",
+     "Gen.21.10"
+    ]
+   },
+   "refs": [
+    "19:54-19:55",
+    "2:127-2:129"
+   ],
+   "bible": [
+    "Gen.16.12",
+    "Gen.21.10"
+   ],
+   "summary": "Genesis says Ishmael will be 'a wild donkey of a man', against everyone, and Sarah has him cast out. The Quran calls him true to his promise, a messenger and a prophet, and partner in building the Kaaba.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "Ishmael is the ancestor of the Arabs and of Muhammad."
+    },
+    {
+     "who": "Academic",
+     "text": "Genesis reflects Israelite views of neighbouring Arab tribes; Islam reverses the perspective (Firestone)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Reuven Firestone",
+     "t": "Journeys in Holy Lands: The Evolution of the Abraham-Ishmael Legends in Islamic Exegesis",
+     "y": 1990
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "Brannon M. Wheeler",
+     "t": "Prophets in the Quran: An Introduction to the Quran and Muslim Exegesis",
+     "y": 2002,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 19:54–55"
+    }
+   ]
+  },
+  {
+   "id": "sabbath",
+   "cat": "law",
+   "title": "The Sabbath",
+   "a": {
+    "label": "The Quran: a burden for those who disputed it",
+    "refs": [
+     "16:124",
+     "62:9",
+     "4:154"
+    ]
+   },
+   "b": {
+    "label": "The Torah",
+    "bible": [
+     "Exod.20.8-11",
+     "Exod.31.16"
+    ]
+   },
+   "refs": [
+    "16:124",
+    "62:9",
+    "4:154"
+   ],
+   "bible": [
+    "Exod.20.8-11",
+    "Exod.31.16"
+   ],
+   "summary": "The Torah makes the Sabbath an everlasting sign between God and Israel. The Quran says the Sabbath was imposed only on 'those who differed about it' and sets Friday as the day of congregational prayer, without a day of rest.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "The Sabbath was for the Israelites; Friday prayer is for Muslims, who may work before and after."
+    },
+    {
+     "who": "Jewish",
+     "text": "The Sabbath is permanent."
+    },
+    {
+     "who": "Academic",
+     "text": "Echoes Christian arguments that the Sabbath law was temporary (Zellentin)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Holger M. Zellentin",
+     "t": "The Qur'ān's Legal Culture: The Didascalia Apostolorum as a Point of Departure",
+     "y": 2013
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "Wael B. Hallaq",
+     "t": "The Origins and Evolution of Islamic Law",
+     "y": 2005,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 16:124"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "cat": "law",
+   "title": "Food laws",
+   "a": {
+    "label": "The Quran: Jewish laws were a punishment",
+    "refs": [
+     "6:145-6:146",
+     "4:160",
+     "5:5",
+     "3:93"
+    ]
+   },
+   "b": {
+    "label": "Leviticus",
+    "bible": [
+     "Lev.11.1-8",
+     "Deut.14.3"
+    ]
+   },
+   "refs": [
+    "6:145-6:146",
+    "4:160",
+    "5:5",
+    "3:93"
+   ],
+   "bible": [
+    "Lev.11.1-8",
+    "Deut.14.3"
+   ],
+   "summary": "Leviticus presents its food laws as holiness. The Quran forbids only carrion, blood, pork and what is offered to idols (6:145), and says certain foods were forbidden to the Jews 'for their wrongdoing' (4:160, 6:146). It allows the food of the People of the Book (5:5).",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "Jewish restrictions were extra burdens; Islam restores a lighter law."
+    },
+    {
+     "who": "Jewish",
+     "text": "The laws express Israel's holiness."
+    },
+    {
+     "who": "Academic",
+     "text": "The Quran's list matches the 'apostolic decree' for Gentile Christians in Acts 15:29 (Freidenreich; Zellentin)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "David M. Freidenreich",
+     "t": "Foreigners and Their Food: Constructing Otherness in Jewish, Christian, and Islamic Law",
+     "y": 2011
+    },
+    {
+     "a": "Holger M. Zellentin",
+     "t": "The Qur'ān's Legal Culture: The Didascalia Apostolorum as a Point of Departure",
+     "y": 2013
+    },
+    {
+     "a": "Wael B. Hallaq",
+     "t": "The Origins and Evolution of Islamic Law",
+     "y": 2005,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 6:145–146"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 6:145–146"
+    }
+   ]
+  },
+  {
+   "id": "divorce",
+   "cat": "law",
+   "title": "Remarrying a divorced wife",
+   "a": {
+    "label": "The Quran: only after she marries another",
+    "refs": [
+     "2:229-2:230"
+    ]
+   },
+   "b": {
+    "label": "The Torah and Jesus",
+    "bible": [
+     "Deut.24.1-4",
+     "Mark.10.11-12"
+    ]
+   },
+   "refs": [
+    "2:229-2:230"
+   ],
+   "bible": [
+    "Deut.24.1-4",
+    "Mark.10.11-12"
+   ],
+   "summary": "Deuteronomy forbids a man to remarry his former wife after she has married someone else. The Quran, after a third divorce, allows remarriage only after she has married another man. Jesus forbids divorce and remarriage altogether (Mark 10:11–12).",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "The rule discourages hasty divorce."
+    },
+    {
+     "who": "Academic",
+     "text": "An almost exact reversal of Deuteronomy 24:4, though there is no sign of direct dependence (Reynolds)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "Kecia Ali",
+     "t": "Marriage and Slavery in Early Islam",
+     "y": 2010
+    },
+    {
+     "a": "Wael B. Hallaq",
+     "t": "The Origins and Evolution of Islamic Law",
+     "y": 2005,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:229–230"
+    }
+   ]
+  },
+  {
+   "id": "polygyny",
+   "cat": "law",
+   "title": "How many wives?",
+   "a": {
+    "label": "The Quran: up to four, if treated justly",
+    "refs": [
+     "4:3",
+     "4:129"
+    ]
+   },
+   "b": {
+    "label": "The Bible",
+    "bible": [
+     "Deut.21.15",
+     "Gen.29.28",
+     "1Tim.3.2",
+     "Matt.19.5"
+    ]
+   },
+   "refs": [
+    "4:3",
+    "4:129"
+   ],
+   "bible": [
+    "Deut.21.15",
+    "Gen.29.28",
+    "1Tim.3.2",
+    "Matt.19.5"
+   ],
+   "summary": "The Quran limits a man to four wives and warns he cannot be equally just (4:129). The Hebrew Bible regulates polygamy without a limit (Abraham, Jacob, David, Solomon); the New Testament speaks of 'the two' becoming one flesh and requires church leaders to have one wife.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "A limit and a condition, which many modern scholars read as favouring monogamy."
+    },
+    {
+     "who": "Christian",
+     "text": "Monogamy is the creation ideal."
+    },
+    {
+     "who": "Academic",
+     "text": "Both traditions grew out of societies where polygyny was normal (Ali)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Kecia Ali",
+     "t": "Marriage and Slavery in Early Islam",
+     "y": 2010
+    },
+    {
+     "a": "Amina Wadud",
+     "t": "Qur'an and Woman: Rereading the Sacred Text from a Woman's Perspective",
+     "y": 1999
+    },
+    {
+     "a": "Wael B. Hallaq",
+     "t": "The Origins and Evolution of Islamic Law",
+     "y": 2005,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 4:3"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 4:3"
+    }
+   ]
+  },
+  {
+   "id": "eye-for-eye",
+   "cat": "law",
+   "title": "An eye for an eye",
+   "a": {
+    "label": "The Quran: the Torah's law, and charity",
+    "refs": [
+     "5:45",
+     "2:178"
+    ]
+   },
+   "b": {
+    "label": "Exodus and Matthew",
+    "bible": [
+     "Exod.21.23-25",
+     "Matt.5.38-39"
+    ]
+   },
+   "refs": [
+    "5:45",
+    "2:178"
+   ],
+   "bible": [
+    "Exod.21.23-25",
+    "Matt.5.38-39"
+   ],
+   "summary": "5:45 quotes the Torah's 'life for life, eye for eye' and adds that giving it up as charity is atonement. Jesus in the Sermon on the Mount sets aside retaliation: 'turn the other cheek'.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "Justice with the option of mercy: compensation (diya) or forgiveness."
+    },
+    {
+     "who": "Christian",
+     "text": "Jesus calls for non-retaliation."
+    },
+    {
+     "who": "Academic",
+     "text": "The Quran places itself between the Torah and the Gospel, quoting both (Reynolds)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "Rudolph Peters",
+     "t": "Crime and Punishment in Islamic Law",
+     "y": 2005
+    },
+    {
+     "a": "Wael B. Hallaq",
+     "t": "The Origins and Evolution of Islamic Law",
+     "y": 2005,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 5:45"
+    }
+   ]
+  },
+  {
+   "id": "interest",
+   "cat": "law",
+   "title": "Lending at interest",
+   "a": {
+    "label": "The Quran: ribā forbidden",
+    "refs": [
+     "2:275-2:279",
+     "3:130"
+    ]
+   },
+   "b": {
+    "label": "Deuteronomy",
+    "bible": [
+     "Deut.23.19-20",
+     "Exod.22.25"
+    ]
+   },
+   "refs": [
+    "2:275-2:279",
+    "3:130"
+   ],
+   "bible": [
+    "Deut.23.19-20",
+    "Exod.22.25"
+   ],
+   "summary": "Deuteronomy forbids charging interest to a fellow Israelite but allows it to a foreigner. The Quran forbids ribā for everyone and threatens war from God against those who keep taking it (2:279).",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "All interest (or exploitative interest) is forbidden; Islamic banking developed as a result."
+    },
+    {
+     "who": "Academic",
+     "text": "Jurists debated whether ribā means all interest or usurious doubling (3:130) (Hallaq)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Wael B. Hallaq",
+     "t": "Sharīʿa: Theory, Practice, Transformations",
+     "y": 2009
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "Wael B. Hallaq",
+     "t": "The Origins and Evolution of Islamic Law",
+     "y": 2005,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:275–279"
+    }
+   ]
+  },
+  {
+   "id": "wine",
+   "cat": "law",
+   "title": "Wine",
+   "a": {
+    "label": "The Quran: forbidden",
+    "refs": [
+     "5:90-5:91",
+     "2:219",
+     "47:15"
+    ]
+   },
+   "b": {
+    "label": "The Bible",
+    "bible": [
+     "Ps.104.15",
+     "John.2.9",
+     "Prov.20.1"
+    ]
+   },
+   "refs": [
+    "5:90-5:91",
+    "2:219",
+    "47:15"
+   ],
+   "bible": [
+    "Ps.104.15",
+    "John.2.9",
+    "Prov.20.1"
+   ],
+   "summary": "The Bible praises wine that 'gladdens the heart', Jesus turns water into wine, and the Eucharist uses wine; drunkenness is condemned. The Quran moves from caution (2:219) to prohibition (5:90), while promising rivers of wine in paradise (47:15).",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "Intoxicants are forbidden in this life."
+    },
+    {
+     "who": "Academic",
+     "text": "The stages of prohibition are a classic case of abrogation (Burton)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "John Burton",
+     "t": "The Sources of Islamic Law: Islamic Theories of Abrogation",
+     "y": 1990
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "Wael B. Hallaq",
+     "t": "The Origins and Evolution of Islamic Law",
+     "y": 2005,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 5:90–91"
+    }
+   ]
+  },
+  {
+   "id": "daughters-inherit",
+   "cat": "law",
+   "title": "Do daughters inherit?",
+   "a": {
+    "label": "The Quran: always, half a son's share",
+    "refs": [
+     "4:11-4:12",
+     "4:176"
+    ]
+   },
+   "b": {
+    "label": "Numbers",
+    "bible": [
+     "Num.27.8"
+    ]
+   },
+   "refs": [
+    "4:11-4:12",
+    "4:176"
+   ],
+   "bible": [
+    "Num.27.8"
+   ],
+   "summary": "In Numbers, daughters inherit only when there is no son. The Quran gives daughters, wives and mothers fixed shares in every case, with a son receiving twice a daughter's share.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "Women gained guaranteed rights; men's larger share matches their duty to support the family."
+    },
+    {
+     "who": "Academic",
+     "text": "An improvement on many contemporary systems, though modern reformers debate the unequal shares (Ali; Powers)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "David S. Powers",
+     "t": "Studies in Qur'an and Hadith: The Formation of the Islamic Law of Inheritance",
+     "y": 1986
+    },
+    {
+     "a": "Kecia Ali",
+     "t": "Sexual Ethics and Islam",
+     "y": 2006
+    },
+    {
+     "a": "Wael B. Hallaq",
+     "t": "The Origins and Evolution of Islamic Law",
+     "y": 2005,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 4:11–12"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 4:11–12"
+    }
+   ]
+  },
+  {
+   "id": "original-sin",
+   "cat": "salvation",
+   "title": "Original sin",
+   "a": {
+    "label": "The Quran: Adam was forgiven; no one bears another's burden",
+    "refs": [
+     "2:37",
+     "20:121-20:122",
+     "6:164",
+     "53:38"
+    ]
+   },
+   "b": {
+    "label": "Paul",
+    "bible": [
+     "Rom.5.12",
+     "1Cor.15.22"
+    ]
+   },
+   "refs": [
+    "2:37",
+    "20:121-20:122",
+    "6:164",
+    "53:38"
+   ],
+   "bible": [
+    "Rom.5.12",
+    "1Cor.15.22"
+   ],
+   "summary": "The Quran says Adam repented and was forgiven, and that no soul bears another's burden. Paul teaches that sin and death came to all through Adam. The full doctrine of original sin was developed by Augustine (died 430); Judaism also rejects it.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "Every person is born in a natural state (fiṭra) and is responsible only for their own deeds."
+    },
+    {
+     "who": "Christian",
+     "text": "All share Adam's fallen state and need redemption in Christ."
+    },
+    {
+     "who": "Academic",
+     "text": "The Quran's position agrees with Jewish and Eastern Christian views more than with Augustine's (Reynolds)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "Kate Zebiri",
+     "t": "Muslims and Christians Face to Face",
+     "y": 1997
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:37"
+    }
+   ]
+  },
+  {
+   "id": "atonement",
+   "cat": "salvation",
+   "title": "Can someone die for another's sins?",
+   "a": {
+    "label": "The Quran: 'no bearer bears another's burden'",
+    "refs": [
+     "6:164",
+     "35:18",
+     "39:7"
+    ]
+   },
+   "b": {
+    "label": "The Bible",
+    "bible": [
+     "Lev.17.11",
+     "Mark.10.45",
+     "Heb.9.22"
+    ]
+   },
+   "refs": [
+    "6:164",
+    "35:18",
+    "39:7"
+   ],
+   "bible": [
+    "Lev.17.11",
+    "Mark.10.45",
+    "Heb.9.22"
+   ],
+   "summary": "The Torah's sacrifices atone for sin, and the New Testament presents Jesus' death as a ransom for many. The Quran denies that anyone can carry another's sins; forgiveness comes from God through repentance.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "God forgives directly; no sacrifice is needed."
+    },
+    {
+     "who": "Christian",
+     "text": "Christ's death is the atonement for the world."
+    },
+    {
+     "who": "Academic",
+     "text": "The Quran's denial of the crucifixion and of vicarious atonement fit together (Siddiqui)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Mona Siddiqui",
+     "t": "Christians, Muslims, and Jesus",
+     "y": 2013
+    },
+    {
+     "a": "Neal Robinson",
+     "t": "Christ in Islam and Christianity",
+     "y": 1991
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 6:164"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 6:164"
+    }
+   ]
+  },
+  {
+   "id": "paradise",
+   "cat": "salvation",
+   "title": "What is paradise like?",
+   "a": {
+    "label": "The Quran: gardens, rivers, couches and companions",
+    "refs": [
+     "47:15",
+     "55:46-55:76",
+     "56:15-56:38"
+    ]
+   },
+   "b": {
+    "label": "The New Testament",
+    "bible": [
+     "Matt.22.30",
+     "Rev.21.4",
+     "1Cor.15.44"
+    ]
+   },
+   "refs": [
+    "47:15",
+    "55:46-55:76",
+    "56:15-56:38"
+   ],
+   "bible": [
+    "Matt.22.30",
+    "Rev.21.4",
+    "1Cor.15.44"
+   ],
+   "summary": "The Quran describes gardens with rivers of water, milk, wine and honey, fruits, couches and companions (ḥūr). Jesus says that at the resurrection people neither marry nor are given in marriage; Revelation describes a new Jerusalem with no more death or tears.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "Physical and spiritual delights; many theologians stress that seeing God is the greatest reward."
+    },
+    {
+     "who": "Academic",
+     "text": "The images resemble Syriac Christian hymns on paradise, especially Ephrem's (Andrae; Lange)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Tor Andrae",
+     "t": "Der Ursprung des Islams und das Christentum",
+     "y": 1926
+    },
+    {
+     "a": "Christian Lange",
+     "t": "Paradise and Hell in Islamic Traditions",
+     "y": 2016
+    },
+    {
+     "a": "Nerina Rustomji",
+     "t": "The Garden and the Fire: Heaven and Hell in Islamic Culture",
+     "y": 2009
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 47:15"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 47:15"
+    }
+   ]
+  },
+  {
+   "id": "injil",
+   "cat": "scripture",
+   "title": "The Gospel: a book given to Jesus?",
+   "a": {
+    "label": "The Quran: God gave Jesus the Injīl",
+    "refs": [
+     "5:46-5:47",
+     "3:3",
+     "57:27"
+    ]
+   },
+   "b": {
+    "label": "The New Testament",
+    "bible": [
+     "Luke.1.1-4",
+     "John.20.31"
+    ]
+   },
+   "refs": [
+    "5:46-5:47",
+    "3:3",
+    "57:27"
+   ],
+   "bible": [
+    "Luke.1.1-4",
+    "John.20.31"
+   ],
+   "summary": "The Quran speaks of the Gospel (Injīl) as a book revealed to Jesus, like the Torah to Moses. The New Testament contains four Gospels written by followers about Jesus, decades after his death; Jesus himself wrote nothing that survives.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "The original Injīl was revealed to Jesus; the present Gospels are human accounts that contain parts of it."
+    },
+    {
+     "who": "Christian",
+     "text": "The 'gospel' is the good news about Jesus, recorded by the evangelists."
+    },
+    {
+     "who": "Academic",
+     "text": "The singular 'Injīl' (from Greek euangelion) may reflect Syriac Christian usage or the Diatessaron, a single harmonised Gospel (Griffith)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Sidney H. Griffith",
+     "t": "The Bible in Arabic: The Scriptures of the 'People of the Book' in the Language of Islam",
+     "y": 2013
+    },
+    {
+     "a": "Gordon Nickel",
+     "t": "Narratives of Tampering in the Earliest Commentaries on the Qur'ān",
+     "y": 2011
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 5:46–47"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 5:46–47"
+    }
+   ]
+  },
+  {
+   "id": "pharaoh-drowns",
+   "cat": "story",
+   "title": "Pharaoh at the sea",
+   "a": {
+    "label": "The Quran: Pharaoh repents too late; his body is kept as a sign",
+    "refs": [
+     "10:90-10:92",
+     "28:40"
+    ]
+   },
+   "b": {
+    "label": "Exodus",
+    "bible": [
+     "Exod.14.28",
+     "Ps.136.15"
+    ]
+   },
+   "refs": [
+    "10:90-10:92",
+    "28:40"
+   ],
+   "bible": [
+    "Exod.14.28",
+    "Ps.136.15"
+   ],
+   "summary": "Exodus says the sea covered Pharaoh's army and not one remained; it does not describe Pharaoh's own death. The Quran has Pharaoh declare faith as he drowns, too late, and God preserve his body as a sign for later generations (10:92).",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "Pharaoh's body was preserved; some modern writers link this to Egyptian mummies."
+    },
+    {
+     "who": "Academic",
+     "text": "Jewish legend also has Pharaoh repent at the sea (Pirqe de-Rabbi Eliezer 43); historians find no Egyptian record of the Exodus (Reynolds; Kugel)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "James L. Kugel",
+     "t": "Traditions of the Bible",
+     "y": 1998
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'ān and Its Biblical Subtext",
+     "y": 2010,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 10:90–92"
+    }
+   ]
+  },
+  {
+   "id": "moses-adopted",
+   "cat": "story",
+   "title": "Who adopted baby Moses?",
+   "a": {
+    "label": "The Quran: Pharaoh's wife",
+    "refs": [
+     "28:8-28:9",
+     "66:11"
+    ]
+   },
+   "b": {
+    "label": "Exodus",
+    "bible": [
+     "Exod.2.5-10"
+    ]
+   },
+   "refs": [
+    "28:8-28:9",
+    "66:11"
+   ],
+   "bible": [
+    "Exod.2.5-10"
+   ],
+   "summary": "Exodus says Pharaoh's daughter found Moses in the Nile and raised him. The Quran says it was Pharaoh's wife, who later appears as a model believer (66:11), known in tradition as Asiya.",
+   "views": [
+    {
+     "who": "Muslim",
+     "text": "Pharaoh's wife Asiya was among the best women."
+    },
+    {
+     "who": "Academic",
+     "text": "One of several details in which the Quran's Moses story differs from Exodus (Reynolds; Wheeler)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "Brannon M. Wheeler",
+     "t": "Prophets in the Quran: An Introduction to the Quran and Muslim Exegesis",
+     "y": 2002
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'ān and Its Biblical Subtext",
+     "y": 2010,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 28:8–9"
+    }
+   ]
+  }
+ ]
+}

@@ -9,6 +9,7 @@ export const TABS = {
   manuscripts: { file: "manuscripts.json", icon: "📜", label: "The oldest copies", q: "Is the text the same everywhere?", color: "#8a5a2b" },
   composition: { file: "composition.json", icon: "🏛", label: "How the Quran came together", q: "Who compiled it, and when?", color: "#5b6b2b" },
   early: { file: "early-sources.json", icon: "🗿", label: "Outside sources: the earliest records", q: "Who compiled it, and when?", color: "#6a5acd" },
+  quranbible: { file: "quran-bible.json", icon: "📖", label: "The Quran and the Bible: where they differ", q: "Where do its stories come from?", color: "#2b6a8a" },
   parallels: { file: "parallels.json", icon: "📚", label: "The Quran and earlier Jewish and Christian writings", q: "Where do its stories come from?", color: "#2b6a8a" },
   abrogation: { file: "abrogation.json", icon: "↺", label: "Abrogation: verses that replace verses", q: "Does it agree with itself?", color: "#5b6b2b" },
   contradictions: { file: "contradictions.json", icon: "⇆", label: "Passages that appear to conflict", q: "Does it agree with itself?", color: "#a33b3b" },
@@ -76,7 +77,7 @@ export function entryBody(k, d, it) {
     it.a && it.b ? h("div", { class: "disc-cols" },
       h("div", { class: "disc-col" }, h("div", { class: "disc-label" }, it.a.label), it.a.refs.slice(0, 2).map((r) => passageBox(r, { max: 6 }))),
       h("div", { class: "disc-arrow" }, "⇆"),
-      h("div", { class: "disc-col" }, h("div", { class: "disc-label" }, it.b.label), it.b.refs.slice(0, 2).map((r) => passageBox(r, { max: 6 })))) : null,
+      h("div", { class: "disc-col" }, h("div", { class: "disc-label" }, it.b.label), it.b.bible ? h("ul", { class: "small" }, it.b.bible.map((b) => h("li", {}, bibleLink(b))), h("li", { class: "muted" }, "Opens the passage on biblestruth.com, with the Hebrew and Greek")) : it.b.refs.slice(0, 2).map((r) => passageBox(r, { max: 6 })))) : null,
     it.from && it.to ? h("div", { class: "disc-cols" },
       h("div", { class: "disc-col" }, h("div", { class: "disc-label" }, "Earlier ruling"), it.from.slice(0, 2).map((r) => passageBox(r, { max: 5 }))),
       h("div", { class: "disc-arrow" }, "→"),
@@ -97,7 +98,7 @@ export function entryBody(k, d, it) {
     it.bible?.length ? h("p", { class: "small" }, h("b", {}, "In the Bible (biblestruth.com): "), it.bible.map((b, i) => [i ? " · " : "", bibleLink(b)])) : null,
     it.sources?.some((x) => !x.g) ? h("div", { class: "refs-block" }, h("h4", {}, "Scholars and sources"), sourcesList(it.sources.filter((x) => !x.g))) : null,
     it.sources?.some((x) => x.g) ? h("div", { class: "refs-block" }, h("h4", {}, "Further reading on this topic"), sourcesList(it.sources.filter((x) => x.g))) : null,
-    ["contradictions", "prophecies", "variants", "parallels", "abrogation", "claims"].includes(k) ? h("label", { class: "field small" }, "Your verdict: ",
+    ["contradictions", "prophecies", "variants", "parallels", "abrogation", "claims", "quranbible"].includes(k) ? h("label", { class: "field small" }, "Your verdict: ",
       h("select", { onchange: (e) => store.set("verdicts", `${k}:${it.id}`, e.target.value || null) }, h("option", { value: "" }, "—"),
         VERDICTS.map((v) => h("option", { selected: store.get("verdicts", `${k}:${it.id}`) === v }, v)))) : null,
   ];
@@ -126,7 +127,7 @@ export async function viewTab([k], q) {
         h("div", { class: "disc-head" }, h("button", { class: "linkish disc-title", onclick: () => entryPanel(k, it.id) }, it.title), h("span", { class: "chips" }, catChip(d, it), statusChip(d, it))),
         it.img ? h("div", { class: "card-thumb" }, docFigure(it.img, it.title, { small: true })) : null,
         h("p", { class: "disc-why" }, it.summary),
-        h("div", { class: "row small" }, (it.refs || []).slice(0, 4).map((r) => refLink(r)), (it.coverage || []).slice(0, 3).map((r) => refLink(r)),
+        h("div", { class: "row small" }, (it.refs || []).slice(0, 4).map((r) => refLink(r)), (it.coverage || []).slice(0, 3).map((r) => refLink(r)), (it.bible || []).slice(0, 2).map((b) => bibleLink(b)),
           h("button", { class: "btn small", onclick: () => entryPanel(k, it.id) }, "Details, views and sources")));
     }) : h("p", { class: "muted" }, "No entries match."));
   };
