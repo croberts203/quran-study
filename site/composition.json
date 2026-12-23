@@ -436,8 +436,19 @@
    "consensus": "majority",
    "refs": [],
    "summary": "Most historians now read the Quran as part of the religious world of late antiquity — in conversation with Jewish, Christian and Arabian traditions — rather than as isolated from them (Neuwirth; Sinai; Reynolds; Griffith). See Earlier writings.",
-   "details": [],
-   "views": [],
+   "details": [
+    "The approach builds on Abraham Geiger (1833) but, unlike older 'influence' studies, treats the Quran as an active participant that answers and reshapes earlier traditions."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "The Quran is God's word; its engagement with Jewish and Christian ideas is God addressing those communities."
+    },
+    {
+     "who": "Academic",
+     "text": "Reading the Quran in its late antique setting explains much of its vocabulary and many of its arguments (Neuwirth; Sinai)."
+    }
+   ],
    "sources": [
     {
      "a": "Angelika Neuwirth",

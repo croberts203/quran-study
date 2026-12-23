@@ -57,7 +57,9 @@
    "title": "Ignaz Goldziher (1890)",
    "cat": "western",
    "summary": "In Muhammedanische Studien, Goldziher argued that most hadith reflect the political, legal and theological disputes of the first two Islamic centuries rather than Muhammad's own time — rival factions put their views into the Prophet's mouth.",
-   "details": [],
+   "details": [
+    "Published in German in 1889–90, translated into English as Muslim Studies (1967–71). It remains the starting point of Western hadith criticism."
+   ],
    "views": [
     {
      "who": "Academic",
@@ -147,7 +149,9 @@
    "title": "G. H. A. Juynboll: common links and single strands",
    "cat": "western",
    "summary": "Juynboll developed Schacht's common-link method, mapping the chains of thousands of hadith (Encyclopedia of Canonical Hadith, 2007), and concluded that very few can be traced back further than about 100 years after Muhammad.",
-   "details": [],
+   "details": [
+    "His earlier book Muslim Tradition (1983) set out the method. Critics such as Motzki argue that a 'common link' may be a collector who spread a report, not its inventor."
+   ],
    "views": [
     {
      "who": "Academic",
@@ -174,6 +178,12 @@
      "a": "Ignaz Goldziher",
      "t": "Muslim Studies, vol. 2 (Muhammedanische Studien, 1890)",
      "y": 1971
+    },
+    {
+     "a": "Harald Motzki",
+     "t": "Dating Muslim Traditions: A Survey",
+     "y": 2005,
+     "j": "Arabica 52"
     },
     {
      "a": "Jonathan A. C. Brown",
@@ -235,7 +245,9 @@
    "title": "Muslims who reject hadith (Quranists)",
    "cat": "muslim",
    "summary": "Some Muslims — from 19th–20th-century reformers such as Ghulam Ahmad Parwez to today's Quranist movements — reject the hadith as a source of law and follow the Quran alone, rejecting e.g. stoning and death for apostasy.",
-   "details": [],
+   "details": [
+    "The Ahl-e-Qur'an movement began in 19th-century Punjab; Parwez (1903–1985) developed it in Pakistan. Most Sunni and Shiʿi scholars reject the position, since the Quran tells believers to obey the Messenger."
+   ],
    "views": [
     {
      "who": "Mainstream Sunni and Shi'i",
@@ -259,6 +271,11 @@
      "y": 2004
     },
     {
+     "a": "Daniel W. Brown",
+     "t": "Rethinking Tradition in Modern Islamic Thought",
+     "y": 1996
+    },
+    {
      "a": "Jonathan A. C. Brown",
      "t": "Hadith: Muhammad's Legacy in the Medieval and Modern World",
      "y": 2009,
@@ -274,7 +291,16 @@
    "details": [
     "Its canonical status developed over the following century (Brown 2007). The numbering used here follows the widely used sunnah.com / Fath al-Bari scheme."
    ],
-   "views": [],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "The most authentic book after the Quran."
+    },
+    {
+     "who": "Academic",
+     "text": "Canonised over the 10th–11th centuries; earlier critics such as al-Daraqutni (d. 995) questioned about 200 of the reports in Bukhari and Muslim (Brown)."
+    }
+   ],
    "sources": [
     {
      "a": "Jonathan A. C. Brown",
@@ -294,8 +320,19 @@
    "title": "Sahih Muslim",
    "cat": "collections",
    "summary": "Compiled by Muslim ibn al-Hajjaj (c. 815–875) of Nishapur; the second most respected Sunni collection. Numbers in this app follow the standard numbering of Muhammad Fu'ad 'Abd al-Baqi.",
-   "details": [],
-   "views": [],
+   "details": [
+    "About 3,000 hadith without repetitions. Unlike Bukhari, Muslim gathers all versions of a report in one place and gives no chapter headings of his own (those in printed editions were added by al-Nawawi). Some North African scholars preferred it to Bukhari for its arrangement."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Second only to Bukhari; together they are 'the two Sahihs'."
+    },
+    {
+     "who": "Academic",
+     "text": "Its status, like Bukhari's, grew in the 10th–11th centuries (Brown)."
+    }
+   ],
    "sources": [
     {
      "a": "Jonathan A. C. Brown",
@@ -318,7 +355,16 @@
    "details": [
     "Shi'i Muslims use different collections (al-Kafi of al-Kulayni and others), which are not yet included in this app."
    ],
-   "views": [],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Reliable collections whose individual hadith must be graded."
+    },
+    {
+     "who": "Academic",
+     "text": "The 'Six Books' canon formed gradually; Ibn Majah was the last to be included (Brown)."
+    }
+   ],
    "sources": [
     {
      "a": "Jonathan A. C. Brown",
@@ -446,7 +492,9 @@
    "title": "The Musnad of Ahmad ibn Hanbal",
    "cat": "collections",
    "summary": "About 27,000 hadith arranged by Companion rather than topic, compiled by Ahmad ibn Hanbal (d. 855). It is larger than the Six Books and contains many reports graded weak.",
-   "details": [],
+   "details": [
+    "The standard modern edition by Shuʿayb al-Arnaʾut and colleagues (1993–2001) grades each hadith."
+   ],
    "views": [
     {
      "who": "Academic",
@@ -458,6 +506,11 @@
      "a": "Jonathan A. C. Brown",
      "t": "Hadith: Muhammad's Legacy in the Medieval and Modern World",
      "y": 2009
+    },
+    {
+     "a": "Christopher Melchert",
+     "t": "Ahmad ibn Hanbal",
+     "y": 2006
     },
     {
      "a": "Jonathan A. C. Brown",
