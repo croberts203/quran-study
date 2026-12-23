@@ -1,5 +1,5 @@
 // The research tabs: one generic list + panel renderer for every JSON file in site/.
-import { h, fill, main, getJSON, openPanel, fold, sourcesList, refLink, bibleLink, parseRange, covers, fmtRef, extLink } from "./util.js";
+import { h, fill, main, getJSON, openPanel, fold, sourcesList, refLink, bibleLink, parseRange, covers, fmtRef, extLink, toRasm } from "./util.js";
 import { passageBox } from "./quran.js";
 import { hadithChips } from "./hadith.js";
 import { store } from "./store.js";
@@ -146,11 +146,88 @@ export async function viewTab([k], q) {
 }
 
 export async function viewHistory() {
-  const d = await getJSON("../history.json");
-  fill(main(), h("p", { class: "small" }, h("a", { href: "#/study" }, "← Study")), h("h1", {}, "Timeline"), h("p", { class: "lead" }, d.intro),
-    h("ul", { class: "timeline" }, d.periods.map((p) => h("li", {}, h("div", { class: "tl-dates" }, p.dates),
-      h("div", { class: "tl-body" }, h("h3", {}, p.title), h("p", {}, p.body), p.note ? h("p", { class: "small notice" }, p.note) : null,
-        p.refs ? h("p", { class: "small" }, p.refs.map((r, i) => [i ? " · " : "", refLink(r)])) : null)))));
+  const [d, surahList] = await Promise.all([getJSON("../history.json"), getJSON("data/surahs.json")]);
+  const sur = Array.isArray(surahList) ? surahList : surahList?.surahs || [];
+  const surahLinks = (nums) => nums.map((n, i) => [i ? " · " : "", h("a", { href: `#/read/${n}` }, `${n} ${sur[n - 1]?.name || ""}`)]);
+  const byPeriod = (per) => sur.filter((x) => x.noldeke === per).map((x) => x.n || sur.indexOf(x) + 1);
+  const period = (p) => openPanel(`${p.title} (${p.dates})`,
+    h("p", {}, p.body),
+    p.scholarly ? h("div", { class: "card" }, h("div", { class: "disc-label" }, "Historians"), h("p", {}, p.scholarly)) : null,
+    p.note ? h("p", { class: "small notice" }, p.note) : null,
+    p.refs?.length ? h("p", { class: "small" }, h("b", {}, "Passages: "), p.refs.map((r, i) => [i ? " · " : "", refLink(r)])) : null,
+    p.surahs?.length ? h("p", { class: "small" }, h("b", {}, "Surahs: "), surahLinks(p.surahs)) : null,
+    (p.surahPeriods || []).map((per) => h("details", { class: "small" }, h("summary", {}, `${per} surahs (Nöldeke) — ${byPeriod(per).length}`), h("p", {}, surahLinks(byPeriod(per))))),
+    p.hadith?.length ? h("div", {}, h("b", { class: "small" }, "Hadith: "), hadithChips(p.hadith)) : null,
+    p.sources?.length ? h("div", { class: "refs-block" }, h("h4", {}, "Scholars and sources"), sourcesList(p.sources)) : null);
+  const artifact = (a) => openPanel(a.name, h("p", { class: "muted" }, `${a.date} · ${a.where}`), h("p", {}, a.what),
+    a.refs?.length ? h("p", { class: "small" }, h("b", {}, "Quran: "), a.refs.map((r, i) => [i ? " · " : "", refLink(r)])) : null,
+    a.sources?.length ? h("div", { class: "refs-block" }, h("h4", {}, "Scholars and sources"), sourcesList(a.sources)) : null);
+  const basmala = "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ";
+  const sample = { rasm: toRasm(basmala), consonants: basmala.replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g, "").replace(/ٱ/g, "ا"), full: basmala };
+  fill(main(), h("p", { class: "small" }, h("a", { href: "#/study" }, "← Study")),
+    h("h1", {}, "History"),
+    h("p", { class: "lead" }, d.intro),
+    h("p", {}, h("a", { class: "btn", href: "#/settold" }, "🕰 When each story is set vs when it was told ›"), " ",
+      h("a", { class: "btn", href: "#/t/claims" }, "🏛 Check the Quran against the historical record ›")),
+    h("h2", {}, "Timeline"),
+    h("ol", { class: "timeline" }, d.periods.map((p) => h("li", {}, h("div", { class: "tl-dates" }, p.dates),
+      h("div", { class: "tl-body" }, h("h3", {}, h("button", { class: "linkish", onclick: () => period(p) }, p.title)), h("p", {}, p.body),
+        p.scholarly ? h("p", { class: "muted small" }, h("b", {}, "Historians: "), p.scholarly) : null,
+        p.refs ? h("p", { class: "small" }, p.refs.map((r, i) => [i ? " · " : "", refLink(r)])) : null,
+        p.surahs?.length ? h("p", { class: "small" }, "Surahs: ", surahLinks(p.surahs)) : null,
+        (p.surahPeriods || []).length ? h("p", { class: "small" }, p.surahPeriods.map((per, i) => [i ? " · " : "", `${per}: ${byPeriod(per).length} surahs`]), " ", h("button", { class: "linkish", onclick: () => period(p) }, "list ›")) : null,
+        p.sources?.length ? h("p", { class: "small" }, h("button", { class: "linkish", onclick: () => period(p) }, `${p.sources.length} sources ›`)) : null)))),
+    d.artifacts?.length ? [h("h2", {}, "Archaeology: inscriptions, papyri and coins"),
+      h("p", {}, "Physical evidence from before and just after Muhammad's lifetime. For Quran manuscripts see ", h("a", { href: "#/t/manuscripts" }, "The oldest copies"), "; for writers outside Islam see ", h("a", { href: "#/t/early" }, "Outside sources"), "."),
+      h("div", { class: "cards" }, d.artifacts.map((a) => h("div", { class: "card" },
+        h("strong", {}, h("button", { class: "linkish", onclick: () => artifact(a) }, a.name)),
+        h("div", { class: "muted small" }, `${a.date} · ${a.where}`), h("p", { class: "small" }, a.what),
+        a.refs?.length ? h("div", { class: "small" }, a.refs.map((r, i) => [i ? "; " : "", refLink(r)])) : null)))] : null,
+    d.scripts?.length ? [h("h2", {}, "How the Arabic script developed"),
+      h("p", {}, "The opening words, 'In the name of God, the Merciful, the Compassionate', as they would have looked in each stage. In the reader, Settings → Arabic → Skeleton shows the whole Quran without dots."),
+      d.scripts.map((sc) => h("div", { class: "card script-card" }, h("h3", {}, sc.name), h("div", { class: "muted small" }, sc.dates),
+        h("p", { class: "ar script-sample", dir: "rtl", lang: "ar" }, sample[sc.sample] || ""), h("p", {}, sc.what),
+        sc.sources?.length ? sourcesList(sc.sources) : null))] : null,
+    d.text?.length ? [h("h2", {}, "How the text came down to us"),
+      h("ol", { class: "timeline" }, d.text.map(([date, title, body, k1, k2]) => h("li", {}, h("div", { class: "tl-dates" }, date),
+        h("div", { class: "tl-body" }, h("h3", {}, title), h("p", {}, body),
+          k1 || k2 ? h("p", { class: "small" }, [k1, k2].filter(Boolean).map((k, i) => [i ? " · " : "", h("a", { href: `#/t/${k}` }, `${TABS[k]?.label || k} ›`)])) : null))))] : null);
+}
+
+export async function viewSetTold() {
+  const d = await getJSON("../set-told.json");
+  if (!d) return fill(main(), h("p", {}, "Not available."));
+  const L = -2000, R = 700, pct = (y) => ((y - L) / (R - L)) * 100;
+  const yr = (y) => (y < 0 ? `${-y} BC` : `AD ${y}`);
+  const span = (a) => (a[0] === a[1] ? `c. ${yr(a[0])}` : a[0] < 0 && a[1] < 0 ? `${-a[0]}–${yr(a[1])}` : a[0] < 0 ? `${yr(a[0])}–${yr(a[1])}` : `AD ${a[0]}–${a[1]}`);
+  const ticks = [-2000, -1500, -1000, -500, 0, 500];
+  const marks = [[-587, "Fall of Jerusalem"], [-330, "Alexander"], [30, "Jesus"], [610, "First revelation"]];
+  const bar = (cls, a, top, title) => h("span", { class: `sw-bar ${cls}`, style: `left:${pct(a[0])}%;width:${Math.max(0.6, pct(a[1]) - pct(a[0]))}%;top:${top}px`, title });
+  const panel = (x) => openPanel(x.label,
+    h("dl", { class: "w5" }, h("dt", {}, "Set"), h("dd", {}, x.set ? `${span(x.set)}${x.trad ? " (tradition)" : ""}` : "—", x.setNote ? ` — ${x.setNote}` : ""),
+      h("dt", {}, "Earlier telling"), h("dd", {}, x.e ? span(x.e) : "—", ` — ${x.eNote}`),
+      h("dt", {}, "In the Quran"), h("dd", {}, span(x.q), ` — ${x.qNote}`)),
+    passageBox(x.ref, { max: 6 }),
+    h("p", { class: "small" }, refLink(x.ref)),
+    x.sources?.length ? h("div", { class: "refs-block" }, h("h4", {}, "Scholars and sources"), sourcesList(x.sources)) : null);
+  fill(main(), h("p", { class: "small" }, h("a", { href: "#/history" }, "← History")),
+    h("h1", {}, "When each story is set vs when it was told"),
+    h("p", { class: "lead" }, d.intro),
+    h("div", { class: "sw-legend small" }, h("span", { class: "sw-key set" }), " Story set ", h("span", { class: "sw-key trad" }), " Set by tradition only ",
+      h("span", { class: "sw-key early" }), " Earliest telling outside the Quran ", h("span", { class: "sw-key qur" }), " In the Quran"),
+    h("div", { class: "sw-chart" },
+      h("div", { class: "sw-row sw-axis" }, h("div", { class: "sw-label" }), h("div", { class: "sw-track" },
+        ticks.map((t) => h("span", { class: "sw-tick", style: `left:${pct(t)}%` }, t < 0 ? `${-t} BC` : t === 0 ? "0" : `AD ${t}`)),
+        marks.map(([y, l]) => h("span", { class: "sw-mark", style: `left:${pct(y)}%`, title: `${l} (${yr(y)})` })))),
+      d.items.map((x) => h("div", { class: "sw-row" },
+        h("div", { class: "sw-label" }, h("button", { class: "linkish", onclick: () => panel(x) }, x.label)),
+        h("div", { class: "sw-track sw3" }, marks.map(([y]) => h("span", { class: "sw-mark", style: `left:${pct(y)}%` })),
+          x.set ? bar(x.trad ? "trad" : "set", x.set, 2, `Set: ${span(x.set)}`) : h("span", { class: "sw-none small muted", style: "left:1%" }, x.setNote || ""),
+          x.e ? bar("early", x.e, 13, `Earlier telling: ${span(x.e)}`) : null,
+          bar("qur", x.q, 24, `Quran: ${span(x.q)}`)),
+        h("div", { class: "sw-text small muted" }, x.set ? `Set ${span(x.set)}${x.trad ? " (tradition)" : ""}` : x.setNote, " · ", x.e ? `Earlier telling ${span(x.e)}: ${x.eNote}` : x.eNote, " · ", `Quran ${span(x.q)}`)))),
+    h("p", { class: "small" }, "Vertical lines: ", marks.map(([y, l], i) => [i ? "; " : "", `${l} (${yr(y)})`])),
+    h("p", { class: "muted small" }, "An 'earlier telling' is the oldest surviving text with the same story or detail; it does not mean the Quran copied that text. Tap a story for the passage and sources. See also ", h("a", { href: "#/t/parallels" }, "The Quran and earlier Jewish and Christian writings"), "."));
 }
 export { extLink };
 

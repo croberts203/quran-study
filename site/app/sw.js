@@ -5,7 +5,7 @@ const SHELL = `shell-${VERSION}`;
 const DATA = `data-${VERSION}`;
 const SHELL_FILES = ["./", "index.html", "app.js", "util.js", "quran.js", "hadith.js", "research.js", "ask.js", "store.js", "i18n.js", "config.js", "style.css", "icon.svg", "manifest.webmanifest", "fonts/amiri-quran-arabic-400-normal.woff2", "fonts/amiri-arabic-400-normal.woff2",
   "../variants.json", "../manuscripts.json", "../parallels.json", "../abrogation.json", "../contradictions.json", "../prophecies.json", "../hard-passages.json", "../firsts.json",
-  "../translation-bias.json", "../composition.json", "../hadith-studies.json", "../early-sources.json", "../claims.json", "../history.json", "../surah-intros.json", "../books.json", "../keywords.json", "../people.json", "../surah-context.json"];
+  "../translation-bias.json", "../composition.json", "../hadith-studies.json", "../early-sources.json", "../claims.json", "../history.json", "../surah-intros.json", "../books.json", "../keywords.json", "../people.json", "../surah-context.json", "../set-told.json"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(SHELL).then((c) => c.addAll(SHELL_FILES)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => {
   e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => ![SHELL, DATA].includes(k)).map((k) => caches.delete(k)))).then(() => self.clients.claim()));

@@ -6,7 +6,7 @@ import {
 } from "./util.js";
 import { manifest, setManifest, edition, transInfo, arabicText, passageBox } from "./quran.js";
 import { viewHadith, viewHadithSearch, hadithPanel, hadithChips } from "./hadith.js";
-import { TABS, loadTab, verseIndex, entriesFor, entryPanel, viewTab, viewHistory, viewScholars } from "./research.js";
+import { TABS, loadTab, verseIndex, entriesFor, entryPanel, viewTab, viewHistory, viewScholars, viewSetTold } from "./research.js";
 import { viewAsk } from "./ask.js";
 import { setUiLang, uiLangDefault, UI_LANGS } from "./i18n.js";
 
@@ -35,7 +35,7 @@ const PD_LIBRARY = new Set(["eng-georgesale", "eng-johnmedowsrodwe", "eng-edward
 const routes = {
   read: viewRead, surahs: viewSurahs, search: viewSearch, hadith: viewHadith, hadithsearch: viewHadithSearch, study: viewStudy, t: viewTab,
   history: viewHistory, compare: viewCompare, full: viewFull, topic: viewTopic, ask: viewAsk, plans: viewPlans, saved: viewSaved, settings: viewSettings, about: viewAbout,
-  hard: () => viewTab(["hard"]), firsts: () => viewTab(["firsts"]), translations: viewTranslations, scholars: () => viewScholars(), accuracy: () => { viewTranslations(); setTimeout(() => document.getElementById("accuracy")?.scrollIntoView(), 50); },
+  hard: () => viewTab(["hard"]), firsts: () => viewTab(["firsts"]), translations: viewTranslations, scholars: () => viewScholars(), settold: () => viewSetTold(), accuracy: () => { viewTranslations(); setTimeout(() => document.getElementById("accuracy")?.scrollIntoView(), 50); },
 };
 function route() {
   const raw = location.hash.slice(2) || "read";
@@ -445,9 +445,10 @@ async function viewStudy(_p, q) {
       h("div", { class: "study-grid" }, ts.map(([k, t]) => h("a", { class: "card study-card", href: `#/t/${k}` }, h("span", { class: "study-icon", style: { color: t.color } }, t.icon), h("span", {}, h("b", {}, t.label), h("div", { class: "small muted" }, `${counts[k]} entries`))))))),
     h("section", { class: "study-section" }, h("h2", {}, "Background"), h("div", { class: "study-grid" },
       h("a", { class: "card study-card", href: "#/topic" }, h("span", { class: "study-icon" }, "🧩"), h("span", {}, h("b", {}, "Topic study"), h("div", { class: "small muted" }, "Every verse on a subject, sorted into affirms and negates"))),
-      h("a", { class: "card study-card", href: "#/history" }, h("span", { class: "study-icon" }, "⏳"), h("span", {}, h("b", {}, "Timeline"), h("div", { class: "small muted" }, "From late antique Arabia to the Cairo edition"))),
+      h("a", { class: "card study-card", href: "#/history" }, h("span", { class: "study-icon" }, "⏳"), h("span", {}, h("b", {}, "Timeline"), h("div", { class: "small muted" }, "Periods with historians' views, archaeology, the Arabic script and how the text came down"))),
       h("a", { class: "card study-card", href: "#/surahs" }, h("span", { class: "study-icon" }, "🧭"), h("span", {}, h("b", {}, "The surahs in order of revelation"), h("div", { class: "small muted" }, "Traditional and Nöldeke chronologies"))),
       h("a", { class: "card study-card", href: "#/hadith" }, h("span", { class: "study-icon" }, "📜"), h("span", {}, h("b", {}, "Hadith collections"), h("div", { class: "small muted" }, "Nine collections with grades"))),
+      h("a", { class: "card study-card", href: "#/settold" }, h("span", { class: "study-icon" }, "🕰"), h("span", {}, h("b", {}, "When each story is set vs when it was told"), h("div", { class: "small muted" }, "Prophets' stories, earlier written versions and the Quran on one timeline"))),
       h("a", { class: "card study-card", href: "#/scholars" }, h("span", { class: "study-icon" }, "🎓"), h("span", {}, h("b", {}, "Scholars and works cited"), h("div", { class: "small muted" }, "Every book and article the research draws on"))),
       h("a", { class: "card study-card", href: "#/translations" }, h("span", { class: "study-icon" }, "🌐"), h("span", {}, h("b", {}, "Which translation?"), h("div", { class: "small muted" }, "How the translations differ"))),
       h("a", { class: "card study-card", href: "https://biblestruth.com", target: "_blank", rel: "noopener" }, h("span", { class: "study-icon" }, "✡✝"), h("span", {}, h("b", {}, "Bible Sources (biblestruth.com)"), h("div", { class: "small muted" }, "The sister site: the Bible in Hebrew and Greek, with the same kind of research"))))),

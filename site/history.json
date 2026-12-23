@@ -1,24 +1,891 @@
 {
-  "title": "Timeline",
-  "intro": "Traditional dates come from Muslim sources (Ibn Ishaq, al-Tabari). Where historians question them, the note says so.",
-  "periods": [
-    { "id": "jahiliyya", "dates": "c. 300–610", "title": "Late antique Arabia", "body": "Kingdoms of Himyar (Yemen, Jewish rulers from c. 380), Aksum (Ethiopia, Christian), the Christian Arab Ghassanids (Byzantine allies) and Lakhmids (Persian allies). Jewish tribes in Yathrib (Medina) and Khaybar; Christians in Najran. Muslim tradition calls the period before Islam the jāhiliyya (age of ignorance).", "note": "Inscriptions show monotheism (Rahmanan, 'the Merciful') was widespread in South Arabia from the 4th century (Robin)." },
-    { "id": "birth", "dates": "c. 570", "title": "Birth of Muhammad in Mecca", "body": "Traditionally in the Year of the Elephant; orphaned young and raised by his grandfather 'Abd al-Muttalib and uncle Abu Talib.", "note": "Some early reports give other birth years; the 570 date ties him to Abraha's campaign (see History & science claims)." },
-    { "id": "first-rev", "dates": "c. 610", "title": "First revelation", "body": "Aged about 40, in the cave of Hira, Muhammad receives the first words: 'Read in the name of your Lord' (96:1–5) (Bukhari 3).", "refs": ["96:1-96:5"] },
-    { "id": "mecca", "dates": "610–622", "title": "Preaching in Mecca", "body": "Early converts include Khadija, 'Ali, Abu Bakr and Zayd. Opposition from Quraysh; some Muslims migrate to Christian Ethiopia (c. 615). Deaths of Khadija and Abu Talib (619). The Night Journey (17:1).", "refs": ["17:1"] },
-    { "id": "hijra", "dates": "622", "title": "The Hijra to Medina", "body": "Muhammad and his followers emigrate to Yathrib, renamed Medina. Year 1 of the Islamic calendar, introduced under 'Umar." },
-    { "id": "badr", "dates": "624", "title": "Battle of Badr", "body": "Victory over the Meccans; change of the qibla to Mecca (c. 624).", "refs": ["8:5-8:19", "3:123", "2:144"] },
-    { "id": "uhud", "dates": "625", "title": "Battle of Uhud", "body": "Defeat of the Muslims; expulsion of the Jewish tribe Banu Nadir.", "refs": ["3:121-3:175", "59:2"] },
-    { "id": "trench", "dates": "627", "title": "Battle of the Trench and Banu Qurayza", "body": "Meccan siege of Medina fails; the men of Qurayza are executed.", "refs": ["33:9-33:27"] },
-    { "id": "hudaybiyya", "dates": "628", "title": "Treaty of al-Hudaybiyya; Khaybar", "body": "Truce with Mecca; conquest of the Jewish oasis of Khaybar.", "refs": ["48:1-48:27"] },
-    { "id": "mecca-conquest", "dates": "630", "title": "Conquest of Mecca", "body": "Mecca surrenders; idols removed from the Ka'ba; campaign to Tabuk.", "refs": ["110:1-110:3", "9:38-9:41"] },
-    { "id": "death", "dates": "632", "title": "Death of Muhammad", "body": "In Medina, after the Farewell Pilgrimage. Abu Bakr becomes the first caliph.", "note": "The Doctrina Jacobi (634) implies he was alive at the conquest of Palestine (see Outside sources)." },
-    { "id": "ridda", "dates": "632–634", "title": "Abu Bakr; the ridda wars", "body": "Tribes that broke away are brought back by force; battle of Yamama against Musaylima; first collection of the Quran (Bukhari 4986)." },
-    { "id": "umar", "dates": "634–644", "title": "'Umar: the great conquests", "body": "Syria, Iraq, Egypt and Persia conquered; Jerusalem taken (637/638)." },
-    { "id": "uthman", "dates": "644–656", "title": "Uthman; the standard codex", "body": "Standard Quran sent to the provinces (c. 650); Uthman is killed in 656." },
-    { "id": "fitna1", "dates": "656–661", "title": "'Ali and the first civil war", "body": "Battles of the Camel and Siffin; origin of the Shi'a ('party of 'Ali') and the Kharijites." },
-    { "id": "umayyads", "dates": "661–750", "title": "The Umayyad caliphate (Damascus)", "body": "Karbala (680): death of Husayn. 'Abd al-Malik builds the Dome of the Rock (691–692), Arabises the administration and coinage; al-Hajjaj revises the Quran's script (c. 700)." },
-    { "id": "abbasids", "dates": "750–1258", "title": "The Abbasid caliphate (Baghdad)", "body": "Ibn Ishaq's biography (c. 750); the schools of law; hadith collections of al-Bukhari (d. 870) and Muslim (d. 875); al-Tabari's commentary and history (d. 923); Ibn Mujahid fixes seven readings (936)." },
-    { "id": "cairo1924", "dates": "1924", "title": "The Cairo edition", "body": "The Egyptian government prints a standard Quran in the Hafs reading, now used by most of the world." }
+ "title": "Timeline",
+ "intro": "Traditional dates come from Muslim sources (Ibn Ishaq, al-Tabari). Under each period, 'Historians' says what academic scholars think, with their sources. Below the periods: what archaeology has found, how the Arabic script developed, and how the text came down to us.",
+ "periods": [
+  {
+   "id": "jahiliyya",
+   "dates": "c. 300–610",
+   "title": "Late antique Arabia",
+   "body": "Kingdoms of Himyar (Yemen, Jewish rulers from c. 380), Aksum (Ethiopia, Christian), the Christian Arab Ghassanids (Byzantine allies) and Lakhmids (Persian allies). Jewish tribes in Yathrib (Medina) and Khaybar; Christians in Najran. Muslim tradition calls the period before Islam the jāhiliyya (age of ignorance).",
+   "note": "Inscriptions show monotheism (Rahmanan, 'the Merciful') was widespread in South Arabia from the 4th century (Robin).",
+   "scholarly": "Historians no longer see pre-Islamic Arabia as cut off or 'ignorant'. Inscriptions show Jewish and Christian kingdoms, a South Arabian monotheism centred on Rahmanan from the 4th century, and Arabic already being written in a script close to later Arabic. Mecca itself is not named in any surviving source from outside Arabia before Islam, so its history comes from later Muslim writers (Crone; Hoyland).",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Arabia and the Arabs: From the Bronze Age to the Coming of Islam",
+     "y": 2001
+    },
+    {
+     "a": "Greg Fisher (ed.)",
+     "t": "Arabs and Empires before Islam",
+     "y": 2015
+    },
+    {
+     "a": "Christian Julien Robin",
+     "t": "Arabia and Ethiopia",
+     "y": 2012,
+     "j": "in Scott Fitzgerald Johnson (ed.), The Oxford Handbook of Late Antiquity"
+    },
+    {
+     "a": "Patricia Crone",
+     "t": "Meccan Trade and the Rise of Islam",
+     "y": 1987
+    }
+   ]
+  },
+  {
+   "id": "birth",
+   "dates": "c. 570",
+   "title": "Birth of Muhammad in Mecca",
+   "body": "Traditionally in the Year of the Elephant; orphaned young and raised by his grandfather 'Abd al-Muttalib and uncle Abu Talib.",
+   "note": "Some early reports give other birth years; the 570 date ties him to Abraha's campaign (see History & science claims).",
+   "scholarly": "A South Arabian inscription (Murayghan, Ry 506) dates Abraha's campaign into central Arabia to about 552, nearly twenty years before 570. Lawrence Conrad argued that linking the Prophet's birth to the 'Year of the Elephant' is a literary motif rather than a remembered date; the true year is unknown.",
+   "surahs": [
+    105
+   ],
+   "sources": [
+    {
+     "a": "Lawrence I. Conrad",
+     "t": "Abraha and Muḥammad: Some Observations Apropos of Chronology and Literary Topoi in the Early Arabic Historical Tradition",
+     "y": 1987,
+     "j": "Bulletin of the School of Oriental and African Studies 50"
+    },
+    {
+     "a": "Christian Julien Robin",
+     "t": "Abraha et la reconquête de l'Arabie déserte: un réexamen de l'inscription Ryckmans 506 = Murayghān 1",
+     "y": 2012,
+     "j": "Jerusalem Studies in Arabic and Islam 39"
+    },
+    {
+     "a": "Alfred Guillaume (tr.)",
+     "t": "The Life of Muhammad: A Translation of Ibn Isḥāq's Sīrat Rasūl Allāh",
+     "y": 1955
+    }
+   ]
+  },
+  {
+   "id": "first-rev",
+   "dates": "c. 610",
+   "title": "First revelation",
+   "body": "Aged about 40, in the cave of Hira, Muhammad receives the first words: 'Read in the name of your Lord' (96:1–5) (Bukhari 3).",
+   "refs": [
+    "96:1-96:5"
+   ],
+   "scholarly": "The story of the cave of Hira is told in Bukhari's first hadiths, from Aisha via al-Zuhri. Historians treat the details as shaped by later storytelling, but most agree that the short, rhymed early Meccan surahs preserve the oldest layer of the preaching (Sinai).",
+   "surahs": [
+    96,
+    74
+   ],
+   "hadith": [
+    "bukhari:3"
+   ],
+   "sources": [
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017
+    },
+    {
+     "a": "Uri Rubin",
+     "t": "The Eye of the Beholder: The Life of Muḥammad as Viewed by the Early Muslims",
+     "y": 1995
+    },
+    {
+     "a": "Gregor Schoeler",
+     "t": "The Biography of Muḥammad: Nature and Authenticity",
+     "y": 2011
+    }
+   ]
+  },
+  {
+   "id": "mecca",
+   "dates": "610–622",
+   "title": "Preaching in Mecca",
+   "body": "Early converts include Khadija, 'Ali, Abu Bakr and Zayd. Opposition from Quraysh; some Muslims migrate to Christian Ethiopia (c. 615). Deaths of Khadija and Abu Talib (619). The Night Journey (17:1).",
+   "refs": [
+    "17:1"
+   ],
+   "scholarly": "Almost everything known about the Meccan years comes from the Quran and from biographies written over a century later. Scholars group the Meccan surahs into three periods (Nöldeke, refined by Neuwirth and Sinai). Whether Mecca was a great trading city, as the biographies say, is disputed (Crone; Peters).",
+   "surahPeriods": [
+    "Meccan I",
+    "Meccan II",
+    "Meccan III"
+   ],
+   "sources": [
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Mecca",
+     "y": 1953
+    },
+    {
+     "a": "F. E. Peters",
+     "t": "Muhammad and the Origins of Islam",
+     "y": 1994
+    },
+    {
+     "a": "Angelika Neuwirth",
+     "t": "Studien zur Komposition der mekkanischen Suren",
+     "y": 1981
+    },
+    {
+     "a": "Patricia Crone",
+     "t": "Meccan Trade and the Rise of Islam",
+     "y": 1987
+    }
+   ]
+  },
+  {
+   "id": "hijra",
+   "dates": "622",
+   "title": "The Hijra to Medina",
+   "body": "Muhammad and his followers emigrate to Yathrib, renamed Medina. Year 1 of the Islamic calendar, introduced under 'Umar.",
+   "scholarly": "The year 622 is secure: the Islamic calendar counts from it, and dated documents from the 640s use it. Most historians accept the 'Constitution of Medina', an agreement between the emigrants, the Medinan tribes and their Jewish allies, as a genuine early document (Serjeant; Lecker).",
+   "surahPeriods": [
+    "Medinan"
+   ],
+   "sources": [
+    {
+     "a": "Michael Lecker",
+     "t": "The \"Constitution of Medina\": Muḥammad's First Legal Document",
+     "y": 2004
+    },
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Medina",
+     "y": 1956
+    },
+    {
+     "a": "R. B. Serjeant",
+     "t": "The Sunnah Jāmiʿah, Pacts with the Yathrib Jews, and the Taḥrīm of Yathrib",
+     "y": 1978,
+     "j": "Bulletin of the School of Oriental and African Studies 41"
+    }
+   ]
+  },
+  {
+   "id": "badr",
+   "dates": "624",
+   "title": "Battle of Badr",
+   "body": "Victory over the Meccans; change of the qibla to Mecca (c. 624).",
+   "refs": [
+    "8:5-8:19",
+    "3:123",
+    "2:144"
+   ],
+   "scholarly": "Surah 8 refers to the battle and the division of its spoils, so historians accept that it happened. Numbers and many details in the biographies (313 Muslims against about 1,000 Meccans) follow storytelling patterns and cannot be checked.",
+   "sources": [
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Medina",
+     "y": 1956
+    },
+    {
+     "a": "Michael Lecker",
+     "t": "Muslims, Jews and Pagans: Studies on Early Islamic Medina",
+     "y": 1995
+    },
+    {
+     "a": "Andreas Görke and Gregor Schoeler",
+     "t": "Die ältesten Berichte über das Leben Muḥammads: Das Korpus ʿUrwa ibn az-Zubair",
+     "y": 2008
+    }
+   ]
+  },
+  {
+   "id": "uhud",
+   "dates": "625",
+   "title": "Battle of Uhud",
+   "body": "Defeat of the Muslims; expulsion of the Jewish tribe Banu Nadir.",
+   "refs": [
+    "3:121-3:175",
+    "59:2"
+   ],
+   "scholarly": "Surah 3 (121–175) reflects on a defeat, which most read as Uhud. The account of the Banu Nadir's expulsion (surah 59) is among the better attested events of the Medinan years.",
+   "sources": [
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Medina",
+     "y": 1956
+    },
+    {
+     "a": "Michael Lecker",
+     "t": "Muslims, Jews and Pagans: Studies on Early Islamic Medina",
+     "y": 1995
+    }
+   ]
+  },
+  {
+   "id": "trench",
+   "dates": "627",
+   "title": "Battle of the Trench and Banu Qurayza",
+   "body": "Meccan siege of Medina fails; the men of Qurayza are executed.",
+   "refs": [
+    "33:9-33:27"
+   ],
+   "scholarly": "The fate of the Banu Qurayza is debated. Muslim sources report that between 400 and 900 men were executed. W. N. Arafat argued in 1976 that the story was inflated by later storytellers; M. J. Kister defended its core as early and widely transmitted. Surah 33:26 says some were killed and some taken captive.",
+   "sources": [
+    {
+     "a": "W. N. Arafat",
+     "t": "New Light on the Story of Banū Qurayẓa and the Jews of Medina",
+     "y": 1976,
+     "j": "Journal of the Royal Asiatic Society"
+    },
+    {
+     "a": "M. J. Kister",
+     "t": "The Massacre of the Banū Qurayẓa: A Re-examination of a Tradition",
+     "y": 1986,
+     "j": "Jerusalem Studies in Arabic and Islam 8"
+    },
+    {
+     "a": "Gordon D. Newby",
+     "t": "A History of the Jews of Arabia",
+     "y": 1988
+    }
+   ]
+  },
+  {
+   "id": "hudaybiyya",
+   "dates": "628",
+   "title": "Treaty of al-Hudaybiyya; Khaybar",
+   "body": "Truce with Mecca; conquest of the Jewish oasis of Khaybar.",
+   "refs": [
+    "48:1-48:27"
+   ],
+   "scholarly": "Surah 48 is linked to the truce. The terms reported in Bukhari's long hadith (2731) were later central to Islamic law on treaties with non-Muslims.",
+   "hadith": [
+    "bukhari:2731"
+   ],
+   "sources": [
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Medina",
+     "y": 1956
+    },
+    {
+     "a": "Andreas Görke",
+     "t": "The Historical Tradition about al-Ḥudaybiya: A Study of ʿUrwa b. al-Zubayr's Account",
+     "y": 2000,
+     "j": "in Harald Motzki (ed.), The Biography of Muḥammad: The Issue of the Sources"
+    }
+   ]
+  },
+  {
+   "id": "mecca-conquest",
+   "dates": "630",
+   "title": "Conquest of Mecca",
+   "body": "Mecca surrenders; idols removed from the Ka'ba; campaign to Tabuk.",
+   "refs": [
+    "110:1-110:3",
+    "9:38-9:41"
+   ],
+   "scholarly": "The conquest of Mecca with little bloodshed and a general amnesty is reported consistently in the early sources; the exceptions named for execution are discussed under Difficult passages.",
+   "sources": [
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Medina",
+     "y": 1956
+    },
+    {
+     "a": "Fred M. Donner",
+     "t": "Muhammad and the Believers: At the Origins of Islam",
+     "y": 2010
+    }
+   ]
+  },
+  {
+   "id": "death",
+   "dates": "632",
+   "title": "Death of Muhammad",
+   "body": "In Medina, after the Farewell Pilgrimage. Abu Bakr becomes the first caliph.",
+   "note": "The Doctrina Jacobi (634) implies he was alive at the conquest of Palestine (see Outside sources).",
+   "scholarly": "Most historians accept 632. Stephen Shoemaker has collected Christian, Jewish and Samaritan sources from the 630s–660s that seem to place Muhammad alive at the conquest of Palestine (634), but most specialists read these as confused rather than as a better record.",
+   "sources": [
+    {
+     "a": "Stephen J. Shoemaker",
+     "t": "The Death of a Prophet: The End of Muhammad's Life and the Beginnings of Islam",
+     "y": 2012
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It",
+     "y": 1997
+    },
+    {
+     "a": "Wilferd Madelung",
+     "t": "The Succession to Muhammad: A Study of the Early Caliphate",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "ridda",
+   "dates": "632–634",
+   "title": "Abu Bakr; the ridda wars",
+   "body": "Tribes that broke away are brought back by force; battle of Yamama against Musaylima; first collection of the Quran (Bukhari 4986).",
+   "scholarly": "Historians see the ridda wars less as a return to paganism than as tribes refusing to pay tax to Medina, and as the start of the conquests. Tradition places the first collection of the Quran in this period after many reciters died at Yamama (Bukhari 4986).",
+   "hadith": [
+    "bukhari:4986"
+   ],
+   "sources": [
+    {
+     "a": "Elias S. Shoufani",
+     "t": "Al-Riddah and the Muslim Conquest of Arabia",
+     "y": 1973
+    },
+    {
+     "a": "Fred M. Donner",
+     "t": "The Early Islamic Conquests",
+     "y": 1981
+    }
+   ]
+  },
+  {
+   "id": "umar",
+   "dates": "634–644",
+   "title": "'Umar: the great conquests",
+   "body": "Syria, Iraq, Egypt and Persia conquered; Jerusalem taken (637/638).",
+   "scholarly": "Outside sources (Syriac chronicles, papyri such as PERF 558 from 643) confirm the speed of the conquests. Historians debate how far the conquerors yet saw themselves as a separate religion: Fred Donner argues for an open 'community of Believers' that included some Jews and Christians.",
+   "sources": [
+    {
+     "a": "Fred M. Donner",
+     "t": "The Early Islamic Conquests",
+     "y": 1981
+    },
+    {
+     "a": "Hugh Kennedy",
+     "t": "The Great Arab Conquests: How the Spread of Islam Changed the World We Live In",
+     "y": 2007
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "In God's Path: The Arab Conquests and the Creation of an Islamic Empire",
+     "y": 2015
+    }
+   ]
+  },
+  {
+   "id": "uthman",
+   "dates": "644–656",
+   "title": "Uthman; the standard codex",
+   "body": "Standard Quran sent to the provinces (c. 650); Uthman is killed in 656.",
+   "scholarly": "Most scholars accept that Uthman issued a standard text around 650; manuscripts radiocarbon-dated to the mid-7th century share its consonantal text (Sadeghi and Goudarzi; Van Putten). A minority (Shoemaker) argue the standard text was fixed later, under ʿAbd al-Malik.",
+   "hadith": [
+    "bukhari:4987"
+   ],
+   "sources": [
+    {
+     "a": "Behnam Sadeghi and Mohsen Goudarzi",
+     "t": "Ṣanʿāʾ 1 and the Origins of the Qurʾān",
+     "y": 2012,
+     "j": "Der Islam 87"
+    },
+    {
+     "a": "Marijn van Putten",
+     "t": "'The Grace of God' as Evidence for a Written Uthmanic Archetype",
+     "y": 2019,
+     "j": "Bulletin of the School of Oriental and African Studies 82"
+    },
+    {
+     "a": "Stephen J. Shoemaker",
+     "t": "Creating the Qur'an: A Historical-Critical Study",
+     "y": 2022
+    },
+    {
+     "a": "Martin Hinds",
+     "t": "The Murder of the Caliph ʿUthmān",
+     "y": 1972,
+     "j": "International Journal of Middle East Studies 3"
+    }
+   ]
+  },
+  {
+   "id": "fitna1",
+   "dates": "656–661",
+   "title": "'Ali and the first civil war",
+   "body": "Battles of the Camel and Siffin; origin of the Shi'a ('party of 'Ali') and the Kharijites.",
+   "scholarly": "Wilferd Madelung argued that the sources support ʿAli's family's claim to leadership more than Sunni tradition allows; others read the conflict mainly as a struggle over the wealth of the conquests.",
+   "sources": [
+    {
+     "a": "Wilferd Madelung",
+     "t": "The Succession to Muhammad: A Study of the Early Caliphate",
+     "y": 1997
+    },
+    {
+     "a": "Hugh Kennedy",
+     "t": "The Prophet and the Age of the Caliphates",
+     "y": 1986
+    }
+   ]
+  },
+  {
+   "id": "umayyads",
+   "dates": "661–750",
+   "title": "The Umayyad caliphate (Damascus)",
+   "body": "Karbala (680): death of Husayn. 'Abd al-Malik builds the Dome of the Rock (691–692), Arabises the administration and coinage; al-Hajjaj revises the Quran's script (c. 700).",
+   "scholarly": "Under ʿAbd al-Malik (685–705) Islam becomes visible in public: Quran verses on the Dome of the Rock, coins with the creed, Arabic as the language of government. Reports say al-Hajjaj had the text's spelling and dotting revised; scholars debate how much changed (Hamdan). Some revisionists date the final Quran to this period.",
+   "sources": [
+    {
+     "a": "Chase F. Robinson",
+     "t": "ʿAbd al-Malik",
+     "y": 2005
+    },
+    {
+     "a": "G. R. Hawting",
+     "t": "The First Dynasty of Islam: The Umayyad Caliphate AD 661–750",
+     "y": 2000
+    },
+    {
+     "a": "Omar Hamdan",
+     "t": "The Second Maṣāḥif Project: A Step towards the Canonization of the Qur'anic Text",
+     "y": 2010,
+     "j": "in Angelika Neuwirth, Nicolai Sinai and Michael Marx (eds.), The Qurʾān in Context"
+    }
+   ]
+  },
+  {
+   "id": "abbasids",
+   "dates": "750–1258",
+   "title": "The Abbasid caliphate (Baghdad)",
+   "body": "Ibn Ishaq's biography (c. 750); the schools of law; hadith collections of al-Bukhari (d. 870) and Muslim (d. 875); al-Tabari's commentary and history (d. 923); Ibn Mujahid fixes seven readings (936).",
+   "scholarly": "Most of what Muslims know about Muhammad was written down in this period, a century or more after his death: the biography of Ibn Ishaq (edited by Ibn Hisham), the great hadith collections and the commentaries. Western scholars debate how much earlier material these preserve (Schoeler; Motzki).",
+   "sources": [
+    {
+     "a": "Christopher Melchert",
+     "t": "The Formation of the Sunni Schools of Law, 9th–10th Centuries C.E.",
+     "y": 1997
+    },
+    {
+     "a": "Jonathan A. C. Brown",
+     "t": "The Canonization of al-Bukhārī and Muslim",
+     "y": 2007
+    },
+    {
+     "a": "Gregor Schoeler",
+     "t": "The Oral and the Written in Early Islam",
+     "y": 2006
+    }
+   ]
+  },
+  {
+   "id": "cairo1924",
+   "dates": "1924",
+   "title": "The Cairo edition",
+   "body": "The Egyptian government prints a standard Quran in the Hafs reading, now used by most of the world.",
+   "scholarly": "The Cairo edition fixed one of the canonical readings (Hafs from ʿAsim) and its spelling according to the classical works on the ʿUthmanic orthography, not according to any single old manuscript. It quickly became the world standard (Bergsträsser).",
+   "sources": [
+    {
+     "a": "Gotthelf Bergsträsser",
+     "t": "Koranlesung in Kairo",
+     "y": 1932,
+     "j": "Der Islam 20"
+    },
+    {
+     "a": "Michael W. Albin",
+     "t": "Printing of the Qurʾān",
+     "y": 2004,
+     "j": "Encyclopaedia of the Qurʾān, vol. 4"
+    }
+   ]
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "namara",
+   "name": "The Namara inscription",
+   "date": "328",
+   "where": "Louvre Museum, Paris",
+   "refs": [],
+   "what": "The epitaph of Imru' al-Qays, 'king of all the Arabs', found in southern Syria. The language is Arabic, written in the Nabataean script that later developed into the Arabic alphabet.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Arabia and the Arabs: From the Bronze Age to the Coming of Islam",
+     "y": 2001
+    },
+    {
+     "a": "James A. Bellamy",
+     "t": "A New Reading of the Namārah Inscription",
+     "y": 1985,
+     "j": "Journal of the American Oriental Society 105"
+    }
+   ]
+  },
+  {
+   "id": "rahmanan",
+   "name": "Himyarite inscriptions to Rahmanan",
+   "date": "from c. 380",
+   "where": "Yemen (many in museums in Sanaa and abroad)",
+   "refs": [
+    "1:1",
+    "17:110"
+   ],
+   "what": "After about 380 the kings of Himyar stop naming the old gods and invoke one God, Rahmanan, 'the Merciful', the same word as the Quran's al-Raḥmān.",
+   "sources": [
+    {
+     "a": "Christian Julien Robin",
+     "t": "Arabia and Ethiopia",
+     "y": 2012,
+     "j": "in Scott Fitzgerald Johnson (ed.), The Oxford Handbook of Late Antiquity"
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Arabia and the Arabs: From the Bronze Age to the Coming of Islam",
+     "y": 2001
+    }
+   ]
+  },
+  {
+   "id": "zabad-harran",
+   "name": "Christian Arabic inscriptions at Zabad, Jabal Usays and Harran",
+   "date": "512, 528 and 568",
+   "where": "Syria (Zabad near Aleppo; Harran in the Hawran)",
+   "refs": [],
+   "what": "Short Arabic texts, two of them on church buildings, written in a script already close to early Islamic Arabic. They show Christian Arabs writing Arabic in the century before Islam.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Arabia and the Arabs: From the Bronze Age to the Coming of Islam",
+     "y": 2001
+    },
+    {
+     "a": "Ahmad Al-Jallad",
+     "t": "The Earliest Stages of Arabic and Its Linguistic Classification",
+     "y": 2018,
+     "j": "in Elabbas Benmamoun and Reem Bassiouney (eds.), The Routledge Handbook of Arabic Linguistics"
+    }
+   ]
+  },
+  {
+   "id": "murayghan",
+   "name": "Abraha's Murayghan inscription (Ry 506)",
+   "date": "552",
+   "where": "Murayghan, central Saudi Arabia",
+   "refs": [
+    "105:1-105:5"
+   ],
+   "what": "Abraha, the Christian ruler of Yemen, records a campaign into central Arabia. Many historians link this campaign to the Quran's 'Companions of the Elephant', which would put it about twenty years before Muhammad's traditional birth date.",
+   "sources": [
+    {
+     "a": "Christian Julien Robin",
+     "t": "Abraha et la reconquête de l'Arabie déserte: un réexamen de l'inscription Ryckmans 506 = Murayghān 1",
+     "y": 2012,
+     "j": "Jerusalem Studies in Arabic and Islam 39"
+    },
+    {
+     "a": "Lawrence I. Conrad",
+     "t": "Abraha and Muḥammad",
+     "y": 1987,
+     "j": "Bulletin of the School of Oriental and African Studies 50"
+    }
+   ]
+  },
+  {
+   "id": "perf558",
+   "name": "PERF 558: the earliest dated Arabic papyrus",
+   "date": "22 AH / 643",
+   "where": "Austrian National Library, Vienna",
+   "refs": [],
+   "what": "A Greek–Arabic receipt for sheep supplied to Arab troops in Egypt. It is dated 'year 22', the earliest known document dated by the Hijra calendar, which confirms the calendar was in use within twelve years of Muhammad's death.",
+   "sources": [
+    {
+     "a": "Adolf Grohmann",
+     "t": "From the World of Arabic Papyri",
+     "y": 1952
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "zuhayr",
+   "name": "The Zuhayr inscription",
+   "date": "24 AH / 644",
+   "where": "Near al-ʿUla (al-Hijr), Saudi Arabia",
+   "refs": [],
+   "what": "A graffito by one Zuhayr written 'when ʿUmar died, in the year 24'. The earliest dated Islamic inscription, and it matches the traditional date of ʿUmar's death.",
+   "sources": [
+    {
+     "a": "Ali Ibrahim Ghabban and Robert G. Hoyland",
+     "t": "The Inscription of Zuhayr, the Oldest Islamic Inscription (24 AH/AD 644–645)",
+     "y": 2008,
+     "j": "Arabian Archaeology and Epigraphy 19"
+    }
+   ]
+  },
+  {
+   "id": "taif-dam",
+   "name": "Muʿawiya's dam inscription at Taʾif",
+   "date": "58 AH / 677–78",
+   "where": "Near Taʾif, Saudi Arabia",
+   "refs": [],
+   "what": "A building inscription naming 'the servant of God Muʿawiya, commander of the faithful'. One of the earliest official texts naming a caliph.",
+   "sources": [
+    {
+     "a": "George C. Miles",
+     "t": "Early Islamic Inscriptions near Ṭāʾif in the Ḥijāz",
+     "y": 1948,
+     "j": "Journal of Near Eastern Studies 7"
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It",
+     "y": 1997
+    }
+   ]
+  },
+  {
+   "id": "bishapur-coin",
+   "name": "The first coin naming Muhammad",
+   "date": "66 AH / 685–86",
+   "where": "Examples in several coin collections",
+   "refs": [
+    "48:29"
+   ],
+   "what": "An Arab-Sasanian silver coin struck at Bishapur in Iran by a governor loyal to the rival caliph Ibn al-Zubayr, with 'Muhammad is the messenger of God' in the margin. The earliest dated object to name Muhammad.",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "New Documentary Texts and the Early Islamic State",
+     "y": 2006,
+     "j": "Bulletin of the School of Oriental and African Studies 69"
+    },
+    {
+     "a": "Fred M. Donner",
+     "t": "Muhammad and the Believers: At the Origins of Islam",
+     "y": 2010
+    }
+   ]
+  },
+  {
+   "id": "dome",
+   "name": "The Dome of the Rock inscriptions",
+   "date": "72 AH / 691–92",
+   "where": "Jerusalem (in place)",
+   "refs": [
+    "4:171-4:172",
+    "19:33-19:36",
+    "3:18-3:19",
+    "112:1-112:4"
+   ],
+   "what": "A mosaic band about 240 metres long quotes or paraphrases Quran verses, many about Jesus and against the Trinity. The earliest dated Quran text in a public building.",
+   "sources": [
+    {
+     "a": "Oleg Grabar",
+     "t": "The Dome of the Rock",
+     "y": 2006
+    },
+    {
+     "a": "Marcus Milwright",
+     "t": "The Dome of the Rock and Its Umayyad Mosaic Inscriptions",
+     "y": 2016
+    },
+    {
+     "a": "Estelle Whelan",
+     "t": "Forgotten Witness: Evidence for the Early Codification of the Qurʾān",
+     "y": 1998,
+     "j": "Journal of the American Oriental Society 118"
+    }
+   ]
+  },
+  {
+   "id": "reform-coins",
+   "name": "ʿAbd al-Malik's reformed coins",
+   "date": "77 AH / 696–97",
+   "where": "Coin collections worldwide",
+   "refs": [
+    "112:1-112:4",
+    "9:33"
+   ],
+   "what": "Gold and silver coins with no images, only Arabic text: the creed and verses such as surah 112. They replaced Byzantine- and Persian-style coins and made the Quran's words part of everyday money.",
+   "sources": [
+    {
+     "a": "Chase F. Robinson",
+     "t": "ʿAbd al-Malik",
+     "y": 2005
+    },
+    {
+     "a": "Stefan Heidemann",
+     "t": "The Evolving Representation of the Early Islamic Empire and Its Religion on Coin Imagery",
+     "y": 2010,
+     "j": "in Angelika Neuwirth, Nicolai Sinai and Michael Marx (eds.), The Qurʾān in Context"
+    }
+   ]
+  }
+ ],
+ "scripts": [
+  {
+   "id": "rasm",
+   "name": "Hijazi: the bare skeleton",
+   "dates": "7th century",
+   "sample": "rasm",
+   "what": "The earliest Quran manuscripts lean to the right and write only the consonant skeleton (rasm). Many letters that are told apart today by dots, such as b, t, th, n and y, look the same; a few dots are used. There are no vowel signs, so a reader had to know the text.",
+   "sources": [
+    {
+     "a": "François Déroche",
+     "t": "Qur'ans of the Umayyads: A First Overview",
+     "y": 2014
+    },
+    {
+     "a": "Alain George",
+     "t": "The Rise of Islamic Calligraphy",
+     "y": 2010
+    }
+   ]
+  },
+  {
+   "id": "dotted",
+   "name": "Kufic with dots and red vowel dots",
+   "dates": "late 7th – 10th century",
+   "sample": "consonants",
+   "what": "Tradition credits Abu al-Aswad al-Duʾali (died c. 688) with marking vowels as red dots, and reports that al-Hajjaj had consonant dots added. Kufic Qurans on wide parchment pages use both, though often sparingly.",
+   "sources": [
+    {
+     "a": "François Déroche",
+     "t": "The Abbasid Tradition: Qur'ans of the 8th to the 10th Centuries AD",
+     "y": 1992
+    },
+    {
+     "a": "Adam Gacek",
+     "t": "Arabic Manuscripts: A Vademecum for Readers",
+     "y": 2009
+    }
+   ]
+  },
+  {
+   "id": "full",
+   "name": "Full vowel signs: the modern system",
+   "dates": "from the 8th century; standard from the 10th",
+   "sample": "full",
+   "what": "The grammarian al-Khalil ibn Ahmad (died c. 786) replaced the red dots with the small strokes used today (fatha, kasra, damma, shadda). Cursive book hands (naskh) and paper took over from Kufic and parchment from the 10th century, and printed Qurans such as the 1924 Cairo edition mark every vowel.",
+   "sources": [
+    {
+     "a": "Sheila S. Blair",
+     "t": "Islamic Calligraphy",
+     "y": 2006
+    },
+    {
+     "a": "Marijn van Putten",
+     "t": "Quranic Arabic: From Its Hijazi Origins to Its Classical Reading Traditions",
+     "y": 2022
+    }
+   ]
+  }
+ ],
+ "text": [
+  [
+   "610–632",
+   "The revelations",
+   "Muslim tradition: the Quran is revealed over about 23 years, memorised and partly written on palm stalks, bones and parchment.",
+   "composition",
+   null
+  ],
+  [
+   "632–634",
+   "First collection (tradition)",
+   "Abu Bakr has Zayd ibn Thabit gather the written pieces into sheets after the battle of Yamama (Bukhari 4986).",
+   "composition",
+   null
+  ],
+  [
+   "c. 650",
+   "The ʿUthmanic standard text",
+   "ʿUthman has copies made and sent to the main cities; other codices are burned (Bukhari 4987). The codices of Ibn Masʿud and Ubayy differed in order and wording.",
+   "composition",
+   "variants"
+  ],
+  [
+   "7th century",
+   "The oldest surviving copies",
+   "Birmingham, Tübingen, Berlin and Sanaa leaves are radiocarbon-dated to the 7th century. The Sanaa palimpsest's lower text is not ʿUthmanic.",
+   "manuscripts",
+   null
+  ],
+  [
+   "691–692",
+   "Dome of the Rock",
+   "The earliest dated public text of Quran verses.",
+   null,
+   null
+  ],
+  [
+   "c. 700",
+   "Dots and spelling revised (tradition)",
+   "Reports credit al-Hajjaj with revising the spelling and adding dots.",
+   "composition",
+   null
+  ],
+  [
+   "8th century",
+   "Vowel signs",
+   "Al-Khalil ibn Ahmad's vowel signs come into use.",
+   null,
+   null
+  ],
+  [
+   "936",
+   "The seven readings",
+   "Ibn Mujahid (died 936) limits the accepted readings to seven; later ten (and fourteen) are recognised.",
+   "variants",
+   null
+  ],
+  [
+   "1000–1001",
+   "Paper and cursive script",
+   "Ibn al-Bawwab's Quran in naskh on paper; parchment and Kufic give way.",
+   "manuscripts",
+   null
+  ],
+  [
+   "1537–38",
+   "First printed Quran",
+   "The Paganini press in Venice; full of errors, it was not used by Muslims.",
+   "manuscripts",
+   null
+  ],
+  [
+   "1803",
+   "First printed by Muslims",
+   "The Kazan edition, set in the ʿUthmanic spelling.",
+   "manuscripts",
+   null
+  ],
+  [
+   "1834",
+   "Flügel's edition",
+   "Gustav Flügel's Leipzig edition becomes the standard in Western scholarship, with its own verse numbering.",
+   "manuscripts",
+   null
+  ],
+  [
+   "1924",
+   "The Cairo edition",
+   "Hafs from ʿAsim, the spelling of the classical orthography works; now used by most Muslims.",
+   "manuscripts",
+   null
+  ],
+  [
+   "1985",
+   "The Madinah Muṣḥaf",
+   "Saudi Arabia's printing complex, with the text written by ʿUthman Taha; over 200 million copies.",
+   "manuscripts",
+   null
+  ],
+  [
+   "2007–",
+   "Corpus Coranicum",
+   "A Berlin academy project to document the earliest manuscripts and the Quran's late antique setting.",
+   "manuscripts",
+   null
+  ],
+  [
+   "2014–2015",
+   "Radiocarbon dates",
+   "Tübingen, Berlin and Birmingham announce 7th-century dates for their Quran leaves.",
+   "manuscripts",
+   null
   ]
+ ]
 }

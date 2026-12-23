@@ -1,0 +1,612 @@
+{
+ "intro": "Many Quran stories are set centuries or millennia before Muhammad. For each one: when the story is set (grey; striped where only tradition gives a date), the earliest surviving written version outside the Quran (blue), and when the Quran tells it (green). Where an earlier telling has a detail the Bible lacks, scholars see the Quran engaging with stories its hearers already knew. Muslim tradition sees the same agreement as revelation confirming earlier scripture (5:48).",
+ "items": [
+  {
+   "id": "adam-and-the-angels-told-to-bow",
+   "label": "Adam and the angels told to bow",
+   "ref": "2:30",
+   "set": null,
+   "setNote": "Before history",
+   "e": [
+    100,
+    600
+   ],
+   "eNote": "Life of Adam and Eve (c. 100–300) and the Syriac Cave of Treasures (c. 500–600)",
+   "q": [
+    615,
+    632
+   ],
+   "qNote": "7:11 (Meccan) and 2:34 (Medinan)",
+   "sources": [
+    {
+     "a": "Gary A. Anderson and Michael E. Stone",
+     "t": "A Synopsis of the Books of Adam and Eve",
+     "y": 1999
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "cain-and-abel-whoever-kills-a-soul",
+   "label": "Cain and Abel; 'whoever kills a soul…'",
+   "ref": "5:27",
+   "set": null,
+   "setNote": "Before history",
+   "e": [
+    200,
+    200
+   ],
+   "eNote": "Mishnah, Sanhedrin 4:5 (c. 200) has the 'whole world' saying that the Quran gives in 5:32; the story itself is Genesis 4",
+   "q": [
+    622,
+    632
+   ],
+   "qNote": "Surah 5 (Medinan)",
+   "sources": [
+    {
+     "a": "James L. Kugel",
+     "t": "Traditions of the Bible",
+     "y": 1998
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "noah-and-the-flood",
+   "label": "Noah and the flood",
+   "ref": "11:25",
+   "set": null,
+   "setNote": "Before history (myth)",
+   "e": [
+    -900,
+    -500
+   ],
+   "eNote": "Genesis 6–9, from two sources woven together; Mesopotamian flood stories are older still",
+   "q": [
+    610,
+    622
+   ],
+   "qNote": "Many Meccan surahs; Noah's drowned son (11:42–43) is not in Genesis",
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    },
+    {
+     "a": "Brannon M. Wheeler",
+     "t": "Prophets in the Quran",
+     "y": 2002
+    }
+   ]
+  },
+  {
+   "id": "abraham-breaks-his-people-s-idols",
+   "label": "Abraham breaks his people's idols",
+   "ref": "21:51",
+   "set": [
+    -1900,
+    -1700
+   ],
+   "trad": true,
+   "setNote": "Tradition",
+   "e": [
+    -170,
+    -150
+   ],
+   "eNote": "Book of Jubilees 12; the furnace story is in Genesis Rabbah 38:13 (c. 400–450)",
+   "q": [
+    610,
+    622
+   ],
+   "qNote": "Surahs 21, 37 (Meccan)",
+   "sources": [
+    {
+     "a": "James L. Kugel",
+     "t": "Traditions of the Bible",
+     "y": 1998
+    },
+    {
+     "a": "Abraham Geiger",
+     "t": "Was hat Mohammed aus dem Judenthume aufgenommen?",
+     "y": 1833
+    }
+   ]
+  },
+  {
+   "id": "joseph-in-egypt",
+   "label": "Joseph in Egypt",
+   "ref": "12:4",
+   "set": [
+    -1700,
+    -1600
+   ],
+   "trad": true,
+   "setNote": "Tradition",
+   "e": [
+    -900,
+    -500
+   ],
+   "eNote": "Genesis 37–50",
+   "q": [
+    615,
+    622
+   ],
+   "qNote": "Surah 12 (late Meccan)",
+   "sources": [
+    {
+     "a": "Joseph Witztum",
+     "t": "Joseph among the Ishmaelites: Q 12 in Light of Syriac Sources",
+     "y": 2011,
+     "j": "in Gabriel Said Reynolds (ed.), New Perspectives on the Qur'an"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "moses-pharaoh-and-haman",
+   "label": "Moses, Pharaoh and Haman",
+   "ref": "28:6",
+   "set": [
+    -1300,
+    -1200
+   ],
+   "trad": true,
+   "setNote": "Tradition",
+   "e": [
+    -700,
+    -400
+   ],
+   "eNote": "Exodus; Haman is a Persian courtier in Esther, a story set in the 5th century BC",
+   "q": [
+    610,
+    622
+   ],
+   "qNote": "Surahs 28, 40 (Meccan)",
+   "sources": [
+    {
+     "a": "Adam Silverstein",
+     "t": "Hāmān's Transition from Jāhiliyya to Islam",
+     "y": 2008,
+     "j": "Jerusalem Studies in Arabic and Islam 34"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "solomon-the-hoopoe-and-the-queen-of-sheb",
+   "label": "Solomon, the hoopoe and the Queen of Sheba",
+   "ref": "27:20",
+   "set": [
+    -970,
+    -930
+   ],
+   "trad": true,
+   "setNote": "Tradition",
+   "e": [
+    -600,
+    -500
+   ],
+   "eNote": "1 Kings 10; the hoopoe and letter appear in the Targum Sheni to Esther, usually dated near or after the Quran",
+   "q": [
+    615,
+    619
+   ],
+   "qNote": "Surah 27 (middle Meccan)",
+   "sources": [
+    {
+     "a": "Jacob Lassner",
+     "t": "Demonizing the Queen of Sheba",
+     "y": 1993
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "jonah-and-the-fish",
+   "label": "Jonah and the fish",
+   "ref": "37:139",
+   "set": [
+    -786,
+    -746
+   ],
+   "setNote": "Reign of Jeroboam II (2 Kings 14:25)",
+   "e": [
+    -500,
+    -300
+   ],
+   "eNote": "The Book of Jonah",
+   "q": [
+    610,
+    622
+   ],
+   "qNote": "Surahs 37, 21, 10, 68 (Meccan)",
+   "sources": [
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "dhu-l-qarnayn-alexander-and-gog-and-mago",
+   "label": "Dhu'l-Qarnayn (Alexander) and Gog and Magog",
+   "ref": "18:83",
+   "set": [
+    -336,
+    -323
+   ],
+   "setNote": "Reign of Alexander the Great",
+   "e": [
+    300,
+    636
+   ],
+   "eNote": "Alexander Romance (c. 300); the Syriac Alexander Legend, dated c. 629–636 by Reinink, close to the Quran itself",
+   "q": [
+    615,
+    622
+   ],
+   "qNote": "Surah 18 (late Meccan)",
+   "sources": [
+    {
+     "a": "Kevin van Bladel",
+     "t": "The Alexander Legend in the Qur'ān 18:83–102",
+     "y": 2008,
+     "j": "in Gabriel Said Reynolds (ed.), The Qur'ān in Its Historical Context"
+    },
+    {
+     "a": "Tommaso Tesei",
+     "t": "The Prophecy of Ḏū-l-Qarnayn (Q 18:83–102) and the Origins of the Qur'ānic Corpus",
+     "y": 2014,
+     "j": "Miscellanea Arabica"
+    }
+   ]
+  },
+  {
+   "id": "moses-the-lost-fish-and-the-wise-servant",
+   "label": "Moses, the lost fish and the wise servant",
+   "ref": "18:60",
+   "set": [
+    -1300,
+    -1200
+   ],
+   "trad": true,
+   "setNote": "Tradition",
+   "e": [
+    300,
+    300
+   ],
+   "eNote": "The revived fish and the water of life in the Alexander Romance",
+   "q": [
+    615,
+    622
+   ],
+   "qNote": "Surah 18 (late Meccan)",
+   "sources": [
+    {
+     "a": "Brannon M. Wheeler",
+     "t": "Moses or Alexander? Early Islamic Exegesis of Qur'ān 18:60–65",
+     "y": 1998,
+     "j": "Journal of Near Eastern Studies 57"
+    },
+    {
+     "a": "Kevin van Bladel",
+     "t": "The Alexander Legend in the Qur'ān 18:83–102",
+     "y": 2008,
+     "j": "in Gabriel Said Reynolds (ed.), The Qur'ān in Its Historical Context"
+    }
+   ]
+  },
+  {
+   "id": "the-companions-of-the-cave-seven-sleeper",
+   "label": "The Companions of the Cave (Seven Sleepers)",
+   "ref": "18:9",
+   "set": [
+    250,
+    450
+   ],
+   "setNote": "Persecution under Decius (c. 250); awakening under Theodosius II",
+   "e": [
+    490,
+    521
+   ],
+   "eNote": "Homily of Jacob of Serugh (died 521)",
+   "q": [
+    615,
+    622
+   ],
+   "qNote": "Surah 18 (late Meccan)",
+   "sources": [
+    {
+     "a": "Sidney H. Griffith",
+     "t": "Christian Lore and the Arabic Qur'ān: The 'Companions of the Cave' in Sūrat al-Kahf and in Syriac Christian Tradition",
+     "y": 2008,
+     "j": "in Gabriel Said Reynolds (ed.), The Qur'ān in Its Historical Context"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "mary-s-birth-and-childhood-in-the-temple",
+   "label": "Mary's birth and childhood in the Temple",
+   "ref": "3:35",
+   "set": [
+    -25,
+    -10
+   ],
+   "setNote": "Before Jesus' birth",
+   "e": [
+    150,
+    150
+   ],
+   "eNote": "Protevangelium of James (c. 150)",
+   "q": [
+    622,
+    632
+   ],
+   "qNote": "Surah 3 (Medinan)",
+   "sources": [
+    {
+     "a": "Suleiman A. Mourad",
+     "t": "Mary in the Qur'ān: A Reexamination of Her Presentation",
+     "y": 2008,
+     "j": "in Gabriel Said Reynolds (ed.), The Qur'ān in Its Historical Context"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "jesus-born-under-a-palm-tree",
+   "label": "Jesus born under a palm tree",
+   "ref": "19:22",
+   "set": [
+    -6,
+    -4
+   ],
+   "setNote": "Birth of Jesus",
+   "e": [
+    450,
+    625
+   ],
+   "eNote": "Palm and spring at the Kathisma church near Bethlehem (5th c.); the bending palm in the Gospel of Pseudo-Matthew (c. 600–625)",
+   "q": [
+    615,
+    619
+   ],
+   "qNote": "Surah 19 (middle Meccan)",
+   "sources": [
+    {
+     "a": "Stephen J. Shoemaker",
+     "t": "Christmas in the Qur'ān: The Qur'ānic Account of Jesus' Nativity and Palestinian Local Tradition",
+     "y": 2003,
+     "j": "Jerusalem Studies in Arabic and Islam 28"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "jesus-makes-clay-birds-come-alive",
+   "label": "Jesus makes clay birds come alive",
+   "ref": "3:49",
+   "set": [
+    0,
+    10
+   ],
+   "setNote": "Jesus' childhood",
+   "e": [
+    150,
+    200
+   ],
+   "eNote": "Infancy Gospel of Thomas 2 (c. 150–200)",
+   "q": [
+    622,
+    632
+   ],
+   "qNote": "3:49 and 5:110 (Medinan)",
+   "sources": [
+    {
+     "a": "Tony Burke",
+     "t": "De infantia Iesu evangelium Thomae graece",
+     "y": 2010
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  },
+  {
+   "id": "jesus-was-not-crucified-it-was-made-to-a",
+   "label": "Jesus 'was not crucified; it was made to appear so'",
+   "ref": "4:157",
+   "set": [
+    30,
+    33
+   ],
+   "setNote": "Death of Jesus",
+   "e": [
+    130,
+    250
+   ],
+   "eNote": "Basilides as reported by Irenaeus (c. 180): Simon of Cyrene crucified in his place; the Second Treatise of the Great Seth (3rd c.)",
+   "q": [
+    622,
+    632
+   ],
+   "qNote": "Surah 4 (Medinan)",
+   "sources": [
+    {
+     "a": "Todd Lawson",
+     "t": "The Crucifixion and the Qur'an: A Study in the History of Muslim Thought",
+     "y": 2009
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Muslim Jesus: Dead or Alive?",
+     "y": 2009,
+     "j": "Bulletin of the School of Oriental and African Studies 72"
+    }
+   ]
+  },
+  {
+   "id": "the-people-of-the-ditch",
+   "label": "The People of the Ditch",
+   "ref": "85:4",
+   "set": [
+    523,
+    523
+   ],
+   "setNote": "Massacre of Christians at Najran (523), the usual identification",
+   "e": [
+    524,
+    540
+   ],
+   "eNote": "Letter of Simeon of Beth Arsham and the Book of the Himyarites",
+   "q": [
+    610,
+    615
+   ],
+   "qNote": "Surah 85 (early Meccan)",
+   "sources": [
+    {
+     "a": "Irfan Shahîd",
+     "t": "The Martyrs of Najrân: New Documents",
+     "y": 1971
+    },
+    {
+     "a": "Christian Julien Robin",
+     "t": "Arabia and Ethiopia",
+     "y": 2012,
+     "j": "in Scott Fitzgerald Johnson (ed.), The Oxford Handbook of Late Antiquity"
+    }
+   ]
+  },
+  {
+   "id": "the-companions-of-the-elephant",
+   "label": "The Companions of the Elephant",
+   "ref": "105:1",
+   "set": [
+    552,
+    570
+   ],
+   "setNote": "Abraha's campaign: 552 by inscription, 570 by tradition",
+   "e": [
+    552,
+    552
+   ],
+   "eNote": "Abraha's Murayghan inscription (552)",
+   "q": [
+    610,
+    615
+   ],
+   "qNote": "Surah 105 (early Meccan)",
+   "sources": [
+    {
+     "a": "Lawrence I. Conrad",
+     "t": "Abraha and Muḥammad",
+     "y": 1987,
+     "j": "Bulletin of the School of Oriental and African Studies 50"
+    },
+    {
+     "a": "Christian Julien Robin",
+     "t": "Abraha et la reconquête de l'Arabie déserte",
+     "y": 2012,
+     "j": "Jerusalem Studies in Arabic and Islam 39"
+    }
+   ]
+  },
+  {
+   "id": "the-romans-have-been-defeated",
+   "label": "'The Romans have been defeated'",
+   "ref": "30:2",
+   "set": [
+    614,
+    628
+   ],
+   "setNote": "Persian victories (Jerusalem taken 614) and Heraclius' recovery by 628",
+   "e": null,
+   "eNote": "Told as current events",
+   "q": [
+    615,
+    620
+   ],
+   "qNote": "Surah 30 (Meccan)",
+   "sources": [
+    {
+     "a": "Nadia Maria El Cheikh",
+     "t": "Sūrat al-Rūm: A Study of the Exegetical Literature",
+     "y": 1998,
+     "j": "Journal of the American Oriental Society 118"
+    },
+    {
+     "a": "James Howard-Johnston",
+     "t": "Witnesses to a World Crisis: Historians and Histories of the Middle East in the Seventh Century",
+     "y": 2010
+    }
+   ]
+  },
+  {
+   "id": "the-destroyed-peoples-of-d-and-tham-d",
+   "label": "The destroyed peoples of ʿĀd and Thamūd",
+   "ref": "7:65",
+   "set": null,
+   "setNote": "Undated",
+   "e": [
+    -715,
+    170
+   ],
+   "eNote": "Thamud are named in an inscription of the Assyrian king Sargon II (715 BC) and in a temple inscription at Ruwwafa (c. 166–169); their destruction is told only in the Quran",
+   "q": [
+    610,
+    622
+   ],
+   "qNote": "Many Meccan surahs",
+   "sources": [
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Arabia and the Arabs: From the Bronze Age to the Coming of Islam",
+     "y": 2001
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018
+    }
+   ]
+  }
+ ]
+}
