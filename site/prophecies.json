@@ -1797,6 +1797,1480 @@
      "b": "commentary on 61:6"
     }
    ]
+  },
+  {
+   "id": "six-signs",
+   "title": "Six signs before the Hour: death, Jerusalem, plague, wealth, strife, a Byzantine truce (hadith)",
+   "cat": "hadith",
+   "status": "partly",
+   "refs": [],
+   "context": {
+    "who": "ʿAwf ibn Malik, Bukhari 3176",
+    "when": "Said during the Tabuk campaign (630)",
+    "why": "To warn of events that will precede the end",
+    "then": "Six events in sequence"
+   },
+   "summary": "Four of the six fit early Islamic history: Muhammad's death (632), the conquest of Jerusalem (637/638), the plague of ʿAmwas (639) and the wealth of the conquests. The 'affliction no Arab house escapes' is read as the civil wars, and the truce and betrayal by the Byzantines ('Banu al-Asfar') as still to come.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "A prophecy fulfilled step by step, with the last sign still awaited."
+    },
+    {
+     "who": "Academic",
+     "text": "Its accuracy for the 630s, and its vagueness after, suggest it took its form in the decades after the conquests (Cook)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    },
+    {
+     "a": "Hugh Kennedy",
+     "t": "The Great Arab Conquests",
+     "y": 2007
+    },
+    {
+     "a": "David Cook",
+     "t": "Contemporary Muslim Apocalyptic Literature",
+     "y": 2005,
+     "g": 1
+    }
+   ],
+   "hadith": [
+    "bukhari:3176"
+   ]
+  },
+  {
+   "id": "thirty-liars",
+   "title": "A war between two groups with one religion, and thirty false prophets (hadith)",
+   "cat": "hadith",
+   "status": "partly",
+   "refs": [],
+   "context": {
+    "who": "Abu Hurayra, Bukhari 3609 and 7121",
+    "when": "Medina, 620s–630s",
+    "why": "Signs of the approaching Hour",
+    "then": "Muslims will fight each other on a large scale; about thirty liars will claim to be prophets"
+   },
+   "summary": "Muslims read the first part as the battles of the Camel and Siffin (656–657). Claimants to prophethood appeared even in Muhammad's lifetime and just after it (Musaylima, al-Aswad, Tulayha, Sajah), and many more later.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Both signs have come true."
+    },
+    {
+     "who": "Academic",
+     "text": "The first civil war and the ridda prophets were well known when the collections were made, so the hadith may reflect them (Cook)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    },
+    {
+     "a": "Elias S. Shoufani",
+     "t": "Al-Riddah and the Muslim Conquest of Arabia",
+     "y": 1973
+    },
+    {
+     "a": "David Cook",
+     "t": "Contemporary Muslim Apocalyptic Literature",
+     "y": 2005,
+     "g": 1
+    }
+   ],
+   "hadith": [
+    "bukhari:3609",
+    "bukhari:7121"
+   ]
+  },
+  {
+   "id": "hasan-peace",
+   "title": "Al-Hasan will reconcile two great groups of Muslims (hadith)",
+   "cat": "hadith",
+   "status": "after",
+   "refs": [],
+   "context": {
+    "who": "Abu Bakra, Bukhari 2704",
+    "when": "Medina, said of the infant al-Hasan",
+    "why": "Praise of the Prophet's grandson",
+    "then": "He is a leader through whom God will make peace between two great parties"
+   },
+   "summary": "In 661 al-Hasan gave up his claim to the caliphate to Muʿawiya, ending the first civil war.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "A fulfilled prophecy."
+    },
+    {
+     "who": "Academic",
+     "text": "The report circulated after 661 and would have supported both Sunni acceptance of Muʿawiya and al-Hasan's reputation (Madelung)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Wilferd Madelung",
+     "t": "The Succession to Muhammad: A Study of the Early Caliphate",
+     "y": 1997
+    },
+    {
+     "a": "Hugh Kennedy",
+     "t": "The Prophet and the Age of the Caliphates",
+     "y": 1986
+    },
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002,
+     "g": 1
+    },
+    {
+     "a": "David Cook",
+     "t": "Contemporary Muslim Apocalyptic Literature",
+     "y": 2005,
+     "g": 1
+    }
+   ],
+   "hadith": [
+    "bukhari:2704"
+   ]
+  },
+  {
+   "id": "fatima-first",
+   "title": "Fatima will be the first of his family to follow him (hadith)",
+   "cat": "hadith",
+   "status": "matches",
+   "refs": [],
+   "context": {
+    "who": "Aisha, Bukhari 3624",
+    "when": "Muhammad's last illness, 632",
+    "why": "He whispers to Fatima twice; she weeps, then laughs",
+    "then": "He will die of this illness, and she will be the first of his household to join him"
+   },
+   "summary": "Fatima died about six months later, in 632, the first of his close family to die after him.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled within months."
+    },
+    {
+     "who": "Academic",
+     "text": "The story was told after her death; its point is Fatima's rank (Madelung)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Wilferd Madelung",
+     "t": "The Succession to Muhammad: A Study of the Early Caliphate",
+     "y": 1997
+    },
+    {
+     "a": "Denise A. Spellberg",
+     "t": "Politics, Gender, and the Islamic Past: The Legacy of ʿAʾisha bint Abi Bakr",
+     "y": 1994
+    },
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002,
+     "g": 1
+    },
+    {
+     "a": "David Cook",
+     "t": "Contemporary Muslim Apocalyptic Literature",
+     "y": 2005,
+     "g": 1
+    }
+   ],
+   "hadith": [
+    "bukhari:3624"
+   ]
+  },
+  {
+   "id": "uthman-trial",
+   "title": "Paradise for ʿUthman 'after a calamity that will befall him' (hadith)",
+   "cat": "hadith",
+   "status": "after",
+   "refs": [],
+   "context": {
+    "who": "Abu Musa al-Ashʿari, Bukhari 3674",
+    "when": "Medina, at a well outside the city",
+    "why": "Muhammad gives good news of paradise to Abu Bakr, ʿUmar and ʿUthman",
+    "then": "ʿUthman will suffer a calamity"
+   },
+   "summary": "ʿUthman was besieged in his house and killed in 656.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "A prophecy of his martyrdom."
+    },
+    {
+     "who": "Academic",
+     "text": "Reports like this shaped the memory of ʿUthman's murder in the debates that followed it (Hinds; Madelung)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Martin Hinds",
+     "t": "The Murder of the Caliph ʿUthmān",
+     "y": 1972,
+     "j": "International Journal of Middle East Studies 3"
+    },
+    {
+     "a": "Wilferd Madelung",
+     "t": "The Succession to Muhammad: A Study of the Early Caliphate",
+     "y": 1997
+    },
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002,
+     "g": 1
+    },
+    {
+     "a": "David Cook",
+     "t": "Contemporary Muslim Apocalyptic Literature",
+     "y": 2005,
+     "g": 1
+    }
+   ],
+   "hadith": [
+    "bukhari:3674"
+   ]
+  },
+  {
+   "id": "umm-haram",
+   "title": "Umm Haram will sail with the first sea expedition (hadith)",
+   "cat": "hadith",
+   "status": "matches",
+   "refs": [],
+   "context": {
+    "who": "Anas ibn Malik, Bukhari 2788",
+    "when": "Medina",
+    "why": "Muhammad wakes from a nap smiling at a dream of his followers sailing 'like kings on thrones'",
+    "then": "Umm Haram asks to be among them and is told she will be with the first"
+   },
+   "summary": "The first Arab naval expedition attacked Cyprus in 649 under Muʿawiya. Tradition says Umm Haram went with her husband ʿUbada ibn al-Samit and died there after a fall from her mount; her shrine, Hala Sultan Tekke, stands near Larnaca.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled exactly, including her death on the expedition."
+    },
+    {
+     "who": "Academic",
+     "text": "The report's details match the Cyprus raid and may have been told with it in mind (Kennedy)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Hugh Kennedy",
+     "t": "The Great Arab Conquests",
+     "y": 2007
+    },
+    {
+     "a": "Fred M. Donner",
+     "t": "The Early Islamic Conquests",
+     "y": 1981
+    },
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002,
+     "g": 1
+    },
+    {
+     "a": "David Cook",
+     "t": "Contemporary Muslim Apocalyptic Literature",
+     "y": 2005,
+     "g": 1
+    }
+   ],
+   "hadith": [
+    "bukhari:2788"
+   ]
+  },
+  {
+   "id": "twelve-caliphs",
+   "title": "'There will be twelve rulers, all from Quraysh' (hadith)",
+   "cat": "hadith",
+   "status": "disputed",
+   "refs": [],
+   "context": {
+    "who": "Jabir ibn Samura, Bukhari 7222 and Muslim 1821",
+    "when": "Medina",
+    "why": "On the future leadership of the community",
+    "then": "The religion will stay strong under twelve caliphs from Quraysh"
+   },
+   "summary": "Sunni scholars counted different twelves (the four rightly guided caliphs plus some Umayyads). Twelver Shiʿa read it as their twelve Imams, the last of whom disappeared in 874 and is expected to return.",
+   "views": [
+    {
+     "who": "Sunni",
+     "text": "Twelve just rulers, not necessarily consecutive."
+    },
+    {
+     "who": "Shiʿi",
+     "text": "The twelve Imams of the Prophet's family."
+    },
+    {
+     "who": "Academic",
+     "text": "The hadith's vagueness let rival groups apply it to their own lists; it became central to Twelver identity in the 10th century (Kohlberg)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Etan Kohlberg",
+     "t": "From Imāmiyya to Ithnā-ʿashariyya",
+     "y": 1976,
+     "j": "Bulletin of the School of Oriental and African Studies 39"
+    },
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    },
+    {
+     "a": "David Cook",
+     "t": "Contemporary Muslim Apocalyptic Literature",
+     "y": 2005,
+     "g": 1
+    }
+   ],
+   "hadith": [
+    "bukhari:7222",
+    "muslim:1821"
+   ]
+  },
+  {
+   "id": "caliphate-thirty",
+   "title": "'The caliphate will last thirty years, then kingship' (hadith)",
+   "cat": "hadith",
+   "status": "after",
+   "refs": [],
+   "context": {
+    "who": "Safina, Abu Dawud 4646 and Tirmidhi 2226",
+    "when": "Medina",
+    "why": "On the future of the community after the Prophet",
+    "then": "A prophetic caliphate for thirty years, followed by kings"
+   },
+   "summary": "From 632 to al-Hasan's abdication in 661 is about thirty years; Sunni scholars used the hadith to define the 'rightly guided' caliphs and to call the Umayyads 'kings'.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled to the month, by some counts."
+    },
+    {
+     "who": "Academic",
+     "text": "A retrospective judgment on the Umayyads; it appears in later collections and fits Abbasid-era views (Crone and Hinds)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Patricia Crone and Martin Hinds",
+     "t": "God's Caliph: Religious Authority in the First Centuries of Islam",
+     "y": 1986
+    },
+    {
+     "a": "Wilferd Madelung",
+     "t": "The Succession to Muhammad: A Study of the Early Caliphate",
+     "y": 1997
+    },
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002,
+     "g": 1
+    },
+    {
+     "a": "David Cook",
+     "t": "Contemporary Muslim Apocalyptic Literature",
+     "y": 2005,
+     "g": 1
+    }
+   ],
+   "hadith": [
+    "abudawud:4646",
+    "tirmidhi:2226"
+   ]
+  },
+  {
+   "id": "turks",
+   "title": "Fighting the Turks with small eyes and flat noses (hadith)",
+   "cat": "hadith",
+   "status": "disputed",
+   "refs": [],
+   "context": {
+    "who": "Abu Hurayra, Bukhari 2928",
+    "when": "Medina",
+    "why": "A sign before the Hour",
+    "then": "Muslims will fight a people with small eyes, red faces and faces 'like shields'"
+   },
+   "summary": "Arab armies fought Turkic peoples in Central Asia from the late 7th century; later readers applied the hadith to the Mongols, who sacked Baghdad in 1258.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled in the wars with the Turks and Mongols."
+    },
+    {
+     "who": "Academic",
+     "text": "Reflects the 8th-century frontier in Transoxiana, where the hadith collectors themselves came from (Cook)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    },
+    {
+     "a": "Christopher I. Beckwith",
+     "t": "The Tibetan Empire in Central Asia",
+     "y": 1987
+    },
+    {
+     "a": "David Cook",
+     "t": "Contemporary Muslim Apocalyptic Literature",
+     "y": 2005,
+     "g": 1
+    }
+   ],
+   "hadith": [
+    "bukhari:2928"
+   ]
+  },
+  {
+   "id": "yemen-syria-iraq",
+   "title": "Yemen, Syria and Iraq will be conquered (hadith)",
+   "cat": "hadith",
+   "status": "after",
+   "refs": [],
+   "context": {
+    "who": "Sufyan ibn Abi Zuhayr, Bukhari 1875",
+    "when": "Medina",
+    "why": "To urge people not to leave Medina",
+    "then": "Yemen, Syria and Iraq will be opened up, and people will leave Medina for them, though Medina would be better for them"
+   },
+   "summary": "All three were under Muslim rule by about 640.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled within a decade of his death."
+    },
+    {
+     "who": "Academic",
+     "text": "Told in praise of Medina after the conquests, when many had left it (Donner)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Fred M. Donner",
+     "t": "The Early Islamic Conquests",
+     "y": 1981
+    },
+    {
+     "a": "Hugh Kennedy",
+     "t": "The Great Arab Conquests",
+     "y": 2007
+    },
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002,
+     "g": 1
+    },
+    {
+     "a": "David Cook",
+     "t": "Contemporary Muslim Apocalyptic Literature",
+     "y": 2005,
+     "g": 1
+    }
+   ],
+   "hadith": [
+    "bukhari:1875"
+   ]
+  },
+  {
+   "id": "euphrates-gold",
+   "title": "The Euphrates will uncover a mountain of gold (hadith)",
+   "cat": "hadith",
+   "status": "expected",
+   "refs": [],
+   "context": {
+    "who": "Abu Hurayra, Bukhari 7119",
+    "when": "Medina",
+    "why": "A sign before the Hour",
+    "then": "People will fight over it; ninety-nine in a hundred will die"
+   },
+   "summary": "Not fulfilled as described. Some modern writers link it to the drying of the Euphrates or to oil.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Still to come."
+    },
+    {
+     "who": "Academic",
+     "text": "Modern apocalyptic writers reinterpret such hadith in the light of current events (Cook 2005)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    },
+    {
+     "a": "David Cook",
+     "t": "Contemporary Muslim Apocalyptic Literature",
+     "y": 2005
+    }
+   ],
+   "hadith": [
+    "bukhari:7119"
+   ]
+  },
+  {
+   "id": "nations-dish",
+   "title": "Nations will call each other to attack you like diners to a dish (hadith)",
+   "cat": "hadith",
+   "status": "disputed",
+   "refs": [],
+   "context": {
+    "who": "Thawban, Abu Dawud 4297 (graded sahih)",
+    "when": "Medina",
+    "why": "A warning about the community's future weakness",
+    "then": "Muslims will be many but like the foam of a flood, weakened by love of the world and dislike of death"
+   },
+   "summary": "Widely quoted today about colonialism and modern wars.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Describes the Muslim world's later weakness."
+    },
+    {
+     "who": "Academic",
+     "text": "Vague enough to fit many periods; prominent in modern apocalyptic and political writing (Cook 2005)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Contemporary Muslim Apocalyptic Literature",
+     "y": 2005
+    },
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002,
+     "g": 1
+    }
+   ],
+   "hadith": [
+    "abudawud:4297"
+   ]
+  },
+  {
+   "id": "tamim-dajjal",
+   "title": "Tamim al-Dari meets the Dajjal chained on an island (hadith)",
+   "cat": "hadith",
+   "status": "disputed",
+   "refs": [],
+   "context": {
+    "who": "Fatima bint Qays, Muslim 2942",
+    "when": "Medina, late in Muhammad's life",
+    "why": "Tamim, a Christian convert, tells of a shipwreck",
+    "then": "A chained giant on an island asks about the Prophet and says he will soon be released"
+   },
+   "summary": "Unusually, Muhammad relays a story told to him by one of his companions; it implies the Dajjal was alive in the 7th century.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "A true account confirming the Prophet's teaching on the Dajjal."
+    },
+    {
+     "who": "Academic",
+     "text": "Shows Christian apocalyptic motifs (a bound Antichrist) entering Islamic tradition through converts (Cook)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    },
+    {
+     "a": "Uri Rubin",
+     "t": "The Eye of the Beholder: The Life of Muḥammad as Viewed by the Early Muslims",
+     "y": 1995
+    },
+    {
+     "a": "David Cook",
+     "t": "Contemporary Muslim Apocalyptic Literature",
+     "y": 2005,
+     "g": 1
+    }
+   ],
+   "hadith": [
+    "muslim:2942"
+   ]
+  },
+  {
+   "id": "knowledge-taken",
+   "title": "Knowledge will be taken away and earthquakes will increase (hadith)",
+   "cat": "hadith",
+   "status": "disputed",
+   "refs": [],
+   "context": {
+    "who": "Abu Hurayra, Bukhari 1036 and Muslim 157",
+    "when": "Medina",
+    "why": "Signs before the Hour",
+    "then": "Loss of religious knowledge, frequent earthquakes, time passing quickly, much killing (harj)"
+   },
+   "summary": "Every generation since has seen itself in these signs.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "General signs, already appearing and increasing."
+    },
+    {
+     "who": "Academic",
+     "text": "Common apocalyptic motifs shared with Jewish and Christian texts (compare Matthew 24:7) (Cook)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    },
+    {
+     "a": "David Cook",
+     "t": "Contemporary Muslim Apocalyptic Literature",
+     "y": 2005,
+     "g": 1
+    }
+   ],
+   "hadith": [
+    "bukhari:1036",
+    "muslim:157"
+   ]
+  },
+  {
+   "id": "stones-speak",
+   "title": "'The stone will say: a Jew is hiding behind me' (hadith)",
+   "cat": "hadith",
+   "status": "expected",
+   "refs": [],
+   "context": {
+    "who": "Abu Hurayra, Bukhari 2926",
+    "when": "Medina, after conflicts with the Jewish tribes",
+    "why": "A sign before the Hour, in the final battle with the Dajjal's followers",
+    "then": "Muslims will fight Jews, and stones and trees will betray those hiding"
+   },
+   "summary": "Classical commentators placed it at the end of time, with the Jews as followers of the Dajjal. In the 20th century it was quoted in political propaganda, including the 1988 Hamas charter.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "An end-time event linked to the Dajjal."
+    },
+    {
+     "who": "Muslim critics",
+     "text": "Many scholars reject its political use against Jews today."
+    },
+    {
+     "who": "Academic",
+     "text": "An apocalyptic tradition given new political uses in modern times (Cook 2005)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Contemporary Muslim Apocalyptic Literature",
+     "y": 2005
+    },
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    }
+   ],
+   "hadith": [
+    "bukhari:2926"
+   ]
+  },
+  {
+   "id": "black-banners",
+   "title": "Black banners from the east (hadith)",
+   "cat": "hadith",
+   "status": "after",
+   "refs": [],
+   "context": {
+    "who": "Thawban, Ibn Majah 4084 (graded weak)",
+    "when": "Attributed to Muhammad",
+    "why": "A sign before the Mahdi",
+    "then": "Black banners will come from the east and kill on an unprecedented scale"
+   },
+   "summary": "The Abbasid revolution began in Khurasan in 747 under black banners and overthrew the Umayyads in 750. Historians see the hadith as part of Abbasid propaganda; modern jihadist groups have reused it.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Classified as weak by hadith critics."
+    },
+    {
+     "who": "Academic",
+     "text": "Written after or during the Abbasid revolution to support it (Sharon)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Moshe Sharon",
+     "t": "Black Banners from the East: The Establishment of the ʿAbbāsid State",
+     "y": 1983
+    },
+    {
+     "a": "David Cook",
+     "t": "Contemporary Muslim Apocalyptic Literature",
+     "y": 2005
+    },
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002,
+     "g": 1
+    }
+   ],
+   "hadith": [
+    "ibnmajah:4084"
+   ]
+  },
+  {
+   "id": "follow-ways",
+   "title": "'You will follow the ways of those before you, span by span' (hadith)",
+   "cat": "hadith",
+   "status": "disputed",
+   "refs": [],
+   "context": {
+    "who": "Abu Saʿid al-Khudri, Bukhari 7320",
+    "when": "Medina",
+    "why": "A warning against imitating Jews and Christians",
+    "then": "Even if they entered a lizard's hole, you would follow them"
+   },
+   "summary": "Used by scholars in every age to criticise practices seen as borrowed from Jews and Christians.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Muslims did come to imitate earlier communities in division and innovation."
+    },
+    {
+     "who": "Academic",
+     "text": "Part of early debates over how much to borrow from Jewish and Christian tradition (Kister)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "M. J. Kister",
+     "t": "Ḥaddithū ʿan banī isrāʾīla wa-lā ḥaraja: A Study of an Early Tradition",
+     "y": 1972,
+     "j": "Israel Oriental Studies 2"
+    },
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002,
+     "g": 1
+    },
+    {
+     "a": "David Cook",
+     "t": "Contemporary Muslim Apocalyptic Literature",
+     "y": 2005,
+     "g": 1
+    }
+   ],
+   "hadith": [
+    "bukhari:7320"
+   ]
+  },
+  {
+   "id": "kaaba-ethiopian",
+   "title": "An Ethiopian with thin legs will destroy the Kaaba (hadith)",
+   "cat": "hadith",
+   "status": "expected",
+   "refs": [],
+   "context": {
+    "who": "Abu Hurayra, Bukhari 1591",
+    "when": "Medina",
+    "why": "A sign of the end",
+    "then": "Dhu al-Suwayqatayn from Ethiopia will demolish the Kaaba"
+   },
+   "summary": "Not fulfilled. The Kaaba was damaged in the sieges of 683 and 692 and by the Qarmatians, who took the Black Stone in 930.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "An event of the last days."
+    },
+    {
+     "who": "Academic",
+     "text": "Echoes Abraha's attack from Ethiopia, remembered in surah 105 (Cook)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    },
+    {
+     "a": "David Cook",
+     "t": "Contemporary Muslim Apocalyptic Literature",
+     "y": 2005,
+     "g": 1
+    }
+   ],
+   "hadith": [
+    "bukhari:1591"
+   ]
+  },
+  {
+   "id": "succession-24-55",
+   "title": "God will make believers successors in the land (24:55)",
+   "cat": "quran",
+   "status": "matches",
+   "refs": [
+    "24:55"
+   ],
+   "context": {
+    "who": "Medinan surah",
+    "when": "c. 626–627",
+    "why": "At a time of insecurity in Medina",
+    "then": "God promises to establish them, replace their fear with security and make their religion firm"
+   },
+   "summary": "Within a generation the Muslims ruled from North Africa to Iran.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled in the conquests and the caliphate."
+    },
+    {
+     "who": "Academic",
+     "text": "A conditional promise of a kind found in Biblical prophecy; its fulfilment was read back by later generations (Sinai)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017
+    },
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Medina",
+     "y": 1956
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 24:55"
+    }
+   ]
+  },
+  {
+   "id": "protect-5-67",
+   "title": "'God will protect you from the people' (5:67)",
+   "cat": "quran",
+   "status": "disputed",
+   "refs": [
+    "5:67"
+   ],
+   "context": {
+    "who": "Medinan surah",
+    "when": "Late in Muhammad's life",
+    "why": "A command to deliver the message",
+    "then": "God will protect him from people"
+   },
+   "summary": "Muhammad was not killed by his enemies. Hadith say he felt the effects of poisoned meat from Khaybar until his death (Bukhari 4428); Shiʿi tradition links the verse to Ghadir Khumm (632).",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Protection from being killed before completing the mission."
+    },
+    {
+     "who": "Shiʿi",
+     "text": "Revealed before the appointment of ʿAli at Ghadir Khumm."
+    },
+    {
+     "who": "Academic",
+     "text": "The poisoning reports gave Muhammad a martyr's death in some traditions (Shoemaker)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Stephen J. Shoemaker",
+     "t": "The Death of a Prophet: The End of Muhammad's Life and the Beginnings of Islam",
+     "y": 2012
+    },
+    {
+     "a": "Maria Massi Dakake",
+     "t": "The Charismatic Community: Shiʿite Identity in Early Islam",
+     "y": 2007
+    },
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 5:67"
+    }
+   ],
+   "hadith": [
+    "bukhari:4428"
+   ]
+  },
+  {
+   "id": "smoke-44-10",
+   "title": "'Watch for the day the sky brings a visible smoke' (44:10)",
+   "cat": "quran",
+   "status": "disputed",
+   "refs": [
+    "44:10-44:16"
+   ],
+   "context": {
+    "who": "Meccan surah",
+    "when": "c. 615–620",
+    "why": "A warning to the Meccans",
+    "then": "A smoke will cover people as a painful punishment"
+   },
+   "summary": "Ibn Masʿud said it had already happened: a famine in Mecca when starving people saw the sky as smoke (Bukhari 4821). Others counted it among the signs of the end.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Either the Meccan famine or an end-time sign."
+    },
+    {
+     "who": "Academic",
+     "text": "The Companions' disagreement shows that some prophecies were reinterpreted after the event (Cook)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002
+    },
+    {
+     "a": "al-Wahidi",
+     "t": "Asbāb al-nuzūl (The Occasions of Revelation)",
+     "y": 1075
+    },
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 44:10–16"
+    }
+   ],
+   "hadith": [
+    "bukhari:4821"
+   ]
+  },
+  {
+   "id": "abtar-108",
+   "title": "'It is your enemy who is cut off' (108:3)",
+   "cat": "quran",
+   "status": "matches",
+   "refs": [
+    "108:1-108:3"
+   ],
+   "context": {
+    "who": "Meccan surah",
+    "when": "c. 610–615",
+    "why": "Tradition: a Meccan called Muhammad abtar (cut off) after his sons died",
+    "then": "His enemy, not he, will be without posterity"
+   },
+   "summary": "Muhammad's memory and community endured; his opponents are remembered only through Muslim sources.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled; Muhammad is remembered worldwide, his mocker forgotten."
+    },
+    {
+     "who": "Academic",
+     "text": "The occasion is supplied by later commentators; the verse may be a general consolation (Sinai)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "al-Wahidi",
+     "t": "Asbāb al-nuzūl (The Occasions of Revelation)",
+     "y": 1075
+    },
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 108:1–3"
+    }
+   ]
+  },
+  {
+   "id": "overcome-3-12",
+   "title": "'You will be overcome' (3:12)",
+   "cat": "quran",
+   "status": "matches",
+   "refs": [
+    "3:12-3:13"
+   ],
+   "context": {
+    "who": "Medinan surah",
+    "when": "Tradition: after Badr (624)",
+    "why": "Addressed to the unbelievers (some say the Jews of Medina)",
+    "then": "They will be defeated and gathered to Hell"
+   },
+   "summary": "Muhammad's Meccan and Medinan opponents were defeated by 630.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled in the conquest of Mecca and the defeat of the tribes."
+    },
+    {
+     "who": "Academic",
+     "text": "A threat typical of the Medinan surahs, made after the first victory (Watt)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Medina",
+     "y": 1956
+    },
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 3:12–13"
+    }
+   ]
+  },
+  {
+   "id": "enrich-9-28",
+   "title": "'If you fear poverty, God will enrich you' (9:28)",
+   "cat": "quran",
+   "status": "matches",
+   "refs": [
+    "9:28"
+   ],
+   "context": {
+    "who": "Medinan surah",
+    "when": "631",
+    "why": "Polytheists are barred from the Sacred Mosque; Meccans fear losing pilgrim trade",
+    "then": "God will make them rich"
+   },
+   "summary": "Revenue from the conquests soon made Medina wealthy.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled in the conquests and taxes."
+    },
+    {
+     "who": "Academic",
+     "text": "Reflects the economic worry of the moment (Watt)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Medina",
+     "y": 1956
+    },
+    {
+     "a": "Fred M. Donner",
+     "t": "The Early Islamic Conquests",
+     "y": 1981
+    },
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 9:28"
+    }
+   ]
+  },
+  {
+   "id": "victory-110",
+   "title": "God's help and victory, people entering in crowds (surah 110)",
+   "cat": "quran",
+   "status": "matches",
+   "refs": [
+    "110:1-110:3"
+   ],
+   "context": {
+    "who": "Medinan surah, among the last",
+    "when": "630–632",
+    "why": "Tradition: after the conquest of Mecca",
+    "then": "People will enter God's religion in crowds"
+   },
+   "summary": "Arabian tribes sent delegations to accept Islam in 630–631. Ibn ʿAbbas said the surah also announced the Prophet's approaching death (Bukhari 4970).",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled; and a sign that his mission was complete."
+    },
+    {
+     "who": "Academic",
+     "text": "Probably reflects the 'year of delegations' rather than predicting it (Watt)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Medina",
+     "y": 1956
+    },
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 110:1–3"
+    }
+   ],
+   "hadith": [
+    "bukhari:4970"
+   ]
+  },
+  {
+   "id": "spend-8-36",
+   "title": "'They will spend their wealth, regret it, then be overcome' (8:36)",
+   "cat": "quran",
+   "status": "matches",
+   "refs": [
+    "8:36"
+   ],
+   "context": {
+    "who": "Medinan surah",
+    "when": "After Badr (624)",
+    "why": "The Meccans financed the war against Muhammad",
+    "then": "They will spend it, it will become a regret, and they will be defeated"
+   },
+   "summary": "The Meccans funded campaigns at Uhud and the Trench and surrendered in 630.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled."
+    },
+    {
+     "who": "Academic",
+     "text": "A verdict on the war in progress (Watt)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Medina",
+     "y": 1956
+    },
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 8:36"
+    }
+   ]
+  },
+  {
+   "id": "hypocrites-59",
+   "title": "The hypocrites will not help the Banu Nadir (59:11–12)",
+   "cat": "quran",
+   "status": "matches",
+   "refs": [
+    "59:11-59:12"
+   ],
+   "context": {
+    "who": "Medinan surah",
+    "when": "625",
+    "why": "Hypocrites promised the Jewish Banu Nadir to fight or leave with them",
+    "then": "They will not keep their promise"
+   },
+   "summary": "The Banu Nadir were expelled without help from their allies in Medina.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled."
+    },
+    {
+     "who": "Academic",
+     "text": "Revealed around the events it describes; as prediction it is weak (Watt)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Medina",
+     "y": 1956
+    },
+    {
+     "a": "Michael Lecker",
+     "t": "Muslims, Jews and Pagans: Studies on Early Islamic Medina",
+     "y": 1995
+    },
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 59:11–12"
+    }
+   ]
+  },
+  {
+   "id": "land-not-trodden",
+   "title": "'A land you have not yet set foot on' (33:27)",
+   "cat": "quran",
+   "status": "matches",
+   "refs": [
+    "33:26-33:27"
+   ],
+   "context": {
+    "who": "Medinan surah",
+    "when": "627, after the Banu Qurayza",
+    "why": "God gave the believers the land and property of the Qurayza",
+    "then": "and a land you have not yet trodden"
+   },
+   "summary": "Commentators read it as Khaybar (628), Persia, Byzantium, or all later conquests.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled in Khaybar and the conquests."
+    },
+    {
+     "who": "Academic",
+     "text": "Open-ended enough to fit later events (Watt)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Medina",
+     "y": 1956
+    },
+    {
+     "a": "al-Wahidi",
+     "t": "Asbāb al-nuzūl (The Occasions of Revelation)",
+     "y": 1075
+    },
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 33:26–27"
+    }
+   ]
+  },
+  {
+   "id": "booty-48-20",
+   "title": "'God has promised you much booty' (48:20)",
+   "cat": "quran",
+   "status": "matches",
+   "refs": [
+    "48:18-48:21"
+   ],
+   "context": {
+    "who": "Medinan surah",
+    "when": "628, after Hudaybiyya",
+    "why": "To reassure those disappointed by the truce",
+    "then": "Much booty, some of it immediate, and other gains not yet within reach"
+   },
+   "summary": "Khaybar was taken weeks later; commentators read 'other gains' as Persia and Byzantium.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled at Khaybar and in the conquests."
+    },
+    {
+     "who": "Academic",
+     "text": "Reassurance during a campaign; the fulfilment is near-term (Görke)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Andreas Görke",
+     "t": "The Historical Tradition about al-Ḥudaybiya",
+     "y": 2000,
+     "j": "in Harald Motzki (ed.), The Biography of Muḥammad"
+    },
+    {
+     "a": "W. Montgomery Watt",
+     "t": "Muhammad at Medina",
+     "y": 1956
+    },
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 48:18–21"
+    }
+   ]
+  },
+  {
+   "id": "egypt",
+   "title": "'You will conquer Egypt; treat its people well' (hadith)",
+   "cat": "hadith",
+   "status": "after",
+   "refs": [],
+   "hadith": [
+    "muslim:2543"
+   ],
+   "context": {
+    "who": "Abu Dharr, Muslim 2543",
+    "when": "Medina",
+    "why": "On the ties between the Arabs and Egypt",
+    "then": "Egypt will be conquered; its people are owed kindness because of kinship (Hagar) and marriage (Maria the Copt)"
+   },
+   "summary": "Egypt was conquered in 639–642 under ʿAmr ibn al-ʿAs. The hadith goes on to tell Abu Dharr to leave Egypt if he sees two men quarrelling over the space of a brick, which he is reported to have done.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "A fulfilled prophecy and a command to treat the Copts well."
+    },
+    {
+     "who": "Academic",
+     "text": "Egyptian traditions praising the province grew up after the conquest (Kennedy)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Hugh Kennedy",
+     "t": "The Great Arab Conquests",
+     "y": 2007
+    },
+    {
+     "a": "Petra M. Sijpesteijn",
+     "t": "Shaping a Muslim State: The World of a Mid-Eighth-Century Egyptian Official",
+     "y": 2013
+    },
+    {
+     "a": "David Cook",
+     "t": "Studies in Muslim Apocalyptic",
+     "y": 2002,
+     "g": 1
+    },
+    {
+     "a": "David Cook",
+     "t": "Contemporary Muslim Apocalyptic Literature",
+     "y": 2005,
+     "g": 1
+    }
+   ]
+  },
+  {
+   "id": "mockers-15-95",
+   "title": "'We will suffice you against the mockers' (15:95)",
+   "cat": "quran",
+   "status": "matches",
+   "refs": [
+    "15:94-15:96"
+   ],
+   "context": {
+    "who": "Meccan surah",
+    "when": "c. 615–620",
+    "why": "Muhammad is told to proclaim openly despite ridicule",
+    "then": "God will deal with those who mock him"
+   },
+   "summary": "Commentators name five Meccan mockers who, they say, died soon after; the names and deaths come only from later commentary.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Fulfilled in the deaths of the mockers."
+    },
+    {
+     "who": "Academic",
+     "text": "The stories were attached to the verse by commentators (Rippin)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Andrew Rippin",
+     "t": "The Function of Asbāb al-Nuzūl in Qurʾānic Exegesis",
+     "y": 1988,
+     "j": "Bulletin of the School of Oriental and African Studies 51"
+    },
+    {
+     "a": "al-Wahidi",
+     "t": "Asbāb al-nuzūl (The Occasions of Revelation)",
+     "y": 1075
+    },
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 15:94–96"
+    }
+   ]
   }
  ]
 }
