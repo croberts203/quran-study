@@ -49,10 +49,26 @@
      "y": 2012
     },
     {
+     "a": "Gilbert Dagron and Vincent Déroche",
+     "t": "Juifs et chrétiens dans l'Orient du VIIe siècle",
+     "y": 1991,
+     "j": "Travaux et Mémoires 11"
+    },
+    {
      "a": "Michael Philip Penn",
      "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
      "y": 2015,
      "g": 1
+    }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Confirms a prophet among the Arabs at the time of the first conquests."
+    },
+    {
+     "who": "Raises questions",
+     "text": "A prophet alive in 634 and preaching a coming Messiah differs from the traditional story; most scholars think the writer was poorly informed (Hoyland), while Shoemaker takes it seriously."
     }
    ]
   },
@@ -75,6 +91,16 @@
      "y": 2015,
      "g": 1
     }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Names Muhammad and dates a battle near Gaza to February 634, matching Muslim accounts of the first Syrian campaign."
+    },
+    {
+     "who": "What it shows",
+     "text": "Outsiders identified the conquerors with Muhammad within two years of his death."
+    }
    ]
   },
   {
@@ -91,6 +117,11 @@
      "y": 1999
     },
     {
+     "a": "Patricia Crone and Michael Cook",
+     "t": "Hagarism: The Making of the Islamic World",
+     "y": 1977
+    },
+    {
      "a": "Robert G. Hoyland",
      "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997,
@@ -101,6 +132,16 @@
      "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
      "y": 2015,
      "g": 1
+    }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Muhammad as a preacher of Abraham's God and a lawgiver."
+    },
+    {
+     "who": "Raises questions",
+     "text": "Stresses Jewish participation and a claim to the Holy Land that Muslim sources do not make (Crone and Cook)."
     }
    ]
   },
@@ -123,6 +164,16 @@
      "y": 2015,
      "g": 1
     }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "An Abrahamic sanctuary venerated by the Arabs, consistent with the Kaaba."
+    },
+    {
+     "who": "Raises questions",
+     "text": "The writer does not name its location, and the identification with Mecca is uncertain (Hoyland)."
+    }
    ]
   },
   {
@@ -139,6 +190,11 @@
      "y": 1972
     },
     {
+     "a": "Peter Schadler",
+     "t": "John of Damascus and Islam: Christian Heresiology and the Intellectual Background to Earliest Christian-Muslim Relations",
+     "y": 2018
+    },
+    {
      "a": "Robert G. Hoyland",
      "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997,
@@ -149,6 +205,16 @@
      "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
      "y": 2015,
      "g": 1
+    }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Shows Quran chapters circulating under their known names by about 730."
+    },
+    {
+     "who": "What it shows",
+     "text": "'The She-Camel' is not a surah title, suggesting some texts circulated separately or under other names (Griffith)."
     }
    ]
   },
@@ -185,7 +251,17 @@
     "lic": "Public domain"
    },
    "held": "Austrian National Library, Papyrus Collection, Vienna (PERF 558)",
-   "found": "Found at Ihnasiya (ancient Herakleopolis) in Middle Egypt, among the papyri bought for Archduke Rainer's collection in the 1880s."
+   "found": "Found at Ihnasiya (ancient Herakleopolis) in Middle Egypt, among the papyri bought for Archduke Rainer's collection in the 1880s.",
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "The Hijri calendar in official use within twelve years of the Prophet's death."
+    },
+    {
+     "who": "What it shows",
+     "text": "Also shows the conquerors relying on local Greek-speaking officials (Sijpesteijn)."
+    }
+   ]
   },
   {
    "id": "zuhayr",
@@ -220,7 +296,17 @@
     "lic": "Public domain (per Commons)"
    },
    "held": "In place, carved on a sandstone boulder near al-Hijr (Mada'in Salih), north-west Saudi Arabia",
-   "found": "Recorded by the Saudi archaeologist Ali Ibrahim al-Ghabban, who published it in Arabic in 2003; Robert Hoyland's English translation of his study appeared in Arabian Archaeology and Epigraphy in 2008."
+   "found": "Recorded by the Saudi archaeologist Ali Ibrahim al-Ghabban, who published it in Arabic in 2003; Robert Hoyland's English translation of his study appeared in Arabian Archaeology and Epigraphy in 2008.",
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Matches the traditional year of ʿUmar's death."
+    },
+    {
+     "who": "What it shows",
+     "text": "The earliest dated Islamic inscription, written in a script close to that of early Quran manuscripts."
+    }
+   ]
   },
   {
    "id": "coins",
@@ -256,7 +342,17 @@
     "cap": "Arab-Sasanian drachm of AH 74 (693/4) with 'bismillah Muhammad rasul Allah' in the margin"
    },
    "held": "Examples are in museum and private collections; the pictured coin's owner is given on its photo page",
-   "found": "The earliest coins naming Muhammad were struck at Bishapur in Fars (south-west Iran) in AH 66 (685/686); the one pictured is a later issue of the governor Bishr ibn Marwan."
+   "found": "The earliest coins naming Muhammad were struck at Bishapur in Fars (south-west Iran) in AH 66 (685/686); the one pictured is a later issue of the governor Bishr ibn Marwan.",
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Muhammad as messenger of God on official objects by the 680s."
+    },
+    {
+     "who": "Raises questions",
+     "text": "His name appears publicly only some fifty years after his death, during a civil war, which some historians link to rival claims to legitimacy (Hoyland)."
+    }
+   ]
   },
   {
    "id": "dome",
@@ -270,6 +366,12 @@
      "a": "Oleg Grabar",
      "t": "The Dome of the Rock",
      "y": 2006
+    },
+    {
+     "a": "Estelle Whelan",
+     "t": "Forgotten Witness: Evidence for the Early Codification of the Qurʾān",
+     "y": 1998,
+     "j": "Journal of the American Oriental Society 118"
     },
     {
      "a": "Robert G. Hoyland",
@@ -291,7 +393,17 @@
     "lic": "CC BY-SA (own work)"
    },
    "held": "In place, on the Temple Mount (Haram al-Sharif), Jerusalem",
-   "found": "Mosaic inscriptions around the inner octagonal arcade, put up by the caliph 'Abd al-Malik."
+   "found": "Mosaic inscriptions around the inner octagonal arcade, put up by the caliph 'Abd al-Malik.",
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Quranic verses in public by 691–92."
+    },
+    {
+     "who": "Raises questions",
+     "text": "Some verses are paraphrased or combined, which revisionists read as a text still fluid; most scholars see free quotation (Whelan; Milwright)."
+    }
+   ]
   },
   {
    "id": "constitution-medina",
@@ -318,6 +430,16 @@
      "y": 2006,
      "g": 1
     }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "An authentic early agreement, as Muslim sources say."
+    },
+    {
+     "who": "What it shows",
+     "text": "Shows a community that at first included Jewish allies (Donner)."
+    }
    ]
   },
   {
@@ -339,6 +461,11 @@
      "y": 2011
     },
     {
+     "a": "Uri Rubin",
+     "t": "The Eye of the Beholder: The Life of Muḥammad as Viewed by the Early Muslims",
+     "y": 1995
+    },
+    {
      "a": "Fred M. Donner",
      "t": "Narratives of Islamic Origins: The Beginnings of Islamic Historical Writing",
      "y": 1998,
@@ -349,6 +476,16 @@
      "t": "The Oral and the Written in Early Islam",
      "y": 2006,
      "g": 1
+    }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "The basic outline of the Prophet's life accepted by Muslims."
+    },
+    {
+     "who": "Raises questions",
+     "text": "Written over a century after the events, for the Abbasid court, with many stories shaped by later concerns (Crone; Rubin)."
     }
    ]
   },
@@ -372,6 +509,11 @@
      "j": "JAOS 123"
     },
     {
+     "a": "F. E. Peters",
+     "t": "Muhammad and the Origins of Islam",
+     "y": 1994
+    },
+    {
      "a": "Fred M. Donner",
      "t": "Narratives of Islamic Origins: The Beginnings of Islamic Historical Writing",
      "y": 1998,
@@ -382,6 +524,16 @@
      "t": "The Oral and the Written in Early Islam",
      "y": 2006,
      "g": 1
+    }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Mecca was a modest but real commercial and religious centre (Heck; Peters)."
+    },
+    {
+     "who": "Raises questions",
+     "text": "Crone argued that the great Meccan trade of tradition is not supported by outside sources."
     }
    ]
   },
@@ -404,6 +556,16 @@
      "y": 2015,
      "g": 1
     }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Confirms Arab raids near Jerusalem in December 634."
+    },
+    {
+     "who": "What it shows",
+     "text": "Christians saw the raids as God's punishment for their sins."
+    }
    ]
   },
   {
@@ -420,10 +582,25 @@
      "y": 1997
     },
     {
+     "a": "J. M. Wallace-Hadrill",
+     "t": "The Fourth Book of the Chronicle of Fredegar",
+     "y": 1960
+    },
+    {
      "a": "Michael Philip Penn",
      "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
      "y": 2015,
      "g": 1
+    }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Confirms the Byzantine defeats."
+    },
+    {
+     "who": "What it shows",
+     "text": "Western Europe heard of the conquests within a generation, with legend mixed in."
     }
    ]
   },
@@ -446,6 +623,16 @@
      "y": 2015,
      "g": 1
     }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Muʿawiya's accession in 660, close to the Muslim date."
+    },
+    {
+     "who": "What it shows",
+     "text": "Coins without crosses were rejected at first; Islamic coinage developed slowly."
+    }
    ]
   },
   {
@@ -462,10 +649,25 @@
      "y": 1997
     },
     {
+     "a": "Denis Meehan (ed.)",
+     "t": "Adamnan's De Locis Sanctis",
+     "y": 1958
+    },
+    {
      "a": "Michael Philip Penn",
      "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
      "y": 2015,
      "g": 1
+    }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "An early mosque on the Temple Mount before the Dome of the Rock."
+    },
+    {
+     "who": "What it shows",
+     "text": "A simple timber building, like early mosques described in Muslim sources."
     }
    ]
   },
@@ -488,6 +690,16 @@
      "y": 2015,
      "g": 1
     }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "A 'guide' (Muhammad) whose teaching the Arabs followed."
+    },
+    {
+     "who": "Raises questions",
+     "text": "No mention of a scripture, which some revisionists cite; others note his interest was elsewhere (Hoyland)."
+    }
    ]
   },
   {
@@ -504,10 +716,31 @@
      "y": 1997
     },
     {
+     "a": "G. J. Reinink",
+     "t": "Ps.-Methodius: A Concept of History in Response to the Rise of Islam",
+     "y": 1992,
+     "j": "in Averil Cameron and Lawrence I. Conrad (eds.), The Byzantine and Early Islamic Near East I"
+    },
+    {
+     "a": "Benjamin Garstad (ed.)",
+     "t": "Apocalypse of Pseudo-Methodius: An Alexandrian World Chronicle",
+     "y": 2012
+    },
+    {
      "a": "Michael Philip Penn",
      "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
      "y": 2015,
      "g": 1
+    }
+   ],
+   "views": [
+    {
+     "who": "What it shows",
+     "text": "Christians expected Arab rule to end soon."
+    },
+    {
+     "who": "Raises questions",
+     "text": "Its timing suggests a reaction to ʿAbd al-Malik's public Islamisation (Reinink)."
     }
    ]
   },
@@ -537,6 +770,16 @@
      "j": "Journal of the Economic and Social History of the Orient 46",
      "g": 1
     }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Hijri dating and Arab governors in the 670s–680s."
+    },
+    {
+     "who": "What it shows",
+     "text": "Continuity of Byzantine administration under the new rulers."
+    }
    ]
   },
   {
@@ -553,6 +796,12 @@
      "y": 2008
     },
     {
+     "a": "Stefan Heidemann",
+     "t": "The Evolving Representation of the Early Islamic Empire and Its Religion on Coin Imagery",
+     "y": 2010,
+     "j": "in Angelika Neuwirth, Nicolai Sinai and Michael Marx (eds.), The Qurʾān in Context"
+    },
+    {
      "a": "Robert G. Hoyland",
      "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997,
@@ -564,6 +813,16 @@
      "y": 2003,
      "j": "Journal of the Economic and Social History of the Orient 46",
      "g": 1
+    }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Quranic text on coins, matching the received text."
+    },
+    {
+     "who": "What it shows",
+     "text": "Islam's public identity defined against Christian ideas of God's sonship."
     }
    ]
   },
@@ -592,6 +851,16 @@
      "y": 2006,
      "g": 1
     }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "An early core of the biography is authentic."
+    },
+    {
+     "who": "Raises questions",
+     "text": "The reconstruction depends on the methods of isnād-cum-matn analysis, which some historians find too optimistic."
+    }
    ]
   },
   {
@@ -608,6 +877,11 @@
      "y": 1987
     },
     {
+     "a": "Rizwi Faizer (ed.)",
+     "t": "The Life of Muḥammad: al-Wāqidī's Kitāb al-Maghāzī",
+     "y": 2011
+    },
+    {
      "a": "Fred M. Donner",
      "t": "Narratives of Islamic Origins: The Beginnings of Islamic Historical Writing",
      "y": 1998,
@@ -618,6 +892,16 @@
      "t": "The Oral and the Written in Early Islam",
      "y": 2006,
      "g": 1
+    }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Preserves much early material on the campaigns."
+    },
+    {
+     "who": "Raises questions",
+     "text": "Crone argued that his extra detail shows storytellers' elaboration."
     }
    ]
   },
@@ -646,6 +930,16 @@
      "y": 2006,
      "g": 1
     }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "A key source for the Companions and the Prophet's household."
+    },
+    {
+     "who": "What it shows",
+     "text": "Compiled in the 9th century from earlier reports of varying reliability (Robinson)."
+    }
    ]
   },
   {
@@ -662,6 +956,11 @@
      "y": 2003
     },
     {
+     "a": "Franz Rosenthal (tr.)",
+     "t": "The History of al-Ṭabarī, vol. 1: General Introduction and From the Creation to the Flood",
+     "y": 1989
+    },
+    {
      "a": "Fred M. Donner",
      "t": "Narratives of Islamic Origins: The Beginnings of Islamic Historical Writing",
      "y": 1998,
@@ -672,6 +971,16 @@
      "t": "The Oral and the Written in Early Islam",
      "y": 2006,
      "g": 1
+    }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Preserves the earliest Muslim historical reports."
+    },
+    {
+     "who": "What it shows",
+     "text": "His habit of giving conflicting versions lets historians compare them (Robinson)."
     }
    ]
   },
@@ -694,6 +1003,16 @@
      "y": 2015,
      "g": 1
     }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Names Muhammad in the context of the Syrian conquest."
+    },
+    {
+     "who": "What it shows",
+     "text": "An eyewitness-era note, though damaged and hard to read."
+    }
    ]
   },
   {
@@ -715,6 +1034,16 @@
      "y": 2015,
      "g": 1
     }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "The conquerors tolerated Christianity."
+    },
+    {
+     "who": "What it shows",
+     "text": "Some Christians converted, perhaps to avoid taxes."
+    }
    ]
   },
   {
@@ -735,6 +1064,16 @@
      "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
      "y": 2015,
      "g": 1
+    }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Muslims prayed towards the Kaaba by about 700."
+    },
+    {
+     "who": "Raises questions",
+     "text": "He says they prayed south, not towards Jerusalem; earlier mosques with other orientations are debated."
     }
    ]
   },
@@ -758,6 +1097,16 @@
      "j": "Journal of the Economic and Social History of the Orient 46",
      "g": 1
     }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Muʿawiya as 'commander of the faithful' using the Hijri era."
+    },
+    {
+     "who": "Raises questions",
+     "text": "No mention of Muhammad, which revisionists stress; it is a building text in Greek."
+    }
    ]
   },
   {
@@ -774,6 +1123,12 @@
      "y": 2001
     },
     {
+     "a": "George C. Miles",
+     "t": "Early Islamic Inscriptions near Ṭāʾif in the Ḥijāz",
+     "y": 1948,
+     "j": "Journal of Near Eastern Studies 7"
+    },
+    {
      "a": "Robert G. Hoyland",
      "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997,
@@ -785,6 +1140,16 @@
      "y": 2003,
      "j": "Journal of the Economic and Social History of the Orient 46",
      "g": 1
+    }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Muʿawiya as 'servant of God' and caliph."
+    },
+    {
+     "who": "What it shows",
+     "text": "Shows early Islamic piety in official texts."
     }
    ]
   },
@@ -814,6 +1179,16 @@
      "y": 2006,
      "g": 1
     }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Early exegesis close to the Companions."
+    },
+    {
+     "who": "Raises questions",
+     "text": "His identifications of unnamed figures may be his own guesses (Gilliot)."
+    }
    ]
   },
   {
@@ -841,6 +1216,16 @@
      "y": 2006,
      "g": 1
     }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "The practice of Medina, close to the Prophet's time."
+    },
+    {
+     "who": "What it shows",
+     "text": "Law before the hadith-only method of al-Shafiʿi (Dutton)."
+    }
    ]
   },
   {
@@ -861,6 +1246,16 @@
      "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
      "y": 2015,
      "g": 1
+    }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Christians knew the Muslim denial of the crucifixion."
+    },
+    {
+     "who": "What it shows",
+     "text": "Reports building work on the Temple Mount."
     }
    ]
   },
@@ -883,6 +1278,16 @@
      "y": 2015,
      "g": 1
     }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Early Muslim–Christian dialogue."
+    },
+    {
+     "who": "Raises questions",
+     "text": "The date is disputed."
+    }
    ]
   },
   {
@@ -899,10 +1304,25 @@
      "y": 1997
     },
     {
+     "a": "Cyril Mango and Roger Scott (tr.)",
+     "t": "The Chronicle of Theophanes Confessor",
+     "y": 1997
+    },
+    {
      "a": "Michael Philip Penn",
      "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
      "y": 2015,
      "g": 1
+    }
+   ],
+   "views": [
+    {
+     "who": "Fits the Muslim account",
+     "text": "Confirms the general chronology of the conquests."
+    },
+    {
+     "who": "Raises questions",
+     "text": "Hostile and late."
     }
    ]
   },
@@ -931,6 +1351,16 @@
      "y": 2003,
      "j": "Journal of the Economic and Social History of the Orient 46",
      "g": 1
+    }
+   ],
+   "views": [
+    {
+     "who": "What it shows",
+     "text": "The caliph as heir to the kings of the world."
+    },
+    {
+     "who": "Fits the Muslim account",
+     "text": "An Umayyad monument of the early 8th century."
     }
    ]
   },
@@ -961,6 +1391,16 @@
      "j": "Journal of the Economic and Social History of the Orient 46",
      "g": 1
     }
+   ],
+   "views": [
+    {
+     "who": "What it shows",
+     "text": "Arabic as the language of the empire under ʿAbd al-Malik."
+    },
+    {
+     "who": "Fits the Muslim account",
+     "text": "Matches Muslim accounts of his reforms."
+    }
    ]
   },
   {
@@ -977,10 +1417,25 @@
      "y": 1997
     },
     {
+     "a": "Kenneth Baxter Wolf",
+     "t": "Conquerors and Chroniclers of Early Medieval Spain",
+     "y": 1990
+    },
+    {
      "a": "Michael Philip Penn",
      "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
      "y": 2015,
      "g": 1
+    }
+   ],
+   "views": [
+    {
+     "who": "What it shows",
+     "text": "Western knowledge of Islam in the 8th century."
+    },
+    {
+     "who": "Fits the Muslim account",
+     "text": "Confirms the conquest of Spain."
     }
    ]
   },
@@ -1004,10 +1459,26 @@
      "j": "Harvard Theological Review 37"
     },
     {
+     "a": "Jean-Marie Gaudeul",
+     "t": "The Correspondence between Leo and ʿUmar",
+     "y": 1984,
+     "j": "Islamochristiana 10"
+    },
+    {
      "a": "Michael Philip Penn",
      "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
      "y": 2015,
      "g": 1
+    }
+   ],
+   "views": [
+    {
+     "who": "What it shows",
+     "text": "Early Christian–Muslim theological debate."
+    },
+    {
+     "who": "Raises questions",
+     "text": "Authenticity debated."
     }
    ]
   }
