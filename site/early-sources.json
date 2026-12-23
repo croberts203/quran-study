@@ -40,13 +40,19 @@
    "sources": [
     {
      "a": "Robert G. Hoyland",
-     "t": "Seeing Islam as Others Saw It",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997
     },
     {
      "a": "Stephen J. Shoemaker",
      "t": "The Death of a Prophet: The End of Muhammad's Life and the Beginnings of Islam",
      "y": 2012
+    },
+    {
+     "a": "Michael Philip Penn",
+     "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+     "y": 2015,
+     "g": 1
     }
    ]
   },
@@ -60,8 +66,14 @@
    "sources": [
     {
      "a": "Robert G. Hoyland",
-     "t": "Seeing Islam as Others Saw It",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997
+    },
+    {
+     "a": "Michael Philip Penn",
+     "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+     "y": 2015,
+     "g": 1
     }
    ]
   },
@@ -77,6 +89,18 @@
      "a": "R. W. Thomson and James Howard-Johnston",
      "t": "The Armenian History Attributed to Sebeos",
      "y": 1999
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997,
+     "g": 1
+    },
+    {
+     "a": "Michael Philip Penn",
+     "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+     "y": 2015,
+     "g": 1
     }
    ]
   },
@@ -90,8 +114,14 @@
    "sources": [
     {
      "a": "Robert G. Hoyland",
-     "t": "Seeing Islam as Others Saw It",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997
+    },
+    {
+     "a": "Michael Philip Penn",
+     "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+     "y": 2015,
+     "g": 1
     }
    ]
   },
@@ -107,6 +137,18 @@
      "a": "Daniel J. Sahas",
      "t": "John of Damascus on Islam",
      "y": 1972
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997,
+     "g": 1
+    },
+    {
+     "a": "Michael Philip Penn",
+     "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+     "y": 2015,
+     "g": 1
     }
    ]
   },
@@ -122,6 +164,19 @@
      "a": "Petra M. Sijpesteijn",
      "t": "Shaping a Muslim State: The World of a Mid-Eighth-Century Egyptian Official",
      "y": 2013
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997,
+     "g": 1
+    },
+    {
+     "a": "Jeremy Johns",
+     "t": "Archaeology and the History of Early Islam: The First Seventy Years",
+     "y": 2003,
+     "j": "Journal of the Economic and Social History of the Orient 46",
+     "g": 1
     }
    ],
    "img": {
@@ -145,6 +200,19 @@
      "t": "The Inscription of Zuhayr, the Oldest Islamic Inscription (24 AH/AD 644–645)",
      "y": 2008,
      "j": "Arabian Archaeology and Epigraphy 19"
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997,
+     "g": 1
+    },
+    {
+     "a": "Jeremy Johns",
+     "t": "Archaeology and the History of Early Islam: The First Seventy Years",
+     "y": 2003,
+     "j": "Journal of the Economic and Social History of the Orient 46",
+     "g": 1
     }
    ],
    "img": {
@@ -167,6 +235,19 @@
      "t": "New Documentary Texts and the Early Islamic State",
      "y": 2006,
      "j": "BSOAS 69"
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997,
+     "g": 1
+    },
+    {
+     "a": "Jeremy Johns",
+     "t": "Archaeology and the History of Early Islam: The First Seventy Years",
+     "y": 2003,
+     "j": "Journal of the Economic and Social History of the Orient 46",
+     "g": 1
     }
    ],
    "img": {
@@ -189,6 +270,19 @@
      "a": "Oleg Grabar",
      "t": "The Dome of the Rock",
      "y": 2006
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997,
+     "g": 1
+    },
+    {
+     "a": "Jeremy Johns",
+     "t": "Archaeology and the History of Early Islam: The First Seventy Years",
+     "y": 2003,
+     "j": "Journal of the Economic and Social History of the Orient 46",
+     "g": 1
     }
    ],
    "img": {
@@ -211,6 +305,18 @@
      "a": "Michael Lecker",
      "t": "The 'Constitution of Medina': Muḥammad's First Legal Document",
      "y": 2004
+    },
+    {
+     "a": "Fred M. Donner",
+     "t": "Narratives of Islamic Origins: The Beginnings of Islamic Historical Writing",
+     "y": 1998,
+     "g": 1
+    },
+    {
+     "a": "Gregor Schoeler",
+     "t": "The Oral and the Written in Early Islam",
+     "y": 2006,
+     "g": 1
     }
    ]
   },
@@ -231,6 +337,18 @@
      "a": "Gregor Schoeler",
      "t": "The Biography of Muḥammad: Nature and Authenticity",
      "y": 2011
+    },
+    {
+     "a": "Fred M. Donner",
+     "t": "Narratives of Islamic Origins: The Beginnings of Islamic Historical Writing",
+     "y": 1998,
+     "g": 1
+    },
+    {
+     "a": "Gregor Schoeler",
+     "t": "The Oral and the Written in Early Islam",
+     "y": 2006,
+     "g": 1
     }
    ]
   },
@@ -252,6 +370,18 @@
      "t": "'Arabia without Spices': An Alternate Hypothesis",
      "y": 2003,
      "j": "JAOS 123"
+    },
+    {
+     "a": "Fred M. Donner",
+     "t": "Narratives of Islamic Origins: The Beginnings of Islamic Historical Writing",
+     "y": 1998,
+     "g": 1
+    },
+    {
+     "a": "Gregor Schoeler",
+     "t": "The Oral and the Written in Early Islam",
+     "y": 2006,
+     "g": 1
     }
    ]
   },
@@ -267,6 +397,18 @@
      "a": "Robert G. Hoyland",
      "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997,
+     "g": 1
+    },
+    {
+     "a": "Michael Philip Penn",
+     "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+     "y": 2015,
+     "g": 1
     }
    ]
   },
@@ -282,6 +424,18 @@
      "a": "Robert G. Hoyland",
      "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997,
+     "g": 1
+    },
+    {
+     "a": "Michael Philip Penn",
+     "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+     "y": 2015,
+     "g": 1
     }
    ]
   },
@@ -297,6 +451,18 @@
      "a": "Robert G. Hoyland",
      "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997,
+     "g": 1
+    },
+    {
+     "a": "Michael Philip Penn",
+     "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+     "y": 2015,
+     "g": 1
     }
    ]
   },
@@ -312,6 +478,18 @@
      "a": "Robert G. Hoyland",
      "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997,
+     "g": 1
+    },
+    {
+     "a": "Michael Philip Penn",
+     "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+     "y": 2015,
+     "g": 1
     }
    ]
   },
@@ -327,6 +505,18 @@
      "a": "Robert G. Hoyland",
      "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997,
+     "g": 1
+    },
+    {
+     "a": "Michael Philip Penn",
+     "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+     "y": 2015,
+     "g": 1
     }
    ]
   },
@@ -342,6 +532,18 @@
      "a": "Robert G. Hoyland",
      "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997,
+     "g": 1
+    },
+    {
+     "a": "Michael Philip Penn",
+     "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+     "y": 2015,
+     "g": 1
     }
    ]
   },
@@ -357,6 +559,19 @@
      "a": "Casper J. Kraemer",
      "t": "Excavations at Nessana III: Non-Literary Papyri",
      "y": 1958
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997,
+     "g": 1
+    },
+    {
+     "a": "Jeremy Johns",
+     "t": "Archaeology and the History of Early Islam: The First Seventy Years",
+     "y": 2003,
+     "j": "Journal of the Economic and Social History of the Orient 46",
+     "g": 1
     }
    ]
   },
@@ -372,6 +587,19 @@
      "a": "Clive Foss",
      "t": "Arab-Byzantine Coins: An Introduction, with a Catalogue of the Dumbarton Oaks Collection",
      "y": 2008
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997,
+     "g": 1
+    },
+    {
+     "a": "Jeremy Johns",
+     "t": "Archaeology and the History of Early Islam: The First Seventy Years",
+     "y": 2003,
+     "j": "Journal of the Economic and Social History of the Orient 46",
+     "g": 1
     }
    ]
   },
@@ -387,6 +615,18 @@
      "a": "Andreas Görke and Gregor Schoeler",
      "t": "Die ältesten Berichte über das Leben Muḥammads: Das Korpus ʿUrwa ibn az-Zubair",
      "y": 2008
+    },
+    {
+     "a": "Fred M. Donner",
+     "t": "Narratives of Islamic Origins: The Beginnings of Islamic Historical Writing",
+     "y": 1998,
+     "g": 1
+    },
+    {
+     "a": "Gregor Schoeler",
+     "t": "The Oral and the Written in Early Islam",
+     "y": 2006,
+     "g": 1
     }
    ]
   },
@@ -402,6 +642,18 @@
      "a": "Patricia Crone",
      "t": "Meccan Trade and the Rise of Islam",
      "y": 1987
+    },
+    {
+     "a": "Fred M. Donner",
+     "t": "Narratives of Islamic Origins: The Beginnings of Islamic Historical Writing",
+     "y": 1998,
+     "g": 1
+    },
+    {
+     "a": "Gregor Schoeler",
+     "t": "The Oral and the Written in Early Islam",
+     "y": 2006,
+     "g": 1
     }
    ]
   },
@@ -417,6 +669,18 @@
      "a": "Chase F. Robinson",
      "t": "Islamic Historiography",
      "y": 2003
+    },
+    {
+     "a": "Fred M. Donner",
+     "t": "Narratives of Islamic Origins: The Beginnings of Islamic Historical Writing",
+     "y": 1998,
+     "g": 1
+    },
+    {
+     "a": "Gregor Schoeler",
+     "t": "The Oral and the Written in Early Islam",
+     "y": 2006,
+     "g": 1
     }
    ]
   },
@@ -432,6 +696,18 @@
      "a": "Chase F. Robinson",
      "t": "Islamic Historiography",
      "y": 2003
+    },
+    {
+     "a": "Fred M. Donner",
+     "t": "Narratives of Islamic Origins: The Beginnings of Islamic Historical Writing",
+     "y": 1998,
+     "g": 1
+    },
+    {
+     "a": "Gregor Schoeler",
+     "t": "The Oral and the Written in Early Islam",
+     "y": 2006,
+     "g": 1
     }
    ]
   },
@@ -445,8 +721,14 @@
    "sources": [
     {
      "a": "Robert G. Hoyland",
-     "t": "Seeing Islam as Others Saw It",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997
+    },
+    {
+     "a": "Michael Philip Penn",
+     "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+     "y": 2015,
+     "g": 1
     }
    ]
   },
@@ -460,8 +742,14 @@
    "sources": [
     {
      "a": "Robert G. Hoyland",
-     "t": "Seeing Islam as Others Saw It",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997
+    },
+    {
+     "a": "Michael Philip Penn",
+     "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+     "y": 2015,
+     "g": 1
     }
    ]
   },
@@ -475,8 +763,14 @@
    "sources": [
     {
      "a": "Robert G. Hoyland",
-     "t": "Seeing Islam as Others Saw It",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997
+    },
+    {
+     "a": "Michael Philip Penn",
+     "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+     "y": 2015,
+     "g": 1
     }
    ]
   },
@@ -490,8 +784,15 @@
    "sources": [
     {
      "a": "Robert G. Hoyland",
-     "t": "Seeing Islam as Others Saw It",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997
+    },
+    {
+     "a": "Jeremy Johns",
+     "t": "Archaeology and the History of Early Islam: The First Seventy Years",
+     "y": 2003,
+     "j": "Journal of the Economic and Social History of the Orient 46",
+     "g": 1
     }
    ]
   },
@@ -507,6 +808,19 @@
      "a": "Robert G. Hoyland",
      "t": "Arabia and the Arabs: From the Bronze Age to the Coming of Islam",
      "y": 2001
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997,
+     "g": 1
+    },
+    {
+     "a": "Jeremy Johns",
+     "t": "Archaeology and the History of Early Islam: The First Seventy Years",
+     "y": 2003,
+     "j": "Journal of the Economic and Social History of the Orient 46",
+     "g": 1
     }
    ]
   },
@@ -523,6 +837,18 @@
      "t": "Muqātil, grand exégète, traditionniste et théologien maudit",
      "y": 1991,
      "j": "Journal Asiatique 279"
+    },
+    {
+     "a": "Fred M. Donner",
+     "t": "Narratives of Islamic Origins: The Beginnings of Islamic Historical Writing",
+     "y": 1998,
+     "g": 1
+    },
+    {
+     "a": "Gregor Schoeler",
+     "t": "The Oral and the Written in Early Islam",
+     "y": 2006,
+     "g": 1
     }
    ]
   },
@@ -538,6 +864,18 @@
      "a": "Yasin Dutton",
      "t": "The Origins of Islamic Law: The Qur'an, the Muwaṭṭaʾ and Madinan ʿAmal",
      "y": 1999
+    },
+    {
+     "a": "Fred M. Donner",
+     "t": "Narratives of Islamic Origins: The Beginnings of Islamic Historical Writing",
+     "y": 1998,
+     "g": 1
+    },
+    {
+     "a": "Gregor Schoeler",
+     "t": "The Oral and the Written in Early Islam",
+     "y": 2006,
+     "g": 1
     }
    ]
   },
@@ -551,8 +889,14 @@
    "sources": [
     {
      "a": "Robert G. Hoyland",
-     "t": "Seeing Islam as Others Saw It",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997
+    },
+    {
+     "a": "Michael Philip Penn",
+     "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+     "y": 2015,
+     "g": 1
     }
    ]
   },
@@ -566,8 +910,14 @@
    "sources": [
     {
      "a": "Robert G. Hoyland",
-     "t": "Seeing Islam as Others Saw It",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997
+    },
+    {
+     "a": "Michael Philip Penn",
+     "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+     "y": 2015,
+     "g": 1
     }
    ]
   },
@@ -581,8 +931,14 @@
    "sources": [
     {
      "a": "Robert G. Hoyland",
-     "t": "Seeing Islam as Others Saw It",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997
+    },
+    {
+     "a": "Michael Philip Penn",
+     "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+     "y": 2015,
+     "g": 1
     }
    ]
   },
@@ -598,6 +954,19 @@
      "a": "Garth Fowden",
      "t": "Qusayr ʿAmra: Art and the Umayyad Elite in Late Antique Syria",
      "y": 2004
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997,
+     "g": 1
+    },
+    {
+     "a": "Jeremy Johns",
+     "t": "Archaeology and the History of Early Islam: The First Seventy Years",
+     "y": 2003,
+     "j": "Journal of the Economic and Social History of the Orient 46",
+     "g": 1
     }
    ]
   },
@@ -614,6 +983,19 @@
      "t": "The Southern Golan in the Early Muslim Period: The Significance of Two Newly Discovered Milestones of ʿAbd al-Malik",
      "y": 1999,
      "j": "Der Islam 76"
+    },
+    {
+     "a": "Robert G. Hoyland",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+     "y": 1997,
+     "g": 1
+    },
+    {
+     "a": "Jeremy Johns",
+     "t": "Archaeology and the History of Early Islam: The First Seventy Years",
+     "y": 2003,
+     "j": "Journal of the Economic and Social History of the Orient 46",
+     "g": 1
     }
    ]
   },
@@ -627,8 +1009,14 @@
    "sources": [
     {
      "a": "Robert G. Hoyland",
-     "t": "Seeing Islam as Others Saw It",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997
+    },
+    {
+     "a": "Michael Philip Penn",
+     "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+     "y": 2015,
+     "g": 1
     }
    ]
   },
@@ -642,7 +1030,7 @@
    "sources": [
     {
      "a": "Robert G. Hoyland",
-     "t": "Seeing Islam as Others Saw It",
+     "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
      "y": 1997
     },
     {
@@ -650,6 +1038,12 @@
      "t": "Ghevond's Text of the Correspondence between ʿUmar II and Leo III",
      "y": 1944,
      "j": "Harvard Theological Review 37"
+    },
+    {
+     "a": "Michael Philip Penn",
+     "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+     "y": 2015,
+     "g": 1
     }
    ]
   }

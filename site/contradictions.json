@@ -63,6 +63,24 @@
      "a": "Gabriel Said Reynolds",
      "t": "The Qur'an and the Bible: Text and Commentary",
      "y": 2018
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Anton M. Heinen",
+     "t": "Islamic Cosmology: A Study of as-Suyūṭī's al-Hayʾa as-sanīya fī l-hayʾa as-sunnīya",
+     "y": 1982,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 7:54"
     }
    ]
   },
@@ -103,6 +121,24 @@
      "a": "al-Bukhari",
      "t": "Ṣaḥīḥ, Kitāb al-Tafsīr, chapter on Sūrat Fuṣṣilat",
      "y": 846
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Anton M. Heinen",
+     "t": "Islamic Cosmology: A Study of as-Suyūṭī's al-Hayʾa as-sanīya fī l-hayʾa as-sunnīya",
+     "y": 1982,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:29"
     }
    ]
   },
@@ -144,9 +180,34 @@
    ],
    "sources": [
     {
-     "a": "Ibn Kathīr",
-     "t": "Tafsīr al-Qur'ān al-'Aẓīm (on 70:4)",
-     "y": 1370
+     "a": "Ibn Kathir",
+     "t": "Tafsīr al-Qurʾān al-ʿAẓīm",
+     "y": 1370,
+     "b": "on 70:4"
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Anton M. Heinen",
+     "t": "Islamic Cosmology: A Study of as-Suyūṭī's al-Hayʾa as-sanīya fī l-hayʾa as-sunnīya",
+     "y": 1982,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 22:47"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 22:47"
     }
    ]
   },
@@ -192,6 +253,24 @@
      "a": "Whitney S. Bodman",
      "t": "The Poetics of Iblīs: Narrative Theology in the Qur'ān",
      "y": 2011
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:34"
     }
    ]
   },
@@ -232,8 +311,26 @@
    "sources": [
     {
      "a": "Ibn Qutayba",
-     "t": "Ta'wīl mushkil al-Qur'ān",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
      "y": 880
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 39:42"
     }
    ]
   },
@@ -283,6 +380,24 @@
      "a": "Andrew Rippin",
      "t": "Muslims: Their Religious Beliefs and Practices",
      "y": 2005
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:48"
     }
    ]
   },
@@ -323,9 +438,28 @@
    ],
    "sources": [
     {
-     "a": "al-Ṭabarī",
-     "t": "Jāmi' al-bayān (on 6:163)",
-     "y": 923
+     "a": "al-Tabari",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān",
+     "y": 923,
+     "b": "on 6:163"
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'ān and Its Biblical Subtext",
+     "y": 2010,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 6:163"
     }
    ]
   },
@@ -371,6 +505,24 @@
      "a": "Gabriel Said Reynolds",
      "t": "The Qur'an and the Bible: Text and Commentary",
      "y": 2018
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'ān and Its Biblical Subtext",
+     "y": 2010,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 10:90–92"
     }
    ]
   },
@@ -419,6 +571,24 @@
      "a": "Yohanan Friedmann",
      "t": "Tolerance and Coercion in Islam: Interfaith Relations in the Muslim Tradition",
      "y": 2003
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "John Burton",
+     "t": "The Sources of Islamic Law: Islamic Theories of Abrogation",
+     "y": 1990,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:256"
     }
    ]
   },
@@ -455,9 +625,28 @@
    ],
    "sources": [
     {
-     "a": "Fakhr al-Dīn al-Rāzī",
-     "t": "Mafātīḥ al-ghayb (on 39:53)",
-     "y": 1209
+     "a": "Fakhr al-Din al-Razi",
+     "t": "Mafātīḥ al-ghayb",
+     "y": 1209,
+     "b": "on 39:53"
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 39:53"
     }
    ]
   },
@@ -509,6 +698,30 @@
      "a": "Basim Musallam",
      "t": "Sex and Society in Islam",
      "y": 1983
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'ān and Its Biblical Subtext",
+     "y": 2010,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 3:59"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 3:59"
     }
    ]
   },
@@ -551,6 +764,24 @@
      "t": "Muḥkamāt and Mutashābihāt (Koran 3/7): Implication of a Koranic Pair of Terms in Medieval Exegesis",
      "y": 1988,
      "j": "Arabica 35"
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 11:1"
     }
    ]
   },
@@ -592,13 +823,31 @@
    "sources": [
     {
      "a": "al-Tabari",
-     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān",
      "y": 923
     },
     {
      "a": "Nicolai Sinai",
      "t": "The Qur'an: A Historical-Critical Introduction",
      "y": 2017
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "John Burton",
+     "t": "The Sources of Islamic Law: Islamic Theories of Abrogation",
+     "y": 1990,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 16:67"
     }
    ]
   },
@@ -638,13 +887,31 @@
    "sources": [
     {
      "a": "Ibn Qutayba",
-     "t": "Taʾwīl mushkil al-Qurʾān",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
      "y": 880
     },
     {
      "a": "al-Tabari",
-     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān",
      "y": 923
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 15:92–93"
     }
    ]
   },
@@ -682,8 +949,26 @@
    "sources": [
     {
      "a": "al-Tabari",
-     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān",
      "y": 923
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'ān and Its Biblical Subtext",
+     "y": 2010,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 8:9"
     }
    ]
   },
@@ -725,13 +1010,31 @@
    "sources": [
     {
      "a": "al-Tabari",
-     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān",
      "y": 923
     },
     {
      "a": "Gabriel Said Reynolds",
      "t": "The Qur'an and the Bible: Text and Commentary",
      "y": 2018
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'ān and Its Biblical Subtext",
+     "y": 2010,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 3:42–45"
     }
    ]
   },
@@ -774,8 +1077,32 @@
    "sources": [
     {
      "a": "Fakhr al-Din al-Razi",
-     "t": "Mafātīḥ al-ghayb (commentary)",
+     "t": "Mafātīḥ al-ghayb",
      "y": 1209
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'ān and Its Biblical Subtext",
+     "y": 2010,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 7:107"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 7:107"
     }
    ]
   },
@@ -814,13 +1141,31 @@
    "sources": [
     {
      "a": "Ibn Qutayba",
-     "t": "Taʾwīl mushkil al-Qurʾān",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
      "y": 880
     },
     {
      "a": "al-Tabari",
-     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān",
      "y": 923
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 77:35–36"
     }
    ]
   },
@@ -863,6 +1208,24 @@
      "a": "Gabriel Said Reynolds",
      "t": "The Qur'an and the Bible: Text and Commentary",
      "y": 2018
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'ān and Its Biblical Subtext",
+     "y": 2010,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 21:76"
     }
    ]
   },
@@ -898,8 +1261,26 @@
    "sources": [
     {
      "a": "Fakhr al-Din al-Razi",
-     "t": "Mafātīḥ al-ghayb (commentary)",
+     "t": "Mafātīḥ al-ghayb",
      "y": 1209
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 4:78–79"
     }
    ]
   },
@@ -939,13 +1320,31 @@
    "sources": [
     {
      "a": "al-Tabari",
-     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān",
      "y": 923
     },
     {
      "a": "Fakhr al-Din al-Razi",
-     "t": "Mafātīḥ al-ghayb (commentary)",
+     "t": "Mafātīḥ al-ghayb",
      "y": 1209
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:143"
     }
    ]
   },
@@ -985,8 +1384,26 @@
    "sources": [
     {
      "a": "Fakhr al-Din al-Razi",
-     "t": "Mafātīḥ al-ghayb (commentary)",
+     "t": "Mafātīḥ al-ghayb",
      "y": 1209
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 15:42"
     }
    ]
   },
@@ -1024,8 +1441,26 @@
    "sources": [
     {
      "a": "Ibn Qutayba",
-     "t": "Taʾwīl mushkil al-Qurʾān",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
      "y": 880
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 21:47"
     }
    ]
   },
@@ -1064,8 +1499,26 @@
    "sources": [
     {
      "a": "Ibn Qutayba",
-     "t": "Taʾwīl mushkil al-Qurʾān",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
      "y": 880
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 23:101"
     }
    ]
   },
@@ -1105,8 +1558,32 @@
    "sources": [
     {
      "a": "al-Tabari",
-     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān",
      "y": 923
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'ān and Its Biblical Subtext",
+     "y": 2010,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 37:145"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 37:145"
     }
    ]
   },
@@ -1146,6 +1623,24 @@
      "a": "Kecia Ali",
      "t": "Sexual Ethics and Islam",
      "y": 2006
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "John Burton",
+     "t": "The Sources of Islamic Law: Islamic Theories of Abrogation",
+     "y": 1990,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 4:3"
     }
    ]
   },
@@ -1187,6 +1682,30 @@
      "a": "Rudolph Peters",
      "t": "Crime and Punishment in Islamic Law",
      "y": 2005
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "John Burton",
+     "t": "The Sources of Islamic Law: Islamic Theories of Abrogation",
+     "y": 1990,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:178"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 2:178"
     }
    ]
   },
@@ -1226,8 +1745,26 @@
    "sources": [
     {
      "a": "Todd Lawson",
-     "t": "The Crucifixion and the Qur'an",
+     "t": "The Crucifixion and the Qur'an: A Study in the History of Muslim Thought",
      "y": 2009
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'ān and Its Biblical Subtext",
+     "y": 2010,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 3:55"
     }
    ]
   },
@@ -1269,8 +1806,26 @@
    "sources": [
     {
      "a": "Asma Afsaruddin",
-     "t": "Striving in the Path of God",
+     "t": "Striving in the Path of God: Jihad and Martyrdom in Islamic Thought",
      "y": 2013
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "John Burton",
+     "t": "The Sources of Islamic Law: Islamic Theories of Abrogation",
+     "y": 1990,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 88:21–22"
     }
    ]
   },
@@ -1312,6 +1867,24 @@
      "a": "Mohammad Hassan Khalil",
      "t": "Islam and the Fate of Others: The Salvation Question",
      "y": 2012
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 4:169"
     }
    ]
   },
@@ -1348,8 +1921,26 @@
    "sources": [
     {
      "a": "al-Tabari",
-     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān",
      "y": 923
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "John Burton",
+     "t": "The Sources of Islamic Law: Islamic Theories of Abrogation",
+     "y": 1990,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 8:67"
     }
    ]
   },
@@ -1387,8 +1978,26 @@
    "sources": [
     {
      "a": "al-Tabari",
-     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān",
      "y": 923
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "John Burton",
+     "t": "The Sources of Islamic Law: Islamic Theories of Abrogation",
+     "y": 1990,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 9:41"
     }
    ]
   },
@@ -1428,13 +2037,31 @@
    "sources": [
     {
      "a": "Fakhr al-Din al-Razi",
-     "t": "Mafātīḥ al-ghayb (commentary)",
+     "t": "Mafātīḥ al-ghayb",
      "y": 1209
     },
     {
      "a": "Shahab Ahmed",
      "t": "Before Orthodoxy",
      "y": 2017
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 48:2"
     }
    ]
   },
@@ -1473,8 +2100,26 @@
    "sources": [
     {
      "a": "Fakhr al-Din al-Razi",
-     "t": "Mafātīḥ al-ghayb (commentary)",
+     "t": "Mafātīḥ al-ghayb",
      "y": 1209
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 6:50"
     }
    ]
   },
@@ -1515,8 +2160,26 @@
    "sources": [
     {
      "a": "Fakhr al-Din al-Razi",
-     "t": "Mafātīḥ al-ghayb (commentary)",
+     "t": "Mafātīḥ al-ghayb",
      "y": 1209
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'ān and Its Biblical Subtext",
+     "y": 2010,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 19:41"
     }
    ]
   },
@@ -1556,8 +2219,26 @@
    "sources": [
     {
      "a": "Fakhr al-Din al-Razi",
-     "t": "Mafātīḥ al-ghayb (commentary)",
+     "t": "Mafātīḥ al-ghayb",
      "y": 1209
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 20:5"
     }
    ]
   },
@@ -1597,8 +2278,26 @@
    "sources": [
     {
      "a": "Fakhr al-Din al-Razi",
-     "t": "Mafātīḥ al-ghayb (commentary)",
+     "t": "Mafātīḥ al-ghayb",
      "y": 1209
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 38:75"
     }
    ]
   },
@@ -1639,6 +2338,24 @@
      "a": "Gabriel Said Reynolds",
      "t": "The Qur'an and the Bible: Text and Commentary",
      "y": 2018
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 22:73"
     }
    ]
   },
@@ -1677,8 +2394,26 @@
    "sources": [
     {
      "a": "Reuven Firestone",
-     "t": "Jihad: The Origin of Holy War in Islam",
+     "t": "Jihād: The Origin of Holy War in Islam",
      "y": 1999
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "John Burton",
+     "t": "The Sources of Islamic Law: Islamic Theories of Abrogation",
+     "y": 1990,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:217"
     }
    ]
   },
@@ -1718,8 +2453,26 @@
    "sources": [
     {
      "a": "Ibn Qutayba",
-     "t": "Taʾwīl mushkil al-Qurʾān",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
      "y": 880
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 20:52"
     }
    ]
   },
@@ -1757,8 +2510,26 @@
    "sources": [
     {
      "a": "al-Tabari",
-     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān",
      "y": 923
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'ān and Its Biblical Subtext",
+     "y": 2010,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 68:4"
     }
    ]
   },
@@ -1798,8 +2569,26 @@
    "sources": [
     {
      "a": "al-Tabari",
-     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān",
      "y": 923
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'ān and Its Biblical Subtext",
+     "y": 2010,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 9:80"
     }
    ]
   },
@@ -1836,8 +2625,26 @@
    "sources": [
     {
      "a": "Ibn Qutayba",
-     "t": "Taʾwīl mushkil al-Qurʾān",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
      "y": 880
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'ān and Its Biblical Subtext",
+     "y": 2010,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 69:7"
     }
    ]
   },
@@ -1876,8 +2683,26 @@
    "sources": [
     {
      "a": "al-Tabari",
-     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān",
      "y": 923
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 69:36"
     }
    ]
   },
@@ -1918,9 +2743,27 @@
    "sources": [
     {
      "a": "Sebastian Günther",
-     "t": "Muḥammad, the Illiterate Prophet",
+     "t": "Muḥammad, the Illiterate Prophet: An Islamic Creed in the Qur'an and Qur'anic Exegesis",
      "y": 2002,
      "j": "Journal of Qur'anic Studies 4"
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'ān and Its Biblical Subtext",
+     "y": 2010,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 29:48"
     }
    ]
   },
@@ -1961,8 +2804,26 @@
    "sources": [
     {
      "a": "Fred M. Donner",
-     "t": "Muhammad and the Believers",
+     "t": "Muhammad and the Believers: At the Origins of Islam",
      "y": 2010
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 34:28"
     }
    ]
   },
@@ -2005,6 +2866,24 @@
      "a": "W. Montgomery Watt",
      "t": "Free Will and Predestination in Early Islam",
      "y": 1948
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 16:93"
     }
    ]
   },
@@ -2046,6 +2925,24 @@
      "a": "Gabriel Said Reynolds",
      "t": "The Qur'an and the Bible: Text and Commentary",
      "y": 2018
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'ān and Its Biblical Subtext",
+     "y": 2010,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 7:142"
     }
    ]
   },
@@ -2086,6 +2983,24 @@
      "a": "Gabriel Said Reynolds",
      "t": "The Qur'an and the Bible: Text and Commentary",
      "y": 2018
+    },
+    {
+     "a": "Ibn Qutayba",
+     "t": "Taʾwīl mushkil al-Qurʾān (Interpreting the Difficult Passages of the Qur'an)",
+     "y": 880,
+     "g": 1
+    },
+    {
+     "a": "Fazlur Rahman",
+     "t": "Major Themes of the Qur'an",
+     "y": 1980,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 66:6"
     }
    ]
   }

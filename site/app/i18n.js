@@ -207,6 +207,7 @@ const DICTS = { es: {
 "Hadith: ": "Hadices: ",
 "In the Bible (biblestruth.com): ": "En la Biblia (biblestruth.com): ",
 "Scholars and sources": "Estudiosos y fuentes",
+"Further reading on this topic": "Más lecturas sobre el tema",
 "Your verdict: ": "Tu veredicto: ",
 "Convinced by the traditional view": "Me convence la visión tradicional",
 "Convinced by the critical view": "Me convence la visión crítica",

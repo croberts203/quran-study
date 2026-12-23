@@ -42,6 +42,18 @@
      "t": "Assessing English Translations of the Qur'an",
      "y": 2005,
      "j": "Middle East Quarterly 12"
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 1:7"
     }
    ],
    "tests": [
@@ -66,6 +78,18 @@
      "a": "Ayesha S. Chaudhry",
      "t": "Domestic Violence and the Islamic Tradition",
      "y": 2013
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 4:34"
     }
    ],
    "tests": [
@@ -90,8 +114,27 @@
    "sources": [
     {
      "a": "Jane Dammen McAuliffe",
-     "t": "Qur'ānic Christians: An Analysis of Classical and Modern Exegesis",
+     "t": "Qurʾānic Christians: An Analysis of Classical and Modern Exegesis",
      "y": 1991
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Khaleel Mohammed",
+     "t": "Assessing English Translations of the Qur'an",
+     "y": 2005,
+     "j": "Middle East Quarterly 12",
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 5:51"
     }
    ],
    "tests": [
@@ -116,8 +159,20 @@
    "sources": [
     {
      "a": "Asma Afsaruddin",
-     "t": "Striving in the Path of God: Jihād and Martyrdom in Islamic Thought",
+     "t": "Striving in the Path of God: Jihad and Martyrdom in Islamic Thought",
      "y": 2013
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:191"
     }
    ],
    "tests": [
@@ -157,6 +212,18 @@
      "a": "Mun'im Sirry",
      "t": "Scriptural Polemics: The Qur'an and Other Religions",
      "y": 2014
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 9:29"
     }
    ]
   },
@@ -179,6 +246,24 @@
      "a": "Nidhal Guessoum",
      "t": "Islam's Quantum Question: Reconciling Muslim Tradition and Modern Science",
      "y": 2011
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 21:30"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 21:30"
     }
    ],
    "tests": [
@@ -201,8 +286,27 @@
    "sources": [
     {
      "a": "Gabriel Said Reynolds",
-     "t": "The Qur'an and the Bible",
+     "t": "The Qur'an and the Bible: Text and Commentary",
      "y": 2018
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Khaleel Mohammed",
+     "t": "Assessing English Translations of the Qur'an",
+     "y": 2005,
+     "j": "Middle East Quarterly 12",
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 19:28"
     }
    ],
    "tests": [
@@ -225,9 +329,21 @@
    "sources": [
     {
      "a": "Leah Kinberg",
-     "t": "Muḥkamāt and Mutashābihāt (Koran 3/7)",
+     "t": "Muḥkamāt and Mutashābihāt (Koran 3/7): Implication of a Koranic Pair of Terms in Medieval Exegesis",
      "y": 1988,
      "j": "Arabica 35"
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 3:7"
     }
    ]
   },
@@ -244,8 +360,20 @@
    "sources": [
     {
      "a": "Asma Barlas",
-     "t": "Believing Women in Islam",
+     "t": "'Believing Women' in Islam: Unreading Patriarchal Interpretations of the Qur'an",
      "y": 2002
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 24:31"
     }
    ],
    "tests": [
@@ -277,6 +405,18 @@
      "a": "Kecia Ali",
      "t": "Sexual Ethics and Islam",
      "y": 2006
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 4:24"
     }
    ],
    "tests": [
@@ -306,6 +446,18 @@
      "a": "Kecia Ali",
      "t": "Marriage and Slavery in Early Islam",
      "y": 2010
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 65:4"
     }
    ],
    "tests": [
@@ -330,6 +482,24 @@
      "a": "Basim Musallam",
      "t": "Sex and Society in Islam",
      "y": 1983
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Nidhal Guessoum",
+     "t": "Islam's Quantum Question: Reconciling Muslim Tradition and Modern Science",
+     "y": 2011,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 86:6–7"
     }
    ],
    "tests": [
@@ -353,8 +523,20 @@
    "sources": [
     {
      "a": "Sidney H. Griffith",
-     "t": "The Bible in Arabic",
+     "t": "The Bible in Arabic: The Scriptures of the 'People of the Book' in the Language of Islam",
      "y": 2013
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 1:1"
     }
    ]
   },
@@ -373,6 +555,18 @@
      "a": "Kevin van Bladel",
      "t": "The Alexander Legend in the Qur'ān 18:83-102",
      "y": 2008
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 18:86"
     }
    ],
    "tests": [
@@ -403,6 +597,18 @@
      "t": "Assessing English Translations of the Qur'an",
      "y": 2005,
      "j": "Middle East Quarterly 12"
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 4:157–158"
     }
    ],
    "tests": [
@@ -434,6 +640,18 @@
      "t": "Assessing English Translations of the Qur'an",
      "y": 2005,
      "j": "Middle East Quarterly 12"
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:62"
     }
    ],
    "tests": [
@@ -459,6 +677,25 @@
      "a": "Rudolph Peters",
      "t": "Crime and Punishment in Islamic Law",
      "y": 2005
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Khaleel Mohammed",
+     "t": "Assessing English Translations of the Qur'an",
+     "y": 2005,
+     "j": "Middle East Quarterly 12",
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 24:2"
     }
    ],
    "tests": [
@@ -484,6 +721,24 @@
      "t": "His Name Is Ahmad",
      "y": 1953,
      "j": "The Muslim World 43"
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 61:6"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 61:6"
     }
    ],
    "bible": [
@@ -519,6 +774,18 @@
      "a": "Gabriel Said Reynolds",
      "t": "The Qur'an and the Bible: Text and Commentary",
      "y": 2018
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 7:157–158"
     }
    ],
    "tests": [
@@ -544,6 +811,25 @@
      "t": "Between Arabia and the Holy Land: A Mecca-Jerusalem Axis of Sanctity",
      "y": 2008,
      "j": "Jerusalem Studies in Arabic and Islam 34"
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Khaleel Mohammed",
+     "t": "Assessing English Translations of the Qur'an",
+     "y": 2005,
+     "j": "Middle East Quarterly 12",
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 17:1"
     }
    ],
    "tests": [
@@ -570,6 +856,24 @@
      "a": "Taner Edis",
      "t": "An Illusion of Harmony: Science and Religion in Islam",
      "y": 2007
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Nidhal Guessoum",
+     "t": "Islam's Quantum Question: Reconciling Muslim Tradition and Modern Science",
+     "y": 2011,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 96:2"
     }
    ]
   },
@@ -587,6 +891,25 @@
      "a": "Gabriel Said Reynolds",
      "t": "The Qur'an and the Bible: Text and Commentary",
      "y": 2018
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Khaleel Mohammed",
+     "t": "Assessing English Translations of the Qur'an",
+     "y": 2005,
+     "j": "Middle East Quarterly 12",
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 3:52–54"
     }
    ],
    "tests": [
@@ -610,8 +933,20 @@
    "sources": [
     {
      "a": "Reuven Firestone",
-     "t": "Jihad: The Origin of Holy War in Islam",
+     "t": "Jihād: The Origin of Holy War in Islam",
      "y": 1999
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 9:5"
     }
    ],
    "tests": [
@@ -636,6 +971,18 @@
      "a": "Rudolph Peters",
      "t": "Crime and Punishment in Islamic Law",
      "y": 2005
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 5:33"
     }
    ],
    "tests": [
@@ -662,6 +1009,18 @@
      "a": "Fred M. Donner",
      "t": "Muhammad and the Believers: At the Origins of Islam",
      "y": 2010
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 3:19"
     }
    ]
   },
@@ -685,6 +1044,18 @@
      "t": "Assessing English Translations of the Qur'an",
      "y": 2005,
      "j": "Middle East Quarterly 12"
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 4:171"
     }
    ],
    "tests": [
@@ -711,6 +1082,18 @@
      "a": "Gabriel Said Reynolds",
      "t": "The Qur'an and the Bible: Text and Commentary",
      "y": 2018
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 19:17"
     }
    ],
    "tests": [
@@ -740,6 +1123,18 @@
      "a": "Yohanan Friedmann",
      "t": "Prophecy Continuous: Aspects of Aḥmadī Religious Thought and Its Medieval Background",
      "y": 1989
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 33:40"
     }
    ]
   },
@@ -759,6 +1154,25 @@
      "a": "Gabriel Said Reynolds",
      "t": "The Qur'an and the Bible: Text and Commentary",
      "y": 2018
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Khaleel Mohammed",
+     "t": "Assessing English Translations of the Qur'an",
+     "y": 2005,
+     "j": "Middle East Quarterly 12",
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 5:60"
     }
    ],
    "tests": [
@@ -783,6 +1197,18 @@
      "a": "John Burton",
      "t": "The Sources of Islamic Law: Islamic Theories of Abrogation",
      "y": 1990
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:106"
     }
    ],
    "tests": [
@@ -805,8 +1231,27 @@
    "sources": [
     {
      "a": "Reuven Firestone",
-     "t": "Jihad: The Origin of Holy War in Islam",
+     "t": "Jihād: The Origin of Holy War in Islam",
      "y": 1999
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Khaleel Mohammed",
+     "t": "Assessing English Translations of the Qur'an",
+     "y": 2005,
+     "j": "Middle East Quarterly 12",
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 8:12"
     }
    ],
    "tests": [
@@ -829,13 +1274,25 @@
    "sources": [
     {
      "a": "Amina Wadud",
-     "t": "Qur'an and Woman",
+     "t": "Qur'an and Woman: Rereading the Sacred Text from a Woman's Perspective",
      "y": 1999
     },
     {
      "a": "Ayesha S. Chaudhry",
      "t": "Domestic Violence and the Islamic Tradition",
      "y": 2013
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 4:34"
     }
    ]
   },
@@ -854,6 +1311,18 @@
      "a": "Patricia Crone and Martin Hinds",
      "t": "God's Caliph: Religious Authority in the First Centuries of Islam",
      "y": 1986
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:30"
     }
    ]
   },
@@ -869,8 +1338,20 @@
    "sources": [
     {
      "a": "Fakhr al-Din al-Razi",
-     "t": "Mafātīḥ al-ghayb (commentary)",
+     "t": "Mafātīḥ al-ghayb",
      "y": 1209
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 17:16"
     }
    ],
    "tests": [
@@ -898,6 +1379,24 @@
      "a": "Taner Edis",
      "t": "An Illusion of Harmony: Science and Religion in Islam",
      "y": 2007
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Nidhal Guessoum",
+     "t": "Islam's Quantum Question: Reconciling Muslim Tradition and Modern Science",
+     "y": 2011,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 36:38"
     }
    ],
    "tests": [
@@ -922,6 +1421,24 @@
      "a": "Taner Edis",
      "t": "An Illusion of Harmony: Science and Religion in Islam",
      "y": 2007
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Nidhal Guessoum",
+     "t": "Islam's Quantum Question: Reconciling Muslim Tradition and Modern Science",
+     "y": 2011,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 39:6"
     }
    ],
    "tests": [
@@ -947,6 +1464,18 @@
      "a": "Wael B. Hallaq",
      "t": "Sharīʿa: Theory, Practice, Transformations",
      "y": 2009
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 4:43"
     }
    ]
   },
@@ -964,6 +1493,24 @@
      "a": "Taner Edis",
      "t": "An Illusion of Harmony: Science and Religion in Islam",
      "y": 2007
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Nidhal Guessoum",
+     "t": "Islam's Quantum Question: Reconciling Muslim Tradition and Modern Science",
+     "y": 2011,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 15:22"
     }
    ],
    "tests": [
@@ -988,6 +1535,24 @@
      "a": "Taner Edis",
      "t": "An Illusion of Harmony: Science and Religion in Islam",
      "y": 2007
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Nidhal Guessoum",
+     "t": "Islam's Quantum Question: Reconciling Muslim Tradition and Modern Science",
+     "y": 2011,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 86:11"
     }
    ],
    "tests": [
@@ -1013,6 +1578,18 @@
      "a": "Ayesha S. Chaudhry",
      "t": "Domestic Violence and the Islamic Tradition",
      "y": 2013
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 4:34"
     }
    ]
   },
@@ -1030,6 +1607,25 @@
      "a": "Rudolph Peters",
      "t": "Crime and Punishment in Islamic Law",
      "y": 2005
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Khaleel Mohammed",
+     "t": "Assessing English Translations of the Qur'an",
+     "y": 2005,
+     "j": "Middle East Quarterly 12",
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 5:38"
     }
    ],
    "tests": [
@@ -1056,6 +1652,18 @@
      "a": "Gabriel Said Reynolds",
      "t": "The Qur'an and the Bible: Text and Commentary",
      "y": 2018
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:65"
     }
    ],
    "tests": [
@@ -1084,8 +1692,27 @@
     },
     {
      "a": "al-Tabari",
-     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (commentary)",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān",
      "y": 923
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Khaleel Mohammed",
+     "t": "Assessing English Translations of the Qur'an",
+     "y": 2005,
+     "j": "Middle East Quarterly 12",
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 33:59"
     }
    ],
    "tests": [
@@ -1113,6 +1740,18 @@
      "a": "Kecia Ali",
      "t": "Sexual Ethics and Islam",
      "y": 2006
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:222–223"
     }
    ],
    "tests": [
@@ -1140,8 +1779,26 @@
     },
     {
      "a": "Nidhal Guessoum",
-     "t": "Islam's Quantum Question",
+     "t": "Islam's Quantum Question: Reconciling Muslim Tradition and Modern Science",
      "y": 2011
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Nidhal Guessoum",
+     "t": "Islam's Quantum Question: Reconciling Muslim Tradition and Modern Science",
+     "y": 2011,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 51:47"
     }
    ]
   },
@@ -1158,8 +1815,26 @@
    "sources": [
     {
      "a": "Nidhal Guessoum",
-     "t": "Islam's Quantum Question",
+     "t": "Islam's Quantum Question: Reconciling Muslim Tradition and Modern Science",
      "y": 2011
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Nidhal Guessoum",
+     "t": "Islam's Quantum Question: Reconciling Muslim Tradition and Modern Science",
+     "y": 2011,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 21:33"
     }
    ]
   },
@@ -1177,6 +1852,24 @@
      "a": "Taner Edis",
      "t": "An Illusion of Harmony: Science and Religion in Islam",
      "y": 2007
+    },
+    {
+     "a": "Bruce B. Lawrence",
+     "t": "The Koran in English: A Biography",
+     "y": 2017,
+     "g": 1
+    },
+    {
+     "a": "Nidhal Guessoum",
+     "t": "Islam's Quantum Question: Reconciling Muslim Tradition and Modern Science",
+     "y": 2011,
+     "g": 1
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 27:87–88"
     }
    ]
   }

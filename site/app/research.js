@@ -95,7 +95,8 @@ export function entryBody(k, d, it) {
     it.refs?.length > 1 ? h("p", { class: "small" }, h("b", {}, "Passages: "), it.refs.map((r, i) => [i ? " · " : "", refLink(r)])) : null,
     it.hadith?.length ? h("div", {}, h("b", { class: "small" }, "Hadith: "), hadithChips(it.hadith)) : null,
     it.bible?.length ? h("p", { class: "small" }, h("b", {}, "In the Bible (biblestruth.com): "), it.bible.map((b, i) => [i ? " · " : "", bibleLink(b)])) : null,
-    it.sources?.length ? h("div", { class: "refs-block" }, h("h4", {}, "Scholars and sources"), sourcesList(it.sources)) : null,
+    it.sources?.some((x) => !x.g) ? h("div", { class: "refs-block" }, h("h4", {}, "Scholars and sources"), sourcesList(it.sources.filter((x) => !x.g))) : null,
+    it.sources?.some((x) => x.g) ? h("div", { class: "refs-block" }, h("h4", {}, "Further reading on this topic"), sourcesList(it.sources.filter((x) => x.g))) : null,
     ["contradictions", "prophecies", "variants", "parallels", "abrogation", "claims"].includes(k) ? h("label", { class: "field small" }, "Your verdict: ",
       h("select", { onchange: (e) => store.set("verdicts", `${k}:${it.id}`, e.target.value || null) }, h("option", { value: "" }, "—"),
         VERDICTS.map((v) => h("option", { selected: store.get("verdicts", `${k}:${it.id}`) === v }, v)))) : null,
@@ -152,3 +153,36 @@ export async function viewHistory() {
         p.refs ? h("p", { class: "small" }, p.refs.map((r, i) => [i ? " · " : "", refLink(r)])) : null)))));
 }
 export { extLink };
+
+// ------------------------------------------------------------ every scholar and work cited
+export async function viewScholars() {
+  const el = main();
+  fill(el, h("p", { class: "muted" }, "Loading…"));
+  const works = new Map();
+  for (const k of Object.keys(TABS)) for (const it of (await loadTab(k))?.items || []) for (const s of it.sources || []) {
+    if (!s.t) continue;
+    const key = `${s.a || ""}|${s.t}`;
+    const w = works.get(key) || { ...s, b: undefined, g: undefined, uses: [] };
+    if (!w.uses.some(([kk, id]) => kk === k && id === it.id)) w.uses.push([k, it.id, it.title]);
+    works.set(key, w);
+  }
+  const surname = (a) => (a || "").split(/ and |,|\(/)[0].trim().split(" ").slice(-1)[0];
+  const list = [...works.values()].sort((x, y) => surname(x.a).localeCompare(surname(y.a)) || (x.y || 0) - (y.y || 0));
+  const people = new Set(list.flatMap((w) => (w.a || "").split(/ and |, (?=[A-Z])/).map((p) => p.replace(/\(.*?\)/g, "").trim()).filter(Boolean)));
+  const box = h("div");
+  const show = (t) => {
+    const l = (t || "").toLowerCase();
+    const rows = list.filter((w) => !l || `${w.a} ${w.t} ${w.j || ""}`.toLowerCase().includes(l));
+    fill(box, h("p", { class: "small muted" }, `${rows.length} shown`), h("ul", { class: "ext-list small biblio" }, rows.map((w) => {
+      const li = sourcesList([w]).firstChild;
+      li.append(h("details", {}, h("summary", {}, `Cited in ${w.uses.length} ${w.uses.length === 1 ? "entry" : "entries"}`),
+        h("ul", {}, w.uses.map(([k, id, title]) => h("li", {}, TABS[k].icon, " ", h("button", { class: "linkish", onclick: () => entryPanel(k, id) }, title), h("span", { class: "muted" }, ` · ${TABS[k].label}`))))));
+      return li;
+    })));
+  };
+  fill(el, h("h1", {}, "Scholars and works cited"),
+    h("p", {}, `Every entry in Study names its sources. Together they cite ${list.length} books and articles by about ${people.size} scholars, from classical Muslim commentators to today's historians. Each title links to a library search.`),
+    h("input", { class: "study-search", type: "search", placeholder: "Filter by name, title or journal (e.g. Déroche, hadith, Arabica)", oninput: (e) => show(e.target.value) }),
+    box);
+  show("");
+}
