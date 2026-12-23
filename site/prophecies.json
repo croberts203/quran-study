@@ -1,6 +1,6 @@
 {
  "title": "Prophecies in context",
- "intro": "Predictions in the Quran and in hadith, each with its setting (who, when, why), what happened, how Muslim tradition reads it, and how historians assess it. Colour-coded verdicts follow the same scale as on biblestruth.com.",
+ "intro": "Predictions in the Quran and in hadith, and Bible passages that Muslim writers read as foretelling Muhammad. Each has its setting (who, when, why), what happened, how Muslim tradition reads it, and how historians and Jewish and Christian readers assess it. Colour-coded verdicts follow the same scale as on biblestruth.com.",
  "statuses": {
   "matches": {
    "label": "Matches history",
@@ -25,6 +25,10 @@
   "expected": {
    "label": "Still expected",
    "color": "#546e7a"
+  },
+  "reread": {
+   "label": "Reads differently in its original context",
+   "color": "#ef6c00"
   }
  },
  "categories": {
@@ -35,6 +39,10 @@
   "hadith": {
    "label": "In hadith",
    "color": "#8a5a2b"
+  },
+  "bible": {
+   "label": "Bible passages read as foretelling Muhammad",
+   "color": "#ef6c00"
   }
  },
  "items": [
@@ -78,7 +86,7 @@
     },
     {
      "a": "James Howard-Johnston",
-     "t": "Witnesses to a World Crisis",
+     "t": "Witnesses to a World Crisis: Historians and Histories of the Middle East in the Seventh Century",
      "y": 2010
     },
     {
@@ -1070,6 +1078,723 @@
      "t": "Contemporary Muslim Apocalyptic Literature",
      "y": 2005,
      "g": 1
+    }
+   ]
+  },
+  {
+   "id": "written-in-torah",
+   "title": "Muhammad 'written in the Torah and the Gospel' (7:157)",
+   "cat": "bible",
+   "status": "disputed",
+   "refs": [
+    "7:157",
+    "48:29",
+    "2:146"
+   ],
+   "context": {
+    "who": "Medinan or late Meccan passage addressed to Jews and Christians",
+    "when": "c. 620–632",
+    "why": "To claim that earlier scriptures describe the 'unlettered prophet', and to answer Jewish and Christian rejection",
+    "then": "The Torah and Gospel in the hands of Jews and Christians mention the coming prophet"
+   },
+   "summary": "No passage in surviving Hebrew, Greek, Syriac or Latin Bibles names Muhammad. From the 8th century Muslim writers searched the Bible for passages that could refer to him (the entries below); others argued that Jews and Christians had hidden or altered the references (taḥrīf).",
+   "details": [
+    "Early commentators mostly understood taḥrīf as misinterpretation; the charge that the text itself was corrupted became common with Ibn Hazm (died 1064) (Nickel; Lazarus-Yafeh)."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "The description of the Prophet was in the earlier scriptures; some of it survives in the passages Muslim scholars point to, and the rest was concealed or changed."
+    },
+    {
+     "who": "Jewish and Christian",
+     "text": "None of the passages refers to Muhammad in its context."
+    },
+    {
+     "who": "Academic",
+     "text": "The claim shows that the Quran's audience knew of Jewish and Christian scripture; the search for proof-texts became a genre of Muslim apologetics (Adang)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Gordon Nickel",
+     "t": "Narratives of Tampering in the Earliest Commentaries on the Qur'ān",
+     "y": 2011
+    },
+    {
+     "a": "Hava Lazarus-Yafeh",
+     "t": "Intertwined Worlds: Medieval Islam and Bible Criticism",
+     "y": 1992
+    },
+    {
+     "a": "Camilla Adang",
+     "t": "Muslim Writers on Judaism and the Hebrew Bible: From Ibn Rabban to Ibn Hazm",
+     "y": 1996
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.) and others",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015
+    }
+   ]
+  },
+  {
+   "id": "deut-18",
+   "title": "'A prophet like you from among their brothers' (Deuteronomy 18:15–18)",
+   "cat": "bible",
+   "status": "reread",
+   "refs": [
+    "7:157",
+    "46:10"
+   ],
+   "bible": [
+    "Deut.18.15",
+    "Deut.18.18"
+   ],
+   "context": {
+    "who": "Moses speaking to Israel, in a book compiled c. 7th–6th century BC",
+    "when": "Set before entering Canaan",
+    "why": "To forbid diviners and promise that God will keep sending prophets",
+    "then": "God will raise up 'a prophet like me from among you, from your brothers'"
+   },
+   "summary": "Muslim writers from Ibn Rabban (c. 855) argue that 'their brothers' means the Ishmaelites, and that only Muhammad was like Moses: a lawgiver, a ruler and a married prophet who led his people. In context, verse 15 says 'from among you', and the passage sets up the line of Israelite prophets.",
+   "details": [
+    "Jewish tradition reads it of the prophets generally (or Joshua); Christians apply it to Jesus (Acts 3:22, 7:37). 46:10 ('a witness from the Children of Israel testifies to something like it') is sometimes linked to this passage."
+   ],
+   "views": [
+    {
+     "who": "Muslim apologetics",
+     "text": "The 'brothers' of Israel are the sons of Ishmael, and Muhammad matches Moses better than Jesus does."
+    },
+    {
+     "who": "Jewish and Christian",
+     "text": "'Your brothers' means fellow Israelites, as in Deuteronomy 17:15 for the king."
+    },
+    {
+     "who": "Academic",
+     "text": "An institution of prophecy in Israel (Tigay); the Muslim reading follows earlier Christian use of the verse for a single future prophet."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Jeffrey H. Tigay",
+     "t": "Deuteronomy: The JPS Torah Commentary",
+     "y": 1996
+    },
+    {
+     "a": "ʿAli ibn Rabban al-Tabari",
+     "t": "Kitāb al-dīn wa-l-dawla (The Book of Religion and Empire)",
+     "y": 855
+    },
+    {
+     "a": "Camilla Adang",
+     "t": "Muslim Writers on Judaism and the Hebrew Bible: From Ibn Rabban to Ibn Hazm",
+     "y": 1996
+    },
+    {
+     "a": "Ahmed Deedat",
+     "t": "What the Bible Says about Muhammad",
+     "y": 1976
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 7:157"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 7:157"
+    }
+   ]
+  },
+  {
+   "id": "paraclete",
+   "title": "Jesus foretells 'another Helper' — or Ahmad? (John 14:16; 61:6)",
+   "cat": "bible",
+   "status": "reread",
+   "refs": [
+    "61:6"
+   ],
+   "bible": [
+    "John.14.16",
+    "John.14.26",
+    "John.16.7"
+   ],
+   "context": {
+    "who": "Jesus at the Last Supper in John's Gospel, written c. 90–110",
+    "when": "The night before the crucifixion",
+    "why": "To comfort the disciples before he leaves",
+    "then": "The Father will send 'another Paraclete' (helper, advocate), the Spirit of truth, who will teach them"
+   },
+   "summary": "61:6 has Jesus announce a messenger 'whose name is Ahmad'. Muslim writers link this to the Paraclete, proposing the Greek periklytos, 'praised one', which matches the meaning of Ahmad. No Greek manuscript reads periklytos, and John 14:26 identifies the Paraclete as the Holy Spirit.",
+   "details": [
+    "Ibn Ishaq (c. 750) quotes John 15:23–16:1 from a Palestinian Syriac version, where the Paraclete is the 'Munahhemana', which he equates with Muhammad (Guillaume)."
+   ],
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "Jesus foretold Muhammad, as 61:6 says; the Paraclete passage is the surviving trace."
+    },
+    {
+     "who": "Christian",
+     "text": "The Paraclete is the Holy Spirit, given at Pentecost (Acts 2)."
+    },
+    {
+     "who": "Academic",
+     "text": "61:6 may first have been understood as a description ('more praised') rather than a name; the periklytos reading is a later conjecture (Griffith)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Alfred Guillaume",
+     "t": "The Version of the Gospels Used in Medina c. 700 A.D.",
+     "y": 1950,
+     "j": "Al-Andalus 15"
+    },
+    {
+     "a": "Raymond E. Brown",
+     "t": "The Gospel according to John XIII–XXI",
+     "y": 1970
+    },
+    {
+     "a": "Sidney H. Griffith",
+     "t": "The Bible in Arabic: The Scriptures of the 'People of the Book' in the Language of Islam",
+     "y": 2013
+    },
+    {
+     "a": "Abdul-Ahad Dawud (David Benjamin Keldani)",
+     "t": "Muhammad in the Bible",
+     "y": 1928
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 61:6"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 61:6"
+    }
+   ]
+  },
+  {
+   "id": "isaiah-42",
+   "title": "The servant and the villages of Kedar (Isaiah 42:1–13)",
+   "cat": "bible",
+   "status": "reread",
+   "refs": [
+    "48:29"
+   ],
+   "bible": [
+    "Isa.42.1",
+    "Isa.42.11"
+   ],
+   "context": {
+    "who": "An anonymous prophet of the Babylonian exile ('Second Isaiah')",
+    "when": "c. 550–539 BC",
+    "why": "To announce that God's servant will bring justice to the nations and that the exile will end",
+    "then": "God's chosen servant brings justice; even 'the villages that Kedar inhabits' and the desert sing God's praise"
+   },
+   "summary": "Muslim writers note that Kedar was a son of Ishmael (Genesis 25:13) and read the servant as Muhammad, the prophet of the Arabs. In Isaiah, Kedar is one of many distant places called to praise God, and the servant is elsewhere named as Israel (Isaiah 49:3); Matthew 12:18–21 applies the passage to Jesus.",
+   "views": [
+    {
+     "who": "Muslim apologetics",
+     "text": "An Arab prophet bringing law to the nations fits Muhammad."
+    },
+    {
+     "who": "Jewish and Christian",
+     "text": "The servant is Israel (Jewish), or Jesus (Christian, after Matthew)."
+    },
+    {
+     "who": "Academic",
+     "text": "The servant's identity in Second Isaiah is debated (Israel, the prophet, Cyrus), but it is a figure of the exile (Blenkinsopp)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Joseph Blenkinsopp",
+     "t": "Isaiah 40–55",
+     "y": 2002
+    },
+    {
+     "a": "Camilla Adang",
+     "t": "Muslim Writers on Judaism and the Hebrew Bible: From Ibn Rabban to Ibn Hazm",
+     "y": 1996
+    },
+    {
+     "a": "Abdul-Ahad Dawud (David Benjamin Keldani)",
+     "t": "Muhammad in the Bible",
+     "y": 1928
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 48:29"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 48:29"
+    }
+   ]
+  },
+  {
+   "id": "isaiah-21",
+   "title": "Riders on donkeys and riders on camels (Isaiah 21:7)",
+   "cat": "bible",
+   "status": "reread",
+   "refs": [],
+   "bible": [
+    "Isa.21.7",
+    "Isa.21.9"
+   ],
+   "context": {
+    "who": "Oracle in the book of Isaiah",
+    "when": "Usually dated to the 6th century BC",
+    "why": "A vision of an army coming against Babylon",
+    "then": "A watchman sees riders on horses, donkeys and camels, then cries 'Fallen, fallen is Babylon' (21:9)"
+   },
+   "summary": "Medieval Muslim writers read the donkey-rider as Jesus and the camel-rider as Muhammad, the prophet who would come after him. In context the riders are an invading army and the oracle is about the fall of Babylon.",
+   "views": [
+    {
+     "who": "Muslim apologetics",
+     "text": "Two prophets are foretold, the second riding a camel — an Arab."
+    },
+    {
+     "who": "Academic",
+     "text": "An oracle on Babylon's fall to the Persians in 539 BC (Blenkinsopp); the Muslim reading is one of the prophetic proof-texts collected by medieval writers such as Ibn Rabban (Adang)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Joseph Blenkinsopp",
+     "t": "Isaiah 40–55",
+     "y": 2002
+    },
+    {
+     "a": "ʿAli ibn Rabban al-Tabari",
+     "t": "Kitāb al-dīn wa-l-dawla (The Book of Religion and Empire)",
+     "y": 855
+    },
+    {
+     "a": "Camilla Adang",
+     "t": "Muslim Writers on Judaism and the Hebrew Bible: From Ibn Rabban to Ibn Hazm",
+     "y": 1996
+    }
+   ]
+  },
+  {
+   "id": "isaiah-29",
+   "title": "'I cannot read' (Isaiah 29:12)",
+   "cat": "bible",
+   "status": "reread",
+   "refs": [
+    "96:1-96:5"
+   ],
+   "bible": [
+    "Isa.29.11",
+    "Isa.29.12"
+   ],
+   "hadith": [
+    "bukhari:3"
+   ],
+   "context": {
+    "who": "Isaiah of Jerusalem",
+    "when": "Late 8th century BC",
+    "why": "To rebuke Jerusalem's leaders for spiritual blindness",
+    "then": "The vision is like a sealed book: one who can read says 'It is sealed'; one who cannot says 'I cannot read'"
+   },
+   "summary": "Modern Muslim writers compare this with the first revelation, when the angel said 'Read!' and Muhammad answered 'I am not a reader' (Bukhari 3). In Isaiah both the literate and the illiterate fail to grasp the vision; it is a picture of a people who will not understand.",
+   "views": [
+    {
+     "who": "Muslim apologetics",
+     "text": "A book given to one who cannot read, and the words 'I cannot read', describe the night of Hira."
+    },
+    {
+     "who": "Academic",
+     "text": "A metaphor for Jerusalem's blindness in the Assyrian crisis (Blenkinsopp)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Joseph Blenkinsopp",
+     "t": "Isaiah 40–55",
+     "y": 2002
+    },
+    {
+     "a": "Ahmed Deedat",
+     "t": "What the Bible Says about Muhammad",
+     "y": 1976
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 96:1–5"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 96:1–5"
+    }
+   ]
+  },
+  {
+   "id": "deut-33",
+   "title": "From Sinai, Seir and Paran (Deuteronomy 33:2; Habakkuk 3:3)",
+   "cat": "bible",
+   "status": "reread",
+   "refs": [],
+   "bible": [
+    "Deut.33.2",
+    "Hab.3.3"
+   ],
+   "context": {
+    "who": "The Blessing of Moses; the prayer of Habakkuk",
+    "when": "Old poems, probably among the oldest in the Bible",
+    "why": "Describing God marching out from the southern desert to help Israel",
+    "then": "'The LORD came from Sinai, dawned from Seir, shone forth from Mount Paran'"
+   },
+   "summary": "Ibn Rabban and later writers read the three mountains as three revelations: Sinai for Moses, Seir for Jesus and Paran, which they placed near Mecca, for Muhammad. In the Bible Seir is in Edom and Paran is a wilderness in Sinai (Numbers 10:12); the poems describe God coming from the south.",
+   "views": [
+    {
+     "who": "Muslim apologetics",
+     "text": "Paran is where Ishmael lived (Genesis 21:21), which Muslim tradition places in Arabia, so the third revelation is the Quran."
+    },
+    {
+     "who": "Academic",
+     "text": "An old image of God marching out of the southern desert, like the 'Yahweh of Teman' of the Kuntillet Ajrud inscriptions."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Jeffrey H. Tigay",
+     "t": "Deuteronomy: The JPS Torah Commentary",
+     "y": 1996
+    },
+    {
+     "a": "ʿAli ibn Rabban al-Tabari",
+     "t": "Kitāb al-dīn wa-l-dawla (The Book of Religion and Empire)",
+     "y": 855
+    },
+    {
+     "a": "Camilla Adang",
+     "t": "Muslim Writers on Judaism and the Hebrew Bible: From Ibn Rabban to Ibn Hazm",
+     "y": 1996
+    }
+   ]
+  },
+  {
+   "id": "ishmael-nation",
+   "title": "Ishmael will become a great nation (Genesis 17:20; 21:18)",
+   "cat": "bible",
+   "status": "matches",
+   "refs": [
+    "2:127-2:129",
+    "14:37"
+   ],
+   "bible": [
+    "Gen.17.20",
+    "Gen.21.18",
+    "Gen.25.13"
+   ],
+   "context": {
+    "who": "God to Abraham and to Hagar",
+    "when": "Set in the patriarchal age; written in the first millennium BC",
+    "why": "To explain Ishmael's descendants, the Arab tribes of the region",
+    "then": "Ishmael will father twelve princes and become a great nation"
+   },
+   "summary": "Genesis 25:12–16 lists the twelve sons of Ishmael, including Kedar and Nebaioth, as Arabian tribes, so the promise is fulfilled within Genesis. Muslim writers see a fuller fulfilment in Muhammad, a descendant of Ishmael by Arab genealogy, and link it to Abraham's prayer for a messenger from his descendants (2:129).",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "The blessing of Ishmael is fulfilled in the Prophet and his community."
+    },
+    {
+     "who": "Academic",
+     "text": "Genesis already applies the promise to the Ishmaelite tribes (Firestone); Muhammad's descent from Ishmael rests on later Arab genealogy."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Reuven Firestone",
+     "t": "Journeys in Holy Lands: The Evolution of the Abraham-Ishmael Legends in Islamic Exegesis",
+     "y": 1990
+    },
+    {
+     "a": "Camilla Adang",
+     "t": "Muslim Writers on Judaism and the Hebrew Bible: From Ibn Rabban to Ibn Hazm",
+     "y": 1996
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:127–129"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'an and the Bible: Text and Commentary",
+     "y": 2018,
+     "b": "commentary on 2:127–129"
+    }
+   ]
+  },
+  {
+   "id": "haggai",
+   "title": "'The desire of all nations shall come' (Haggai 2:7)",
+   "cat": "bible",
+   "status": "reread",
+   "refs": [],
+   "bible": [
+    "Hag.2.7",
+    "Hag.2.8"
+   ],
+   "context": {
+    "who": "The prophet Haggai",
+    "when": "520 BC",
+    "why": "To encourage the returned exiles to rebuild the Temple",
+    "then": "God will shake the nations, and their ḥemdat (treasures, desire) will come, filling the house with glory"
+   },
+   "summary": "Abdul-Ahad Dawud (1928) argued that ḥemdat, from the root ḥ-m-d, points to the name Muhammad. The next verse, 'The silver is mine and the gold is mine', shows the 'desire of nations' is their wealth flowing into the rebuilt Temple.",
+   "views": [
+    {
+     "who": "Muslim apologetics",
+     "text": "The root ḥmd, shared by Muhammad and Ahmad, is a coded name."
+    },
+    {
+     "who": "Academic",
+     "text": "The treasures of the nations for the Second Temple (Meyers and Meyers); the shared root is common Semitic vocabulary."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Carol L. Meyers and Eric M. Meyers",
+     "t": "Haggai, Zechariah 1–8",
+     "y": 1987
+    },
+    {
+     "a": "Abdul-Ahad Dawud (David Benjamin Keldani)",
+     "t": "Muhammad in the Bible",
+     "y": 1928
+    }
+   ]
+  },
+  {
+   "id": "song-5-16",
+   "title": "'He is altogether lovely' — maḥmaddim (Song of Songs 5:16)",
+   "cat": "bible",
+   "status": "reread",
+   "refs": [],
+   "bible": [
+    "Song.5.16"
+   ],
+   "context": {
+    "who": "A love poem in the Song of Songs",
+    "when": "Probably written in the Persian or Hellenistic period",
+    "why": "A woman praises her beloved's beauty",
+    "then": "'His mouth is most sweet; he is altogether maḥmaddim (desirable)'"
+   },
+   "summary": "A popular modern claim reads maḥmaddim as the name Muhammad. The word is a common plural noun meaning 'desirable things', used elsewhere for treasures (e.g. 1 Kings 20:6), and the poem describes a lover.",
+   "views": [
+    {
+     "who": "Muslim popular apologetics",
+     "text": "The name Muhammad appears in the Hebrew text."
+    },
+    {
+     "who": "Academic",
+     "text": "A love poem; maḥmad is an ordinary Hebrew word (Pope). Classical Muslim writers did not use this verse."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Marvin H. Pope",
+     "t": "Song of Songs",
+     "y": 1977
+    }
+   ]
+  },
+  {
+   "id": "that-prophet",
+   "title": "'Are you the Prophet?' (John 1:21)",
+   "cat": "bible",
+   "status": "reread",
+   "refs": [],
+   "bible": [
+    "John.1.21",
+    "John.6.14",
+    "John.7.40"
+   ],
+   "context": {
+    "who": "Priests and Levites questioning John the Baptist",
+    "when": "John's Gospel, c. 90–110",
+    "why": "To ask whether John is the Messiah, Elijah or 'the Prophet'",
+    "then": "John says he is none of them"
+   },
+   "summary": "Some Muslim writers argue that 'the Prophet' is a third figure, distinct from the Messiah, and so must be Muhammad. In John's Gospel the crowds later identify Jesus as 'the Prophet' (6:14; 7:40), the prophet like Moses of Deuteronomy 18.",
+   "views": [
+    {
+     "who": "Muslim apologetics",
+     "text": "The Jews expected three figures; Jesus was the Messiah, so the Prophet was still to come."
+    },
+    {
+     "who": "Academic",
+     "text": "Jewish expectation of a prophet like Moses, which John's Gospel applies to Jesus (Brown)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Raymond E. Brown",
+     "t": "The Gospel according to John XIII–XXI",
+     "y": 1970
+    },
+    {
+     "a": "Ahmed Deedat",
+     "t": "What the Bible Says about Muhammad",
+     "y": 1976
+    }
+   ]
+  },
+  {
+   "id": "kingdom-taken",
+   "title": "'The kingdom will be taken from you and given to a nation' (Matthew 21:43)",
+   "cat": "bible",
+   "status": "reread",
+   "refs": [],
+   "bible": [
+    "Matt.21.43"
+   ],
+   "context": {
+    "who": "Jesus in Jerusalem, after the parable of the wicked tenants",
+    "when": "Matthew's Gospel, c. 80–90",
+    "why": "Against the chief priests and elders (21:45)",
+    "then": "The kingdom of God will be taken from you and given to a people producing its fruits"
+   },
+   "summary": "Some Muslim writers read this as the transfer of prophecy from the Israelites to the Ishmaelites. Matthew applies it to the Jerusalem leaders, and Christian readers have taken the 'nation' as the church.",
+   "views": [
+    {
+     "who": "Muslim apologetics",
+     "text": "Prophethood passed to another nation: the Arabs."
+    },
+    {
+     "who": "Academic",
+     "text": "Matthew's polemic against the Temple leadership after AD 70 (Davies and Allison)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "W. D. Davies and Dale C. Allison",
+     "t": "A Critical and Exegetical Commentary on the Gospel according to Saint Matthew, vol. 3",
+     "y": 1997
+    },
+    {
+     "a": "Abdul-Ahad Dawud (David Benjamin Keldani)",
+     "t": "Muhammad in the Bible",
+     "y": 1928
+    }
+   ]
+  },
+  {
+   "id": "bahira",
+   "title": "The monk Bahira recognises the boy Muhammad (biography and hadith)",
+   "cat": "bible",
+   "status": "after",
+   "refs": [],
+   "hadith": [
+    "tirmidhi:3620"
+   ],
+   "context": {
+    "who": "Ibn Ishaq's biography and Tirmidhi 3620",
+    "when": "Set c. 582, on a caravan journey to Syria",
+    "why": "To show that Christian scholars knew from their books that a prophet was coming",
+    "then": "A monk sees signs of prophethood on the boy and warns his uncle to protect him"
+   },
+   "summary": "The story is told after the fact, in sources of the 8th and 9th centuries. Christians told their own versions, in which the monk (Sergius Bahira) teaches Muhammad, and al-Dhahabi doubted parts of Tirmidhi's report.",
+   "views": [
+    {
+     "who": "Traditional",
+     "text": "A true event showing that the earlier scriptures foretold the Prophet."
+    },
+    {
+     "who": "Academic",
+     "text": "A legend developed in both Muslim and Christian versions for opposite purposes (Roggema)."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Barbara Roggema",
+     "t": "The Legend of Sergius Baḥīrā: Eastern Christian Apologetics and Apocalyptic in Response to Islam",
+     "y": 2009
+    },
+    {
+     "a": "Uri Rubin",
+     "t": "The Eye of the Beholder: The Life of Muḥammad as Viewed by the Early Muslims",
+     "y": 1995
+    }
+   ]
+  },
+  {
+   "id": "barnabas",
+   "title": "The 'Gospel of Barnabas' names Muhammad",
+   "cat": "bible",
+   "status": "after",
+   "refs": [
+    "61:6",
+    "4:157"
+   ],
+   "context": {
+    "who": "A gospel in Italian and Spanish manuscripts",
+    "when": "Surviving manuscripts c. late 16th century",
+    "why": "It presents Jesus as denying he is the Messiah and foretelling Muhammad by name",
+    "then": "Jesus says the Messiah is Muhammad; Judas is crucified in his place"
+   },
+   "summary": "Popular since its English translation (1907), the work is not the 'Epistle of Barnabas' or any early text. Its details (a 100-year jubilee, medieval Italian imagery, echoes of Dante) point to late medieval Europe, probably a Morisco or convert milieu.",
+   "views": [
+    {
+     "who": "Some Muslim writers",
+     "text": "A suppressed true gospel."
+    },
+    {
+     "who": "Academic, including Muslim scholars",
+     "text": "A late medieval work, of interest for Muslim–Christian polemic in Spain and Italy (Joosten; Wiegers)."
+    },
+    {
+     "who": "Christian",
+     "text": "Not an early gospel; no ancient manuscript or quotation."
+    }
+   ],
+   "sources": [
+    {
+     "a": "Lonsdale Ragg and Laura Ragg",
+     "t": "The Gospel of Barnabas",
+     "y": 1907
+    },
+    {
+     "a": "Jan Joosten",
+     "t": "The Gospel of Barnabas and the Diatessaron",
+     "y": 2002,
+     "j": "Harvard Theological Review 95"
+    },
+    {
+     "a": "Gerard A. Wiegers",
+     "t": "Muhammad as the Messiah: A Comparison of the Polemical Works of Juan Alonso with the Gospel of Barnabas",
+     "y": 1995,
+     "j": "Bibliotheca Orientalis 52"
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 61:6"
     }
    ]
   }
