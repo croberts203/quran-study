@@ -266,6 +266,9 @@ export async function viewScholars() {
 }
 
 // ------------------------------------------------------------ must read: where to start
+// App-store builds open Amazon without the ID: Amazon only credits apps it has approved.
+const STORE_APP = (()=>{const n=!!window.ReactNativeWebView;try{if(/^(android-app:\/\/(org\.flytyingrecipes|com\.grainandkerf)\.|app-info:)/.test(document.referrer))sessionStorage.setItem("store_app","1");return n||sessionStorage.getItem("store_app")==="1"}catch(e){return n}})();
+const amazonBook = (t, who) => "https://www.amazon.com/s?i=stripbooks&k=" + encodeURIComponent(`${t} ${who}`) + (STORE_APP ? "" : "&tag=cdrstudios-20");
 export async function viewMustRead() {
   const el = main();
   const d = await getJSON("../must-read.json");
@@ -284,7 +287,8 @@ export async function viewMustRead() {
       h("p", { class: "small muted" }, `${b.kind} · ${b.y} · ${b.pub}`),
       h("p", {}, b.summary), h("p", { class: "small" }, h("b", {}, "Tip: "), b.why),
       h("p", { class: "small" }, b.doi ? [extLink(`https://doi.org/${b.doi}`, "Publisher"), " · "] : null,
-        extLink(`https://search.worldcat.org/search?q=${encodeURIComponent(`${b.t} ${b.a.split(" (")[0].split(" ").pop()}`)}`, "Find it in a library")),
+        extLink(`https://search.worldcat.org/search?q=${encodeURIComponent(`${b.t} ${b.a.split(" (")[0].split(" ").pop()}`)}`, "Find it in a library"), " · ",
+        h("a", { href: amazonBook(b.t.split(":")[0], b.a.split(/ \(|,| and /)[0]), target: "_blank", rel: "noopener sponsored nofollow" }, "Amazon")),
       cited.length ? h("details", { class: "small", ontoggle: () => { if (!list.childNodes.length) fill(list, cited.map(([k, id, title]) => h("li", {}, TABS[k].icon, " ", h("button", { class: "linkish", onclick: () => entryPanel(k, id) }, title)))); } },
         h("summary", {}, `Cited in ${cited.length} ${cited.length === 1 ? "entry" : "entries"} here`), list) : null);
   };
