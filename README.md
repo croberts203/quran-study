@@ -13,6 +13,7 @@ A Quran and hadith study web app and landing page, sister site of [biblestruth.c
 - **Listen:** five reciters, verse lit up as it plays.
 - **Hadith:** Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasa'i, Ibn Majah, Malik, Nawawi 40, Qudsi 40 — Arabic and English, scholars' grades, search.
 - **Research (Study tab):** variant readings and lost verses; the oldest copies; how the Quran came together; outside sources; earlier Jewish and Christian writings (linked to biblestruth.com); abrogation; apparent contradictions; prophecies in context; history and science claims; how reliable hadith are; translation choices; Difficult Passages; Good Ideas the Quran Put Forward. Every entry gives the traditional Muslim view and the academic view with sources. Entries live in `site/*.json`.
+- **Must read:** seventeen books to start with (`site/must-read.json`), each chosen from works the research already cites; the "cited in" counts are worked out live.
 - **Compare:** every translation of a verse, with translator additions highlighted.
 - **Ask a question (QuranFacts):** answers from the app's research, the Quran and hadith. AI answers through `supabase/functions/ask-quran` when `aiProxyUrl` is set in `site/app/config.js`.
 - **Plans, Saved, backup**, and optional cloud sync (`supabase/schema.sql`).

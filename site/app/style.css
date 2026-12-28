@@ -535,3 +535,30 @@ details > summary.faith-ok, details > summary.faith-bad { font-weight: 600; curs
 .sw-none { position: absolute; top: 2px; }
 .script-sample { font-size: 2rem; margin: .4rem 0; }
 @media (max-width: 760px) { .sw-row { grid-template-columns: 1fr; } .sw-row .sw-text { grid-column: 1; } }
+
+/* readable text: dark theme and white-on-colour labels */
+:root { --accent-2: #8f6420; }
+:root[data-theme="dark"] { --accent-2: #e8c27a; --ok: #7fcf8a; --bad: #ff9c94; }
+:root[data-theme="dark"] :is(.chip.on, .msg.me) { color: #14171d; }
+.status-chip { background: color-mix(in srgb, var(--sc) 72%, black); }
+.faith-bad { color: var(--bad, #b33a3a); }
+.cons-debated { color: #8a5a10; }
+:root[data-theme="dark"] :is(.cons-consensus, .st-condemned) { color: #8fd0ee; }
+:root[data-theme="dark"] .cons-consensus { color: #7fcf8a; }
+:root[data-theme="dark"] .cons-majority { color: #8fb6ff; }
+:root[data-theme="dark"] .cons-debated { color: #e8c27a; }
+:root[data-theme="dark"] :is(.st-commanded, .st-law, .st-approved) { color: #ff9c94; }
+:root[data-theme="dark"] .st-imagery { color: #d3a4e2; }
+:root[data-theme="dark"] :is(.study-icon, .fn-mark) { filter: brightness(1.7); }
+
+/* phones: keep every page inside the screen */
+@media (max-width: 760px) {
+  .nav-row { flex-wrap: wrap; }
+  .xsection.narrow { display: block; overflow-x: auto; max-width: 100%; }
+  .xsection.narrow td:first-child { min-width: 0; }
+}
+
+/* must read */
+.book-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(330px, 100%), 1fr)); gap: .8rem; }
+.book-card h3 { margin: .1rem 0 .3rem; font-size: 1.12rem; } .book-card p { margin: .35rem 0; overflow-wrap: anywhere; }
+.notice { overflow-wrap: anywhere; }

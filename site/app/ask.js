@@ -127,7 +127,7 @@ export function viewAsk(_p, q) {
     h("p", { class: "lead" }, "QuranFacts answers from the Quran, the hadith and this app's research, giving the traditional Muslim view and the view of academic historians, with links to every source it uses. You can also propose a verse you think foretold something: it will give you the Arabic, a translation and the history behind it."),
     h("div", { class: "chips" }, examples.map((e) => h("button", { class: "chip", onclick: () => { input.value = e; go(); } }, e))),
     log, h("div", { class: "chat-input" }, input, btn),
-    h("p", { class: "tiny muted" }, CONFIG.aiProxyUrl ? "Answers are written by an AI model (Claude) and can contain mistakes; check the linked sources. Questions are not stored." : "The AI assistant isn't configured for this site yet, so Ask shows matching research and verses."));
+    h("p", { class: "tiny muted" }, CONFIG.aiProxyUrl ? "Answers are written by an AI model (Claude, or a backup model if Claude is unavailable) and can contain mistakes; check the linked sources. This site does not store your questions." : "The AI assistant isn't configured for this site yet, so Ask shows matching research and verses."));
   const pre = q?.get("q"); if (pre) { input.value = pre; go(); }
 }
 export { manifest, getJSON, D, fmtRef };

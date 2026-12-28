@@ -6,7 +6,7 @@ import {
 } from "./util.js";
 import { manifest, setManifest, edition, transInfo, arabicText, passageBox } from "./quran.js";
 import { viewHadith, viewHadithSearch, hadithPanel, hadithChips } from "./hadith.js";
-import { TABS, loadTab, verseIndex, entriesFor, entryPanel, viewTab, viewHistory, viewScholars, viewSetTold } from "./research.js";
+import { TABS, loadTab, verseIndex, entriesFor, entryPanel, viewTab, viewHistory, viewScholars, viewSetTold, viewMustRead } from "./research.js";
 import { viewAsk } from "./ask.js";
 import { setUiLang, uiLangDefault, UI_LANGS } from "./i18n.js";
 
@@ -35,7 +35,7 @@ const PD_LIBRARY = new Set(["eng-georgesale", "eng-johnmedowsrodwe", "eng-edward
 const routes = {
   read: viewRead, surahs: viewSurahs, search: viewSearch, hadith: viewHadith, hadithsearch: viewHadithSearch, study: viewStudy, t: viewTab,
   history: viewHistory, compare: viewCompare, full: viewFull, topic: viewTopic, ask: viewAsk, plans: viewPlans, saved: viewSaved, settings: viewSettings, about: viewAbout,
-  hard: () => viewTab(["hard"]), firsts: () => viewTab(["firsts"]), translations: viewTranslations, scholars: () => viewScholars(), settold: () => viewSetTold(), accuracy: () => { viewTranslations(); setTimeout(() => document.getElementById("accuracy")?.scrollIntoView(), 50); },
+  hard: () => viewTab(["hard"]), firsts: () => viewTab(["firsts"]), translations: viewTranslations, scholars: () => viewScholars(), mustread: () => viewMustRead(), settold: () => viewSetTold(), accuracy: () => { viewTranslations(); setTimeout(() => document.getElementById("accuracy")?.scrollIntoView(), 50); },
 };
 function route() {
   const raw = location.hash.slice(2) || "read";
@@ -44,7 +44,7 @@ function route() {
   const fn = routes[name] || viewRead;
   document.querySelectorAll(".tabs a").forEach((a) => {
     const r = a.dataset.r;
-    a.classList.toggle("active", r === name || (r === "study" && name === "t" && !["hard", "firsts"].includes(parts[0])) || (r === "hard" && name === "t" && parts[0] === "hard") || (r === "firsts" && name === "t" && parts[0] === "firsts") || (r === "settings" && ["plans", "saved", "about", "search", "surahs", "translations"].includes(name)) || (r === "read" && name === "full") || (r === "study" && name === "topic") || (r === "hadith" && name === "hadithsearch"));
+    a.classList.toggle("active", r === name || (r === "study" && name === "t" && !["hard", "firsts"].includes(parts[0])) || (r === "hard" && name === "t" && parts[0] === "hard") || (r === "firsts" && name === "t" && parts[0] === "firsts") || (r === "settings" && ["plans", "saved", "about", "search", "surahs", "translations"].includes(name)) || (r === "read" && name === "full") || (r === "study" && ["topic", "mustread", "scholars", "history", "settold"].includes(name)) || (r === "hadith" && name === "hadithsearch"));
   });
   closePanel();
   stopAudio();
@@ -462,6 +462,7 @@ async function viewStudy(_p, q) {
       h("a", { class: "card study-card", href: "#/surahs" }, h("span", { class: "study-icon" }, "🧭"), h("span", {}, h("b", {}, "The surahs in order of revelation"), h("div", { class: "small muted" }, "Traditional and Nöldeke chronologies"))),
       h("a", { class: "card study-card", href: "#/hadith" }, h("span", { class: "study-icon" }, "📜"), h("span", {}, h("b", {}, "Hadith collections"), h("div", { class: "small muted" }, "Nine collections with grades"))),
       h("a", { class: "card study-card", href: "#/settold" }, h("span", { class: "study-icon" }, "🕰"), h("span", {}, h("b", {}, "When each story is set vs when it was told"), h("div", { class: "small muted" }, "Prophets' stories, earlier written versions and the Quran on one timeline"))),
+      h("a", { class: "card study-card", href: "#/mustread" }, h("span", { class: "study-icon" }, "📗"), h("span", {}, h("b", {}, "Must read"), h("div", { class: "small muted" }, "Seventeen books to read next, and where to start"))),
       h("a", { class: "card study-card", href: "#/scholars" }, h("span", { class: "study-icon" }, "🎓"), h("span", {}, h("b", {}, "Scholars and works cited"), h("div", { class: "small muted" }, "Every book and article the research draws on"))),
       h("a", { class: "card study-card", href: "#/translations" }, h("span", { class: "study-icon" }, "🌐"), h("span", {}, h("b", {}, "Which translation?"), h("div", { class: "small muted" }, "The most reliable English translations, and how faithful each is"))),
       h("a", { class: "card study-card", href: "https://biblestruth.com", target: "_blank", rel: "noopener" }, h("span", { class: "study-icon" }, "✡✝"), h("span", {}, h("b", {}, "Bible Sources (biblestruth.com)"), h("div", { class: "small muted" }, "The sister site: the Bible in Hebrew and Greek, with the same kind of research"))))),

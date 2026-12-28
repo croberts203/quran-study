@@ -45,8 +45,11 @@ export function saveSettings() {
   try { localStorage.setItem(SKEY, JSON.stringify(settings)); } catch { /* blocked */ }
   applySettings();
 }
+const darkQuery = matchMedia("(prefers-color-scheme: dark)");
+darkQuery.addEventListener?.("change", () => { if (settings.theme === "auto") applySettings(); });
 export function applySettings() {
-  document.documentElement.dataset.theme = settings.theme;
+  // "auto" follows the device, so every dark-theme rule in style.css applies either way
+  document.documentElement.dataset.theme = settings.theme === "auto" ? (darkQuery.matches ? "dark" : "light") : settings.theme;
   document.documentElement.style.setProperty("--fs", settings.fs + "px");
   document.documentElement.style.setProperty("--ar-fs", settings.arFs + "px");
 }

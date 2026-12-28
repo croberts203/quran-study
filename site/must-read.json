@@ -1,0 +1,230 @@
+{
+ "title": "Must read",
+ "intro": "Seventeen books to read next, chosen from the works this site cites. The authors are Muslim scholars and university historians from different backgrounds, and they do not all agree with each other. The site earns nothing from these links; most large libraries have the books or can borrow them for you.",
+ "categories": {
+  "start": {
+   "label": "Start here"
+  },
+  "text": {
+   "label": "The text and its manuscripts"
+  },
+  "world": {
+   "label": "The Quran and the world it came from"
+  },
+  "history": {
+   "label": "The first century of Islam"
+  },
+  "hadith": {
+   "label": "Hadith"
+  },
+  "hard": {
+   "label": "Hard questions"
+  }
+ },
+ "items": [
+  {
+   "id": "sinai-2017",
+   "cat": "start",
+   "a": "Nicolai Sinai",
+   "t": "The Qur'an: A Historical-Critical Introduction",
+   "y": 2017,
+   "pub": "Edinburgh University Press",
+   "kind": "Introduction",
+   "summary": "The clearest single guide to how historians work on the Quran: when and where it emerged, how surahs are built, and how its themes relate to earlier Jewish and Christian traditions.",
+   "why": "Start here if you want one book on the academic view.",
+   "who": "Professor of Islamic Studies, University of Oxford"
+  },
+  {
+   "id": "nasr-2015",
+   "cat": "start",
+   "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+   "t": "The Study Quran: A New Translation and Commentary",
+   "y": 2015,
+   "pub": "HarperOne",
+   "kind": "Translation and commentary",
+   "summary": "A new translation with a running commentary of nearly 2,000 pages, drawn from Sunni and Shia commentators, plus 15 essays. It covers grammar, law, theology and sacred history.",
+   "why": "The best one-volume way to see how Muslim scholars have read each verse.",
+   "who": "Editor-in-chief at George Washington University"
+  },
+  {
+   "id": "rahman-1980",
+   "cat": "start",
+   "a": "Fazlur Rahman",
+   "t": "Major Themes of the Qur'an",
+   "y": 1980,
+   "pub": "Bibliotheca Islamica; 2nd edition, University of Chicago Press",
+   "kind": "Introduction",
+   "summary": "A Muslim scholar trained in both traditional and modern learning sets out what the Quran says about God, the individual, society, nature, prophecy and the last day, theme by theme.",
+   "why": "Short, and written to let the Quran explain itself.",
+   "who": "Taught at the University of Chicago (1919–1988)"
+  },
+  {
+   "id": "lawrence-2017",
+   "cat": "start",
+   "a": "Bruce B. Lawrence",
+   "t": "The Koran in English: A Biography",
+   "y": 2017,
+   "pub": "Princeton University Press",
+   "kind": "History of translation",
+   "summary": "How the Quran came into English, from the first Latin version by Robert of Ketton and George Sale's translation to modern Muslim, feminist and online versions.",
+   "why": "Read before choosing a translation.",
+   "who": "Professor emeritus, Duke University",
+   "doi": "10.1515/9781400887798"
+  },
+  {
+   "id": "d-roche-2014",
+   "cat": "text",
+   "a": "François Déroche",
+   "t": "Qur'ans of the Umayyads: A First Overview",
+   "y": 2014,
+   "pub": "Brill",
+   "kind": "Study",
+   "summary": "The oldest surviving Quran manuscripts, compared by script, spelling, page and ornament, to show how the written text changed during the Umayyad period.",
+   "why": "For readers who want to see the evidence itself; the plates are worth the visit to a library.",
+   "who": "Professor, Collège de France, chair in the history of the Quran"
+  },
+  {
+   "id": "nasser-2013",
+   "cat": "text",
+   "a": "Shady Hekmat Nasser",
+   "t": "The Transmission of the Variant Readings of the Qur'ān",
+   "y": 2013,
+   "pub": "Brill",
+   "kind": "Study",
+   "summary": "How the accepted readings of the Quran were chosen and passed on, and how Muslim scholars argued over whether they were transmitted by so many people that error was impossible (tawatur).",
+   "why": "Technical, but it answers a question most introductions skip.",
+   "who": "Associate professor, Harvard University"
+  },
+  {
+   "id": "neuwirth-2019",
+   "cat": "world",
+   "a": "Angelika Neuwirth",
+   "t": "The Qur'an and Late Antiquity: A Shared Heritage",
+   "y": 2019,
+   "pub": "Oxford University Press; translated by Samuel Wilder",
+   "kind": "Study",
+   "summary": "Reads the Quran as a text first recited to a real community in late antique Arabia, in conversation with Jewish, Christian and Arabic traditions of the time.",
+   "why": "Long and demanding; read Sinai first.",
+   "who": "Freie Universität Berlin",
+   "doi": "10.1093/oso/9780199928958.001.0001"
+  },
+  {
+   "id": "reynolds-2018",
+   "cat": "world",
+   "a": "Gabriel Said Reynolds",
+   "t": "The Qur'an and the Bible: Text and Commentary",
+   "y": 2018,
+   "pub": "Yale University Press",
+   "kind": "Reference",
+   "summary": "A full Quran translation with the related Jewish and Christian passages quoted beside the verses, and notes on how scholars think they connect.",
+   "why": "Keep it open beside this site's 'Quran and the Bible' section.",
+   "who": "Professor, University of Notre Dame"
+  },
+  {
+   "id": "griffith-2013",
+   "cat": "world",
+   "a": "Sidney H. Griffith",
+   "t": "The Bible in Arabic: The Scriptures of the 'People of the Book' in the Language of Islam",
+   "y": 2013,
+   "pub": "Princeton University Press",
+   "kind": "Study",
+   "summary": "How Jews and Christians put the Bible into Arabic after the rise of Islam, and what the Quran's own retellings suggest about how biblical stories were known in Arabia.",
+   "why": "For the question 'was there an Arabic Bible in Muhammad's time?'",
+   "who": "Professor emeritus, Catholic University of America (died 2026)"
+  },
+  {
+   "id": "donner-2010",
+   "cat": "history",
+   "a": "Fred M. Donner",
+   "t": "Muhammad and the Believers: At the Origins of Islam",
+   "y": 2010,
+   "pub": "Harvard University Press",
+   "kind": "Narrative history",
+   "summary": "Argues that Muhammad's first followers saw themselves as a movement of 'believers' in one God that could include some Jews and Christians, and only later as a separate religion.",
+   "why": "Very readable. The argument is debated, so pair it with Sinai or Hoyland.",
+   "who": "Professor emeritus, University of Chicago"
+  },
+  {
+   "id": "hoyland-1997",
+   "cat": "history",
+   "a": "Robert G. Hoyland",
+   "t": "Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam",
+   "y": 1997,
+   "pub": "Darwin Press",
+   "kind": "Reference",
+   "summary": "Collects and weighs what non-Muslim writers said about Islam in its first centuries, with the date and reliability of each.",
+   "why": "The reference book behind most of this site's 'Outside sources' section.",
+   "who": "Professor, Institute for the Study of the Ancient World, New York University"
+  },
+  {
+   "id": "penn-2015",
+   "cat": "history",
+   "a": "Michael Philip Penn",
+   "t": "When Christians First Met Muslims: A Sourcebook of the Earliest Syriac Writings on Islam",
+   "y": 2015,
+   "pub": "University of California Press",
+   "kind": "Source book",
+   "summary": "New translations, each with an introduction, of what Syriac Christians living under Muslim rule wrote about their new rulers.",
+   "why": "The easiest way to read the early witnesses for yourself.",
+   "who": "Professor of Religious Studies, Stanford University"
+  },
+  {
+   "id": "brown-2009",
+   "cat": "hadith",
+   "a": "Jonathan A. C. Brown",
+   "t": "Hadith: Muhammad's Legacy in the Medieval and Modern World",
+   "y": 2009,
+   "pub": "Oneworld; expanded 2nd edition 2017",
+   "kind": "Introduction",
+   "summary": "How hadith were collected and criticised, how Sunni and Shia collections differ, and the long debate between Muslim and Western scholars over which reports are authentic.",
+   "why": "Start here for hadith; look for the 2017 edition.",
+   "who": "Professor of Islamic Civilization, Georgetown University"
+  },
+  {
+   "id": "schoeler-2006",
+   "cat": "hadith",
+   "a": "Gregor Schoeler",
+   "t": "The Oral and the Written in Early Islam",
+   "y": 2006,
+   "pub": "Routledge",
+   "kind": "Study",
+   "summary": "Shows that early Muslim teaching was neither purely oral nor purely written: lecture notes and memory worked together, which changes how far back hadith can be traced.",
+   "why": "A collection of essays, so you can read one at a time."
+  },
+  {
+   "id": "afsaruddin-2013",
+   "cat": "hard",
+   "a": "Asma Afsaruddin",
+   "t": "Striving in the Path of God: Jihad and Martyrdom in Islamic Thought",
+   "y": 2013,
+   "pub": "Oxford University Press",
+   "kind": "Study",
+   "summary": "Follows how commentators and hadith scholars explained the verses on jihad and martyrdom over the centuries, and how the meanings changed.",
+   "why": "Read with this site's entries on fighting and jihad.",
+   "who": "Professor, Indiana University"
+  },
+  {
+   "id": "ali-2006",
+   "cat": "hard",
+   "a": "Kecia Ali",
+   "t": "Sexual Ethics and Islam",
+   "y": 2006,
+   "pub": "Oneworld; expanded edition 2016",
+   "kind": "Study",
+   "summary": "Takes the hardest questions about marriage, divorce, slavery and sex directly, and asks what the Quran, hadith and classical law really say, without smoothing over the problems.",
+   "why": "Candid with every side of the debate.",
+   "who": "Professor of Religion and Islamic Studies, Boston University"
+  },
+  {
+   "id": "wadud-1999",
+   "cat": "hard",
+   "a": "Amina Wadud",
+   "t": "Qur'an and Woman: Rereading the Sacred Text from a Woman's Perspective",
+   "y": 1999,
+   "pub": "Oxford University Press",
+   "kind": "Study",
+   "summary": "A Muslim scholar's verse-by-verse argument that the Quran treats women and men as equals, and that many unequal readings came from its interpreters.",
+   "why": "Short and influential. Compare it with Kecia Ali, who is less sure the text allows this."
+  }
+ ]
+}

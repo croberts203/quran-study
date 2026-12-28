@@ -1,5 +1,5 @@
 // The research tabs: one generic list + panel renderer for every JSON file in site/.
-import { h, fill, main, getJSON, openPanel, fold, sourcesList, refLink, bibleLink, parseRange, covers, fmtRef, extLink, toRasm } from "./util.js";
+import { h, fill, main, getJSON, D, openPanel, fold, sourcesList, refLink, bibleLink, parseRange, covers, fmtRef, extLink, toRasm } from "./util.js";
 import { passageBox } from "./quran.js";
 import { hadithChips } from "./hadith.js";
 import { store } from "./store.js";
@@ -147,7 +147,7 @@ export async function viewTab([k], q) {
 }
 
 export async function viewHistory() {
-  const [d, surahList] = await Promise.all([getJSON("../history.json"), getJSON("data/surahs.json")]);
+  const [d, surahList] = await Promise.all([getJSON("../history.json"), getJSON(`${D}surahs.json`)]);
   const sur = Array.isArray(surahList) ? surahList : surahList?.surahs || [];
   const surahLinks = (nums) => nums.map((n, i) => [i ? " · " : "", h("a", { href: `#/read/${n}` }, `${n} ${sur[n - 1]?.name || ""}`)]);
   const byPeriod = (per) => sur.filter((x) => x.noldeke === per).map((x) => x.n || sur.indexOf(x) + 1);
@@ -263,4 +263,32 @@ export async function viewScholars() {
     h("input", { class: "study-search", type: "search", placeholder: "Filter by name, title or journal (e.g. Déroche, hadith, Arabica)", oninput: (e) => show(e.target.value) }),
     box);
   show("");
+}
+
+// ------------------------------------------------------------ must read: where to start
+export async function viewMustRead() {
+  const el = main();
+  const d = await getJSON("../must-read.json");
+  if (!d) { fill(el, h("p", {}, "Could not load this section.")); return; }
+  const uses = new Map();
+  for (const k of Object.keys(TABS)) for (const it of (await loadTab(k))?.items || []) for (const s of it.sources || []) {
+    const key = `${s.a || ""}|${s.t}`;
+    if (!uses.has(key)) uses.set(key, new Map());
+    uses.get(key).set(`${k}:${it.id}`, [k, it.id, it.title]);
+  }
+  const book = (b) => {
+    const cited = [...(uses.get(`${b.a}|${b.t}`)?.values() || [])];
+    const list = h("ul", { class: "ext-list small" });
+    return h("div", { class: "card book-card", id: b.id },
+      h("h3", {}, b.t), h("p", { class: "book-by" }, h("b", {}, b.a), b.who ? h("span", { class: "muted" }, ` · ${b.who}`) : null),
+      h("p", { class: "small muted" }, `${b.kind} · ${b.y} · ${b.pub}`),
+      h("p", {}, b.summary), h("p", { class: "small" }, h("b", {}, "Tip: "), b.why),
+      h("p", { class: "small" }, b.doi ? [extLink(`https://doi.org/${b.doi}`, "Publisher"), " · "] : null,
+        extLink(`https://search.worldcat.org/search?q=${encodeURIComponent(`${b.t} ${b.a.split(" (")[0].split(" ").pop()}`)}`, "Find it in a library")),
+      cited.length ? h("details", { class: "small", ontoggle: () => { if (!list.childNodes.length) fill(list, cited.map(([k, id, title]) => h("li", {}, TABS[k].icon, " ", h("button", { class: "linkish", onclick: () => entryPanel(k, id) }, title)))); } },
+        h("summary", {}, `Cited in ${cited.length} ${cited.length === 1 ? "entry" : "entries"} here`), list) : null);
+  };
+  fill(el, h("p", { class: "small" }, h("a", { href: "#/study" }, "← Study")), h("h1", {}, "📗 ", d.title), h("p", { class: "lead" }, d.intro),
+    Object.entries(d.categories).map(([k, c]) => h("section", { class: "study-section" }, h("h2", {}, c.label), h("div", { class: "book-grid" }, d.items.filter((b) => b.cat === k).map(book)))),
+    h("p", {}, h("a", { href: "#/scholars" }, "Every scholar and work this site cites ›")));
 }
