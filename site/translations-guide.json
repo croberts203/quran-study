@@ -43,7 +43,8 @@
     {
      "a": "Bruce B. Lawrence",
      "t": "The Koran in English: A Biography",
-     "y": 2017
+     "y": 2017,
+     "doi": "10.1515/9781400887798"
     },
     {
      "a": "Abdur Raheem Kidwai",
@@ -68,7 +69,8 @@
     {
      "a": "Bruce B. Lawrence",
      "t": "The Koran in English: A Biography",
-     "y": 2017
+     "y": 2017,
+     "doi": "10.1515/9781400887798"
     }
    ]
   },
@@ -88,7 +90,8 @@
     {
      "a": "Bruce B. Lawrence",
      "t": "The Koran in English: A Biography",
-     "y": 2017
+     "y": 2017,
+     "doi": "10.1515/9781400887798"
     },
     {
      "a": "Abdur Raheem Kidwai",
@@ -118,7 +121,8 @@
     {
      "a": "Bruce B. Lawrence",
      "t": "The Koran in English: A Biography",
-     "y": 2017
+     "y": 2017,
+     "doi": "10.1515/9781400887798"
     }
    ]
   },
@@ -178,7 +182,8 @@
     {
      "a": "Bruce B. Lawrence",
      "t": "The Koran in English: A Biography",
-     "y": 2017
+     "y": 2017,
+     "doi": "10.1515/9781400887798"
     },
     {
      "a": "Abdur Raheem Kidwai",
@@ -189,7 +194,8 @@
      "a": "Neal Robinson",
      "t": "Sectarian and Ideological Bias in Muslim Translations of the Qur'an",
      "y": 1997,
-     "j": "Islam and Christian–Muslim Relations 8"
+     "j": "Islam and Christian–Muslim Relations 8",
+     "doi": "10.1080/09596419708721126"
     }
    ]
   },
@@ -242,12 +248,14 @@
      "a": "Neal Robinson",
      "t": "Sectarian and Ideological Bias in Muslim Translations of the Qur'an",
      "y": 1997,
-     "j": "Islam and Christian–Muslim Relations 8"
+     "j": "Islam and Christian–Muslim Relations 8",
+     "doi": "10.1080/09596419708721126"
     },
     {
      "a": "Bruce B. Lawrence",
      "t": "The Koran in English: A Biography",
-     "y": 2017
+     "y": 2017,
+     "doi": "10.1515/9781400887798"
     }
    ]
   },
@@ -267,7 +275,8 @@
     {
      "a": "Bruce B. Lawrence",
      "t": "The Koran in English: A Biography",
-     "y": 2017
+     "y": 2017,
+     "doi": "10.1515/9781400887798"
     },
     {
      "a": "Abdur Raheem Kidwai",
@@ -312,7 +321,8 @@
     {
      "a": "Bruce B. Lawrence",
      "t": "The Koran in English: A Biography",
-     "y": 2017
+     "y": 2017,
+     "doi": "10.1515/9781400887798"
     }
    ]
   },
@@ -332,7 +342,8 @@
     {
      "a": "Bruce B. Lawrence",
      "t": "The Koran in English: A Biography",
-     "y": 2017
+     "y": 2017,
+     "doi": "10.1515/9781400887798"
     }
    ]
   },
@@ -393,12 +404,14 @@
      "a": "Alexander Bevilacqua",
      "t": "The Qur'an Translations of Marracci and Sale",
      "y": 2013,
-     "j": "Journal of the Warburg and Courtauld Institutes 76"
+     "j": "Journal of the Warburg and Courtauld Institutes 76",
+     "doi": "10.1086/jwci24395514"
     },
     {
      "a": "Bruce B. Lawrence",
      "t": "The Koran in English: A Biography",
-     "y": 2017
+     "y": 2017,
+     "doi": "10.1515/9781400887798"
     }
    ]
   }
@@ -407,7 +420,8 @@
   {
    "a": "Bruce B. Lawrence",
    "t": "The Koran in English: A Biography",
-   "y": 2017
+   "y": 2017,
+   "doi": "10.1515/9781400887798"
   },
   {
    "a": "Abdur Raheem Kidwai",
@@ -424,7 +438,8 @@
    "a": "Neal Robinson",
    "t": "Sectarian and Ideological Bias in Muslim Translations of the Qur'an",
    "y": 1997,
-   "j": "Islam and Christian–Muslim Relations 8"
+   "j": "Islam and Christian–Muslim Relations 8",
+   "doi": "10.1080/09596419708721126"
   },
   {
    "a": "Hussein Abdul-Raof",

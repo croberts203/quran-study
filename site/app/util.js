@@ -123,6 +123,7 @@ export function sourcesList(sources) {
   if (!sources?.length) return null;
   return h("ul", { class: "ext-list small" }, sources.map((s) => h("li", {},
     s.a, s.a ? ", " : "", h("i", {}, s.t), s.j ? `, ${s.j}` : "", s.b ? ` (${s.b})` : "", s.y ? ` (${s.y})` : "", " ",
+    s.doi ? [extLink(`https://doi.org/${s.doi}`, "DOI", "ext small"), " "] : null,
     s.u ? extLink(s.u, "link") : extLink(`https://search.worldcat.org/search?q=${encodeURIComponent((s.t || "") + " " + (s.a || "").split(/[ ,]/).slice(-1)[0])}`, "library", "ext small"))));
 }
 
