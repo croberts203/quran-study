@@ -137,6 +137,7 @@ export async function viewTab([k], q) {
     h("h1", {}, T.icon, " ", d.title || T.label),
     d.subtitle ? h("p", { class: "muted" }, d.subtitle) : null,
     h("p", { class: "lead" }, d.intro),
+    k === "quranbible" ? h("a", { class: "notice three-way", href: "/hebrew-bible-nt-quran.html" }, h("strong", {}, "⚖ One table: where the Quran and the New Testament differ from the Hebrew Bible"), h("span", { class: "small" }, " 33 topics side by side, each marked Same, Partly or Different, with every verse linked ›")) : null,
     h("div", { class: "row" },
       h("input", { type: "search", class: "study-search", placeholder: "Filter these entries", value: text, oninput: (e) => { text = e.target.value; draw(); } }),
       filters.length ? h("select", { onchange: (e) => { cat = e.target.value; draw(); } }, h("option", { value: "" }, "All"), filters.map(([key, v]) => h("option", { value: key, selected: cat === key }, v.label))) : null),

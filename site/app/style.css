@@ -562,3 +562,6 @@ details > summary.faith-ok, details > summary.faith-bad { font-weight: 600; curs
 .book-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(330px, 100%), 1fr)); gap: .8rem; }
 .book-card h3 { margin: .1rem 0 .3rem; font-size: 1.12rem; } .book-card p { margin: .35rem 0; overflow-wrap: anywhere; }
 .notice { overflow-wrap: anywhere; }
+
+.three-way{display:block;text-decoration:none;color:inherit;border-left:5px solid #b3261e;margin:.6rem 0 1rem;padding:.6rem .8rem}
+.three-way strong{color:#b3261e}
