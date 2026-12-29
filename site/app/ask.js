@@ -1,6 +1,7 @@
 // "Ask a question": searches the app's research, the Quran and hadith first, then
 // (through the site's AI proxy) writes an answer that cites what it found.
-import { h, fill, main, getJSON, D, settings, CONFIG, parseRange, fmtRef, refLink, hadithLabel } from "./util.js";
+import { h, fill, main, getJSON, D, settings, CONFIG, parseRange, fmtRef, refLink, hadithLabel, surah, correctionBox } from "./util.js";
+import { store } from "./store.js";
 import { edition, manifest } from "./quran.js";
 import { TABS, loadTab, entryPanel } from "./research.js";
 import { hadithPanel } from "./hadith.js";
@@ -21,7 +22,7 @@ async function buildIndex() {
   INDEX = [];
   for (const k of Object.keys(TABS)) {
     const d = await loadTab(k);
-    for (const it of d?.items || []) INDEX.push({ kind: TABS[k].label, title: it.title, text: [it.summary, ...(it.details || []), ...(it.readings || []), ...(it.explanations || []), ...(it.views || []).map((v) => `${v.who}: ${v.text}`), it.before, (it.sources || []).map((s) => `${s.a}, ${s.t} (${s.y})`).join("; ")].filter(Boolean).join(" "), refs: it.refs || [], hadith: it.hadith || [], open: () => entryPanel(k, it.id) });
+    for (const it of d?.items || []) INDEX.push({ k, id: it.id, kind: TABS[k].label, title: it.title, text: [it.summary, ...(it.details || []), ...(it.readings || []), ...(it.explanations || []), ...(it.views || []).map((v) => `${v.who}: ${v.text}`), it.before, (it.sources || []).map((s) => `${s.a}, ${s.t} (${s.y})`).join("; ")].filter(Boolean).join(" "), refs: it.refs || [], hadith: it.hadith || [] });
   }
   return INDEX;
 }
@@ -51,83 +52,195 @@ async function quranHits(words) {
   return hits.sort((a, b) => b[0] - a[0]).slice(0, 8);
 }
 
-function mdLite(text, docs) {
-  const out = [];
-  for (const block of text.split(/\n{2,}/)) {
-    const m = block.match(/^(#{1,4})\s+(.*)/);
-    if (m) { out.push(h(`h${Math.min(4, m[1].length + 2)}`, {}, inline(m[2], docs))); continue; }
-    if (/^\s*[-*] /m.test(block)) { out.push(h("ul", {}, block.split(/\n/).filter((l) => l.trim()).map((l) => h("li", {}, inline(l.replace(/^\s*[-*]\s+/, ""), docs))))); continue; }
-    out.push(h("p", {}, inline(block, docs)));
+// ------------------------------------------------------------ drawing an answer
+// A small Markdown reader. It goes line by line, so text straight after a heading, an
+// introduction above a list, numbered lists, quotations and tables all keep their words.
+const RX = { head: /^\s*(#{1,6})\s+(.*)$/, ul: /^\s*[-*•]\s+(.*)$/, ol: /^\s*(\d{1,3})[.)]\s+(.*)$/, quote: /^\s*>\s?(.*)$/, rule: /^\s*([-*_])(\s*\1){2,}\s*$/, row: /^\s*\|(.*)\|\s*$/ };
+export function mdLite(text, docs = []) {
+  const out = [], lines = String(text).replace(/\r/g, "").split("\n");
+  let i = 0;
+  const take = (rx) => { const got = []; while (i < lines.length && rx.test(lines[i]) && !RX.rule.test(lines[i])) got.push(lines[i++]); return got; };
+  while (i < lines.length) {
+    const l = lines[i];
+    if (!l.trim() || RX.rule.test(l)) { i++; continue; }
+    const m = l.match(RX.head);
+    if (m) { out.push(h(m[1].length < 3 ? "h3" : "h4", {}, inline(m[2].replace(/\s+#+$/, ""), docs))); i++; continue; }
+    if (RX.quote.test(l)) { out.push(h("blockquote", { class: "ai-quote" }, mdLite(take(RX.quote).map((x) => x.match(RX.quote)[1]).join("\n"), docs))); continue; }
+    if (RX.row.test(l)) {
+      const rows = take(RX.row).map((x) => x.match(RX.row)[1].split("|").map((c) => c.trim()));
+      const head = rows[1]?.every((c) => /^:?-+:?$/.test(c)) ? rows[0] : null;
+      out.push(h("div", { class: "table-wrap" }, h("table", { class: "ai-table" },
+        head ? h("thead", {}, h("tr", {}, head.map((c) => h("th", {}, inline(c, docs))))) : null,
+        h("tbody", {}, rows.slice(head ? 2 : 0).map((r) => h("tr", {}, r.map((c) => h("td", { dir: "auto" }, inline(c, docs)))))))));
+      continue;
+    }
+    if (RX.ul.test(l) || RX.ol.test(l)) {
+      const rx = RX.ul.test(l) ? RX.ul : RX.ol, items = [], start = rx === RX.ol ? l.match(rx)[1] : null;
+      while (i < lines.length) {
+        const x = lines[i];
+        // indented lines belong to the item above; a blank line only ends the list if no item follows
+        if (items.length && /^\s{2,}\S/.test(x)) { items[items.length - 1].push(x.replace(/^\s+/, "")); i++; continue; }
+        if (rx.test(x) && !RX.rule.test(x)) { const k = x.match(rx); items.push([k[k.length - 1]]); i++; continue; }
+        if (!x.trim() && lines[i + 1] !== undefined && (rx.test(lines[i + 1]) || /^\s{2,}\S/.test(lines[i + 1])) && !RX.rule.test(lines[i + 1])) { i++; continue; }
+        break;
+      }
+      out.push(h(rx === RX.ol ? "ol" : "ul", { start }, items.map(([first, ...rest]) => h("li", { dir: "auto" }, inline(first, docs), rest.length ? mdLite(rest.join("\n"), docs) : null))));
+      continue;
+    }
+    const para = [];
+    while (i < lines.length && lines[i].trim() && !["head", "ul", "ol", "quote", "rule", "row"].some((k) => RX[k].test(lines[i]))) para.push(lines[i++].trim());
+    if (para.length) out.push(h("p", { dir: "auto" }, para.flatMap((x, n) => [n ? h("br") : null, inline(x, docs)])));
   }
   return out;
 }
+const HADITH = { Bukhari: "bukhari", Muslim: "muslim", "Abu Dawud": "abudawud", Tirmidhi: "tirmidhi", "Nasa'i": "nasai", "Ibn Majah": "ibnmajah" };
+const openDoc = (d) => () => entryPanel(d.k, d.id);
 function inline(t, docs) {
-  return t.split(/(\*\*[^*]+\*\*|\[\d+\]|\b\d{1,3}:\d{1,3}\b|\b(?:Bukhari|Muslim|Abu Dawud|Tirmidhi|Nasa'i|Ibn Majah)\s+\d+)/g).map((p) => {
-    if (/^\*\*/.test(p)) return h("b", {}, p.slice(2, -2));
-    const c = p.match(/^\[(\d+)\]$/); if (c && docs[+c[1] - 1]) return h("button", { class: "cite", onclick: docs[+c[1] - 1].open }, c[1]);
-    const r = p.match(/^(\d{1,3}):(\d{1,3})$/); if (r && +r[1] <= 114) return refLink(p, p);
-    const hd = p.match(/^(Bukhari|Muslim|Abu Dawud|Tirmidhi|Nasa'i|Ibn Majah)\s+(\d+)$/);
-    if (hd) { const c2 = { Bukhari: "bukhari", Muslim: "muslim", "Abu Dawud": "abudawud", Tirmidhi: "tirmidhi", "Nasa'i": "nasai", "Ibn Majah": "ibnmajah" }[hd[1]]; return h("button", { class: "linkish", onclick: () => hadithPanel(`${c2}:${hd[2]}`) }, p); }
+  return t.split(/(\*\*[^*]+\*\*|\*[^*\s](?:[^*]*[^*\s])?\*|\[\d+(?:\s*,\s*\d+)*\]|\b\d{1,3}:\d{1,3}(?:[-–]\d{1,3})?\b|\b(?:Bukhari|Muslim|Abu Dawud|Tirmidhi|Nasa['’]i|Ibn Majah)\s+\d+)/g).map((p) => {
+    if (/^\*\*[^*]+\*\*$/.test(p)) return h("b", {}, inline(p.slice(2, -2), docs));
+    if (/^\*[^*]+\*$/.test(p)) return h("i", {}, inline(p.slice(1, -1), docs));
+    const c = p.match(/^\[([\d,\s]+)\]$/);
+    if (c) { const ns = c[1].split(",").map((x) => +x); if (ns.every((n) => docs[n - 1])) return ns.map((n) => h("button", { class: "cite", title: docs[n - 1].title, onclick: openDoc(docs[n - 1]) }, String(n))); }
+    const r = p.match(/^(\d{1,3}):(\d{1,3})(?:[-–](\d{1,3}))?$/);
+    if (r && surah(+r[1]) && +r[2] >= 1 && +r[2] <= surah(+r[1]).verses) return refLink(`${r[1]}:${r[2]}${r[3] ? "-" + r[3] : ""}`, p);
+    const hd = p.match(/^(Bukhari|Muslim|Abu Dawud|Tirmidhi|Nasa['’]i|Ibn Majah)\s+(\d+)$/);
+    if (hd) return h("button", { class: "linkish", onclick: () => hadithPanel(`${HADITH[hd[1].replace("’", "'")]}:${hd[2]}`) }, p);
     return p;
   });
 }
-const history = [];
-async function ask(question, log, input, btn) {
-  const words = question.toLowerCase().replace(/[^a-z0-9'\s-]/g, " ").split(/\s+/).filter((w) => w.length > 2 && !STOP.has(w));
-  const refs = refsIn(question);
-  const idx = await buildIndex();
-  const docs = idx.map((d) => [score(d, words, refs), d]).filter(([s]) => s > 1).sort((a, b) => b[0] - a[0]).slice(0, 8).map(([, d]) => d);
-  const qh = await quranHits(words);
-  const me = h("div", { class: "msg me" }, question);
-  const bot = h("div", { class: "msg bot" }, h("p", { class: "muted" }, "Searching the library…"));
-  log.append(me, bot); bot.scrollIntoView({ block: "end" });
-  const libView = () => [
-    docs.length ? h("div", {}, h("h4", {}, "From this app's research"), docs.map((d, i) => h("div", { class: "ai-hit" }, h("button", { class: "linkish", onclick: d.open }, `${i + 1}. ${d.title}`), " ", h("span", { class: "tag" }, d.kind), h("p", { class: "small" }, d.text.slice(0, 240) + "…")))) : null,
-    qh.length ? h("div", {}, h("h4", {}, "Verses that match"), h("ul", {}, qh.map(([, s, v, t]) => h("li", {}, refLink(`${s}:${v}`), " ", h("span", { class: "small" }, t))))) : null];
-  const proxy = CONFIG.aiProxyUrl || "";
-  if (!proxy) { fill(bot, h("p", {}, "Here is what the library has on this."), libView()); return; }
-  input.disabled = btn.disabled = true;
-  const verses = await verseContext(refs.length ? refs : qh.slice(0, 3).map(([, s, v]) => ({ s, v })));
-  const context = `LIBRARY ENTRIES:\n${docs.map((d, i) => `[${i + 1}] ${d.kind}: ${d.title}\n${d.text.slice(0, 1400)}${d.hadith.length ? "\nHadith cited: " + d.hadith.map(hadithLabel).join(", ") : ""}`).join("\n\n") || "(none matched)"}\n\nVERSE TEXTS:\n${verses || "(none)"}`;
-  const messages = [...history.slice(-8), { role: "user", content: `${context}\n\nQUESTION: ${question}` }];
-  let out = "";
-  const draw = () => fill(bot, mdLite(out || "…", docs), docs.length ? h("div", { class: "ai-sources small" }, h("b", {}, "Library entries used: "), docs.map((d, i) => h("div", {}, `[${i + 1}] `, h("button", { class: "linkish", onclick: d.open }, d.title)))) : null);
-  draw();
+
+// ------------------------------------------------------------ the conversation
+// Kept while the app is open (this browser tab only), so opening a verse from an answer and
+// coming back does not lose it. ★ Save keeps an answer on the device until it is deleted.
+const SESSION = "quran-sources:ask:v1";
+let turns = (() => { try { return (JSON.parse(sessionStorage.getItem(SESSION)) || []).map((x) => (x.a || x.err ? x : { ...x, err: "stopped" })); } catch { return []; } })();
+let busy = false, ui = null;
+function keepSession() { try { sessionStorage.setItem(SESSION, JSON.stringify(turns.slice(-12).map(({ el, live, ...x }) => x))); } catch { /* full or blocked: memory only */ } }
+const slim = (d) => ({ k: d.k, id: d.id, title: d.title });
+
+function plainAnswer(x) {
+  return [`Q: ${x.q}`, "", x.a.trim(), "",
+    ...(x.docs?.length ? ["Library entries used:", ...x.docs.map((d, i) => `[${i + 1}] ${d.title}`), ""] : []),
+    "Written by an AI model (QuranFacts, quransources.com). It can contain mistakes; check the sources."].join("\n");
+}
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch { /* older browsers and blocked clipboards */ }
+  const ta = h("textarea", { style: { position: "fixed", opacity: "0" } }); ta.value = text;
+  document.body.append(ta); ta.select();
+  let ok = false; try { ok = document.execCommand("copy"); } catch { /* not supported */ }
+  ta.remove(); return ok;
+}
+export function answerBody(x) {
+  return [h("div", { class: "ai-answer" }, mdLite(x.a, x.docs)),
+    x.cut ? h("p", { class: "small notice" }, "This answer stopped before it was finished. Ask again, or ask about one part of it.") : null,
+    x.docs?.length ? h("div", { class: "ai-sources small" }, h("b", {}, "Library entries used: "), x.docs.map((d, i) => h("div", {}, `[${i + 1}] `, h("button", { class: "linkish", onclick: openDoc(d) }, d.title)))) : null];
+}
+export function answerTools(x, { onDelete } = {}) {
+  const copy = h("button", { class: "btn small", onclick: async () => { copy.textContent = (await copyText(plainAnswer(x))) ? "Copied" : "Could not copy"; setTimeout(() => { copy.textContent = "Copy"; }, 2000); } }, "Copy");
+  const isSaved = () => Boolean(store.get("answers", x.key));
+  const save = onDelete ? null : h("button", { class: "btn small", "aria-pressed": String(isSaved()), onclick: () => {
+    store.set("answers", x.key, isSaved() ? null : { q: x.q, a: x.a, docs: x.docs || [], cut: x.cut || false });
+    save.textContent = isSaved() ? "★ Saved" : "☆ Save"; save.setAttribute("aria-pressed", String(isSaved()));
+  } }, isSaved() ? "★ Saved" : "☆ Save");
+  const del = onDelete ? h("button", { class: "btn small", onclick: onDelete }, "Delete") : null;
+  return h("div", { class: "ai-tools" }, h("div", { class: "row" }, save, copy, del),
+    correctionBox("QuranFacts answer", "AI answer", { opener: "⚑ Report this answer", heading: "Report this answer", about: x.q.length > 90 ? x.q.slice(0, 90) + "…" : x.q, placeholder: "What is wrong, unfair or offensive in it?",
+      note: "The question and the answer are sent with your report.", button: "Send report", done: "✓ Thank you — your report was sent and will be reviewed.",
+      attach: `\n\n--- Question ---\n${x.q.slice(0, 500)}\n--- AI answer ---\n${x.a.slice(0, 2300)}` }));
+}
+function libView(x) {
+  return [
+    x.docs?.length ? h("div", {}, h("h4", {}, "From this app's research"), x.docs.map((d, i) => h("div", { class: "ai-hit" }, h("button", { class: "linkish", onclick: openDoc(d) }, `${i + 1}. ${d.title}`), " ", h("span", { class: "tag" }, TABS[d.k]?.label || ""), x.peek?.[i] ? h("p", { class: "small" }, x.peek[i] + "…") : null))) : null,
+    x.hits?.length ? h("div", {}, h("h4", {}, "Verses that match"), h("ul", {}, x.hits.map(([r, t]) => h("li", {}, refLink(r), " ", h("span", { class: "small" }, t))))) : null];
+}
+function drawTurn(x) {
+  if (!x.el) return;
+  if (x.live) fill(x.el, x.a ? h("div", { class: "ai-answer" }, mdLite(x.a, x.docs)) : h("p", { class: "muted" }, "Searching the library…"));
+  else if (x.err === "library") fill(x.el, h("p", {}, "Here is what the library has on this."), libView(x));
+  else if (x.err) fill(x.el, h("p", { class: "error" }, x.err.startsWith("limit:") ? x.err.slice(6) : x.err === "stopped" ? "This answer was interrupted." : "QuranFacts couldn't answer just now."),
+    h("div", { class: "row" }, h("button", { class: "btn small", onclick: () => { if (busy) return; turns = turns.filter((y) => y !== x); x.box?.remove(); ask(x.q); } }, "Try again")),
+    x.docs?.length || x.hits?.length ? [h("p", { class: "small" }, "Here is what the library has:"), libView(x)] : null);
+  else fill(x.el, answerBody(x), answerTools(x));
+}
+function addTurn(x) {
+  x.el = h("div", { class: "msg bot" });
+  const box = h("div", { class: "turn" }, h("div", { class: "msg me", "data-noi18n": true, dir: "auto" }, x.q), x.el);
+  Object.defineProperty(x, "box", { value: box, enumerable: false, configurable: true, writable: true });
+  ui.log.append(box);
+  drawTurn(x);
+}
+function setBusy(b) { busy = b; if (ui) { ui.input.disabled = ui.btn.disabled = b; ui.fresh.hidden = b || !turns.length; } }
+
+async function ask(question) {
+  if (busy) return;
+  const x = { key: String(Date.now()), q: question, a: "", live: true };
+  const earlier = turns.filter((y) => y.a && !y.err).slice(-4);
+  turns.push(x); addTurn(x); setBusy(true); keepSession();
+  x.box.scrollIntoView({ block: "start" });
   try {
+    const words = question.toLowerCase().replace(/[^\p{L}\p{M}\p{N}'\s-]/gu, " ").split(/\s+/).filter((w) => w.length > 2 && !STOP.has(w));
+    const refs = refsIn(question);
+    const docs = (await buildIndex()).map((d) => [score(d, words, refs), d]).filter(([s]) => s > 1).sort((a, b) => b[0] - a[0]).slice(0, 8).map(([, d]) => d);
+    const qh = await quranHits(words);
+    x.docs = docs.map(slim); x.peek = docs.map((d) => d.text.slice(0, 240)); x.hits = qh.map(([, s, v, t]) => [`${s}:${v}`, t]);
+    const proxy = CONFIG.aiProxyUrl || "";
+    if (!proxy) { x.err = "library"; return; }
+    const verses = await verseContext(refs.length ? refs : qh.slice(0, 3).map(([, s, v]) => ({ s, v })));
+    x.ctx = `LIBRARY ENTRIES:\n${docs.map((d, i) => `[${i + 1}] ${d.kind}: ${d.title}\n${d.text.slice(0, 1400)}${d.hadith.length ? "\nHadith cited: " + d.hadith.map(hadithLabel).join(", ") : ""}`).join("\n\n") || "(none matched)"}\n\nVERSE TEXTS:\n${verses || "(none)"}`;
+    const say = (y) => ({ role: "user", content: `${y.ctx || ""}\n\nQUESTION: ${y.q}` });
+    const messages = [...earlier.flatMap((y) => [say(y), { role: "assistant", content: y.a }]), say(x)];
     const res = await fetch(proxy, { method: "POST", headers: { "content-type": "application/json", "anthropic-version": "2023-06-01" }, body: JSON.stringify({ max_tokens: 6000, stream: true, system: SYSTEM, messages }) });
     if (!res.ok) { const e = await res.text(); throw new Error(`${res.status}: ${e.slice(0, 300)}`); }
-    const reader = res.body.getReader(); const dec = new TextDecoder(); let buf = "", last = 0;
-    while (true) {
-      const { value, done } = await reader.read(); if (done) break;
-      buf += dec.decode(value, { stream: true });
-      let i;
-      while ((i = buf.indexOf("\n")) >= 0) {
-        const line = buf.slice(0, i).trim(); buf = buf.slice(i + 1);
-        if (!line.startsWith("data:")) continue;
-        try { const ev = JSON.parse(line.slice(5)); if (ev.type === "content_block_delta" && ev.delta?.text) out += ev.delta.text; } catch { /* partial line */ }
+    const reader = res.body.getReader(); const dec = new TextDecoder(); let buf = "", last = 0, ended = false;
+    const line = (l) => {
+      if (!l.startsWith("data:")) return;
+      let ev; try { ev = JSON.parse(l.slice(5)); } catch { return; }
+      if (ev.type === "content_block_delta" && ev.delta?.text) x.a += ev.delta.text;
+      if (ev.type === "message_delta" && ev.delta?.stop_reason === "max_tokens") x.cut = true;
+      if (ev.type === "message_stop") ended = true;
+    };
+    try {
+      while (true) {
+        const { value, done } = await reader.read(); if (done) break;
+        buf += dec.decode(value, { stream: true });
+        let i;
+        while ((i = buf.indexOf("\n")) >= 0) { line(buf.slice(0, i).trim()); buf = buf.slice(i + 1); }
+        if (Date.now() - last > 120) { drawTurn(x); last = Date.now(); }
       }
-      if (Date.now() - last > 120) { draw(); last = Date.now(); }
-    }
-    draw();
-    history.push({ role: "user", content: `${context}\n\nQUESTION: ${question}` }, { role: "assistant", content: out });
+      line(buf.trim());
+    } catch (e) { if (!x.a.trim()) throw e; }     // connection dropped part-way: keep what arrived
+    if (!x.a.trim()) throw new Error("empty answer");
+    if (!ended) x.cut = true;
   } catch (e) {
-    fill(bot, h("p", { class: "error" }, /^429:/.test(e.message) ? e.message.slice(5).trim() : "QuranFacts couldn't answer just now."), h("p", { class: "small" }, "Here is what the library has:"), libView());
-  } finally { input.disabled = btn.disabled = false; input.focus(); }
+    console.warn("QuranFacts:", e);
+    x.err = /^429:/.test(e.message) ? "limit:" + e.message.slice(4).trim() : "failed";
+  } finally {
+    x.live = false; drawTurn(x); setBusy(false); keepSession();
+    if (ui?.input.isConnected && matchMedia("(hover: hover)").matches) ui.input.focus({ preventScroll: true });
+  }
 }
 
 export function viewAsk(_p, q) {
-  const log = h("div", { class: "chat-log" });
-  const input = h("textarea", { rows: 2, placeholder: "Ask anything about the Quran or hadith — or propose a verse you think foretold something" });
+  const input = h("textarea", { rows: 2, "aria-label": "Ask a question", placeholder: "Ask anything about the Quran or hadith — or propose a verse you think foretold something" });
   const btn = h("button", { class: "btn primary" }, "Ask");
-  const go = () => { const t = input.value.trim(); if (!t) return; input.value = ""; ask(t, log, input, btn); };
+  const fresh = h("button", { class: "btn small", onclick: () => { if (busy) return; turns = []; keepSession(); ui.log.replaceChildren(); fresh.hidden = true; window.scrollTo(0, 0); input.focus(); } }, "Start a new conversation");
+  ui = { log: h("div", { class: "chat-log" }), input, btn, fresh };
+  const go = () => { const t = input.value.trim(); if (!t || busy) return; input.value = ""; ask(t); };
   btn.addEventListener("click", go);
-  input.addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); go(); } });
+  input.addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); go(); } });
   const examples = ["Did 30:2-4 predict the Roman victory over Persia?", "Who collected the Quran and when?", "What does 4:34 mean, and how do translations differ?", "Is the story of the Sleepers of the Cave found in Christian sources?", "How reliable is Sahih al-Bukhari?"];
   fill(main(), h("h1", {}, "Ask a question"),
     h("p", { class: "lead" }, "QuranFacts answers from the Quran, the hadith and this app's research, giving the traditional Muslim view and the view of academic historians, with links to every source it uses. You can also propose a verse you think foretold something: it will give you the Arabic, a translation and the history behind it."),
-    h("div", { class: "chips" }, examples.map((e) => h("button", { class: "chip", onclick: () => { input.value = e; go(); } }, e))),
-    log, h("div", { class: "chat-input" }, input, btn),
-    h("p", { class: "tiny muted" }, CONFIG.aiProxyUrl ? "Answers are written by an AI model (Claude, or a backup model if Claude is unavailable) and can contain mistakes; check the linked sources. This site does not store your questions." : "The AI assistant isn't configured for this site yet, so Ask shows matching research and verses."));
-  const pre = q?.get("q"); if (pre) { input.value = pre; go(); }
+    h("div", { class: "chips" }, examples.map((e) => h("button", { class: "chip", onclick: () => { if (!busy) ask(e); } }, e))),
+    ui.log, h("div", { class: "chat-input" }, input, btn), h("div", { class: "row ask-foot" }, fresh, h("a", { href: "#/saved" }, "Saved answers")),
+    h("p", { class: "tiny muted" }, CONFIG.aiProxyUrl ? "Answers are written by an AI model (Claude, or a backup model if Claude is unavailable) and can contain mistakes; check the linked sources. This site does not store your questions unless you send a report. Your conversation stays in this browser tab until you close it; answers you save stay on this device." : "The AI assistant isn't configured for this site yet, so Ask shows matching research and verses."));
+  turns.forEach(addTurn);
+  setBusy(busy);
+  // A question from the search box arrives in the address. Coming back to that address shows the
+  // answer already given instead of asking (and answering differently) a second time.
+  const pre = q?.get("q")?.trim();
+  const had = pre && turns.findLast((x) => x.q === pre);
+  if (pre && !had) { if (busy) input.value = pre; else ask(pre); }
+  else if (turns.length) (had || turns[turns.length - 1]).box.scrollIntoView({ block: "start" });
 }
 export { manifest, getJSON, D, fmtRef };

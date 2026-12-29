@@ -144,11 +144,12 @@ export function openPanel(title, ...content) {
 // "Suggest a correction": a small form at the foot of every detail panel. Suggestions go to the
 // shared corrections table (Supabase function "suggest"), tagged with the page and entry.
 const SUGGEST_URL = "https://rkxzfzzjzrnkiyopbdke.supabase.co/functions/v1/suggest";
-export function correctionBox(title, item) {
+// opts changes the wording, and adds text (attach) to what is sent: used to report an AI answer.
+export function correctionBox(title, item, opts = {}) {
   const wrap = h("div", { class: "corr" });
   const page = location.host + location.pathname + location.hash;
   const open = () => {
-    const msg = h("textarea", { rows: 4, maxlength: 4000, placeholder: "What should be corrected or added? A source helps." });
+    const msg = h("textarea", { rows: 4, maxlength: opts.attach ? 1000 : 4000, placeholder: opts.placeholder || "What should be corrected or added? A source helps." });
     const contact = h("input", { type: "text", maxlength: 200, placeholder: "Your name or email (optional, if you'd like a reply)" });
     const trap = h("input", { type: "text", name: "website", tabindex: "-1", autocomplete: "off", class: "corr-trap", "aria-hidden": "true" });
     const status = h("p", { class: "small muted", role: "status" });
@@ -157,21 +158,21 @@ export function correctionBox(title, item) {
       send.disabled = true; status.textContent = "Sending…";
       try {
         const r = await fetch(SUGGEST_URL, { method: "POST", headers: { "content-type": "application/json" },
-          body: JSON.stringify({ page, item: item || "", title, message: msg.value, contact: contact.value, website: trap.value, lang: document.documentElement.lang || "en" }) });
+          body: JSON.stringify({ page, item: item || "", title, message: msg.value + (opts.attach || ""), contact: contact.value, website: trap.value, lang: document.documentElement.lang || "en" }) });
         const j = await r.json().catch(() => ({}));
         if (!r.ok) throw new Error(j.error || "Could not send");
-        fill(wrap, h("p", { class: "small corr-done" }, "✓ Thank you — your suggestion was sent and will be reviewed."));
+        fill(wrap, h("p", { class: "small corr-done" }, opts.done || "✓ Thank you — your suggestion was sent and will be reviewed."));
       } catch (e) {
         send.disabled = false;
         status.textContent = (e.message && e.message !== "Failed to fetch" ? e.message + " " : "") + "You can also email it instead:";
-        status.append(" ", h("a", { href: `mailto:contact@quransources.com?subject=${encodeURIComponent("Correction: " + title)}&body=${encodeURIComponent(msg.value + "\n\nPage: " + location.href)}` }, "contact@quransources.com"));
+        status.append(" ", h("a", { href: `mailto:contact@quransources.com?subject=${encodeURIComponent("Correction: " + title)}&body=${encodeURIComponent(msg.value + (opts.attach || "").slice(0, 1200) + "\n\nPage: " + location.href)}` }, "contact@quransources.com"));
       }
-    } }, "Send suggestion");
-    fill(wrap, h("p", { class: "small" }, h("b", {}, "Suggest a correction"), " — about: ", title),
+    } }, opts.button || "Send suggestion");
+    fill(wrap, h("p", { class: "small" }, h("b", {}, opts.heading || "Suggest a correction"), " — about: ", opts.about || title), opts.note ? h("p", { class: "tiny muted" }, opts.note) : null,
       msg, contact, trap, h("div", { class: "corr-row" }, send, h("button", { class: "linkish small", onclick: () => fill(wrap, opener) }, "Cancel")), status);
     msg.focus();
   };
-  const opener = h("button", { class: "linkish small corr-open", onclick: open }, "✎ Suggest a correction");
+  const opener = h("button", { class: "linkish small corr-open", onclick: open }, opts.opener || "✎ Suggest a correction");
   wrap.append(opener);
   return wrap;
 }

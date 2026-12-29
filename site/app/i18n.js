@@ -294,7 +294,7 @@ const DICTS = { es: {
 "In printed or revelation order": "En orden impreso o de revelación",
 "Words, Arabic, roots, references": "Palabras, árabe, raíces, referencias",
 "Juz a day, order of revelation…": "Un yuz al día, orden de revelación…",
-"Notes, bookmarks, highlights, backup": "Notas, marcadores, resaltados, copia",
+"Notes, bookmarks, highlights, answers, backup": "Notas, marcadores, resaltados, respuestas, copia",
 "About this app": "Acerca de esta app",
 "Sources, licences, build status": "Fuentes, licencias, estado",
 "Appearance": "Apariencia",
@@ -316,7 +316,16 @@ const DICTS = { es: {
 "Some data could not be downloaded: ": "No se pudieron descargar algunos datos: ",
 "QuranFacts answers from the Quran, the hadith and this app's research, giving the traditional Muslim view and the view of academic historians, with links to every source it uses. You can also propose a verse you think foretold something: it will give you the Arabic, a translation and the history behind it.": "QuranFacts responde a partir del Corán, los hadices y la investigación de esta app, con la visión musulmana tradicional y la de los historiadores académicos, y enlaza cada fuente que usa. También puedes proponer un versículo que creas que predijo algo: te dará el árabe, una traducción y la historia que hay detrás. Responde en tu idioma.",
 "Ask anything about the Quran or hadith — or propose a verse you think foretold something": "Pregunta lo que quieras sobre el Corán o los hadices, o propone un versículo que creas que predijo algo",
-"Answers are written by an AI model (Claude, or a backup model if Claude is unavailable) and can contain mistakes; check the linked sources. This site does not store your questions.": "Las respuestas las escribe un modelo de IA (Claude, o un modelo de respaldo si Claude no está disponible) y pueden tener errores; revisa las fuentes enlazadas. Este sitio no guarda tus preguntas.",
+"Answers are written by an AI model (Claude, or a backup model if Claude is unavailable) and can contain mistakes; check the linked sources. This site does not store your questions unless you send a report. Your conversation stays in this browser tab until you close it; answers you save stay on this device.": "Las respuestas las escribe un modelo de IA (Claude, o un modelo de respaldo si Claude no está disponible) y pueden tener errores; revisa las fuentes enlazadas. Este sitio no guarda tus preguntas, salvo que envíes un informe. La conversación permanece en esta pestaña hasta que la cierres; las respuestas que guardes quedan en este dispositivo.",
+"Copy": "Copiar", "Copied": "Copiado", "Could not copy": "No se pudo copiar", "☆ Save": "☆ Guardar", "Delete": "Eliminar", "Try again": "Intentar de nuevo",
+"Saved answers": "Respuestas guardadas", "Start a new conversation": "Empezar una conversación nueva", "Delete this saved answer?": "¿Eliminar esta respuesta guardada?",
+"None yet. Tap ☆ Save under an answer in Ask a question.": "Nada todavía. Toca ☆ Guardar bajo una respuesta en Preguntar.",
+"This answer stopped before it was finished. Ask again, or ask about one part of it.": "Esta respuesta se cortó antes de terminar. Pregunta de nuevo, o pregunta por una parte.",
+"This answer was interrupted.": "Esta respuesta se interrumpió.",
+"⚑ Report this answer": "⚑ Informar sobre esta respuesta", "Report this answer": "Informar sobre esta respuesta", "Send report": "Enviar informe",
+"What is wrong, unfair or offensive in it?": "¿Qué tiene de incorrecto, injusto u ofensivo?",
+"The question and the answer are sent with your report.": "La pregunta y la respuesta se envían con tu informe.",
+"✓ Thank you — your report was sent and will be reviewed.": "✓ Gracias: tu informe se envió y será revisado.",
 "Searching the library…": "Buscando en la biblioteca…",
 "From this app's research": "De la investigación de esta app",
 "Verses that match": "Versículos que coinciden",
@@ -392,8 +401,10 @@ function trEl(el) {
 function walk(root) {
   if (root.nodeType === 3) return trText(root);
   if (root.nodeType !== 1) return;
-  if (root.closest?.("[data-noi18n], .verse-text, .ai-answer, textarea")) return;
+  if (root.closest?.("[data-noi18n], .verse-text, .ai-answer")) return;
   trEl(root);
+  if (root.matches("textarea")) return;                 // the hint is translated, never what the reader typed
+  root.querySelectorAll("textarea").forEach(trEl);
   const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT, { acceptNode: (n) => n.nodeType === 1 && (n.matches("[data-noi18n], .ai-answer, script, style, textarea")) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
   let n; while ((n = w.nextNode())) n.nodeType === 3 ? trText(n) : trEl(n);
 }

@@ -565,3 +565,15 @@ details > summary.faith-ok, details > summary.faith-bad { font-weight: 600; curs
 
 .three-way{display:block;text-decoration:none;color:inherit;border-left:5px solid #b3261e;margin:.6rem 0 1rem;padding:.6rem .8rem}
 .three-way strong{color:#b3261e}
+
+/* ---- Ask: answers, tools, tables ---- */
+.turn { display: flex; flex-direction: column; gap: .7rem; scroll-margin-top: 7.5rem; }
+.msg { overflow-wrap: anywhere; }
+.ai-answer h3, .ai-answer h4 { margin: .9rem 0 .3rem; } .ai-answer > :first-child { margin-top: .2rem; }
+.ai-answer li { margin: .25rem 0; } .ai-answer li > p { margin: .2rem 0; }
+.ai-table { border-collapse: collapse; font-size: .92rem; } .ai-table th, .ai-table td { border: 1px solid var(--line); padding: .3rem .5rem; text-align: start; vertical-align: top; overflow-wrap: normal; min-width: 6rem; }
+.ai-tools { margin-top: .7rem; } .ai-tools .row { gap: .5rem; } .ai-tools .btn { min-height: 2.2rem; } .ai-tools .corr { margin-top: .6rem; }
+.ask-foot { gap: 1rem; align-items: center; }
+.ai-sources > div { display: flex; gap: .35rem; margin: .15rem 0; }
+@media (max-width: 760px) { .chat-input { bottom: calc(60px + env(safe-area-inset-bottom)); z-index: 5; } }   /* sits above the bottom menu, not behind it */
+@media (min-width: 601px) and (max-width: 760px) { .chat-input { bottom: calc(73px + env(safe-area-inset-bottom)); } }

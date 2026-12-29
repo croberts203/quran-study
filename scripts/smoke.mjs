@@ -85,6 +85,33 @@ for (const route of routes) {
   } catch (e) { fail(`${route}: did not load — ${e.message.slice(0, 160)}`); }
   await page.close();
 }
+// ---------- 3. Ask a question, with a stand-in for the AI: no words lost, links work, the answer survives leaving the page
+{
+  const answer = "## Traditional view\nHEADTEXT follows its heading [1].\n\nLISTINTRO:\n1. first 2:255\n2. second\n\n| A | B |\n|---|---|\n| CELL | x |\n\n> QUOTED line\nLASTLINE.";
+  const sse = answer.match(/[\s\S]{1,7}/g).map((text) => `data: ${JSON.stringify({ type: "content_block_delta", delta: { type: "text_delta", text } })}\n\n`).join("") + 'data: {"type":"message_stop"}\n\n';
+  let asked = 0;
+  const page = await ctx.newPage();
+  const errors = []; page.on("pageerror", (e) => errors.push(e.message));
+  await page.route("**/functions/v1/ask-quran", (r) => { asked++; return r.fulfill({ status: 200, contentType: "text/event-stream", body: sse }); });
+  try {
+    await page.goto("http://localhost:8799/app/#/ask?q=" + encodeURIComponent("What does 2:255 say about the throne?"));
+    await page.waitForSelector(".ai-tools", { timeout: 30000 });
+    const text = await page.innerText(".ai-answer");
+    for (const w of ["HEADTEXT", "LISTINTRO", "first", "second", "CELL", "QUOTED", "LASTLINE"]) if (!text.includes(w)) fail(`Ask: the answer lost the words "${w}"`);
+    if (await page.locator(".ai-answer ol > li").count() !== 2) fail("Ask: numbered list not drawn");
+    await page.click(".ai-answer a.ref");
+    await page.waitForSelector(".verse", { timeout: 15000 });
+    await page.goBack();
+    await page.waitForSelector(".ai-tools", { timeout: 15000 });
+    if (asked !== 1) fail(`Ask: coming back to an answer asked the AI again (${asked} times)`);
+    await page.click(".ai-tools button:has-text('Save')");
+    await page.goto("http://localhost:8799/app/#/saved");
+    await page.waitForSelector(".saved-ans", { timeout: 10000 });
+    if (errors.length) fail("Ask: script error — " + errors[0].slice(0, 200));
+    else console.log("  ok   Ask a question: answer, return, save");
+  } catch (e) { fail("Ask: " + e.message.slice(0, 200)); }
+  await page.close();
+}
 await browser.close();
 server.close();
 if (problems.length) {

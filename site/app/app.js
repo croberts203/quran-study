@@ -7,8 +7,8 @@ import {
 import { manifest, setManifest, edition, transInfo, arabicText, passageBox } from "./quran.js";
 import { viewHadith, viewHadithSearch, hadithPanel, hadithChips } from "./hadith.js";
 import { TABS, loadTab, verseIndex, entriesFor, entryPanel, viewTab, viewHistory, viewScholars, viewSetTold, viewMustRead } from "./research.js";
-import { viewAsk } from "./ask.js";
-import { setUiLang, uiLangDefault, UI_LANGS } from "./i18n.js";
+import { viewAsk, answerBody, answerTools } from "./ask.js";
+import { setUiLang, uiLangDefault, UI_LANGS, t } from "./i18n.js";
 
 let INTROS = {};
 let CTX = null;
@@ -518,7 +518,7 @@ function shortRange(r) { const x = parseRange(r); if (!x) return r; if (x.s === 
 
 // ============================================================ saved
 function viewSaved() {
-  const notes = Object.entries(store.all("notes")), bms = Object.entries(store.all("bookmarks")), hls = Object.entries(store.all("highlights")), vds = Object.entries(store.all("verdicts"));
+  const notes = Object.entries(store.all("notes")), bms = Object.entries(store.all("bookmarks")), hls = Object.entries(store.all("highlights")), vds = Object.entries(store.all("verdicts")), ans = Object.entries(store.all("answers")).filter(([, r]) => r.v?.a).sort((a, b) => b[0] - a[0]);
   const sortRef = (a, b) => { const [x1, y1] = a[0].split(":").map(Number), [x2, y2] = b[0].split(":").map(Number); return x1 - x2 || y1 - y2; };
   const refOrHadith = (k) => k.startsWith("h:") ? h("button", { class: "linkish", onclick: () => hadithPanel(k.slice(2)) }, hadithLabel(k.slice(2))) : refLink(k);
   fill(main(), h("h1", {}, "Saved"),
@@ -526,6 +526,8 @@ function viewSaved() {
     h("h2", {}, "Notes"), notes.length ? h("ul", { class: "saved" }, notes.sort(sortRef).map(([k, r]) => h("li", {}, refLink(k), h("div", { class: "note-body" }, r.v)))) : h("p", { class: "muted" }, "None yet."),
     h("h2", {}, "Highlights"), hls.length ? h("ul", { class: "saved" }, hls.sort(sortRef).map(([k, r]) => h("li", { class: `hl-${r.v}` }, refLink(k)))) : h("p", { class: "muted" }, "None yet."),
     h("h2", {}, "Your verdicts"), vds.length ? h("ul", { class: "saved" }, vds.map(([k, r]) => { const [tab, id] = k.split(":"); return h("li", {}, h("button", { class: "linkish", onclick: () => entryPanel(tab, id) }, `${TABS[tab]?.label || tab}: ${id}`), ` — ${r.v}`); })) : h("p", { class: "muted" }, "None yet."),
+    h("h2", {}, "Saved answers"), ans.length ? ans.map(([k, r]) => h("details", { class: "saved-ans" }, h("summary", {}, h("span", { "data-noi18n": true }, r.v.q)),
+      answerBody(r.v), answerTools({ ...r.v, key: k }, { onDelete: () => { if (confirm(t("Delete this saved answer?"))) store.set("answers", k, null); } }))) : h("p", { class: "muted" }, "None yet. Tap ☆ Save under an answer in Ask a question."),
     h("h2", {}, "Backup"), h("div", { class: "row" },
       h("button", { class: "btn", onclick: () => { const a = h("a", { href: URL.createObjectURL(new Blob([store.exportJSON()], { type: "application/json" })), download: "quran-sources-backup.json" }); a.click(); } }, "Download backup"),
       h("label", { class: "btn" }, "Restore from file", h("input", { type: "file", accept: ".json", hidden: true, onchange: async (e) => { store.importJSON(await e.target.files[0].text()); route(); } }))),
@@ -541,7 +543,7 @@ function syncBox() {
 function viewSettings() {
   fill(main(), h("h1", {}, "More"),
     h("div", { class: "study-grid" },
-      [["#/surahs", "🧭", "All surahs", "In printed or revelation order"], ["#/search", "🔎", "Search", "Words, Arabic, roots, references"], ["#/plans", "🗓", "Reading plans", "Juz a day, order of revelation…"], ["#/saved", "★", "Saved", "Notes, bookmarks, highlights, backup"], ["#/translations", "🌐", "Which translation?", ""], ["#/about", "ℹ", "About this app", "Sources, licences, build status"]]
+      [["#/surahs", "🧭", "All surahs", "In printed or revelation order"], ["#/search", "🔎", "Search", "Words, Arabic, roots, references"], ["#/plans", "🗓", "Reading plans", "Juz a day, order of revelation…"], ["#/saved", "★", "Saved", "Notes, bookmarks, highlights, answers, backup"], ["#/translations", "🌐", "Which translation?", ""], ["#/about", "ℹ", "About this app", "Sources, licences, build status"]]
         .map(([href, i, t, s]) => h("a", { class: "card study-card", href }, h("span", { class: "study-icon" }, i), h("span", {}, h("b", {}, t), h("div", { class: "small muted" }, s))))),
     h("h2", {}, "Appearance"),
     h("div", { class: "row" }, "Interface language: ", h("select", { onchange: (e) => { settings.uiLang = e.target.value; saveSettings(); location.reload(); } },
