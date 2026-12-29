@@ -35,6 +35,8 @@ jobs:
           python -c "import json;m=json.load(open('site/data/manifest.json'));print(json.dumps({k:m[k] for k in ('wbwEnglish','errors')},indent=1,ensure_ascii=False));print(len(m['translations']),'translations;',len(m['hadith']),'hadith collections')"
           du -sh site/data
           python -c "import json;m=json.load(open('site/data/manifest.json'));print('### Quran Sources build');print();print('- Word-by-word English:', 'yes' if m.get('wbwEnglish') else 'NO');print('- Translations:', len(m['translations']));print('- Hadith collections:', len(m['hadith']));print('- Problems:', '; '.join(m.get('errors') or []) or 'none')" >> "$GITHUB_STEP_SUMMARY"
+      - name: Build the search pages (surahs, research entries, sitemap)
+        run: node scripts/build_pages.mjs site
       - name: Stamp this deploy's version (so browsers load the new files)
         run: bash scripts/stamp_version.sh "$GITHUB_SHA"
       - name: Check the site before publishing (stops the deploy on any problem)

@@ -3,3 +3,6 @@ site/data
 __pycache__/
 .DS_Store
 node_modules/
+site/surah/
+site/e/
+site/sitemap.xml

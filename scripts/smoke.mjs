@@ -47,7 +47,7 @@ for (const [f, d] of Object.entries(data)) {
 console.log(`  ${Object.keys(data).length} data files read`);
 
 // ---------- 2. pages in a browser
-const routes = ["/", "/tour.html", "/privacy.html",
+const routes = ["/", "/tour.html", "/privacy.html", "/surah/", "/surah/18-al-kahf/", "/e/",
   "/app/#/read/1", "/app/#/read/2/255", "/app/#/read/4/34", "/app/#/surahs", "/app/#/hadith", "/app/#/hadith/bukhari/1",
   "/app/#/study", "/app/#/t/variants", "/app/#/t/manuscripts", "/app/#/t/hard", "/app/#/t/firsts", "/app/#/t/prophecies", "/app/#/t/quranbible",
   "/app/#/compare/4/34", "/app/#/translations", "/app/#/topic?q=mercy", "/app/#/history", "/app/#/settold", "/app/#/scholars", "/app/#/mustread", "/app/#/ask", "/app/#/settings",

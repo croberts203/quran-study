@@ -38,3 +38,7 @@ Local test: `python scripts/build_data.py --out site/data` then `cd site && pyth
 | Recitations | everyayah.com | As given by the source |
 | Fonts | Amiri / Amiri Quran (Khaled Hosny) | SIL Open Font License |
 | Research entries | Written for this app (`site/*.json`) | Yours |
+
+## Search pages
+
+`scripts/build_pages.mjs` runs on every deploy, after the data build. It writes a page for each surah (`site/surah/`), a page for each research entry (`site/e/`) and `site/sitemap.xml`. They are git-ignored: change the JSON files or the script, never the pages.
