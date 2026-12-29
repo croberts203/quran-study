@@ -116,6 +116,8 @@ export async function viewTab([k], q) {
   const d = await loadTab(k);
   if (!d) { fill(el, h("p", {}, "Could not load this section.")); return; }
   let cat = q?.get("cat") || "", text = q?.get("q") || "";
+  // A link with ?q=<entry id> opens that entry directly (used by the Hebrew Bible / NT / Quran table).
+  const exact = d.items.find((it) => it.id === text); if (exact) { text = ""; setTimeout(() => entryPanel(k, exact.id), 0); }
   const list = h("div");
   const draw = () => {
     const t = text.toLowerCase();
