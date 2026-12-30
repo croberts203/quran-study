@@ -41,4 +41,8 @@ Local test: `python scripts/build_data.py --out site/data` then `cd site && pyth
 
 ## Search pages
 
-`scripts/build_pages.mjs` runs on every deploy, after the data build. It writes a page for each surah (`site/surah/`), a page for each research entry (`site/e/`) and `site/sitemap.xml`. They are git-ignored: change the JSON files or the script, never the pages.
+`scripts/build_pages.mjs` runs on every deploy, after the data build. It writes a page for each surah (`site/surah/`), a page for each research entry (`site/e/`), a page for each short passage people look up, such as Ayatul Kursi (`site/passage/`, written in `site/passages.json`), and `site/sitemap.xml`. They are git-ignored: change the JSON files or the script, never the pages. `site/reader.js` adds the recitation, transliteration and go-to-verse bar to them. In `passages.json`, the last item of each hadith is a quotation: the build stops if it is not word for word in the collection.
+
+## Damaged verses in the older translations
+
+The free copies of Sale, Rodwell and Palmer have gaps ("missing", "see v", or opening letters cut to one letter). `repair()` in `scripts/build_data.py` empties them and lists them under `gaps` in `manifest.json`; the app then says the text is missing in our copy (`gapNote` in `site/app/quran.js`).

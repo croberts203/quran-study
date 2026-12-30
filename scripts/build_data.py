@@ -8,7 +8,7 @@ Every source is optional: if one fails, the site still builds without that
 feature and the problem is listed in site/data/manifest.json ("errors") and on
 the app's About page.
 """
-import argparse, collections, json, math, os, re, sys, time, urllib.request, urllib.error
+import argparse, collections, html, json, math, os, re, sys, time, urllib.request, urllib.error
 from collections import defaultdict
 from pathlib import Path
 
@@ -134,8 +134,52 @@ def quran_edition(ed):
         ch = out[v["chapter"] - 1]
         while len(ch) < v["verse"] - 1:
             ch.append("")
-        ch.append(v["text"].strip())
+        ch.append(html.unescape(v["text"]).strip())
     return out
+
+
+# Surahs whose first verse opens with separate letters (alif lam mim ...); 42 has a second set in verse 2.
+LETTER_VERSES = [(s, 1) for s in (2, 3, 7, 10, 11, 12, 13, 14, 15, 19, 20, 26, 27, 28, 29, 30, 31, 32, 36, 38, 40, 41, 42, 43, 44, 45, 46, 50, 68)] + [(42, 2)]
+BARE = lambda t: re.sub(r"[\u064B-\u065F\u0670]", "", t).replace("ٱ", "ا")
+PLACEHOLDER = re.compile(r"^\W*(missing|not identifiable|empty verse\W+see|see v)\W*$", re.I)
+
+
+def repair(ed, q):
+    """Known damage in the source files. Returns {"s:v": kind} for verses the reader should be told about:
+    "missing" = no text in this copy (the verse is left empty); "letters" = the opening letters were lost;
+    "part" = only part of the verse is there. Nothing is invented: only lost text that the copy itself proves is restored."""
+    gaps = {}
+    if ed == "ara-quranuthmanihaf":
+        # The source puts a space between a final tanwin and its silent alif or ya, splitting the word (about 1,580 verses).
+        # Checked against the word counts of the Quranic Arabic Corpus. Only the space is removed.
+        for ch in q:
+            ch[:] = [re.sub(r"([\u064B\u08F0\u08F1]) ([\u0627\u0649]\u0652?)(?=[\u06D6-\u06ED]*(?: |$))", r"\1\2", t) for t in ch]
+        return gaps
+    if ed == "ara-quransimple":  # the opening line was run into verse 1; the app shows it as a heading
+        for ch in q[1:]:
+            w = ch[0].split()
+            if len(w) > 4 and BARE(" ".join(w[:4])) == "بسم الله الرحمن الرحيم":
+                ch[0] = " ".join(w[4:])
+        return gaps
+    if ed == "eng-mohammedmarmadu":
+        q[2][0] = re.sub(r"^Alim\. Lam", "Alif. Lam", q[2][0])  # typing slip; 2:1 has the same letters
+    if ed == "eng-abdullahyusufal":  # "A.L.M." lost its "A." in the copy
+        for s in range(114):
+            q[s][0] = re.sub(r"^(L\. (?:M|R)\b)", r"A. \1", q[s][0])
+    for s, ch in enumerate(q, 1):
+        for v, t in enumerate(ch, 1):
+            if not t or PLACEHOLDER.match(t):
+                ch[v - 1], gaps[f"{s}:{v}"] = "", "missing"
+            elif re.match(r"^missing\W+", t, re.I):
+                ch[v - 1], gaps[f"{s}:{v}"] = re.sub(r"^missing\W+", "", t, flags=re.I), "part"
+    if ed in ("eng-georgesale", "eng-edwardhenrypalm"):
+        for s, v in LETTER_VERSES:
+            t = q[s - 1][v - 1]
+            if re.match(r"^(alif|elif)\b", t, re.I):
+                continue
+            gaps[f"{s}:{v}"] = "letters"
+            q[s - 1][v - 1] = "" if len(t) <= 4 else re.sub(r"^[A-Z]\. ", "", t)
+    return gaps
 
 
 def build_surahs(out: Path, counts):
@@ -339,6 +383,7 @@ def main():
     for ed, name, key in ARABIC:
         try:
             q = quran_edition(ed)
+            repair(ed, q)
             dump(out / "quran" / f"{key}.json", q)
             arabic.append({"id": key, "name": name, "edition": ed})
             if key == "uthmani":
@@ -353,6 +398,7 @@ def main():
     for ed, short, name, lang, approach, who in TRANSLATIONS:
         try:
             q = quran_edition(ed)
+            gaps = repair(ed, q)
             key = ed.replace("-", "_")
             dump(out / "quran" / f"{key}.json", q)
             if lang == "en":
@@ -361,7 +407,7 @@ def main():
             words = len(txt.split()) or 1
             added = sum(len(m.split()) for m in re.findall(r"[\[(]([^\])]*)[\])]", txt))
             trans.append({"id": key, "edition": ed, "short": short, "name": name, "lang": lang, "approach": approach, "who": who,
-                          "dir": "rtl" if lang in ("ar", "ur", "fa") else "ltr", "words": words, "addedPct": round(100 * added / words, 1)})
+                          "dir": "rtl" if lang in ("ar", "ur", "fa") else "ltr", "words": words, "addedPct": round(100 * added / words, 1), **({"gaps": gaps} if gaps else {})})
             print(f"  {short}")
         except Exception as e:  # noqa: BLE001
             errors.append(f"Translation {name}: {e}")

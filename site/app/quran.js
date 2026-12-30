@@ -24,6 +24,14 @@ export function transInfo(id) {
 }
 export async function verse(id, s, v) { const e = await edition(id); return e?.[s - 1]?.[v - 1] || ""; }
 
+// Some of the older translations have damaged verses in the only free copy (the build lists them in manifest "gaps").
+// Say so, rather than show a stray letter or a blank.
+export function gapNote(id, s, v) {
+  const g = manifest.translations.find((t) => t.id === id)?.gaps?.[`${s}:${v}`];
+  return g ? h("span", { class: "small muted" }, " ", g === "letters" ? "[The separate Arabic letters that open this verse were lost in our copy of this translation.]"
+    : g === "part" ? "[Part of this verse is missing in our copy of this translation.]" : "[This verse is missing in our copy of this translation.]") : null;
+}
+
 export function arabicText(t, mode = settings.arabic) { return mode === "rasm" ? toRasm(t) : t; }
 
 // A short passage: Arabic plus the first chosen translation, verse by verse.
@@ -41,7 +49,7 @@ export function passageBox(ref, { max = 12, trans } = {}) {
         if (rows.length >= max) break;
         rows.push(h("div", { class: "pv" },
           h("div", { class: "ar pv-ar", lang: "ar", dir: "rtl" }, arabicText(ar?.[s - 1]?.[v - 1] || "", settings.arabic === "rasm" ? "rasm" : "x"), " ", h("a", { class: "pv-n", href: `#/read/${s}/${v}` }, `${s}:${v}`)),
-          h("div", { class: "pv-tr" }, tr?.[s - 1]?.[v - 1] || "")));
+          h("div", { class: "pv-tr" }, tr?.[s - 1]?.[v - 1] || "", gapNote(tid, s, v))));
       }
     }
     const total = (x.s === x.s2) ? x.v2 - x.v + 1 : 99;

@@ -46,8 +46,18 @@ for (const [f, d] of Object.entries(data)) {
 }
 console.log(`  ${Object.keys(data).length} data files read`);
 
+// damaged verses in the source copies must never reach the reader as text ("missing", "S", "see v")
+{
+  const M = JSON.parse(readFileSync(join(root, "data/manifest.json"), "utf8"));
+  const split = JSON.parse(readFileSync(join(root, "data/quran/uthmani.json"), "utf8")).flat().filter((x) => /[\u064B\u08F0\u08F1] [\u0627\u0649]\u0652?[\u06D6-\u06ED]*( |$)/.test(x)).length;
+  if (split) fail(`Arabic text: ${split} verses have a final letter split from its word`);
+  for (const t of M.translations.filter((t) => t.lang === "en")) JSON.parse(readFileSync(join(root, `data/quran/${t.id}.json`), "utf8")).forEach((ch, s) => ch.forEach((x, v) => {
+    if (/^\W*(missing|not identifiable|empty verse|see v)\b/i.test(x) || /^[A-Z](\. [A-Z])?$/.test(x) && t.id !== "eng_literal" || !x && !t.gaps?.[`${s + 1}:${v + 1}`]) fail(`${t.short} ${s + 1}:${v + 1}: damaged text "${x}"`);
+  }));
+}
+
 // ---------- 2. pages in a browser
-const routes = ["/", "/tour.html", "/privacy.html", "/surah/", "/surah/18-al-kahf/", "/e/",
+const routes = ["/", "/tour.html", "/privacy.html", "/surah/", "/surah/18-al-kahf/", "/passage/", "/passage/ayatul-kursi/", "/passage/four-quls/", "/e/",
   "/app/#/read/1", "/app/#/read/2/255", "/app/#/read/4/34", "/app/#/surahs", "/app/#/hadith", "/app/#/hadith/bukhari/1",
   "/app/#/study", "/app/#/t/variants", "/app/#/t/manuscripts", "/app/#/t/hard", "/app/#/t/firsts", "/app/#/t/prophecies", "/app/#/t/quranbible",
   "/app/#/compare/4/34", "/app/#/translations", "/app/#/topic?q=mercy", "/app/#/history", "/app/#/settold", "/app/#/scholars", "/app/#/mustread", "/app/#/ask", "/app/#/settings",

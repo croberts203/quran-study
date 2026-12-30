@@ -1,0 +1,441 @@
+{
+ "intro": "Short passages people look up and learn on their own. Built into /passage/ pages by scripts/build_pages.mjs, which checks every quotation from a hadith against the collection.",
+ "items": [
+  {
+   "id": "ayatul-kursi",
+   "nav": "Ayatul Kursi (2:255)",
+   "title": "Ayatul Kursi, the Throne Verse (Quran 2:255)",
+   "head": "Ayatul Kursi: Arabic, Transliteration, English, Meaning",
+   "desc": "Ayatul Kursi (Quran 2:255) in Arabic, transliteration and English, with audio, a line-by-line meaning, the hadith about it with grades, and what historians say.",
+   "refs": [
+    "2:255"
+   ],
+   "summary": "Ayatul Kursi, 'the Verse of the Throne', is verse 255 of surah al-Baqarah. In one verse it says that God is alive, never sleeps, owns everything, knows everything, and holds up the heavens and the earth without effort. It is among the most memorized verses of the Quran.",
+   "lines": [
+    [
+     "There is no deity save Him, the Alive, the Eternal",
+     "The two names are al-Ḥayy (the Living) and al-Qayyūm, often explained as the one who depends on nothing and keeps everything else in being. The pair comes only three times in the Quran: here, 3:2 and 20:111."
+    ],
+    [
+     "Neither slumber nor sleep overtaketh Him",
+     "God never tires and is never off guard. The Arabic uses two words: sina, the first drowsiness, and nawm, sleep."
+    ],
+    [
+     "Unto Him belongeth whatsoever is in the heavens and whatsoever is in the earth",
+     "Everything is owned by God, so nothing in creation is His rival or partner."
+    ],
+    [
+     "Who is he that intercedeth with Him save by His leave?",
+     "No one can plead for another before God unless God allows it. Other verses speak about this differently; see 'Will there be intercession on Judgement Day?' below."
+    ],
+    [
+     "He knoweth that which is in front of them and that which is behind them",
+     "This can be read as time (their future and their past) or as space (all that surrounds them). Either way, people know only what God lets them know."
+    ],
+    [
+     "His throne includeth the heavens and the earth",
+     "The word is kursī, which gives the verse its name. It means a seat or chair, and the Quran uses it only once more, for Solomon's throne (38:34). God's throne is elsewhere called ʿarsh. The commentator al-Tabari (d. 923) lists three early explanations: God's knowledge, the place of the feet before the throne, and the throne itself."
+    ],
+    [
+     "He is never weary of preserving them",
+     "Keeping the heavens and the earth in place costs God no effort."
+    ]
+   ],
+   "hadith": [
+    [
+     "muslim",
+     "810",
+     "Muhammad asked his companion Ubayy ibn Ka'b which verse of the Quran was the greatest. Ubayy answered with this one, and Muhammad congratulated him on his knowledge.",
+     "do you know the verse from the Book of Allah which, according to you, is the greatest?"
+    ],
+    [
+     "bukhari",
+     "5010",
+     "Abu Hurayra caught a thief who told him to recite this verse at bedtime for protection until dawn. Muhammad said the thief had told the truth, 'although he is a liar', and that he was Satan.",
+     "When you go to your bed, recite Ayat-al-Kursi"
+    ],
+    [
+     "tirmidhi",
+     "2878",
+     "Calls it 'the master' of the verses of the Quran. Often quoted, but graded weak.",
+     "there is an Ayah which is the master of the Ayat in the Qur'an"
+    ]
+   ],
+   "more": "<p><b>After each prayer.</b> Many Muslims recite it after each of the five daily prayers, because of a report from Abu Umama that only death stands between the person who does so and Paradise. It is in al-Nasa'i's larger collection, not in the six main books. Ibn Hibban <a href=\"https://sunnah.com/bulugh/2/220\">graded it authentic</a>. Ibn al-Qayyim <a href=\"https://www.muftiwp.gov.my/en/artikel/irsyad-al-hadith/1446-irsyad-al-hadith-series-136-the-advantages-of-ayat-al-kursi\">held that each of its chains has some weakness</a>, but that together they show it was not made up.</p>",
+   "views": [
+    [
+     "Traditional Muslim view",
+     "The verse sums up who God is, so it is recited for protection, at bedtime and after prayers. Most Sunni commentators take the kursī as real but unlike anything we know; others, following a report from Ibn ʿAbbas, take it as God's knowledge."
+    ],
+    [
+     "Academic view",
+     "Scholars compare its language with the Bible: 'he that keepeth Israel shall neither slumber nor sleep' (Psalm 121:4), 'the heaven is my throne, and the earth is my footstool' (Isaiah 66:1) and 'the living God, and stedfast for ever' (Daniel 6:26). In a joint commentary on the verse, Guillaume Dye and Tommaso Tesei point to the first and last of these, and Emran El-Badawi to the second, by way of the Aramaic Gospels. Mun'im Sirry reads 'neither slumber nor sleep' as an answer to God's rest on the seventh day in Genesis. Frédéric Imbert reports that the earliest known copy on stone is at the Umayyad palace of Qasr al-Kharrana in Jordan, below a graffito dated 92 AH (710 CE)."
+    ]
+   ],
+   "faq": [
+    [
+     "Is Ayatul Kursi one verse or three?",
+     "One: 2:255. Some people recite 2:256 and 2:257 after it, but they are separate verses."
+    ],
+    [
+     "Where is it in the Quran?",
+     "In surah 2, al-Baqarah, in the third of the thirty parts (juz). Tradition places the surah in Medina, after 622."
+    ]
+   ],
+   "related": [
+    "contradictions/intercession",
+    "firsts/no-compulsion"
+   ],
+   "sources": [
+    {
+     "a": "Mehdi Azaiez, Gabriel S. Reynolds, Tommaso Tesei and Hamza M. Zafer (eds.)",
+     "t": "The Qur'an Seminar Commentary: A Collaborative Study of 50 Qur'anic Passages",
+     "y": 2016,
+     "b": "commentary on 2:255–256",
+     "doi": "10.1515/9783110445909-009"
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:255"
+    },
+    {
+     "a": "al-Ṭabarī",
+     "t": "Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān",
+     "b": "on 2:255",
+     "u": "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya255.html"
+    }
+   ]
+  },
+  {
+   "id": "last-two-ayat-of-surah-baqarah",
+   "nav": "Last two ayat of al-Baqarah (2:285–286)",
+   "title": "The last two ayat of Surah al-Baqarah (2:285–286)",
+   "head": "Last Two Ayat of Surah Baqarah: Arabic, English, Meaning",
+   "desc": "The last two verses of surah al-Baqarah (2:285-286) in Arabic, transliteration and English, with audio, their meaning, and the hadith about reciting them at night.",
+   "refs": [
+    "2:285-286"
+   ],
+   "summary": "The longest surah of the Quran ends with a statement of belief and a prayer. Verse 285 lists what believers accept: God, His angels, His books and His messengers. Verse 286 says God asks no one for more than they can do, and then asks for forgiveness, mercy and help.",
+   "lines": [
+    [
+     "We make no distinction between any of His messengers",
+     "Believers accept all of God's messengers, not only Muhammad. Almost the same words are used in 2:136, where Abraham, Moses and Jesus are named."
+    ],
+    [
+     "We hear, and we obey",
+     "The opposite of 'we hear and we rebel', the answer the Quran puts in the mouth of Israel at the mountain in 2:93 (and see 4:46)."
+    ],
+    [
+     "Allah tasketh not a soul beyond its scope",
+     "No one is asked to do more than they are able. This line is often quoted on its own, for comfort and in legal discussion."
+    ],
+    [
+     "For it (is only) that which it hath earned, and against it (only) that which it hath deserved",
+     "Each person answers for their own deeds."
+    ],
+    [
+     "Condemn us not if we forget, or miss the mark!",
+     "From here the verse is a prayer, in three requests that each begin 'Our Lord': not to be blamed for forgetting or for mistakes, not to be given the burden earlier peoples had, and not to be given more than they can bear."
+    ],
+    [
+     "Pardon us, absolve us and have mercy on us",
+     "The surah closes by asking for pardon, forgiveness, mercy and victory."
+    ]
+   ],
+   "hadith": [
+    [
+     "bukhari",
+     "5009",
+     "Reciting these two verses at night 'will be sufficient' for a person. The report does not say sufficient for what; commentators suggest protection from harm, or in place of the night prayer.",
+     "If somebody recited the last two Verses of Surat Al-Baqara at night, that will be sufficient for him"
+    ],
+    [
+     "muslim",
+     "806",
+     "An angel tells Muhammad to rejoice in 'two lights' given to no prophet before him: the opening surah, al-Fatiha, and the end of al-Baqarah.",
+     "Rejoice in two lights given to you which have not been given to any prophet before you"
+    ],
+    [
+     "muslim",
+     "173",
+     "The end of al-Baqarah is one of three things given to Muhammad on the night journey to heaven.",
+     "the concluding verses of Sura al-Baqara"
+    ],
+    [
+     "muslim",
+     "125",
+     "Why they were revealed: the companions were distressed by 2:284, which says God will call people to account even for what they hide in their minds. They were told to say 'we hear and we obey', and these verses followed.",
+     "it is beyond our power to live up to it"
+    ],
+    [
+     "tirmidhi",
+     "2882",
+     "Satan will not come near a house where they are recited for three nights.",
+     "If they are recited for three nights in a home, no Shaitan shall come near it"
+    ]
+   ],
+   "views": [
+    [
+     "Traditional Muslim view",
+     "The verses reassured the first Muslims after 2:284. The report in Sahih Muslim 125 says God 'abrogated' the harder verse with this one. Other commentators say 2:284 was not cancelled but explained: passing thoughts are not punished."
+    ],
+    [
+     "Academic view",
+     "Historians treat 'occasions of revelation' reports with caution, because many seem to have been worked out later from the verses themselves (Rippin). The words 'we hear and we obey' can be set beside Israel's answers at Sinai, 'we will do, and be obedient' (Exodus 24:7) and 'we will hear it, and do it' (Deuteronomy 5:27)."
+    ]
+   ],
+   "faq": [
+    [
+     "Which verses are the last two of surah Baqarah?",
+     "2:285 and 2:286. They begin 'Āmana r-rasūlu' (The messenger believeth) and 'Lā yukallifu llāhu nafsan' (Allah tasketh not a soul)."
+    ],
+    [
+     "When are they recited?",
+     "Usually at night before sleep, because of the hadith in Bukhari and Muslim."
+    ]
+   ],
+   "related": [],
+   "sources": [
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 2:284–286"
+    },
+    {
+     "a": "Andrew Rippin",
+     "t": "The Function of Asbāb al-nuzūl in Qurʾānic Exegesis",
+     "j": "Bulletin of the School of Oriental and African Studies 51",
+     "y": 1988
+    },
+    {
+     "a": "Nicolai Sinai",
+     "t": "The Qur'an: A Historical-Critical Introduction",
+     "y": 2017
+    }
+   ]
+  },
+  {
+   "id": "four-quls",
+   "nav": "The four Quls (109, 112, 113, 114)",
+   "title": "The four Quls: surahs 109, 112, 113 and 114",
+   "head": "The 4 Quls: Arabic, Transliteration, English, Meaning",
+   "desc": "The four Quls (al-Kafirun, al-Ikhlas, al-Falaq, an-Nas) in Arabic, transliteration and English, with audio, what each means, and the hadith about reciting them.",
+   "refs": [
+    "109:1-6",
+    "112:1-4",
+    "113:1-5",
+    "114:1-6"
+   ],
+   "summary": "The four Quls are four very short surahs near the end of the Quran that each begin with the word qul, 'say': al-Kafirun, al-Ikhlas, al-Falaq and an-Nas. The first two state what Muslims believe about God. The last two are prayers for protection.",
+   "lines": [
+    [
+     "Al-Kafirun (109)",
+     "Refuses to mix worship: 'Unto you your religion, and unto me my religion.' Tradition says some leaders of the Quraysh had offered to take turns worshipping each other's gods."
+    ],
+    [
+     "Al-Ikhlas (112)",
+     "Four lines on God's oneness. God is one, has no child and no parent, and nothing is like Him. The word al-ṣamad, here 'the eternally Besought of all', comes nowhere else in the Quran, and translators disagree about it: 'the Eternal', 'the Self-Sufficient', 'the one to whom all turn'."
+    ],
+    [
+     "Al-Falaq (113)",
+     "Asks 'the Lord of the Daybreak' for protection from harm outside a person: darkness, sorcery and envy. 'Malignant witchcraft' is literally 'the blowers on knots'."
+    ],
+    [
+     "An-Nas (114)",
+     "Asks 'the Lord of mankind' for protection from harm within: the whisperer who puts evil thoughts into people's hearts."
+    ]
+   ],
+   "hadith": [
+    [
+     "bukhari",
+     "5013",
+     "Al-Ikhlas 'is equal to one-third of the Qur'an'.",
+     "this Surah is equal to one-third of the Qur'an"
+    ],
+    [
+     "bukhari",
+     "5017",
+     "Each night Muhammad recited al-Ikhlas, al-Falaq and an-Nas, blew into his hands and wiped them over his body, three times.",
+     "after reciting Surat Al-Ikhlas, Surat Al-Falaq and Surat An-Nas"
+    ],
+    [
+     "muslim",
+     "726",
+     "He recited al-Kafirun and al-Ikhlas in the two short units of prayer before the dawn prayer.",
+     "Say: O unbelievers"
+    ],
+    [
+     "abudawud",
+     "5055",
+     "Recite al-Kafirun and then go to sleep, 'for it is a declaration of freedom from polytheism'.",
+     "go to sleep at its end, for it is a declaration of freedom from polytheism"
+    ],
+    [
+     "abudawud",
+     "5082",
+     "Reciting al-Ikhlas, al-Falaq and an-Nas three times in the morning and the evening 'will serve you for every purpose'.",
+     "three times in the morning and evening; they will serve you for every purpose"
+    ]
+   ],
+   "views": [
+    [
+     "Traditional Muslim view",
+     "The last two are called al-Muʿawwidhatan, 'the two that give refuge'. All four are recited daily, especially before sleep. Al-Ikhlas equals a third of the Quran in reward or in subject, because God's oneness is one of the Quran's main themes; reciting it does not replace reading the rest."
+    ],
+    [
+     "Academic view",
+     "Angelika Neuwirth reads al-Ikhlas beside two older creeds: the Jewish Shema ('the LORD our God is one LORD', Deuteronomy 6:4) and the Christian Nicene Creed, whose 'begotten' it denies. Zishan Ghaffar compares it with a creed in a letter of the Syriac bishop Jacob of Serugh. Others think it first answered Arabian polytheists. It was used in public early: on the Dome of the Rock (691–692) and on gold coins from 696–697. Early reports also say that the companion Ibn Masʿud did not write surahs 113 and 114 in his copy, because he thought of them as prayers."
+    ]
+   ],
+   "faq": [
+    [
+     "Which surahs are the 4 Quls?",
+     "Al-Kafirun (109), al-Ikhlas (112), al-Falaq (113) and an-Nas (114). Surah 72, al-Jinn, also begins with qul, but it is longer and is not counted with them."
+    ],
+    [
+     "What are the 3 Quls?",
+     "Al-Ikhlas, al-Falaq and an-Nas: the three in the bedtime hadith."
+    ]
+   ],
+   "related": [
+    "variants/ibn-masud-1-113-114",
+    "early/coin-reform",
+    "early/dome",
+    "quranbible/son-of-god"
+   ],
+   "sources": [
+    {
+     "a": "Mehdi Azaiez, Gabriel S. Reynolds, Tommaso Tesei and Hamza M. Zafer (eds.)",
+     "t": "The Qur'an Seminar Commentary: A Collaborative Study of 50 Qur'anic Passages",
+     "y": 2016,
+     "b": "commentary on surah 112",
+     "doi": "10.1515/9783110445909-055"
+    },
+    {
+     "a": "Zishan Ghaffar",
+     "t": "The Many Faces of Sūrat al-Ikhlāṣ",
+     "j": "Journal of the International Qur'anic Studies Association",
+     "y": 2024,
+     "doi": "10.1515/jiqsa-2023-0012"
+    },
+    {
+     "a": "Arthur Jeffery",
+     "t": "Materials for the History of the Text of the Qur'ān: The Old Codices",
+     "y": 1937
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on 109 and 112–114"
+    }
+   ]
+  },
+  {
+   "id": "first-and-last-10-ayat-of-surah-kahf",
+   "nav": "First and last ten ayat of al-Kahf",
+   "title": "The first and last 10 ayat of Surah al-Kahf",
+   "head": "First and Last 10 Ayat of Surah Kahf: Arabic and English",
+   "desc": "The first ten and last ten verses of surah al-Kahf (18:1-10 and 18:101-110) in Arabic, transliteration and English, with audio, and what the hadith really say.",
+   "refs": [
+    "18:1-10",
+    "18:101-110"
+   ],
+   "summary": "Many Muslims memorize the first ten verses of surah al-Kahf, 'The Cave', or its last ten, because of a hadith that promises protection from the Dajjal, the false messiah of the end times. The two versions of that hadith disagree about which ten, so both are here.",
+   "lines": [
+    [
+     "The first ten (18:1–10)",
+     "Praise for the Quran as a warning and good news, a warning to those who say God has a son, comfort for Muhammad when people do not believe, and the start of the story of the young men who took shelter in the cave."
+    ],
+    [
+     "The last ten (18:101–110)",
+     "Those who lose most are people whose work goes to waste while they think they are doing good. Gardens of Paradise wait for believers. If the sea were ink, it would run out before God's words did. Muhammad is told to say he is 'only a mortal like you'."
+    ],
+    [
+     "How they fit the surah",
+     "Between them come four stories: the sleepers in the cave, the man with two gardens, Moses and the mysterious servant of God, and Dhu l-Qarnayn, who builds the wall against Gog and Magog."
+    ]
+   ],
+   "hadith": [
+    [
+     "muslim",
+     "809.01",
+     "Whoever learns the first ten verses by heart is protected from the Dajjal.",
+     "If anyone learns by heart the first ten verses of the Surah al-Kahf, he will be protected from the Dajjal"
+    ],
+    [
+     "muslim",
+     "809.02",
+     "The same report through another narrator, Shuʿba, who said 'the end' of the surah instead of the beginning.",
+     "At the end of Surah al-Kahf"
+    ],
+    [
+     "abudawud",
+     "4323",
+     "Gives the first ten, and records that others passed it on as the closing verses.",
+     "If anyone memorizes ten verses from the beginning of surat al-Kahf"
+    ],
+    [
+     "tirmidhi",
+     "2886",
+     "A version with only three verses. Al-Albani graded it weak, and Ahmad Shakir called it irregular.",
+     "Whoever recites three Ayat from the beginning of Al-Kahf"
+    ]
+   ],
+   "more": "<p><b>Reading the whole surah on Friday.</b> This comes from a different report, that whoever reads al-Kahf on Friday will have light until the next Friday. It is not in the six main collections. It is in al-Hakim and <a href=\"https://sunnah.com/mishkat:2175\">al-Bayhaqi</a>, and al-Albani accepted it. An <a href=\"https://hadithanswers.com/authenticity-hadith-reciting-surah-kahf-thursday-nightfriday/\">early version in al-Darimi</a> has it as the words of the companion Abu Saʿid al-Khudri, not of Muhammad, and speaks of Thursday night. <a href=\"/surah/18-al-kahf/\">Read the whole surah</a>.</p>",
+   "views": [
+    [
+     "Traditional Muslim view",
+     "The commentator al-Nawawi (d. 1277) explains that the surah opens with wonders and signs, so whoever thinks them over will not be fooled by the Dajjal, and that the closing verses warn against taking anyone but God as a protector (18:102)."
+    ],
+    [
+     "Academic view",
+     "The story that begins in verse 9 is the Christian legend of the Seven Sleepers of Ephesus, told in Syriac by Jacob of Serugh (d. 521) and retold here with a message about resurrection (Griffith; Reynolds). The Dajjal is not named in the Quran; he belongs to the hadith."
+    ]
+   ],
+   "faq": [
+    [
+     "How many verses are in surah al-Kahf?",
+     "110. The last ten are 18:101 to 18:110."
+    ],
+    [
+     "Should I learn the first ten or the last ten?",
+     "Sahih Muslim records both wordings. The first ten is the version given in full, and the one most often taught."
+    ]
+   ],
+   "related": [
+    "parallels/sleepers",
+    "parallels/moses-khidr",
+    "parallels/dhul-qarnayn",
+    "prophecies/gog-magog"
+   ],
+   "sources": [
+    {
+     "a": "Sidney H. Griffith",
+     "t": "Christian Lore and the Arabic Qur'ān: The 'Companions of the Cave' in Sūrat al-Kahf and in Syriac Christian Tradition",
+     "y": 2008,
+     "b": "in Reynolds (ed.), The Qur'ān in Its Historical Context"
+    },
+    {
+     "a": "Gabriel Said Reynolds",
+     "t": "The Qur'ān and Its Biblical Subtext",
+     "y": 2010
+    },
+    {
+     "a": "Seyyed Hossein Nasr (ed.), Caner Dagli, Maria Massi Dakake, Joseph Lumbard and Mohammed Rustom",
+     "t": "The Study Quran: A New Translation and Commentary",
+     "y": 2015,
+     "b": "commentary on surah 18"
+    },
+    {
+     "a": "al-Nawawī",
+     "t": "Sharḥ Ṣaḥīḥ Muslim",
+     "b": "on hadith 809"
+    }
+   ]
+  }
+ ]
+}

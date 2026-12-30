@@ -5,4 +5,5 @@ __pycache__/
 node_modules/
 site/surah/
 site/e/
+site/passage/
 site/sitemap.xml

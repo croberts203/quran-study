@@ -4,7 +4,7 @@ import {
   h, $, fill, main, getJSON, D, settings, saveSettings, applySettings, parseRange, covers, surah, SURAHS, setSurahs, fmtRef, refLink,
   parseUserRef, setBibleBooks, bibleLink, openPanel, closePanel, fold, sourcesList, extLink, esc, arNorm, toRasm, AR_DIGITS, hadithLabel,
 } from "./util.js";
-import { manifest, setManifest, edition, transInfo, arabicText, passageBox } from "./quran.js";
+import { manifest, setManifest, edition, transInfo, arabicText, passageBox, gapNote } from "./quran.js";
 import { viewHadith, viewHadithSearch, hadithPanel, hadithChips } from "./hadith.js";
 import { TABS, loadTab, verseIndex, entriesFor, entryPanel, viewTab, viewHistory, viewScholars, viewSetTold, viewMustRead } from "./research.js";
 import { viewAsk, answerBody, answerTools } from "./ask.js";
@@ -89,7 +89,7 @@ async function viewRead([sArg, vArg]) {
     const row = h("div", { class: `verse${hard && settings.hardMarks ? " hard" : ""}${hl ? " hl-" + hl : ""}`, id: `v${v}` },
       h("button", { class: "vnum", onclick: () => versePanel(s, v), title: "Verse tools" }, v, hidx?.[key] ? h("span", { class: "dot", title: "Hadith mention this verse" }, "📜") : null, store.get("notes", key) ? h("span", { class: "dot" }, "✎") : null),
       arCell,
-      tids.map((t, i) => { const inf = transInfo(t); const tx = trs[i]?.[s - 1]?.[v - 1]; return h("div", { class: `cell${inf.dir === "rtl" ? " rtl" : ""}`, dir: inf.dir }, tx ? (settings.showAdded ? markAdded(tx) : tx) : h("span", { class: "muted small" }, "—"), i === tids.length - 1 ? marks : null); }),
+      tids.map((t, i) => { const inf = transInfo(t); const tx = trs[i]?.[s - 1]?.[v - 1]; return h("div", { class: `cell${inf.dir === "rtl" ? " rtl" : ""}`, dir: inf.dir }, tx ? (settings.showAdded ? markAdded(tx) : tx) : gapNote(t, s, v) ? null : h("span", { class: "muted small" }, "—"), gapNote(t, s, v), i === tids.length - 1 ? marks : null); }),
       !tids.length ? marks : null,
       settings.people !== false && words?.[v - 1] ? peopleChips(words[v - 1]) : null);
     chap.append(row);
@@ -386,7 +386,7 @@ async function viewCompare([sArg, vArg]) {
     notes.length ? h("div", { class: "notice" }, h("b", {}, "Translation choices in this verse: "), notes.map((n) => h("div", {}, h("button", { class: "linkish", onclick: () => entryPanel("bias", n.id) }, n.title), h("p", { class: "small" }, n.summary)))) : null,
     h("p", { class: "small muted" }, "Words in [brackets] or (parentheses) are added by the translator and are not in the Arabic."),
     h("table", { class: "xsection narrow" }, h("tbody", {}, all.map((t, i) => h("tr", {}, h("td", {}, h("b", {}, t.short), h("div", { class: "tiny muted" }, t.name, t.approach ? ` · ${t.approach}` : "")),
-      h("td", { dir: t.dir }, markAdded(texts[i]?.[s - 1]?.[v - 1] || "—"), faithBadge(t, s, v)))))),
+      h("td", { dir: t.dir }, texts[i]?.[s - 1]?.[v - 1] || !gapNote(t.id, s, v) ? markAdded(texts[i]?.[s - 1]?.[v - 1] || "—") : null, gapNote(t.id, s, v), faithBadge(t, s, v)))))),
     h("div", { class: "chapter-nav" }, h("a", { class: "btn", href: `#/compare/${s}/${Math.max(1, v - 1)}` }, "← previous verse"), h("a", { class: "btn", href: `#/read/${s}/${v}` }, "Read in context"), h("a", { class: "btn", href: `#/compare/${s}/${Math.min(surah(s).verses, v + 1)}` }, "next verse →")));
 }
 // The build tests each English translation's own text of the documented problem verses (translation-bias.json).
