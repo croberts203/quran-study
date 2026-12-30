@@ -270,7 +270,7 @@ export async function viewScholars() {
 
 // ------------------------------------------------------------ must read: where to start
 // App-store builds open Amazon without the ID: Amazon only credits apps it has approved.
-const STORE_APP = (()=>{const n=!!window.ReactNativeWebView;try{if(/^(android-app:\/\/(org\.flytyingrecipes|com\.grainandkerf)\.|app-info:)/.test(document.referrer))sessionStorage.setItem("store_app","1");return n||sessionStorage.getItem("store_app")==="1"}catch(e){return n}})();
+const STORE_APP = (()=>{const n=!!window.ReactNativeWebView;try{if(/^(android-app:\/\/(org\.flytyingrecipes|com\.grainandkerf|com\.quransources)\.|app-info:)/.test(document.referrer))sessionStorage.setItem("store_app","1");return n||sessionStorage.getItem("store_app")==="1"}catch(e){return n}})();
 const amazonBook = (t, who) => "https://www.amazon.com/s?i=stripbooks&k=" + encodeURIComponent(`${t} ${who}`) + (STORE_APP ? "" : "&tag=cdrstudios-20");
 export async function viewMustRead() {
   const el = main();

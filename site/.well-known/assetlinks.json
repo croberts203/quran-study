@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.quransources.app",
+      "sha256_cert_fingerprints": [
+        "D0:3C:5A:EB:7F:1F:6A:41:76:72:5E:29:3E:D1:2D:4C:31:69:0C:A6:FC:B7:23:99:7F:5B:59:AA:3B:76:F6:69",
+        "18:16:B3:88:16:A8:C8:0E:84:A6:13:F4:74:F1:2C:1F:FD:05:6C:13:F7:0A:30:FE:8B:94:F1:52:7A:C1:D0:90",
+        "E6:E8:6F:7A:A8:64:0F:8D:CF:C9:CA:21:1B:48:0E:1C:5E:CC:FF:F8:EB:41:01:C2:5E:6D:71:B2:1A:4F:2F:73",
+        "D1:EA:F3:F6:86:4B:4E:90:D0:51:00:70:11:58:F5:F4:F6:66:35:9F:9C:0F:EC:9B:B2:1E:7F:8F:7C:09:32:18"
+      ]
+    }
+  }
+]
